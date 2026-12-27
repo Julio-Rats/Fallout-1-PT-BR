@@ -28,7 +28,7 @@ Muito simples. Cace o comerciante e a esposa e extermine os dois. }
 Ah, excelente. O pagamento padrão é de 500 tampinhas para abrir e mais 2500... para fechar.}
 {121}{}{Onde encontro esse comerciante?}
 {122}{DECK_7}{
-Eles moram nos Montes, na rua Barter com a avenida Thunder. Conclua o trabalho e volte.}
+Eles moram nos Montes, na Rua do Escambo com a Avenida Trovão. Conclua o trabalho e volte.}
 {123}{}{Certo, eu faço.}
 {124}{}{Como você vai saber que eu os matei?}
 {125}{}{Acho que não.}
@@ -44,7 +44,7 @@ Devo confessar que me sinto um pouco... decepcionado com você. Mas essas coisas 
 {132}{}{Não, obrigado(a).}
 {133}{}{É, eu faço.}
 {134}{DECK_12}{
-Muito bem. O comerciante mora nos Montes, na rua Barter com a avenida Thunder. O pagamento inicial será entregue a você na saída.}
+Muito bem. O comerciante mora nos Montes, na Rua do Escambo com a Avenida Trovão. O pagamento inicial será entregue a você na saída.}
 {135}{DECK_13}{
 Tudo no Hub é da minha conta. Ou você me diz, ou pode ir embora.}
 {136}{}{Meu nome é }

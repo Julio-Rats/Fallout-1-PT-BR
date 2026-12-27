@@ -27,7 +27,7 @@ ideia decidir juntos (?).
 | Shady Sands | Shady Sands | M | |
 | Junktown | Junktown | M | |
 | The Hub | o Hub | M | |
-| The Boneyard / Angel's Boneyard | o Boneyard / Boneyard dos Anjos | ? | masculino |
+| The Boneyard / Angel's Boneyard | o Boneyard / Boneyard dos Anjos | M | masculino |
 | Adytum | Adytum | M | sem artigo |
 | The Glow | o Glow | M | |
 | Necropolis | Necrópolis | T | |
@@ -43,7 +43,7 @@ ideia decidir juntos (?).
 | Maltese Falcon | Falcão Maltês | T | bar do Hub |
 | Watershed | Casa das Águas | T | setor de Necrópolis, onde fica a bomba de água; no "Fale-me sobre": "Casa" ou "Casa das Aguas" |
 | Hall of the Dead | Salão dos Mortos | T | |
-| Hot Spot | Ponto Quente | ? | |
+| Hot Spot | Ponto Quente | T | apelido do Glow |
 | The Wastes / wasteland | o deserto / a terra devastada | T | |
 | All-N-One | All-N-One | M | loja, ALLNONE |
 | Adytown | Adytown | M | ADYTOWNR |
@@ -52,9 +52,9 @@ ideia decidir juntos (?).
 | Bob's Iguana Bits | Iscas de Iguana do Bob | T | Hub, BITSBOB, KANE |
 | Water Tower | Torre de Água | T | Hub, BUTCH |
 | Weapons Shop / Weapon Store | Loja de Armas | T | Hub, BUTCH |
-| DeathClaw Playground | Parquinho dos Deathclaws | ? | CALEB |
+| DeathClaw Playground | Parquinho dos Deathclaws | T | CALEB |
 | Penticton, British Columbia | Penticton, Colúmbia Britânica | T | DANE |
-| Barter Street / Thunder Avenue | rua Barter / avenida Thunder | ? | nos Montes, DECKER |
+| Barter Street / Thunder Avenue | Rua do Escambo / Avenida Trovão | T | nos Montes, DECKER, KANE |
 | The Armory | o Arsenal | T | Hub, DECKER |
 | Scrapheap | Scrapheap | M | DEMOCLUE (demonstração) |
 | LA Boneyard | Boneyard de L.A. | T | FGTCARVN |
@@ -85,7 +85,7 @@ ideia decidir juntos (?).
 | the Corridor | o Corredor | T | MLOPS, MLCORIDR |
 | Vat Control Room | Sala de Controle dos Tanques | T | MRHANDYC |
 | Reactor Core Control Room | Sala de Controle do Núcleo do Reator | T | MVRCRDOR |
-| the Great Glow | o Grande Glow | ? | NICOLE |
+| the Great Glow | o Grande Glow | T | NICOLE |
 | Vault 13 | Vault 13 | M | OVER |
 | Brahma Pen | Curral dos Brahmins | T | PENSMELL |
 | All-In-One Store | Loja All-In-One | M | RD1ALLN1 |
@@ -147,7 +147,7 @@ ideia decidir juntos (?).
 | FLC | CEA (Companhia de Empréstimos Amistosos) | T | FGTGARD |
 | Normies / Normals | Normais | T | FLSUPMUT, AIRGRD |
 | Zombies (gangue ghoul) | Zumbis | T | GANGER |
-| Skag / skags | vadio / a ralé | ? | DAN, BUTCH, GENSKAG |
+| Skag / skags | vadio / a ralé | T | DAN, BUTCH, GENSKAG |
 | Hubbers | hubenses | T | HAROLD |
 | City Council (Hub) | Conselho Municipal | T | HBETH |
 | Friendly Lending company | Companhia de Empréstimos Amistosos | T | HBETH |
@@ -205,8 +205,8 @@ ideia decidir juntos (?).
 
 | Inglês | Português | Situação | Observação |
 |---|---|---|---|
-| Deathclaw | Deathclaw | ? | opção: "Garra da Morte" |
-| Radscorpion | Radscorpion | ? | opção: "Radescorpião" |
+| Deathclaw | Deathclaw | M | |
+| Radscorpion | Radscorpion | M | |
 | Brahmin / Brahma | brahmin | M | os dois nomes ingleses são o mesmo animal |
 | Mole Rat | rato-toupeira | T | |
 | Pig Rat | rato-porco | T | |
@@ -382,7 +382,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Cally | Cally | M | CALLY |
 | Darrell | Darrell | M | CARCUST |
 | Orfeo | Orfeo | M | CHDGUARD, CHDSCOUT, CHIDINIT, ORFEO |
-| Deathslayer / Deathstalker | Carrasco da Morte / Espreitador da Morte | ? | CHDGUARD, CHDSCOUT (apelidos que o jogador inventa) |
+| Deathslayer / Deathstalker | Carrasco da Morte / Espreitador da Morte | T | CHDGUARD, CHDSCOUT (apelidos que o jogador inventa) |
 | Initiates Ronald, Caroline, Myles, Alisha, Thomas, Gabriel, Charlene, Ekdar, Hopper, Radek | Iniciado(a) + nome | T | CHIDINIT |
 | Scholars Theslin, Slater, Aunanut, Eikenkoff, Spikavar, Varalone, Quinonos, Ziegliff, Jones, Smithe | Erudito + nome | T | CHIDSCOL |
 | Garl | Garl | M | CHILD, GARL |
@@ -427,7 +427,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Fire | Fire | M | FIRE |
 | Skunk (bagre de três olhos) | Gambá | T | FISHRMAN |
 | Big Henry | Big Henry | M | FISHRSON |
-| Roger Maxim | Roger Maxim | ? | FISHRSON (o inglês escreve assim; é Roger Maxson) |
+| Roger Maxson / Roger Maxim | Roger Maxson | M | fundador da Irmandade; "Maxim" é erro do inglês em FISHRSON |
 | Flip | Flip | M | FLIP |
 | Lou, Sue, Drew, Kurt, Bert, Tyche, Mike, Char, Reine, Daggarth | iguais, "dos Nightkin" | M | FLSUPMUT |
 | Uthern | Uthern | M | FLSUPMUT, SCSUPMUT, UTHERN |

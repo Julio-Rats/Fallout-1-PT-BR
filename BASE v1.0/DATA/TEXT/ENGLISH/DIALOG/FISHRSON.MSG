@@ -53,7 +53,7 @@
 {135}{}{Nossa, parece ótimo! Mas é melhor eu voltar a pescar, ou a
  gente vai ficar com tanta fome que vai ter que comer você!}
 {136}{}{Um monte de heróis. O cara que fundou a Irmandade do Aço, Roger
- Maxim, era um ótimo matador de escorpiões. Quando eu crescer,
+ Maxson, era um ótimo matador de escorpiões. Quando eu crescer,
  vou descobrir onde eles ficam e entrar para a Irmandade!}
 {137}{}{Parece bom.}
 {138}{}{É muito difícil entrar para a Irmandade. E a viagem é longa e perigosa.}
