@@ -5,21 +5,21 @@
 #   TRAIT NAMES
 #
 {100}{}{Metabolismo Rápido}
-{101}{}{Brutamonte}
+{101}{}{Brutamontes}
 {102}{}{Porte Pequeno}
-{103}{}{Mão Única}
+{103}{}{Uma Mão Só}
 {104}{}{Precisão}
 {105}{}{Kamikaze}
 {106}{}{Mão Pesada}
 {107}{}{Tiro Rápido}
-{108}{}{Banho de Sangue}
-{109}{}{Azarado}
+{108}{}{Carnificina}
+{109}{}{Pé-Frio}
 {110}{}{Boa Índole}
-{111}{}{Dep. de Drogas}
-{112}{}{Res. a Drogas}
-{113}{}{Pessoa Noturna}
+{111}{}{Vício Fácil}
+{112}{}{Vício Difícil}
+{113}{}{Notívago}
 {114}{}{Hábil}
-{115}{}{Dotado}
+{115}{}{Talentoso}
 #
 #   TRAIT DESCRIPTIONS
 #
@@ -31,11 +31,11 @@
 {205}{}{Ignorando qualquer ameaça, você age muito mais rápido no turno. Sua classe de armadura cai para só a do que está usando, mas sua Sequência em combate fica bem maior.}
 {206}{}{Você bate mais forte, não melhor. Seus ataques são brutais, mas sem precisão. Você raramente causa um bom crítico, mas sempre causa mais dano corpo a corpo.}
 {207}{}{Você não tem tempo de mirar em um ponto exato, pois ataca mais rápido que as pessoas normais. Usar uma arma custa um ponto de ação a menos.}
-{208}{}{(Banho de Sangue) Por alguma ironia do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior forma de alguém morrer.}
+{208}{}{Por alguma ironia do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior forma de alguém morrer.}
 {209}{}{A parte boa é que todos ao seu redor têm mais falhas críticas em combate. A parte ruim é que você também!}
 {210}{}{Enquanto crescia, você estudou perícias menos combativas. Suas perícias de combate começam mais baixas, mas Primeiros Socorros, Medicina, Lábia e Negociação são bem melhores.}
-{211}{}{(Dependência de Drogas) Você se vicia com mais facilidade. Sua chance de se viciar em drogas é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
-{212}{}{(Resistência a Drogas) As drogas só afetam você por metade do tempo, mas sua chance de se viciar também é só 50% do normal.}
+{211}{}{Você se vicia com mais facilidade. Sua chance de se viciar em drogas é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
+{212}{}{As drogas só afetam você por metade do tempo, mas sua chance de se viciar também é só 50% do normal.}
 {213}{}{Como pessoa noturna, você fica mais alerta quando o sol se põe. Sua Inteligência e sua Percepção melhoram à noite, mas pioram de dia.}
 {214}{}{Como você passou mais tempo treinando suas perícias, começa com níveis melhores nelas. Em troca, você ganha um benefício a cada quatro níveis, em vez de a cada três.}
 {215}{}{Você tem mais talentos inatos que a maioria, mas treinou menos. Cada estatística básica ganha +1, mas você perde 10% em todas as perícias no início e recebe 5 pontos de perícia a menos por nível.}

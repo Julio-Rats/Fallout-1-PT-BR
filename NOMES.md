@@ -632,14 +632,36 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Crippled | incapacitado; na ficha: Ferido | T | `COMBAT`, `SKILL`, `EDITOR` |
 | Chem | droga | T | `TRAIT`, `PERK`, `EDITOR`, `PRO_ITEM` |
 | Small Frame | Porte Pequeno | T | `TRAIT` |
-| One Hander | Mão Única | T | `TRAIT` |
+| One Hander | Uma Mão Só | T | `TRAIT` |
 | Finesse | Precisão | T | `TRAIT` |
-| Bloody Mess | Banho de Sangue | T | `TRAIT` |
+| Bloody Mess | Carnificina | T | `TRAIT`; "Banho de Sangue" não cabe na tela |
 | Good Natured | Boa Índole | T | `TRAIT` |
 | Awareness | Atenção | T | `PERK` |
 | Pathfinder | Desbravador | T | `PERK` |
 | Scout (benefício) | Batedor | T | `PERK` |
 | Weapon Knockback | Arma de Impacto | T | `PERK` |
+| Bruiser | Brutamontes | T | `TRAIT` |
+| Jinxed | Pé-Frio | T | `TRAIT`; dá azar também a quem está por perto |
+| Chem Reliant | Vício Fácil | T | `TRAIT` |
+| Chem Resistant | Vício Difícil | T | `TRAIT` |
+| Night Person | Notívago | T | `TRAIT` |
+| Gifted | Talentoso | T | `TRAIT` |
+| Bonus HtH Attacks | Mais Ataques Corpo a Corpo | T | `PERK` |
+| Bonus HtH Damage | Mais Dano Corpo a Corpo | T | `PERK` |
+| Bonus Move | Movimento Extra | T | `PERK` |
+| Bonus Ranged Damage | Mais Dano à Distância | T | `PERK` |
+| Bonus Rate of Fire | Tiros Mais Rápidos | T | `PERK` |
+| Strong Back | Burro de Carga | T | `PERK` |
+| Sharpshooter | Olho de Águia | T | `PERK` |
+| Educated | Estudioso | T | `PERK`; não usar "Educado" (falso cognato) |
+| Lifegiver | Vida Extra | T | `PERK` |
+| Snakeater | Cobra no Espeto | T | `PERK` |
+| Mr. Fixit | Faz-Tudo | T | `PERK` |
+| Heave Ho! | Vai Longe! | T | `PERK` |
+| Friendly Foe | Amigo ou Inimigo | T | `PERK` |
+| Pickpocket | Mão Leve | T | `PERK`; "Batedor" é o benefício Scout |
+| Ranger | Ranger | T | `PERK`; como nos diálogos (Rangers) |
+| Smooth Talker | Enrolador | T | `PERK` |
 | Flamer / Flamethrower | Lança-chamas | T | `PRO_ITEM`, `PROTO`, HUBJAKE |
 | Assault Rifle | Rifle de Assalto | T | `PRO_ITEM` |
 | Red Ryder BB Gun / BBs | Espingarda de Chumbinho Red Ryder / Chumbinhos | T | `PRO_ITEM` |

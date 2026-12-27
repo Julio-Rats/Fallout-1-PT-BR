@@ -5,11 +5,11 @@
 #   PERK NAMES
 #
 {101}{}{Atenção}
-{102}{}{Bônus Ataques Corpo a Corpo}
-{103}{}{Bônus Dano Corpo a Corpo}
-{104}{}{Movimento Bônus}
-{105}{}{Bônus Dano à Distância}
-{106}{}{Bônus Cadência de Fogo}
+{102}{}{Mais Ataques Corpo a Corpo}
+{103}{}{Mais Dano Corpo a Corpo}
+{104}{}{Movimento Extra}
+{105}{}{Mais Dano à Distância}
+{106}{}{Tiros Mais Rápidos}
 {107}{}{Sequência Antecipada}
 {108}{}{Cura Mais Rápida}
 {109}{}{Mais Críticos}
@@ -17,12 +17,12 @@
 {111}{}{Presença}
 {112}{}{Resistência à Radiação}
 {113}{}{Robusto}
-{114}{}{Costas Fortes}
-{115}{}{Atirador de Elite}
+{114}{}{Burro de Carga}
+{115}{}{Olho de Águia}
 {116}{}{Corrida Silenciosa}
 {117}{}{Sobrevivente}
 {118}{}{Mestre Comerciante}
-{119}{}{Educado}
+{119}{}{Estudioso}
 {120}{}{Curandeiro}
 {121}{}{Caçador de Fortuna}
 {122}{}{Críticos Melhores}
@@ -32,16 +32,16 @@
 {126}{}{Morte Silenciosa}
 {127}{}{Garoto de Ação}
 {128}{}{Bloqueio Mental}
-{129}{}{Doador de Vida}
+{129}{}{Vida Extra}
 {130}{}{Esquiva}
-{131}{}{Comedor de Cobra}
-{132}{}{Sr. Conserto}
+{131}{}{Cobra no Espeto}
+{132}{}{Faz-Tudo}
 {133}{}{Médico}
 {134}{}{Mestre Ladrão}
 {135}{}{Orador}
-{136}{}{Força Total!}
-{137}{}{Inimigo Amigável}
-{138}{}{Batedor de Carteiras}
+{136}{}{Vai Longe!}
+{137}{}{Amigo ou Inimigo}
+{138}{}{Mão Leve}
 {139}{}{Fantasma}
 {140}{}{Culto à Personalidade}
 {141}{}{Catador}
@@ -51,9 +51,9 @@
 {145}{}{Amigo dos Animais}
 {146}{}{Batedor}
 {147}{}{Estranho Misterioso}
-{148}{}{Guardião}
+{148}{}{Ranger}
 {149}{}{Bolsos Ágeis}
-{150}{}{Persuasivo}
+{150}{}{Enrolador}
 {151}{}{Aprendiz Veloz}
 {152}{}{Perícia!}
 {153}{}{Mutação!}
@@ -74,7 +74,7 @@
 {201}{}{Você nota mais detalhes sobre as pessoas. Atenção dá informações mais completas sobre elas quando você usa Examinar.}
 {202}{}{Você aprendeu as artes secretas do Oriente, ou só dá socos mais rápidos. De qualquer forma, seus ataques Corpo a Corpo custam 1 PA a menos.}
 {203}{}{A experiência em combate desarmado lhe deu vantagem no dano. Você causa +2 pontos de dano em ataques desarmados e com armas brancas para cada nível deste benefício.}
-{204}{}{Cada nível de Movimento Bônus dá 2 PAs grátis por turno, que só servem para se mover. Ou seja, você anda 2 hexágonos de graça por turno para cada nível deste benefício.}
+{204}{}{Cada nível de Movimento Extra dá 2 PAs grátis por turno, que só servem para se mover. Ou seja, você anda 2 hexágonos de graça por turno para cada nível deste benefício.}
 {205}{}{Seu treinamento com armas de fogo e outras armas à distância tornou você mais mortal. Cada nível deste benefício dá +2 pontos de dano com armas à distância.}
 {206}{}{Este benefício permite apertar o gatilho um pouco mais rápido, com a mesma precisão de antes. Cada ataque com arma à distância custa 1 PA a menos.}
 {207}{}{Você tem mais chances de agir antes dos oponentes em combate, já que sua Sequência ganha +2 para cada nível deste benefício.}
@@ -86,10 +86,10 @@
 {213}{}{Quando você é resistente, sofre menos dano. Cada nível deste benefício soma +10% à sua resistência geral ao dano.}
 {214}{}{Conhecido como Mula. Você pode carregar mais 50 lbs. de equipamento para cada nível deste benefício.}
 {215}{}{O talento de acertar coisas a distâncias maiores. Cada nível deste benefício dá +2 de Percepção para calcular os modificadores de alcance. Matar de longe nunca foi tão fácil!}
-{216}{}{Com este benefício, você consegue se mover rápido e em silêncio. Dá para usar Furtivo e correr ao mesmo tempo. Sem ele, você deixaria de ser Furtivo ao correr.}
+{216}{}{Com este benefício, você consegue se mover rápido e em silêncio. Dá para usar Furtivo e correr ao mesmo tempo. Sem ele, correr cancelaria o modo Furtivo.}
 {217}{}{Você domina a vida ao ar livre. Este benefício permite sobreviver em ambientes hostis. Você ganha +20% em Sobrevivência, para se virar na natureza, em cada nível deste benefício.}
 {218}{}{Você dominou um aspecto da negociação: comprar bem mais barato que uma pessoa comum. Com este benefício, você recebe um desconto de 25% em lojas ou trocas.}
-{219}{}{Cada nível de Educado dá +2 pontos de perícia quando você ganha um novo nível de experiência. Este benefício rende mais no início da aventura.}
+{219}{}{Cada nível de Estudioso dá +2 pontos de perícia quando você ganha um novo nível de experiência. Este benefício rende mais no início da aventura.}
 {220}{}{Curar corpos fica mais fácil com este benefício. Cada nível cura de 2 a 5 pontos de vida a mais ao usar as perícias Primeiros Socorros ou Medicina.}
 {221}{}{Você tem talento para achar dinheiro. Você achará mais dinheiro em encontros aleatórios no deserto.}
 {222}{}{Seus golpes críticos são mais devastadores. Você ganha +20% na tabela de golpes críticos, quase garantindo mais dano. Isso não afeta a chance de causar um golpe crítico.}
@@ -106,7 +106,7 @@
 {233}{}{O benefício Médico dá um bônus único de +20% nas perícias Primeiros Socorros e Medicina. Perícias de cura são sempre úteis.}
 {234}{}{O Mestre Ladrão tem um bônus único de +10% nas perícias Furtivo, Gazua, Roubar e Armadilhas. Roube dos ricos e dê a você.}
 {235}{}{Ser um Orador dá um bônus único de +20% nas perícias Lábia e Negociação. Quem tem boca vai a Roma, e tudo mais.}
-{236}{}{Cada nível do benefício Força Total! dá +2 de Força às suas armas arremessadas, só para calcular o alcance.}
+{236}{}{Cada nível do benefício Vai Longe! dá +2 de Força às suas armas arremessadas, só para calcular o alcance.}
 {237}{}{Com este benefício, os membros do seu grupo são destacados em verde no combate, em vez de vermelho. Personagens em vermelho ainda podem não ser hostis.}
 {238}{}{Você rouba muito melhor que um ladrão comum. Com este benefício, você rouba como os melhores, pois ignora modificadores de tamanho e de posição ao roubar de uma pessoa.}
 {239}{}{Quando o sol se põe, ou em uma área mal iluminada, você se move como um Fantasma. Sua perícia Furtivo ganha +20% no escuro.}
@@ -120,7 +120,7 @@
 {247}{}{Este benefício atraiu a atenção de um Estranho Misterioso, que aparecerá de vez em quando para ajudar você. Se perder esse aliado em combate, não espere um substituto.}
 {248}{}{Você evita melhor a atenção indesejada ao viajar pela terra devastada. Sua chance de um encontro aleatório hostil diminui a cada nível deste benefício.}
 {249}{}{Você aprendeu a guardar melhor seu equipamento no corpo. Cada nível deste benefício reduz em um o custo de PA para acessar o Inventário em combate.}
-{250}{}{Um Persuasivo aprendeu a ter mais opções de diálogo sem entender do que está falando. Cada nível deste benefício soma um à sua IN, só para fins de diálogo.}
+{250}{}{Um Enrolador aprendeu a ter mais opções de diálogo sem entender do que está falando. Cada nível deste benefício soma um à sua IN, só para fins de diálogo.}
 {251}{}{Com este benefício, você é mesmo um Aprendiz Veloz: cada nível dá +5% de bônus sempre que você ganha pontos de experiência. É melhor adquiri-lo no início do jogo.}
 {252}{}{Suas perícias melhoraram tanto que você pode escolher mais uma Perícia Principal, que aumenta +20% na hora e 2% por ponto de perícia gasto.}
 {253}{}{A radiação da terra devastada mudou você! Um dos seus Traços virou outra coisa...}
