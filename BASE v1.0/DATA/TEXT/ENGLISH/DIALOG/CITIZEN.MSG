@@ -3,7 +3,7 @@
 {102}{}{Ahn, valeu.}
 {103}{}{Qual é a deste lugar?}
 {104}{}{Hnnnh!}
-{105}{}{Somos uma verdadeira comunidade. Todos trabalhamos e dividimos juntos.}
+{105}{}{Somos uma verdadeira comunidade. Todos trabalhamos juntos e dividimos tudo.}
 {106}{}{Como vocês sobrevivem aqui fora?}
 {107}{}{Quem é o líder de vocês?}
 {108}{}{Temos plantações e irrigação, e criamos brahmins. Cada

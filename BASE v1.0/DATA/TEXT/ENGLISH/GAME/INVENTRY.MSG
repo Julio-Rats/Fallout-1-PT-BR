@@ -24,7 +24,7 @@
 {20}{}{Peso Total:}
 {21}{}{MOVER ITENS}
 {22}{}{TUDO}
-{23}{}{DEFINIR TIMER}
+{23}{}{TEMPORIZADOR}
 {24}{}{Desarmado:}
 {25}{}{Você não pode pegar isso. Já está com a carga máxima.}
 {26}{}{Não há mais espaço para esse item.}

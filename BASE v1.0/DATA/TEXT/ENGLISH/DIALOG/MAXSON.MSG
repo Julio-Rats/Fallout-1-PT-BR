@@ -165,7 +165,7 @@
 {239}{Gen_53}{Ah, é um bom garoto, mesmo que queira ser Escriba.}
 {240}{Gen_54}{A Vree é a Escriba-Chefe. Ela costuma ficar na Biblioteca, sempre gosta de conversar. }
 {241}{Gen_55}{Guardamos lá os projetos de armas e a história.}
-{242}{Gen_56}{O Rhombo está aqui há muito tempo. Um pouco duro, mas um soldado e tanto.}
+{242}{Gen_56}{O Rhombus está aqui há muito tempo. Um pouco duro, mas um soldado e tanto.}
 {243}{Gen_58}{Hehehe. Um homem distinto, bonito e honrado. O cargo de Ancião-Mor é para mediar as reuniões entre os Anciões. Veja, há dois anos me convenceram a aceitar. Se eu soubesse na época...}
 {244}{Gen_59}{Bom, veja, eles são quatro, e isso é praticamente tudo em que conseguem concordar. Não conseguem nem concordar se querem mijar, muito menos escolher o penico.}
 {245}{Gen_60}{Bom, é isso que você é. Os Iniciados treinam e aprendem para se tornarem cavaleiros ou escribas.}

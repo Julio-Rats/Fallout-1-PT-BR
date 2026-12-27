@@ -199,7 +199,7 @@
 {635}{}{         Carga Máxima:}
 # -
 {636}{}{   Inteligência:}
-{637}{}{      Res. ao Dano:}
+{637}{}{Res. a Dano:}
 # -
 {638}{}{      Agilidade:}
 {639}{}{   Res. à Radiação:}
@@ -235,7 +235,7 @@
 {1001}{}{Fúria}
 {1002}{}{Campeão}
 {1003}{}{Assassino de Crianças}
-{1004}{}{Vício em Nuka Cola}
+{1004}{}{Vício em Nuka-Cola}
 {1005}{}{Vício em Buffout}
 {1006}{}{Vício em Mentats}
 {1007}{}{Vício em Psycho}

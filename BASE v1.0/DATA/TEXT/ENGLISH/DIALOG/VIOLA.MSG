@@ -62,7 +62,7 @@
 {161}{}{Este lugar não existe para divertir, existe para iluminar. E, mais importante, para fazer as escolhas certas sobre o destino do mundo. A gente se vê por aí.}
 {162}{}{Ceeerto. Claro. É claro. Até mais tarde.}
 {163}{}{Eu sei. Também tenho essa mania, quando não tenho nada de original a dizer. Até mais tarde.}
-{164}{}{Quem tem o espírito da Chama Sagrada não precisa de outros espíritos. Ou é o que dizem. Você sabe como é_}
+{164}{}{Quem tem o espírito da Chama Sagrada não precisa de outros espíritos. Ou é o que dizem. Você sabe como é...}
 {165}{}{Lá em cima. Peça aos Nightkin que derramem o seu sangue, eles farão isso com o maior prazer.}
 {166}{}{Porque o Mestre é um mal necessário. Porque alguém precisa unir o mundo, e ele é o único da região que tem chance de unificá-lo.}
 {167}{}{Alguém já lhe disse que a Unidade é superestimada?}
@@ -100,7 +100,7 @@
 {199}{}{Talvez eu seja tão inteligente que, quando o Mestre tomar o poder, possa fazer algo para ajudar. Talvez você também possa! Junte-se a nós! Junte-se a nós e mude o mundo! Só pense nisso, é tudo o que peço!}
 {200}{}{Sempre houve zangões em qualquer sociedade. Esqueça-os! Precisamos de zangões, mas também de soldados e rainhas. E você parece pelo menos um bom soldado. Pense no que poderia fazer, seria muito útil à nossa causa. Ajude-nos. Pense no que eu disse, é tudo o que peço!}
 {201}{}{Ou talvez possamos vencer as defesas deles antes que tenham tempo de se reerguer. Talvez possamos unir as outras Vaults e cidades com um só golpe, rápido e limpo. Um mundo unido não será perfeito, mas terá mais chance de se manter de pé. Pense nisso!}
-{202}{}{Observei o pessoal da região. A Irmandade do Aço e os Filhos do Apocalipse só querem que os deixem em paz. O Hub acha que pode comprar o mundo... que bando de tolos! Só o Mestre tem força para fazer o que precisa ser feito. Pense nisso!}
+{202}{}{Observei o pessoal da região. A Irmandade do Aço e os Seguidores do Apocalipse só querem que os deixem em paz. O Hub acha que pode comprar o mundo... que bando de tolos! Só o Mestre tem força para fazer o que precisa ser feito. Pense nisso!}
 {203}{}{Fico feliz em ouvir isso. Espero que você tome a decisão certa.}
 {204}{}{Não. Não é aceitável. Mas é a única opção que tem chance de nos salvar a longo prazo, e é por isso que estou com essas pessoas. Não há caminho melhor! Pense nisso!}
 {205}{}{É mesmo? Pense nisso. Pense muito bem. Se continuar se opondo a nós, você vai morrer. Já viu as nossas forças, e sabe que há mais de onde elas vieram. Muito mais! Você não pode nos deter! Mas, se você se juntar a nós, pode salvar vidas. Só pense nisso!}
@@ -192,7 +192,7 @@
 {291}{}{}
 {292}{}{}
 {293}{}{}
-{294}{}{Havia a Diácona Olivier; não, ela já se foi_ e o Padre Pinochet_ não, ele não está mais disponível. Hesito em mencionar o Lasher, mas ele é o único que restou. Bom, com certeza você vai achar um jeito. Boa sorte.}
+{294}{}{Havia a Diácona Olivier; não, ela já se foi... e o Padre Pinochet... não, ele não está mais disponível. Hesito em mencionar o Lasher, mas ele é o único que restou. Bom, com certeza você vai achar um jeito. Boa sorte.}
 {295}{}{A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhor.}
 {296}{}{A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhorita.}
 {297}{}{É algo que eu mesma já me perguntei. Mas essa crítica não é

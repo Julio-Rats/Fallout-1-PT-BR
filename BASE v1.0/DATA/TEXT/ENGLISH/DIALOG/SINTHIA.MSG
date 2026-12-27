@@ -111,5 +111,5 @@
 {173}{}{Leve o seu dinheiro, a sua marra e o seu pinto pequeno pra outro lugar!}
 {174}{}{Ai, meu Deus, alguém me ajude!}
 {175}{}{Você ganha }
-{176}{}{ de experiência por conseguir resgatar Sinthia.}
+{176}{}{ pontos de experiência por conseguir resgatar Sinthia.}
 {177}{}{Os guardas retiram o saqueador enquanto ele está inconsciente.}

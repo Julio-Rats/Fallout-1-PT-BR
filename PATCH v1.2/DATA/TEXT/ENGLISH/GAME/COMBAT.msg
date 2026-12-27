@@ -23,7 +23,7 @@
 {204}{}{incapacitou seu braço esquerdo}
 {205}{}{incapacitou seu braço direito}
 {206}{}{cegado(a)}
-{207}{}{foi morto}
+{207}{}{foi morto(a)}
 {208}{}{atingido(a)}
 {209}{}{crítico}
 {210}{}{em chamas}
@@ -38,7 +38,7 @@
 {219}{}{feriu a si mesmo}
 {220}{}{acertou aleatoriamente}
 {221}{}{incapacitou um membro aleatório}
-{222}{}{atingido por fragmentos}
+{222}{}{atingido(a) por fragmentos}
 #
 # Combat Flag Strings (all of these happen to you, the FEMALE player)
 #
@@ -561,7 +561,7 @@
 {5132}{}{, infelizmente, ela não tem tempo de rezar para seus deuses antes de encontrá-los}
 {5133}{}{. Ela aguenta como um homem. Ou seja, dói}
 {5134}{}{, derrubando-a no chão}
-{5135}{}{. Seus dias férteis estão em perigo enquanto ela desaba em um monte mole}
+{5135}{}{. Os dias férteis dela correm perigo, e ela desaba feito um trapo}
 #
 # series 5200 - children
 #
@@ -579,7 +579,7 @@
 {5211}{}{ em um ponto sensível}
 {5212}{}{. O ataque a um órgão vital derruba a criança}
 {5213}{}{, derrubando a criancinha como se fosse um brinquedo}
-{5214}{}{. Agora, essa jovem criança nunca realmente experimentará a vida}
+{5214}{}{. Agora, essa criança nunca vai saber o que é viver}
 {5215}{}{, infligindo um corte profundo}
 {5216}{}{. O ataque derruba a criança e quebra a perna}
 {5217}{}{, causando grande dano à criança pequena}
@@ -587,8 +587,8 @@
 {5219}{}{, o que cega a criança}
 {5220}{}{, esmagando o nariz juvenil}
 {5221}{}{. Um corte aparece acima dos olhos e o sangue começa a jorrar}
-{5222}{}{, o que abre um olho como uma uva explodindo. A criança parece perplexa}
-{5223}{}{ causando cegueira. A jovem criança cai no chão}
+{5222}{}{, que estoura um olho feito uma uva. A criança parece perplexa}
+{5223}{}{causando cegueira. A criança cai no chão}
 {5224}{}{, o golpe continua até o pequeno cérebro}
 {5225}{}{. A criança parece confusa e atordoada}
 {5226}{}{, derrubando esse jovem alvo no chão}
@@ -603,11 +603,11 @@
 {5305}{}{, ferindo severamente o poderoso mutante}
 {5306}{}{, fazendo o gigante passar um momento xingando o universo}
 {5307}{}{, atingindo um nervo e forçando o gigante a segurar o braço de dor}
-{5308}{}{. O golpe quebra o cotovelo e provavelmente não deve ter sido nada agradável}
+{5308}{}{. O golpe quebra o cotovelo e não deve ter sido nada agradável}
 {5309}{}{, quebrando o braço grosso e espalhando sangue mutante pelo chão}
 {5310}{}{, fazendo o gigante vacilar por um momento e então cair como uma árvore derrubada}
 {5311}{}{, e litros de vísceras espirram para o chão}
-{5312}{}{, fazendo o gigante voar para o chão}
+{5312}{}{, e o gigante se estatela no chão}
 {5313}{}{. O mutante vacila e cai, sua perna mal conseguindo sustentá-lo}
 {5314}{}{, atingindo um local vital. O mutante desaba sob uma perna quebrada}
 {5315}{}{. A dor da perna quebrada é demais para o poderoso gigante}
@@ -669,7 +669,7 @@
 #
 # series 5700 - Rats
 #
-{5700}{}{. O crânio do roedor emite vários sons não saudáveis}
+{5700}{}{. O crânio do roedor faz uns sons nada saudáveis}
 {5701}{}{, esmagando o crânio do roedor como um saco de papel molhado}
 {5702}{}{, e a pata esquerda agora parece um pouco achatada}
 {5703}{}{. A pata esquerda do rato é arrancada}
@@ -699,7 +699,7 @@
 #
 # series 5900 - Centaurs
 #
-{5900}{}{, empurrado como um hábito ruim, o centauro cai e fica atordoado}
+{5900}{}{, largado feito um mau hábito, o centauro cai e fica atordoado}
 {5901}{}{, quando o golpe atinge um ponto crítico}
 {5902}{}{, causando uma enorme falha neurológica}
 {5903}{}{, atordoando-o com seu ataque violento}
@@ -709,7 +709,7 @@
 {5907}{}{, atordoando o centauro enquanto é derrubado com a perna incapacitada}
 {5908}{}{, cegando uma cabeça}
 {5909}{}{, surpreendendo o centauro. Ele tropeça cegamente por um momento}
-{5910}{}{, surpreendendo o centauro. Ele desaba em um monte}
+{5910}{}{, surpreendendo o centauro. Ele desaba no chão}
 {5911}{}{, surpreendendo o centauro. Ele desaba em um monte de gosma}
 {5912}{}{. O ataque não foi tão eficaz quanto poderia ter sido}
 #

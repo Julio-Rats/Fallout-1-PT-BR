@@ -53,7 +53,7 @@ granadas de pulso. Muito úteis contra robôs. Com sorte, nunca vai precisar usá-l
 {137}{}{Ah, aquelas garotas vivem pegando no meu pé. Não sei por que continuam fazendo isso. Mas 
 aquela Lara é bem bonita. Gosto dela há um bom tempo. Eu a conheci quando era mais nova. 
 Era um amor. Agora cresceu e me trata tão mal. Nunca fiz nada para merecer isso.}
-{138}{}{Bom, talvez ela goste de você. Já pensou nisso? Ela só pode não saber como 
+{138}{}{Bom, talvez ela goste de você. Já pensou nisso? Vai ver ela só não sabe como 
 chegar em você. Você devia convidá-la. Se gosta mesmo dela, o que tem a perder?}
 {139}{}{Talvez ela goste de você.}
 {140}{}{Ahn, é. Tá. Tchau.}

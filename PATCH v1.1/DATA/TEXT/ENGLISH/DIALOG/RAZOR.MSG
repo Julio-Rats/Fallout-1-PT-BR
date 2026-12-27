@@ -28,7 +28,7 @@
 {127}{}{Quem dera fôssemos uma gangue. Pelo menos teríamos armas decentes para nos defender.}
 {128}{}{Defender-se de quem?}
 {129}{}{Bom, você não me engana. Vocês não passam de um bando de degenerados, e acho que estão aprontando alguma.}
-{130}{}{Todos vocês me parecem bastante uma gangue.}
+{130}{}{Para mim, vocês todos parecem uma gangue, sim.}
 {131}{}{Bom, com isso não posso ajudar.}
 {132}{}{Qual é a história daquela área cercada ao sul?}
 {133}{}{Você é a líder desta gangue?}

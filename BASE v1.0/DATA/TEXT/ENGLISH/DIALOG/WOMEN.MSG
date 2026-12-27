@@ -1,5 +1,5 @@
 {100}{}{Você vê uma mulher machucada e cheia de hematomas.}
 {101}{}{Não, por favor, não!}
 {102}{}{[soluça sem parar]}
-{103}{}{[sussurra]Por favor, me ajude!}
+{103}{}{[sussurra] Por favor, me ajude!}
 {104}{}{Obrigada por me salvar.}

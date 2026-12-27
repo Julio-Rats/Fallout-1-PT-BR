@@ -109,7 +109,7 @@
 {603}{}{Arquivos}
 {604}{}{Despertador}
 {605}{}{Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo}
-{606}{}{Bem-vindo ao Rob Co Pipboy 2000.}
+{606}{}{Bem-vindo ao RobCo Pip-Boy 2000.}
 {607}{}{Tchau.}
 {608}{}{Acorde.}
 
@@ -203,7 +203,7 @@
 # -
 {1016}{}{Data do Registro: 9 de maio de 2075}
 {1017}{}{Nós infectamos diversas espécies de platelmintos com o}
-{1018}{}{VEF. Dentro de horas, os vermes aumentaram de}
+{1018}{}{VEF. Em poucas horas, os vermes aumentaram de}
 {1019}{}{tamanho em 28%, e a população resistiu a 39 contágios}
 {1020}{}{virais distintos. Cada amostra conseguiu continuar por}
 {1021}{}{várias gerações, e a nova estrutura de DNA foi passada}
@@ -217,7 +217,7 @@
 {1028}{}{Data do Registro: 30 de junho de 2075}
 {1029}{}{Várias linhagens de camundongos foram infectadas com}
 {1030}{}{sucesso com o VEF. De novo, um aumento no tamanho}
-{1031}{}{foi notado dentro de horas e, após 9 dias, todos os}
+{1031}{}{foi notado em poucas horas e, após 9 dias, todos os}
 {1032}{}{camundongos se estabilizaram 31% maiores do que o grupo}
 {1033}{}{de controle. A dissecação revelou um maior aumento no}
 {1034}{}{tamanho do tecido muscular estriado e de certos órgãos}
@@ -367,7 +367,7 @@
 {4004}{}{nós fabricamos um fragmento de vírus que consiste em}
 {4005}{}{ácido ribonucleico (RNA) envolto em uma bainha}
 {4006}{}{proteico-lipídica. Este vírus contém uma sequência}
-{4007}{}{especialmente organizada de aminoácidos (RAA) que são}
+{4007}{}{especial de aminoácidos irradiados (RAA) que são}
 {4008}{}{capazes de se anexar a locais de ligação não específicos}
 {4009}{}{no ácido desoxirribonucleico (DNA) e forçar uma mitose}
 {4010}{}{não replicante a ocorrer. A célula hospedeira resultante}
@@ -592,7 +592,7 @@
 {7025}{}{Aço faz jus ao nome. Somos uma Irmandade. Ao contrário}
 {7026}{}{do meu pai, nós estaremos lado a lado com aqueles que}
 {7027}{}{partilham das nossas convicções e crenças. Nós somos}
-{7028}{}{Aço. Nós somos duros. Nós fomos afiados até o corte.}
+{7028}{}{Aço. Nós somos duros. Nós fomos afiados como lâmina.}
 {7029}{}{**END-PAR**}
 # -
 {7030}{}{Sempre se lembre do fogo em que fomos forjados. E nunca}
@@ -808,7 +808,7 @@
 {10038}{}{bravura!}
 {10039}{}{**END-PAR**}
 # -
-{10040}{}{Nunca mais se teve notícias desses homens.}
+{10040}{}{Nunca mais se ouviu falar desses homens.}
 {10041}{}{**END-DISK**}
 
 # *** Maxson Disk ***
@@ -820,7 +820,7 @@
 {11005}{}{**END-PAR**}
 # -
 {11006}{}{Esta diretriz também inclui as famílias dos oficiais e}
-{11007}{}{homens alistados.}
+{11007}{}{praças.}
 {11008}{}{**END-PAR**}
 # -
 {11009}{}{Salvo decisão contrária de um representante oficial do}
@@ -888,7 +888,7 @@
 {12021}{}{as mutações que nós rastreamos até aqui. Minha pele}
 {12022}{}{está começando a apodrecer e descascar. Em outras}
 {12023}{}{áreas, está borbulhando e expelindo uma substância}
-{12024}{}{verde semelhante a um muco. Tem dias que a dor fica}
+{12024}{}{verde semelhante a um muco. Há dias em que a dor fica}
 {12025}{}{quase tolerável.}
 {12026}{}{**END-PAR**}
 # -
@@ -943,10 +943,10 @@
 {12071}{}{**END-PAR**}
 # -
 {12072}{}{                                                    0140 - 0153}
-{12073}{}{Uma alma perdida finalmente chegou em minha casa. Eu}
+{12073}{}{Uma alma perdida finalmente chegou à minha casa. Eu}
 {12074}{}{estava tão surpreso que eu o consumi antes de}
 {12075}{}{mergulhá-lo, um erro que não cometerei novamente.}
-{12076}{}{Sua mente era primitiva a ponto de repelir as minhas}
+{12076}{}{Sua mente era tão primitiva que repugnava as minhas}
 {12077}{}{habilidades cognitivas refinadas.}
 {12078}{}{**END-PAR**}
 # -
@@ -1130,7 +1130,7 @@
 {14000}{}{Resumo do VEF:}
 {14001}{}{**END-PAR**}
 {14002}{}{2073. Conforme a China se tornou cada vez mais}
-{14003}{}{agressiva com seus usos de armas biológicas, o governo}
+{14003}{}{agressiva no uso de armas biológicas, o governo}
 {14004}{}{dos Estados Unidos sentiu que uma contramedida era}
 {14005}{}{necessária. O Projeto Viral de Pan-Imunidade (PVP) foi}
 {14006}{}{oficialmente criado em 15 de setembro de 2073.}
@@ -1173,7 +1173,7 @@
 {15000}{}{A Armadura de Infantaria Motorizada T-51b foi}
 {15001}{}{projetada com os mais recentes recursos de defesa}
 {15002}{}{passiva tanto para distúrbios militares quanto civis.}
-{15003}{}{O Pacote de MicroFusão TX-28 montado nas costas gera}
+{15003}{}{O Módulo de Microfusão TX-28 montado nas costas gera}
 {15004}{}{60.000 Watts para alimentar os sistemas hidráulicos}
 {15005}{}{HiFlo embutidos na estrutura do traje. Feito do mais}
 {15006}{}{recente composto polilaminado, o casco da T-51b é leve}
@@ -1317,7 +1317,7 @@
 {18011}{}{de novo, senhor. Quais as ordens? Câmbio.}
 {18012}{}{**END-PAR**}
 {18013}{}{Mensagem recebida: Merda! De novo! Bem, essa é a última}
-{18014}{}{vez que isso vai acontecer. Eliminem-no e façam parecer}
+{18014}{}{vez que isso vai acontecer. Elimine-o e faça parecer}
 {18015}{}{que os Blades fizeram isso. Entendido? Câmbio.}
 {18016}{}{**END-PAR**}
 {18017}{}{Mensagem enviada: Senhor? Uh... Eu entendi corretamente,}

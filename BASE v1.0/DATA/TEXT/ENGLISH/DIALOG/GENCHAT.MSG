@@ -79,7 +79,7 @@
 {178}{}{Só Morpheus tem a chave desta porta. Tenho que ir agora
  para contar à Nicole o que está acontecendo aqui.}
 {179}{}{Por favor, preciso sair daqui antes que descubram quem eu sou.}
-{180}{}{Você não consegue roubar nada e se pergunta se foi visto.}
+{180}{}{Você não consegue roubar nada e se pergunta se alguém viu.}
 {181}{}{Os membros da Irmandade pegaram você roubando.}
 # Mysterious Stranger messages
 {182}{}{Vamos arrebentar!}                                # 0

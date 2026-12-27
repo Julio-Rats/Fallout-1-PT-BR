@@ -30,5 +30,5 @@
  paz. Obrigada por apoiar o nosso amor.}
 {124}{}{Não posso viver sem ele!}
 {125}{}{Julianna saca uma faca e a crava em si mesma!}
-{126}{}{Você ganha 250 por ajudar os amantes desafortunados
+{126}{}{Você ganha 250 pontos de experiência por ajudar os amantes desafortunados
  com a entrega do medalhão de Romero a Julianna.}

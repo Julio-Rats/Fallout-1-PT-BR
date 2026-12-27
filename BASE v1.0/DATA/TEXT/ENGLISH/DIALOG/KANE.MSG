@@ -412,7 +412,7 @@
 {434}{}{Eu nunca erro.}
 {435}{}{Estou deixando você viver, agradeça.}
 {436}{}{Acho que você não quer me testar.}
-{437}{}{"Espero que não esteja planejando usar isso, para o seu próprio bem.}
+{437}{}{Espero que não esteja planejando usar isso, para o seu próprio bem.}
 {438}{}{É melhor sair.}
 {439}{}{Deixe de burrice.}
 {440}{}{Você vai se arrepender.}

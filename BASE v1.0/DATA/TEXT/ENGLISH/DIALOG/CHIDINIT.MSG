@@ -12,6 +12,6 @@
 {111}{}{Agora que os Seguidores estão fora do caminho, a reconstrução pode começar.}
 {112}{}{Ao fim desta busca, espero ser Escriba ou Erudito.}
 {113}{}{Um dia serei Erudito e sairei pregando a Unidade.}
-{114}{}{Orfeo é uma pessoa difícil de se trabalhar.}
+{114}{}{É difícil trabalhar com Orfeo.}
 {115}{}{Ainda tenho medo dos Nightkin.}
 {116}{}{Os Anciões disseram que os Nightkin são nossos aliados.}

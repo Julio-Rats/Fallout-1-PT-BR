@@ -193,7 +193,7 @@
 {1100}{TAND_44}{Aradesh é o meu pai. Ele é legal, para um pai.}
 {1101}{TAND_45}{Sou eu. Quem mais você achou que fosse?}
 #{1102}{TAND_46}{Razlo é o velho do lado leste da cidade. Mas é
- um médico muito # bom, mesmo sendo um fóssil. }
+ um médico muito bom, mesmo sendo um fóssil. }
 {1102}{TAND_47}{Seth é o capitão dos guardas. O meu pai tentou
  juntar nós dois uma vez, mas ele não é o meu tipo.}
 {1103}{TAND_49}{Um bando bem ruim, pelo que ouvi. O meu pai sabe mais sobre

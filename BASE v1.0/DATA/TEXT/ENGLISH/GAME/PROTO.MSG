@@ -54,17 +54,17 @@
 #
 {300}{}{Nenhum}
 {301}{}{Foguete}
-{302}{}{Combustível do Lança-chamas}
+{302}{}{Combustível de Lança-chamas}
 {303}{}{Célula de Energia C}
 {304}{}{Célula de Energia D}
 {305}{}{.223}
-{306}{}{5 mm}
+{306}{}{5mm}
 {307}{}{calibre .40}
-{308}{}{10 mm}
+{308}{}{10mm}
 {309}{}{calibre .44}
-{310}{}{14 mm}
+{310}{}{14mm}
 {311}{}{calibre 12}
-{312}{}{9 mm}
+{312}{}{9mm}
 {313}{}{BB}
 
 #
@@ -95,7 +95,7 @@
 {460}{}{Robôs}
 {461}{}{Cães}
 {462}{}{Louva-a-deus}
-{463}{}{DeathClaws}
+{463}{}{Deathclaws}
 {464}{}{Mestre}       # Not displayed!
 #
 # Kill type info descriptions
@@ -217,12 +217,12 @@
 {655}{}{Continuar}      # new
 {656}{}{Err...}         # new
 {660}{}{Você não pode ver daí.}
-{661}{}{Muito distante.}
+{661}{}{Longe demais.}
 
 #
 # Not Enough AP message
 #
-{700}{}{Você não tem pontos de ação o bastante.}
+{700}{}{Pontos de ação insuficientes.}
 #
 # Book messages
 #

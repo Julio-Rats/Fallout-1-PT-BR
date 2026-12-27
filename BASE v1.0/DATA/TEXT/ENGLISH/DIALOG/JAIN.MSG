@@ -61,7 +61,7 @@
 {160}{JAIN26}{Blasfêmia! Esta é uma Casa Sagrada! Como pôde pensar uma coisa dessas?}
 {161}{}{Calma, não falei sério!}
 {162}{}{Fácil. Deixe-me mostrar.}
-{163}{JAIN27}{Que a Chama Sagrada abençoe você, meu Filho.}
+{163}{JAIN27}{Que a Chama Sagrada abençoe você, minha criança.}
 {164}{}{Quem é a Chama Sagrada?}
 {165}{}{Este lugar é uma farsa.}
 {166}{}{E a senhora também, Sacerdotisa Jain. Adeus.}

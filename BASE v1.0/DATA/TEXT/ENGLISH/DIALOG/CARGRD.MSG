@@ -45,7 +45,7 @@
 {126}{}{Hra?}
 {127}{}{Desculpe, não vamos voltar para o Hub hoje.}
 {128}{}{Hum, desculpe. Acho que não precisamos de você na viagem de volta.}
-{129}{}{Fale com o nosso Condutor da Caravana se quiser ser contratado.}
+{129}{}{Fale com o nosso Condutor da Caravana se quiser trabalhar com a gente.}
 {130}{}{Oi. Se está procurando trabalho, fale
  com o nosso Condutor da Caravana.}
 {131}{}{Ora, olá.}

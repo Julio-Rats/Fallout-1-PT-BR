@@ -127,7 +127,7 @@
  melhor, mais plena do que a atual, marcada pela privação e pelo conflito. }
 {196}{}{Está brincando, certo?}
 {197}{}{E vocês encontraram esse nível mais alto?}
-{198}{MORP33}{[Com raiva]Ora, seu!...[Com calma]Eu perdoo você. Nem todos são
+{198}{MORP33}{[Com raiva] Ora, seu!... [Com calma] Eu perdoo você. Nem todos são
  capazes de ver a luz. Mas diga-me, criança, por que se juntou a nós? }
 {199}{}{Eu tinha que ver se isto era mesmo a piada que me contaram. Agora eu sei.}
 {200}{}{Desculpe. Acho que passei dos limites.}

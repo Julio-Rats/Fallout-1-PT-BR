@@ -162,7 +162,7 @@
  Aí, uns dez anos atrás, mandamos cavaleiros procurar por eles, e tudo
  o que encontraram foram ruínas. Ninguém sabe o que aconteceu.}
 {227}{Cab_65}{A antiga Irmandade veio de algum lugar bem ao norte, há
- muito, muito tempo. Nós chamamos isso de o grande Êxodo.
+ muito, muito tempo. Nós chamamos isso de grande Êxodo.
  Você pode ler mais se pedir à Vree na biblioteca. }
 {228}{Cab_66}{Uhh... não sei nada sobre isso.}
 {229}{Cab_67}{Hmm... não sei. Talvez seja melhor perguntar

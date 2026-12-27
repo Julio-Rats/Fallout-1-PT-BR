@@ -51,7 +51,7 @@
 {147}{}{Tá!}
 {148}{}{Digo que você é completamente maluco.}
 {149}{lox_12b}{Tá!}
-{150}{LOX_13}{Ah, mas que aborrecimento. Bom, lamento muito ouvir isso, na verdade. Você daria um belo ladrão. Mas o Círculo não é para os casos terminais de burrice. Então, Jasmine, mostre a porta ao nosso convidado, por favor.}
+{150}{LOX_13}{Ah, mas que aborrecimento. Bom, lamento muito ouvir isso, na verdade. Você daria um belo ladrão. Mas o Círculo não é para os casos terminais de burrice. Então, Jasmine, mostre a porta à nossa visita, por favor.}
 {151}{LOX_14}{Ah, por quem você me toma? Se quer assassinato a sangue-frio, fale com o Decker e a turma dele. Se você falhar, o que parece bem mais provável a esta altura, nós simplesmente vamos desaparecer. E então, quer tentar ou não?}
 {152}{}{Claro.}
 {153}{}{Não.}
@@ -91,7 +91,7 @@
 {181}{LOX_25}{Não gosto de você. Não sei por quê, e não me importa.}
 {182}{}{Me dê uma chance!}
 {183}{}{Bom, então você é só um idiota, não é?}
-{184}{LOX_26}{Obrigado por este momento tão adorável. Jasmine, acompanhe o nosso convidado até a saída.}
+{184}{LOX_26}{Obrigado por este momento tão adorável. Jasmine, acompanhe a nossa visita até a saída.}
 {185}{LOX_27}{Ah, que bom ver você de novo. Tem alguma coisinha para mim?}
 {186}{}{A minha demissão. Resolvi não fazer o seu teste idiota.}
 {187}{}{Ainda não consegui.}
@@ -99,7 +99,7 @@
 {189}{LOX_29}{Ha! Ha! Muito bem! Parabéns. Agora você é membro do mundialmente famoso Círculo dos Ladrões. Vamos chamar a Jasmine aqui e dar uma festa de arromba, sim?}
 {190}{LOX_30}{Ah, que engraçado. Mas devo dizer que não gosto muito desse tipo de piada. Meio risadinha. Meio vamos-passar-a-perna-no-velho-Loxley, hein? Vamos fazer assim: mais uma chance. Traga o colar aqui.}
 {191}{LOX_31}{Você é mesmo um completo pé no saco, não é?}
-{192}{LOX_32}{Idiota?! Ah. Estou tão decepcionado por você pensar assim. Ah, bom, o nosso pequeno Círculo vai ter que seguir em frente sem a sua brilhante presença. Que tristeza. Jasmine, a porta para o nosso convidado. E sem direito a voltar, hein?}
+{192}{LOX_32}{Idiota?! Ah. Estou tão decepcionado por você pensar assim. Ah, bom, o nosso pequeno Círculo vai ter que seguir em frente sem a sua brilhante presença. Que tristeza. Jasmine, a porta para a nossa visita. E sem direito a voltar, hein?}
 {193}{LOX_33}{Então que diabos, diabos você está fazendo aqui? Xô! Vá embora. Só que, desta vez, volte com o colar.}
 {194}{}{Alguma coisa interessante acontecendo por aqui?}
 {195}{}{Fale sobre o Hub.}

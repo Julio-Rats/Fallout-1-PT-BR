@@ -33,7 +33,7 @@
  tal Círculo dos Ladrões. Acho que estamos perto do território deles ou coisa
  assim. Talvez por isso eles falassem em se mudar para outro lugar. Tchau.}
 {125}{}{Bom, que bom que a sua sorte durou. Já ouvi coisas ruins sobre a
- Cidade Velha. Os vadios são assustadores, acho que é outra coisa.}
+ Cidade Velha. Os vadios são assustadores, mas acho que não é só isso.}
 {126}{}{Se você diz. Só estou grato por estar livre de novo. Não me dou bem com tortura.}
 {127}{}{Não, é sério, o Talus me mandou.}
 {128}{}{Bom, que bom que pude ajudar.}

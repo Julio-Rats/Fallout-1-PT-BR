@@ -3,7 +3,7 @@
 {102}{}{Bom dia.}
 {103}{}{Sabia que dá para sobreviver semanas
  sem água dentro de uma Power Armor?}
-{104}{}{Não é ótimo uma boa luta?}
+{104}{}{Não é ótimo ter uma boa luta?}
 {105}{}{Gosto muito dos novos rifles laser, mas as
  velhas pistolas laser são as minhas preferidas.}
 {106}{}{As patrulhas noturnas do perímetro são muito perigosas.

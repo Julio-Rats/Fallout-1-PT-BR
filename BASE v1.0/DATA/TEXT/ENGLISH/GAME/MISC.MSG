@@ -10,7 +10,7 @@
 {4}{}{Carregamento rápido: jogo carregado com sucesso.}
 {5}{}{Salvamento rápido: jogo salvo com sucesso.}
 {6}{}{Tempo limite da demonstração excedido.}
-{7}{}{Pipboy não está disponível em combate!}
+{7}{}{Pip-Boy não disponível em combate!}
 {8}{}{Erro ao salvar captura de tela.}
 {9}{}{INTRO}
 {10}{}{NOVO JOGO}
@@ -21,7 +21,7 @@
 {15}{}{Pontos de Ação}
 {16}{}{Pontos de Vida}
 {17}{}{Sensor de movimento não está instalado.}
-{18}{}{O sensor de movimento não tem recargas restantes.}
+{18}{}{O sensor de movimento está sem carga.}
 #
 # Game config text. Defined in gconfig.c
 #
@@ -31,15 +31,15 @@
 # Some radiation messages used in critter.c
 #
 {1000}{}{Você sente muito enjoo.}
-{1001}{}{Você sente muito enjoo, e após vomitar levemente, fica ligeiramente cansado.}
+{1001}{}{Você sente muito enjoo e, depois de vomitar um pouco, um leve cansaço.}
 {1002}{}{Você sente muito cansaço, o vômito não para, e o seu tempo de recuperação é prejudicado.}
 {1003}{}{Você está tendo uma hemorragia violenta. Você está muito doente, e seu cabelo está caindo.}
 {1004}{}{Você está tendo uma hemorragia violenta e contínua. O vômito está manchado de vermelho por causa do seu sangue. Sua pele está caindo dos seus ossos.}
 {1005}{}{Há sangramento em seus intestinos e você está com diarreia grave. Você sente inchaço e intensa agonia.}
 {1006}{}{Você morreu por causa da radiação.}
 {1007}{}{Você recebeu uma grande dose de radiação.}
-{1008}{}{O contador Geiger está bipando.}
-{1009}{}{O contador Geiger está bipando descontroladamente.}
+{1008}{}{O contador Geiger dá estalos.}
+{1009}{}{O contador Geiger estala sem parar.}
 #
 # Message used in actions.c
 #

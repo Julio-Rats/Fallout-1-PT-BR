@@ -164,7 +164,7 @@
 {210}{}{Não. Vou. Contar.}
 {211}{}{Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa.}
 {212}{LIEUT37}{Eu esperava mesmo que você dissesse isso.}
-{213}{LIEUT37b}{E que tal essa? Está mais disposto... a conversar?
+{213}{LIEUT37b}{E que tal essa? Com mais vontade... de conversar?
  Agora, onde estávamos? Ah, claro... a Vault.}
 {214}{}{Fica... fica... nos seus sonhos.}
 {215}{}{Você venceu. Fica do outro lado das montanhas, a oeste. Eu desenho um mapa.}

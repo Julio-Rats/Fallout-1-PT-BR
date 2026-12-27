@@ -40,8 +40,8 @@
 {133}{}{Idade}
 {134}{}{Gênero}
 {135}{}{Pontos de Vida Atuais}
-{136}{}{Nível de Veneno Atual}
-{137}{}{Nível de Radiação Atual}
+{136}{}{Nível Atual de Veneno}
+{137}{}{Nível Atual de Radiação}
 #
 #	 STAT DESCRIPTIONS
 #
@@ -50,7 +50,7 @@
 # Strength
 {200}{}{Força física bruta. Uma alta Força é boa para personagens físicos. Modifica: Pontos de Vida, Dano Corpo a Corpo e Carga Máxima.}
 # Perception
-{201}{}{A capacidade de ver, ouvir, saborear e notar coisas incomuns. Alta Percepção é importante para atiradores de precisão. Modifica: Sequência e o efeito da distância ao atirar.}
+{201}{}{A capacidade de ver, ouvir, sentir gostos e notar coisas incomuns. Alta Percepção é importante para atirar com precisão. Modifica: Sequência e o efeito da distância ao atirar.}
 # Endurance
 {202}{}{Vigor e robustez. Com alta Resistência, você sobrevive onde outros não conseguiriam. Modifica: Pontos de Vida, Resistência a Veneno e Radiação, Taxa de Cura e Pontos de Vida extras por nível.}
 # Charisma
@@ -122,7 +122,7 @@
 #
 #	 PC STAT NAMES
 #
-{400}{}{Pontos de Perícias não Gastos}
+{400}{}{Pontos de Perícia não Gastos}
 {401}{}{Nível}
 {402}{}{Experiência}
 {403}{}{Reputação}

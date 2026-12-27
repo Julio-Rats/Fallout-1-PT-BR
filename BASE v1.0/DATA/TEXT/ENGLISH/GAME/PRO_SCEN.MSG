@@ -125,9 +125,9 @@
 {6300}{}{Erva Rolante}
 {6301}{}{É uma erva rolante. Claro, você nunca viu uma viva de verdade antes. Melhor ficar de olho nela.}
 {6400}{}{Cacto}
-{6401}{}{Você não vê nada especial a respeito deste cacto.}
+{6401}{}{Você não vê nada de especial neste cacto.}
 {6500}{}{Cacto}
-{6501}{}{Você não vê nada importante a respeito deste cacto.}
+{6501}{}{Você não vê nada de importante neste cacto.}
 {6600}{}{Árvore}
 {6601}{}{Uma árvore morta. Nada cresce bem aqui.}
 {6700}{}{Hex de Bloqueio Secreto}
@@ -167,7 +167,7 @@
 {8400}{}{Ossos}
 {8401}{}{Uma pilha muito grande de ossos descorados. Você não consegue determinar a espécie das criaturas mortas.}
 {8500}{}{Ossos}
-{8501}{}{Você acha que estes poderiam ser ossos de canguru com chifres, mas não consegue ter certeza. Eles estão gastos demais para uma determinação final.}
+{8501}{}{Você acha que podem ser ossos de canguru com chifres, mas não dá para ter certeza. Estão gastos demais para uma conclusão definitiva.}
 {8600}{}{Ossos}
 {8601}{}{Você vê os ossos de uma grande vaca de duas cabeças.}
 {8700}{}{Portão}
@@ -217,7 +217,7 @@
 {10900}{}{Sucata}
 {10901}{}{Um pneu de carro, enterrado na areia. Alguns pequenos pedaços de madeira estão empilhados em volta dele.}
 {11000}{}{Pedras}
-{11001}{}{Olhando de perto, você acha que isto podem ser, na verdade, pedaços de madeira petrificada.}
+{11001}{}{Olhando de perto, você acha que podem ser, na verdade, pedaços de madeira petrificada.}
 {11100}{}{Terra}
 {11101}{}{Uma pequena pilha de terra, com uma erva daninha morta saindo dela.}
 {11200}{}{Terra}
@@ -382,7 +382,7 @@
 {19900}{}{Púlpito}
 {19901}{}{As pessoas ficam atrás disto e falam. Parece que tem um pequeno lugar para apoiar um discurso preparado.}
 {20000}{}{Banco de Igreja}
-{20001}{}{Isto parece exatamente com o que você esperaria. Nada especial a respeito deste banco de igreja.}
+{20001}{}{É exatamente como você esperava. Nada de especial neste banco de igreja.}
 {20100}{}{Poste com Direções}
 {20101}{}{A placa neste poste parece um pouco enferrujada.}
 {20200}{}{Poste com Direções}
@@ -406,7 +406,7 @@
 {21100}{}{Cama}
 {21101}{}{Olhando de perto, você conclui que os lençóis não são trocados há muito, muito tempo.}
 {21200}{}{Cama}
-{21201}{}{Há algumas manchas de origem duvidosa neste dispositivo para dormir bem gasto.}
+{21201}{}{Há manchas de origem duvidosa neste dispositivo de dormir, já bem gasto.}
 {21300}{}{Cama}
 {21301}{}{Esta cama já foi muito usada. Algo deve ter rastejado entre os colchões e morrido também.}
 {21400}{}{Estante para Livros}
@@ -463,7 +463,7 @@
 {24500}{}{Poste de Luz}
 {24501}{}{Este poste de luz nunca mais vai funcionar.}
 {24600}{}{Poste de Luz}
-{24601}{}{Este é um poste de luz que funciona. À noite, ele lança uma luz pálida e suave que lembra a você absolutamente nada.}
+{24601}{}{Este é um poste de luz que funciona. À noite, lança uma luz pálida e suave que não lembra absolutamente nada.}
 {24700}{}{Poste de Luz}
 {24701}{}{Este é um poste de luz quebrado. Não pode ser consertado.}
 {24800}{}{Poste de Luz}
@@ -487,13 +487,13 @@
 {25700}{}{Caixa de Correio}
 {25701}{}{A caixa de correio está vazia. Você tem a sensação de que ela está assim há algum tempo.}
 {25800}{}{Porta}
-{25801}{}{Uma porta de madeira muito bem trabalhada, em boa condição.}
+{25801}{}{Uma porta de madeira muito bem trabalhada, em bom estado.}
 {25900}{}{Porta}
-{25901}{}{Uma porta de madeira muito bem trabalhada, em boa condição.}
+{25901}{}{Uma porta de madeira muito bem trabalhada, em bom estado.}
 {26000}{}{Porta}
-{26001}{}{Uma porta de madeira muito bem trabalhada, em boa condição.}
+{26001}{}{Uma porta de madeira muito bem trabalhada, em bom estado.}
 {26100}{}{Porta}
-{26101}{}{Uma porta de madeira muito bem trabalhada, em boa condição.}
+{26101}{}{Uma porta de madeira muito bem trabalhada, em bom estado.}
 {26200}{}{Banco de Igreja}
 {26201}{}{Este banco de igreja de madeira está lentamente se despedaçando.}
 {26300}{}{Banco de Igreja}
@@ -513,7 +513,7 @@
 {27000}{}{Máquina de Jornais}
 {27001}{}{A máquina de jornais está vazia. Parece que um dia ela guardou revistas para adultos.}
 {27100}{}{Sucata}
-{27101}{}{Um colchão em condição terrível. Nem os ratos vão dormir nele.}
+{27101}{}{Um colchão em péssimo estado. Nem os ratos dormem nele.}
 {27200}{}{Sucata}
 {27201}{}{Um colchão de solteiro que já viu muitos dias melhores do que este.}
 {27300}{}{Sucata}
@@ -550,37 +550,37 @@
 {29000}{}{Semáforo}
 {29001}{}{Este é um antigo dispositivo de controle de tráfego de automóveis.}
 {29100}{}{Poste de Luz}
-{29101}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
+{29101}{}{Este poste de luz ilumina à noite ou em áreas escuras.}
 {29200}{}{Poste de Luz}
-{29201}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
+{29201}{}{Este poste de luz ilumina à noite ou em áreas escuras.}
 {29300}{}{Poste de Luz}
-{29301}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
+{29301}{}{Este poste de luz ilumina à noite ou em áreas escuras.}
 {29400}{}{Poste de Luz}
-{29401}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
+{29401}{}{Este poste de luz ilumina à noite ou em áreas escuras.}
 {29500}{}{Poste de Luz}
-{29501}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
+{29501}{}{Este poste de luz poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
 {29600}{}{Poste de Luz}
-{29601}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
+{29601}{}{Este poste de luz poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
 {29700}{}{Poste de Luz}
-{29701}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
+{29701}{}{Este poste de luz poderia iluminar áreas escuras, se não estivesse completamente quebrado.}
 {29800}{}{Poste com Direções}
 {29801}{}{Esta placa deveria indicar em que rua está, mas as letras desbotaram e sumiram.}
 {29900}{}{Poste com Direções}
 {29901}{}{Esta placa deveria indicar em que rua está, mas as letras desbotaram e sumiram.}
 {30000}{}{Mesa}
-{30001}{}{Uma mesa de madeira, em condição razoável a mediana.}
+{30001}{}{Uma mesa de madeira, em estado razoável.}
 {30100}{}{Mesa}
-{30101}{}{Uma mesa de madeira, em condição razoável a mediana.}
+{30101}{}{Uma mesa de madeira, em estado razoável.}
 {30200}{}{Mesa}
-{30201}{}{Uma mesa de madeira, em condição mediana a ruim.}
+{30201}{}{Uma mesa de madeira, em estado de médio a ruim.}
 {30300}{}{Mesa}
 {30301}{}{Uma mesa de madeira, com superfície de plástico, que está quebrada há algum tempo.}
 {30400}{}{Mesa}
 {30401}{}{Uma mesa de madeira, pintada de verde-vômito, que não tem mais conserto.}
 {30500}{}{Mesa}
-{30501}{}{Esta parece uma velha mesa de café, bem baixa, para aqueles mutantes realmente baixinhos.}
+{30501}{}{Parece uma velha mesa de centro, bem baixa, para aqueles mutantes realmente baixinhos.}
 {30600}{}{Mesa}
-{30601}{}{Esta parece uma velha mesa de café, bem baixa, para aqueles mutantes realmente baixinhos.}
+{30601}{}{Parece uma velha mesa de centro, bem baixa, para aqueles mutantes realmente baixinhos.}
 {30700}{}{Vaso Sanitário}
 {30701}{}{As bordas afiadas em volta do assento fazem deste um lugar muito desconfortável para sentar.}
 {30800}{}{Vaso Sanitário}
@@ -632,19 +632,19 @@
 {33300}{}{Porta}
 {33301}{}{Uma porta de madeira. Ela serve de entrada e saída deste prédio.}
 {33400}{}{Lâmpada de Parede}
-{33401}{}{Esta lâmpada parece estar em boa condição de funcionamento.}
+{33401}{}{Esta lâmpada parece estar funcionando bem.}
 {33500}{}{Lâmpada de Parede}
 {33501}{}{Uma lâmpada quebrada. Não é surpreendente que não funcione.}
 {33600}{}{Lâmpada de Parede}
-{33601}{}{Esta lâmpada parece estar em boa condição de funcionamento.}
+{33601}{}{Esta lâmpada parece estar funcionando bem.}
 {33700}{}{Lâmpada de Parede}
 {33701}{}{Uma lâmpada quebrada. Não é surpreendente que não funcione.}
 {33800}{}{Lâmpada de Parede}
-{33801}{}{Esta lâmpada parece estar em boa condição de funcionamento.}
+{33801}{}{Esta lâmpada parece estar funcionando bem.}
 {33900}{}{Lâmpada de Parede}
 {33901}{}{Uma lâmpada quebrada. Não é surpreendente que não funcione.}
 {34000}{}{Lâmpada de Parede}
-{34001}{}{Esta lâmpada parece estar em boa condição de funcionamento.}
+{34001}{}{Esta lâmpada parece estar funcionando bem.}
 {34100}{}{Lâmpada de Parede}
 {34101}{}{Uma lâmpada quebrada. Não é surpreendente que não funcione.}
 {34200}{}{Placa de Dê a Preferência}
@@ -918,8 +918,8 @@
 {48301}{}{Este simples cata-vento ajuda o povo de Shady Sands a estudar o tempo.}
 {48400}{}{Altar}
 {48401}{}{Um altar simples feito de madeira pintada.}
-{48500}{}{Pódio}
-{48501}{}{Este pódio é normal, exceto pelo símbolo dos Filhos da Catedral gravado na frente dele.}
+{48500}{}{Púlpito}
+{48501}{}{Este púlpito é normal, exceto pelo símbolo dos Filhos da Catedral gravado na frente dele.}
 {48600}{}{Altar}
 {48700}{}{Monitor}
 {48701}{}{Um grande monitor, apenas em preto e branco. A recepção é muito boa para um lugar fechado e sem antena.}
@@ -987,8 +987,8 @@
 {52401}{}{Um altar projetado e usado pela Irmandade do Aço. O símbolo deles é mostrado descaradamente.}
 {52500}{}{Banco de Igreja}
 {52501}{}{Um banco de igreja muito bem feito e de aparência terrivelmente desconfortável.}
-{52600}{}{Pódio}
-{52601}{}{Um belo pódio de madeira. Há uma tela de teleprompter embutida nele, de frente para o orador.}
+{52600}{}{Púlpito}
+{52601}{}{Um belo púlpito de madeira, com uma tela de teleprompter embutida, de frente para o orador.}
 {52700}{}{Carroção}
 {52701}{}{Um carroção de caravana feito com os restos destroçados de um antigo automóvel.}
 {52800}{}{Carroção}
@@ -1037,9 +1037,9 @@
 {55000}{}{Mesa de Roleta}
 {55001}{}{Esta é uma mesa de jogo.}
 {55100}{}{Barril}
-{55101}{}{Este barril de metal vazio tem o símbolo nuclear do trifólio pintado no lado com tinta amarela brilhante.}
+{55101}{}{Este barril de metal vazio tem o símbolo do trifólio nuclear pintado na lateral em amarelo vivo.}
 {55200}{}{Barril}
-{55201}{}{Este barril contém um pouco de gosma verde brilhante. O símbolo nuclear do trifólio dá uma pista do que a gosma poderia ser.}
+{55201}{}{Este barril contém uma gosma verde brilhante. O símbolo do trifólio nuclear dá uma pista do que ela pode ser.}
 {55300}{}{Computador}
 {55301}{}{Um computador de aparência muito moderna.}
 {55400}{}{Computador}
@@ -1115,9 +1115,9 @@
 {59000}{}{Maquinaria}
 {59001}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
 {59100}{}{Mesa}
-{59101}{}{Esta mesa de metal parece em boa condição. Há um ralo no centro dela.}
+{59101}{}{Esta mesa de metal parece em bom estado. Há um ralo no centro dela.}
 {59200}{}{Mesa}
-{59201}{}{Esta mesa de metal parece em boa condição. Há um ralo no centro dela.}
+{59201}{}{Esta mesa de metal parece em bom estado. Há um ralo no centro dela.}
 {59300}{}{Mesa}
 {59301}{}{A mesa de metal está coberta por algum tipo de biomassa.}
 {59400}{}{Mesa}
@@ -1156,7 +1156,7 @@
 {61001}{}{Uma mesa de metal de boa aparência, exceto pela ferrugem.}
 {61100}{}{Mesa}
 {61101}{}{Uma mesa de metal de boa aparência, exceto pela ferrugem.}
-{61200}{}{Poço de Fogo}
+{61200}{}{Fogueira}
 {61201}{}{O fogo está aceso.}
 {61300}{}{Espelho}
 {61301}{}{Você olha para si por um tempo.}
@@ -1171,9 +1171,9 @@
 {61800}{}{Vaso Sanitário}
 {61801}{}{Se você tivesse um fetiche por vasos sanitários, então este seria um bom vaso sanitário.}
 {61900}{}{Pia}
-{61901}{}{Esta pia está em condição perfeita.}
+{61901}{}{Esta pia está em perfeito estado.}
 {62000}{}{Mictório}
-{62001}{}{Este mictório está em condição perfeita.}
+{62001}{}{Este mictório está em perfeito estado.}
 {62100}{}{Chuveiro}
 {62101}{}{Um chuveiro de estilo militar. Não deve ser usado por pessoas recatadas.}
 {62200}{}{Chuveiro}
@@ -1467,21 +1467,21 @@
 {77100}{}{Fios}
 {77101}{}{Estes fios estão conectando a bomba ao computador.}
 {77200}{}{Cadeira}
-{77201}{}{Não há nada incomum a respeito desta cadeira.}
+{77201}{}{Não há nada incomum nesta cadeira.}
 {77300}{}{Cadeira}
-{77301}{}{Não há nada incomum a respeito desta cadeira.}
+{77301}{}{Não há nada incomum nesta cadeira.}
 {77400}{}{Cadeira}
-{77401}{}{Não há nada incomum a respeito desta cadeira.}
+{77401}{}{Não há nada incomum nesta cadeira.}
 {77500}{}{Cadeira}
-{77501}{}{Não há nada incomum a respeito desta cadeira.}
+{77501}{}{Não há nada incomum nesta cadeira.}
 {77600}{}{Cadeira}
-{77601}{}{Não há nada incomum a respeito desta cadeira.}
+{77601}{}{Não há nada incomum nesta cadeira.}
 {77700}{}{Cadeira}
-{77701}{}{Não há nada incomum a respeito desta cadeira.}
+{77701}{}{Não há nada incomum nesta cadeira.}
 {77800}{}{Cadeira}
-{77801}{}{Não há nada incomum a respeito desta cadeira.}
+{77801}{}{Não há nada incomum nesta cadeira.}
 {77900}{}{Cadeira}
-{77901}{}{Não há nada incomum a respeito desta cadeira.}
+{77901}{}{Não há nada incomum nesta cadeira.}
 {78000}{}{Pilar}
 {78001}{}{Um pilar de suporte.}
 {78100}{}{Pilar}
@@ -1491,13 +1491,13 @@
 {78300}{}{Pilar}
 {78301}{}{Um pilar de suporte.}
 {78400}{}{Cama}
-{78401}{}{Esta cama está em condição deplorável.}
+{78401}{}{Esta cama está em estado deplorável.}
 {78500}{}{Cama}
-{78501}{}{Esta cama está em condição muito precária.}
+{78501}{}{Esta cama está em estado muito precário.}
 {78600}{}{Cama}
-{78601}{}{Esta cama está em condição precária.}
+{78601}{}{Esta cama está em estado precário.}
 {78700}{}{Cama}
-{78701}{}{Esta cama está em condição muito ruim.}
+{78701}{}{Esta cama está em péssimo estado.}
 {78800}{}{Monitores}
 {78801}{}{Estes monitores estão quebrados e não podem funcionar.}
 {78900}{}{Monitores}
@@ -1515,11 +1515,11 @@
 {79500}{}{Ventilação}
 {79501}{}{Apenas um pouquinho de ar fresco está vindo desta ventilação.}
 {79600}{}{Mesa}
-{79601}{}{Não há nada incomum a respeito desta mesa, exceto que ela está quase destruída.}
+{79601}{}{Não há nada incomum nesta mesa, exceto que ela está quase destruída.}
 {79700}{}{Mesa}
 {79701}{}{Esta mesa foi muito danificada.}
 {79800}{}{Mesa}
-{79801}{}{Esta mesa está em condição muito precária.}
+{79801}{}{Esta mesa está em estado muito precário.}
 {79900}{}{Mesa}
 {79901}{}{Não há razão para revistar esta mesa.}
 {80000}{}{Monitores}
@@ -1569,9 +1569,9 @@
 {82200}{}{Vão da Porta}
 {82201}{}{Parece um vão de porta muito bom. Ele faz o trabalho de segurar uma porta muito bem.}
 {82300}{}{Monitores}
-{82301}{}{Os monitores estão em boa condição.}
+{82301}{}{Os monitores estão em bom estado.}
 {82400}{}{Monitores}
-{82401}{}{Os monitores estão em boa condição.}
+{82401}{}{Os monitores estão em bom estado.}
 {82500}{}{Parede}
 {82600}{}{Porta do Banco}
 {82601}{}{Uma porta de cofre de banco muito robusta. A porta parece muito segura.}
@@ -1674,9 +1674,9 @@
 {88700}{}{Placa}
 {88701}{}{A placa diz: Motel.}
 {88800}{}{Cogumelos}
-{88801}{}{Esta mesa de plantio foi enchida de esterco, e os cogumelos estão crescendo felizes nela.}
+{88801}{}{Esta mesa de plantio está cheia de esterco, e os cogumelos crescem felizes nela.}
 {88900}{}{Cogumelos}
-{88901}{}{Esta mesa de plantio foi enchida de esterco, e os cogumelos estão crescendo felizes nela.}
+{88901}{}{Esta mesa de plantio está cheia de esterco, e os cogumelos crescem felizes nela.}
 {89000}{}{Esqueleto}
 {89100}{}{Placa}
 {89101}{}{Esta placa diz: Cadeia.}
@@ -1697,7 +1697,7 @@
 {89900}{}{Pôster}
 {89901}{}{Este é um pôster de um filme de terror dos dias pré-Guerra.}
 {90000}{}{Bar}
-{90001}{}{Há uma urna em cima deste bar. A urna parece um pouco surrada, mas pode ser valiosa.}
+{90001}{}{Há uma urna em cima deste balcão. Ela parece um pouco surrada, mas pode ser valiosa.}
 {90100}{}{Poço do Elevador}
 {90101}{}{O poço tem uma corda pendurada lá de cima.}
 {90200}{}{Poço do Elevador}

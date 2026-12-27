@@ -13,7 +13,7 @@
 {110}{}{Quem diabos é você para me fazer perguntas?! A sua
  sorte é que não denuncio você à chama sagrada!!}
 {111}{}{Transferindo os relatórios, é claro.}
-{112}{}{Relatórios do quê? Se eu poder perguntar.}
+{112}{}{Relatórios do quê? Se me permite perguntar.}
 {113}{}{E está fazendo um belo trabalho.}
 {114}{}{É só isso. Obrigado(a).}
 {115}{}{Muito bem, então. A paz esteja com você.}

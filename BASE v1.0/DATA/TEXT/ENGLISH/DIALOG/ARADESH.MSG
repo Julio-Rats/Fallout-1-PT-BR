@@ -146,7 +146,7 @@
 {204}{}{Sei que é difícil para vocês
  confiarem, mas eu gostaria de ajudar.}
 {205}{}{A escolha é sua. Posso fazer mais algumas perguntas?}
-{206}{Ara_30a}{Por favor, seja rápido e livre-nos desses Radscorpions!}
+{206}{Ara_30a}{Por favor, aja depressa e livre-nos desses Radscorpions!}
 {207}{Ara_31}{As coisas estão bem mais calmas agora. Razlo está trabalhando
  em uma cura para o veneno dos Radscorpions e, com ela,
  devemos conseguir enfrentar o que sobrou deles.}

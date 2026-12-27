@@ -3,7 +3,7 @@
 {102}{}{Desculpe, mas você precisa falar com a Mestre Mercadora.}
 {103}{}{Que bom, você teve a aprovação. Eu sabia que não ia ser problema. Ela anda tão atarefada desde que o
  Daren Hightower começou a se esconder no escritório. Homem estranho. Saímos mais ou menos a cada cinco
- dias. Ou seja, nos dias 1, 5, 10, 15, 20 e 25. No momento, só vamos a Junktown e ao LA Boneyard.}
+ dias. Ou seja, nos dias 1, 5, 10, 15, 20 e 25. No momento, só vamos a Junktown e ao Boneyard.}
 {104}{}{E qual é o pagamento?}
 {105}{}{Hum.}
 {106}{}{O nosso pagamento é de 200 em grana do Hub. Não é grande coisa, mas saímos com frequência, e as nossas rotas não são

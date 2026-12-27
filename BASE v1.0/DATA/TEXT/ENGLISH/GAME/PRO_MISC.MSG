@@ -22,7 +22,7 @@
 {2100}{}{Grade de Saída}
 {2200}{}{Grade de Saída}
 {2300}{}{Grade de Saída}
-{2400}{}{Sinal Luminoso}
+{2400}{}{Sinalizador}
 {2500}{}{Granada}
 {2600}{}{Pedra}
 {2700}{}{Explosão}
