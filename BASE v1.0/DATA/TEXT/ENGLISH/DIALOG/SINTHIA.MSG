@@ -24,7 +24,7 @@
 {119}{}{Eu posso cuidar muito bem de você mais tarde.}
 {120}{}{De nada.}
 {121}{}{Unh.}
-{122}{}{Obrigado(a) mais uma vez.}
+{122}{}{Obrigada mais uma vez.}
 {123}{}{Você só pensa nisso? Nossa. Tem cada um.}
 {124}{}{Quer dizer, o meu chefe nem mandou uns capangas pra ajudar.
  Com toda a grana que eu ganho praquele traste, era de se

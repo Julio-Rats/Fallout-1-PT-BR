@@ -113,7 +113,7 @@
 {212}{}{Vá embora!}
 {213}{}{A sua presença não é bem-vinda aqui.}
 {214}{}{Suma daqui.}
-{215}{}{Obrigado(a).}
+{215}{}{Obrigada.}
 {216}{}{O meu povo está livre.}
 {217}{}{Olá.}
 {218}{}{O que aconteceu com você? Alguém lhe deu um tiro na cabeça?}

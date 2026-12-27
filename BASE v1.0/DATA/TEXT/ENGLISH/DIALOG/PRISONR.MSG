@@ -31,4 +31,4 @@
 {123}{}{Boa sorte. Tchau.}
 {124}{}{Você ganhou }
 {125}{}{ pontos de experiência por libertar o ghoul prisioneiro.}
-{126}{}{Obrigado(a) mais uma vez.}
+{126}{}{Obrigado mais uma vez.}

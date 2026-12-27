@@ -14,7 +14,7 @@ ideia decidir juntos (?).
 - Só o terceiro campo `{num}{áudio}{texto}` muda. Número, áudio, comentários e quantidade de linhas ficam iguais ao inglês.
 - O jogo ignora a quebra de linha dentro do texto e junta tudo: precisa haver um espaço antes ou depois dela.
 - `%s`, `%d` e colchetes `[ ]` ficam iguais e na mesma ordem.
-- Tratamento por "você". Quem joga pode ser homem ou mulher: prefira frases neutras. Agradecimento é sempre "obrigado(a)".
+- Tratamento por "você". Quem joga pode ser homem ou mulher: prefira frases neutras. Agradecimento de quem joga é sempre "obrigado(a)"; personagem de gênero conhecido diz "obrigado" ou "obrigada".
 - Pasta `GAME`: os textos aparecem na tela em espaço limitado. Pode melhorar a frase, mas sem deixar maior do que já era.
 - Personagens que falam errado, com gíria ou sotaque continuam assim em português, mas sem erro acidental.
 - Palavras-chave do "Fale-me sobre" (o que se digita no jogo): sem acento, para poder digitar em qualquer teclado.

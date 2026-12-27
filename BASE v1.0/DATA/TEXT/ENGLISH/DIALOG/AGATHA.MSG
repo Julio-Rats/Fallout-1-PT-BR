@@ -47,7 +47,7 @@
  Às vezes, o próprio caminho que seguimos foi decidido por acontecimentos
  de muito tempo atrás. Que Dharma esteja com você. Preciso descansar um
  pouco. Volte quando eu estiver mais forte e conversaremos de novo.}
-{132}{}{Obrigado(a) por perguntar. Só estou velha, é isso. Não consigo
+{132}{}{Obrigada por perguntar. Só estou velha, é isso. Não consigo
  dormir à noite. Fecho os olhos... [Agatha faz uma pausa.] Mas não
  descanso. Por favor, são só os meus ossos velhos e cansados...}
 {133}{}{Sinto muito, estou muito cansada. Você poderia voltar mais tarde, por favor?}
@@ -62,7 +62,7 @@
 {142}{}{Obrigado(a). Adeus.}
 {143}{}{Você lembra mesmo o meu bebê. Aliás, quando
  ela tinha só alguns meses de idade.}
-{144}{}{Obrigado(a). Dharma sempre dizia que o fazendeiro que planta
+{144}{}{Obrigada. Dharma sempre dizia que o fazendeiro que planta
  gentileza caminha tranquilo quando a estação termina.}
 {145}{}{Por favor, conte-me uma história.}
 {146}{}{Esse tal de Dharma parece um idiota.}

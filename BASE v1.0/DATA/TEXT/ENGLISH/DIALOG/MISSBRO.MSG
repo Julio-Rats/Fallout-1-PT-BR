@@ -44,7 +44,7 @@
 {133}{}{Você vai ficar bem?}
 {134}{}{Olá de novo.}
 {135}{}{Vou embora logo. Só estou recuperando as forças.}
-{136}{}{Obrigado(a) mais uma vez.}
+{136}{}{Obrigado mais uma vez.}
 
 // Tell me abouts
 {1000}{}{Irmandade}

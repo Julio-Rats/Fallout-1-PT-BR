@@ -173,7 +173,7 @@
 {224}{}{Devagar, mas estou avançando. Posso
  fazer mais algumas perguntas?}
 {225}{}{Guunngggg!}
-{226}{Ara_37a}{Obrigado(a) por tentar. Por favor, deixe-me a sós com a minha dor.}
+{226}{Ara_37a}{Obrigado por tentar. Por favor, deixe-me a sós com a minha dor.}
 {227}{Ara_38}{Que meus pensamentos deem asas aos seus pés. Por favor, apresse-se.}
 {228}{Ara_39}{Graças aos céus que você veio! Preciso
  desesperadamente de ajuda. Minha filha,
