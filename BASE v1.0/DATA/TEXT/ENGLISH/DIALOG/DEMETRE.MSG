@@ -47,7 +47,7 @@
 {138}{}{Agora chega!}
 {139}{}{Claro que vai! Vá falar com a Keri na sala ao lado, ela cuida dos horários.}
 {140}{}{Puxa, que decepção, mas fazer o quê.}
-{141}{}{É isso aí! Gostei de você! Contratado! Vá falar com a
+{141}{}{É isso aí! Gostei de você! O trabalho é seu! Vá falar com a
  Keri na sala ao lado, ela coloca você em uma caravana.}
 {142}{}{Um Chip de Água? Hmmm, nunca ouvi falar disso. Talvez seja bom ver em uma
  das lojas lá fora... elas têm muita coisa. E então, quer um trabalho?}

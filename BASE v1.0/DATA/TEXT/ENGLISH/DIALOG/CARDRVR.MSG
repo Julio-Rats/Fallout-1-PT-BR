@@ -6,7 +6,7 @@
 {103}{}{Foi mais fácil do que eu esperava. Você volta com a
  gente? Com certeza mais 400 tampinhas viriam a calhar.}
 {104}{}{Não foi tão ruim. Se quiser voltar com a gente para
- o Hub, será bem-vindo. Pagamos mais 400 tampinhas.}
+ o Hub, pode vir. Pagamos mais 400 tampinhas.}
 {105}{}{É sempre uma pena perder alguém. O Rutger não vai gostar
  nada disso, mas a sua ajuda na volta viria a calhar. Tem
  interesse? O pagamento ainda é de 400 tampinhas.}

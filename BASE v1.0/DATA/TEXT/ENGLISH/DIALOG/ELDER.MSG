@@ -4,12 +4,12 @@
 {102}{}{Sim.}
 {103}{}{Não, falta ação por aqui.}
 {104}{}{Excelente. Tenho um favor a lhe pedir.
- Prometo que você será bem recompensado
+ Prometo que você terá uma boa recompensa
  pelos seus serviços a esta comunidade.}
 {105}{}{Conte mais...}
 {106}{}{Isto é só uma demonstração, mas talvez
  você goste do que vou dizer a seguir.}
-{107}{}{Sou todo ouvidos...}
+{107}{}{Pode falar, estou ouvindo...}
 {108}{}{Faz algum tempo que somos atormentados por
  Radscorpions. Todos os que foram enviados para
  destruir esses monstros não voltaram. Eu lhe

@@ -115,7 +115,7 @@
 {169}{}{Essa foi... bem engraçada. Você está brincando, espero?
  Na verdade... não responda. Acho que não quero saber.}
 {170}{}{É, engraçada DEMAIS. Quase tanto quanto a sua cara!}
-{171}{}{Muito obrigada. Era exatamente o que eu precisava ouvir agora.}
+{171}{}{Muito obrigado(a). Era exatamente o que eu precisava ouvir agora.}
 {172}{}{Vou dar o fora daqui.}
 {173}{}{Desculpe. É que vocês, de fora, às vezes
  têm um jeito tão estranho de falar com as

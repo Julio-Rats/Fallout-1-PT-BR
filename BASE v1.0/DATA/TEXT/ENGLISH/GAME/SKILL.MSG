@@ -96,5 +96,5 @@
 {572}{}{Pegaram você colocando: %s.}
 {573}{}{Você coloca: %s.}
 {590}{}{Você já abusou dessa perícia. Espere um pouco.}
-{591}{}{Você está muito cansado.}
+{591}{}{Você precisa descansar.}
 {592}{}{O esforço poderia matar você.}

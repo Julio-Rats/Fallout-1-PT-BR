@@ -7,7 +7,7 @@
 {105}{}{Último aviso! Saia.}
 {106}{}{É melhor sair enquanto ainda pode.}
 {107}{}{Você tem alguns segundos para sair ou levar tiro.}
-{108}{}{Você é surdo? Saia agora!}
+{108}{}{Não ouviu? Saia agora!}
 {109}{}{É isso.}
 {110}{}{Vai ter que aprender do jeito difícil.}
 {111}{}{Você não escuta mesmo.}

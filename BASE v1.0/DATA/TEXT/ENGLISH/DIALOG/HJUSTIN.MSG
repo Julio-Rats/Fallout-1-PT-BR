@@ -33,14 +33,14 @@
  esquentar. Assim, um de nós precisa sobreviver para que você receba. Assim, temos uma 'pequena' garantia a mais.}
 {121}{}{Vamos lá.}
 {122}{}{Vire-se sem mim, Xerife.}
-{123}{}{Ótimo! Podemos partir assim que você estiver pronto.}
+{123}{}{Ótimo! Podemos partir assim que você quiser.}
 {124}{}{Vamos nessa.}
 {125}{}{Tá, tchau.}
 {126}{}{Lamento muito ouvir isso. Se mudar de ideia, me avise, mas não posso esperar por muito tempo.}
 {127}{}{Tá, eu faço. Só espere eu buscar uns suprimentos.}
-{128}{}{Você é louco.}
+{128}{}{Você enlouqueceu.}
 {129}{}{Tchau.}
-{130}{}{Ótimo! Avise quando estiver pronto. Vamos esperar, mas não demore demais.}
+{130}{}{Ótimo! Avise quando puder ir. Vamos esperar, mas não demore demais.}
 {131}{}{O quê? Você espera que eu fique parado enquanto ele mata gente inocente?
  Tenho uma responsabilidade com esta cidade, e não espero que você entenda.}
 {132}{}{Tem razão. Agora é a sua vez.}

@@ -4,7 +4,7 @@
 {103}{}{Esta loja é sua?}
 {104}{}{Quero comprar uma coisa.}
 {105}{}{O que há para fazer por aqui?}
-{106}{}{O que eu preciso fazer para ajudar você a se livrar do Gizmo?}
+{106}{}{O que preciso fazer para ajudar a derrubar o Gizmo?}
 {107}{}{É melhor eu ir.}
 {108}{}{Nã-ãh?}
 {109}{Kill0a}{Quer comprar alguma coisa?}
@@ -18,7 +18,7 @@
 {117}{}{Esta loja é sua?}
 {118}{}{Quero comprar uma coisa.}
 {119}{}{O que há para fazer por aqui?}
-{120}{}{O que eu preciso fazer para ajudar você a se livrar do Gizmo?}
+{120}{}{O que preciso fazer para ajudar a derrubar o Gizmo?}
 {121}{}{É melhor eu ir.}
 {122}{}{Nã-ãh?}
 {123}{Kill02}{Meu nome é Killian. Killian Darkwater. Sou o
@@ -173,7 +173,7 @@
  e expulsar o Gizmo e os comparsas dele da cidade. Mais uma
  arma seria útil. Você topa? Pode render umas risadas.}
 {231}{}{Claro. Já vai valer a pena só de ver ele tentar andar mais de três metros.}
-{232}{}{Depende um pouco do que você está disposto a me dar.}
+{232}{}{Depende um pouco do que você quer me dar.}
 {233}{}{De novo? Acho que não. Já tenho coisas demais para fazer.}
 {234}{Kill60}{Procure o Lars no posto da guarda. Ele vai lhe explicar
  tudo. E escute: esta cidade lhe deve... muito.}
@@ -250,10 +250,10 @@
 {274}{}{É, ele é perigoso. Vim matar você a mando dele.}
 {275}{}{E como... aquele gordo porco acabou de tentar me contratar
  para matar você. Por que você não faz algo a respeito?}
-{276}{}{Vou levar uma escopeta e cartuchos.}
+{276}{}{Vou levar uma espingarda e cartuchos.}
 {277}{}{Vou levar uma armadura de couro.}
 {278}{}{Vou levar uma maleta médica.}
-{279}{}{Vou levar todos os stimpaks que você puder dar.}
+{279}{}{Vou levar todos os Stimpaks que você puder dar.}
 {280}{}{Não, obrigado(a). Saber que o Gizmo vai ter o que merece já é agradecimento suficiente.}
 {281}{}{Eu gostaria de ver o equipamento de viagem.}
 {282}{}{Vou olhar por conta própria, valeu.}

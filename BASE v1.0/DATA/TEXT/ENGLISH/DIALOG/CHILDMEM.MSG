@@ -6,10 +6,10 @@
 {105}{}{Muito bem, minha criança. Vamos examinar você agora.}
 {106}{}{Bem-aventurados os pobres de mente. Não há nada
  de errado com você, minha criança. Vá brincar.}
-{107}{}{Você foi curado. Tome mais cuidado no futuro.}
-{108}{}{Você está ferido.}
-{109}{}{Você não está ferido. Isso é bom.}
-{110}{}{Vejo que você está envenenado.}
+{107}{}{A cura está completa. Tome mais cuidado no futuro.}
+{108}{}{Você tem ferimentos.}
+{109}{}{Você não tem ferimentos. Isso é bom.}
+{110}{}{Vejo que há veneno no seu corpo.}
 {111}{}{Hmm, um pouco de envenenamento por radiação. Infelizmente, isso não podemos curar.}
 {113}{}{Pedimos uma doação de $}
 {114}{}{ antes de podermos curar você. É aceitável?}

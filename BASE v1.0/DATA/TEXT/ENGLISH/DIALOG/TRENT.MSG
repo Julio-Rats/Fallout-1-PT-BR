@@ -34,7 +34,7 @@
  uma história de demônios, e devorou o Joe em três bocadas...}
 {128}{}{Ninguém está a salvo! Ninguém está a salvo, ninguém
  está mais a salvo, e o que eu vou fazer...}
-{129}{}{Você é louco! Acertei nele três tiros da
+{129}{}{Você pirou! Acertei nele três tiros da
  minha Desert Eagle, e ele nem piscou!}
 {130}{}{Não quero saber se é um mutante, um alienígena ou um demônio do
  Inferno, nunca mais quero ver uma coisa daquelas enquanto eu viver!}

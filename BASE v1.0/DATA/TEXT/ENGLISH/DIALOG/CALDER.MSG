@@ -36,7 +36,7 @@
 {133}{}{Que ótimo! Que o Mestre abençoe você. [Ele lhe entrega uma flor.]}
 {134}{}{Ah! Você não tem graça. Talvez eu devesse contar aos Nightkin sobre você!}
 {135}{}{Os Nightkin são meus amigos.}
-{136}{}{Você é novo demais para entender o quanto eu posso ser divertido.}
+{136}{}{Você é novo demais para entender como a minha companhia pode ser divertida.}
 {137}{}{Vá em frente. E eu conto a eles sobre você.}
 {138}{}{Se começar a falar de mim para alguém, garoto, você morre!}
 {139}{}{É, sim. Eu mesmo colhi em um bosque do outro lado da cidade. Bom, foi um prazer conhecer você. Que o Mestre abençoe você.}

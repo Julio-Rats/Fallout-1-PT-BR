@@ -127,8 +127,8 @@
 {254}{}{Você está com desejo de mais uma Nuka-Cola.}
 {255}{}{Você está com tremedeira.}
 {256}{}{Você está se sentindo grogue.}
-{257}{}{Você está se sentindo tonto.}
-{258}{}{Você está se sentindo enjoado.}
+{257}{}{Você está com tontura.}
+{258}{}{Você está sentindo enjoo.}
 {259}{}{Arma de Longo Alcance}
 {260}{}{Arma Precisa}
 {261}{}{Arma Penetrante}

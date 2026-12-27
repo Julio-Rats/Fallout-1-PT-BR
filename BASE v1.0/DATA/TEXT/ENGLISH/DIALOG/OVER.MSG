@@ -12,7 +12,7 @@
  sem emprego! Falando sério, isto é crucial para a nossa sobrevivência.
  E, francamente, acho que você é a única esperança que temos. Você
  precisa encontrar outro chip de controle para nós.}
-{102}{Over_0a}{Há uma foto no seu PIP para ajudar a identificá-lo.}
+{102}{Over_0a}{Há uma foto no seu Pip-Boy para ajudar a identificá-lo.}
 {103}{Over_1}{Você tem três meses para trazer o chip
  antes que a água da Vault acabe.}
 {104}{}{Um mês... dois... quatro... cinco... seis...}

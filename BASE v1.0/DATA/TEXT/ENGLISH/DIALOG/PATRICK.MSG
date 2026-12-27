@@ -65,7 +65,7 @@
 {145}{}{Claro.}
 {146}{}{Não.}
 {147}{}{[Patrick canta, e vocês dois relembram os velhos
- tempos por várias horas. Você se sente revigorado.]}
+ tempos por várias horas. Você recupera as forças.]}
 {148}{}{Olá de novo. Posso ajudar?}
 {149}{}{Sim, pode me dar umas indicações?}
 {150}{}{Não, deixa pra lá, valeu.}

@@ -18,7 +18,7 @@ acesso àquela sala. Se precisar de alguma coisa, tem que falar comigo.}
    ver a Doutora. Ela fica no nível dois.}
 {115}{}{Você devia ver a Doutora. Ela fica no nível dois.}
 {116}{}{Ah, nada tão glorioso quanto os nossos Paladinos. Só cuido do almoxarifado, entregando equipamentos e outros suprimentos às pessoas.}
-{117}{}{Quem me mandou aqui foi o... Bob. Ele queria que eu pegasse para ele... aquele novo trocinho de alta tecnologia. Disse para levar agora mesmo.}
+{117}{}{Quem me mandou foi o... Bob. Ele queria que eu pegasse... aquele novo trocinho de alta tecnologia. É para levar agora.}
 {118}{}{Eu gostaria de retirar uma coisa. Como faço isso?}
 {119}{}{Ah, que bom. Tchau.}
 {120}{}{[Mentira fracassada] Bob? Que Bob? Do que você está falando? Que novo trocinho de 
@@ -70,17 +70,17 @@ que ponham na minha frente; mas, quando se trata de mulheres, fico completamente
 {146}{}{Recebi autorização para retirar uma coisa. Você poderia ver no terminal se ela já chegou?}
 {147}{}{Quem pode me dar autorização?}
 {148}{}{Bom, na verdade, são várias pessoas; mas acho que você devia falar com o 
-Talus. Talvez também queira ver com o Mathia, ele pode ajudar também.}
-{149}{}{Onde posso encontrar o Mathia?}
+Talus. Talvez também queira ver com a Mathia, ela pode ajudar também.}
+{149}{}{Onde posso encontrar a Mathia?}
 {150}{}{Onde está o Talus?}
 {151}{}{Tá bom, valeu.}
-{152}{}{O Mathia é assistente do Maxson. Tecnicamente, é o assistente do Ancião-Mor, mas trabalha
+{152}{}{A Mathia é assistente do Maxson. Tecnicamente, é a assistente do Ancião-Mor, mas trabalha
  com todos os outros Anciões. Costuma ficar nos Aposentos dos Anciões, no quarto andar.}
 {153}{}{Tá. Onde está o Talus?}
 {154}{}{Tá. Valeu. Tchau.}
 {155}{}{Ora, ele está na sala de treinamento, à minha esquerda.}
-{156}{}{Ótimo. Agora, poderia também me dizer onde encontro o Mathia?}
-{157}{}{E o Mathia?}
+{156}{}{Ótimo. Agora, poderia também me dizer onde encontro a Mathia?}
+{157}{}{E a Mathia?}
 {158}{}{Valeu. Falo com você mais tarde.}
 {159}{}{Sim, durante o dia ele costuma ficar nos Aposentos dos Anciões, no quarto andar.}
 {160}{}{Obrigado(a). Você ajudou muito.}
@@ -155,7 +155,7 @@ armadura. Cuide bem dela. Não posso entregar mais de uma. Precisava de mais algu
 {218}{}{.223 Totalmente Encamisada.}
 {219}{}{5mm Ponta Oca Encamisada.}
 {220}{}{5mm Perfurante.}
-{221}{}{Cartuchos de escopeta.}
+{221}{}{Cartuchos de espingarda.}
 {222}{}{Bom, você precisa descobrir de que tipo de munição precisa
  antes que eu possa entregar. É só examinar a arma para a qual
  pediu munição. Quando descobrir, é só me dar um grito.}

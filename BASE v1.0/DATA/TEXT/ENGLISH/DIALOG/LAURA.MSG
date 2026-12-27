@@ -117,7 +117,7 @@
  podem mandar ajuda para as outras cidades.}
 {221}{}{Eu gostaria de fazer mais algumas perguntas antes.}
 {222}{}{Tá, então vou deixar você ir.}
-{224}{laura43}{Adytum, e aquela cidade não tem a menor chance.}
+{224}{laura43}{Adytum. Aquela cidade não tem a menor chance.}
 {225}{}{E os Seguidores?}
 {226}{}{Posso ajudar Adytum?}
 {228}{laura44}{Os Filhos não acham que somos uma

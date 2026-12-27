@@ -28,12 +28,12 @@
 {208}{}{A minha pesquisa teria atrasado sem isto. É bom ver que temos um Iniciado tão confiável. Eu sabia que
  aceitar um forasteiro não seria uma má decisão. Se você procurar o Michael, ele terá algo para lhe dar.}
 {301}{}{Saudações. Nunca vi você aqui
- antes, está perdido? Posso ajudar?}
+ antes, você se perdeu? Posso ajudar?}
 {302}{}{Ahn......}
 {303}{}{Pode me indicar o caminho da biblioteca?}
 {304}{}{Estou procurando a Vree.}
 {305}{}{Que lugar é este?}
-{306}{}{Se eu estivesse perdido, não pediria ajuda a uma idiota como você!}
+{306}{}{Se eu tivesse me perdido, não pediria ajuda a uma idiota como você!}
 {307}{}{Não acredito no tipo de gente que aceitamos
  como iniciados hoje em dia. Deus nos ajude.}
 {308}{}{Esta é a biblioteca. Aqui guardamos registros de todos os dados técnicos
@@ -98,11 +98,11 @@
 {352}{}{Eu gostaria de ver tudo o que você tiver sobre a história da Irmandade.}
 {353}{}{É mesmo? Eu também não ligo, só me mostre as armas.}
 {354}{}{Saudações. Nunca vi você aqui
- antes, está perdido? Posso ajudar?}
+ antes, você se perdeu? Posso ajudar?}
 {355}{}{Ahn......}
 {356}{}{Pode me indicar o caminho da biblioteca?}
 {357}{}{Me mandaram aqui para falar com a Vree sobre a história da Irmandade.}
-{358}{}{Se eu estivesse perdido, não pediria ajuda a uma idiota como você!}
+{358}{}{Se eu tivesse me perdido, não pediria ajuda a uma idiota como você!}
 {359}{}{Não conseguiu muita coisa com ela, né? A Vree está ocupada demais
  com as "experiências" dela para ainda ligar para a história.}
 {360}{}{Bom, então com quem posso falar sobre a história da Irmandade?}

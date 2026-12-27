@@ -17,7 +17,7 @@
 {114}{}{Você desarma os sistemas para mim?}
 {115}{}{Adeus.}
 {116}{}{Autorização por voz: Gama Delta Delta. Desarmar todos os sistemas.}
-{117}{}{Você não está autorizado. Acesso negado.}
+{117}{}{Você não tem autorização. Acesso negado.}
 {118}{}{Código inválido. Acesso negado.}
 {119}{}{Autorização por voz: Gama Ômicron Delta. Desarmar sistemas.}
 {120}{}{Autorização por voz: Ômicron Delta Delta. Desarmar sistemas.}

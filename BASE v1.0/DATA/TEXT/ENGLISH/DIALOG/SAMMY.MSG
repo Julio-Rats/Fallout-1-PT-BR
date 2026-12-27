@@ -15,4 +15,4 @@
 {112}{}{Sim}
 {113}{}{Não}
 {114}{}{Tá, vou esperar aqui. Avise
- quando estiver pronto para ir.}
+ quando quiser ir.}

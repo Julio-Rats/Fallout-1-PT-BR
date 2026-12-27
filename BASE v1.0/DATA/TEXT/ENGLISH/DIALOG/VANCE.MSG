@@ -39,7 +39,7 @@
 {138}{}{Vamos aos negócios.}
 {139}{}{Tá, o que cê tem aí?}
 {140}{}{Acho que só vou ficar um pouco por aqui.}
-{141}{}{Você não é bem-vindo aqui. Agora suma daqui!}
+{141}{}{A sua presença não é bem-vinda aqui. Agora suma daqui!}
 {142}{}{Vou mandar você para o Inferno, que é o lugar da sua laia.}
 {143}{}{Desculpe. Com licença.}
 {144}{}{Ei, calma. Foi só um mal-entendido. Vamos conversar.}

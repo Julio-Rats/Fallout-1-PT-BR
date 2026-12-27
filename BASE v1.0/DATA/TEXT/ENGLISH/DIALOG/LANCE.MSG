@@ -4,8 +4,8 @@
  Shady Sands e não queremos nada com você.}
 {103}{}{A única coisa que eu quero de você é o que está carregando. Tire tudo.}
 {104}{}{Eu sou da paz, amigo.}
-{105}{}{Ei, eu não salvei a Tandi e matei todos os seus radscorpions?}
-{106}{}{Não tenho nada contra Shady Sands. Até que gosto do lugar.}
+{105}{}{Ei, eu não salvei a Tandi e matei os seus radscorpions?}
+{106}{}{Nada contra Shady Sands. Até que gosto do lugar.}
 {107}{}{Herung?}
 {108}{}{Ouvi falar de você, e não vou deixar que me mate.}
 {109}{}{Não tenho nada a dizer a você.}
@@ -46,9 +46,9 @@
 {133}{}{Não esquente a cabeça, Lance. O que você faz aqui fora sozinho?}
 {134}{}{Tudo bem. Mas vou me lembrar disso.}
 {135}{}{Vá se ferrar.}
-{136}{}{Me poupe das ameaças vazias, garoto. Eu mato crianças como você enquanto
- durmo. Entregue os seus pertences, e talvez eu deixe você viver.}
-{137}{}{Se acha mesmo que sou uma ameaça, vá em frente e me mate.}
+{136}{}{Me poupe das ameaças, garoto. Mato crianças como você dormindo.
+ Entregue as suas coisas, e talvez eu deixe você viver.}
+{137}{}{Se acha que sou uma ameaça, vá em frente e me mate.}
 {138}{}{Vamos fazer um movimento em falso. Eu sempre quis ver como são as minhas tripas.}
 {139}{}{Isso foi antes, agora é agora. O que você fez por nós ultimamente?
  Acho melhor você ir embora antes que eu perca a cabeça.}
@@ -123,7 +123,7 @@
  chegar a Shady Sands, não se meta em encrenca.}
 {193}{}{Pequena. Vivemos da criação de brahmins. O terreno por
  aqui é bem duro, e pasto é uma coisa bem preciosa.}
-{194}{}{Num fim de mundo que cria brahmins? Você só pode estar louco! Não deve haver
+{194}{}{Num fim de mundo que cria brahmins? Você só pode ter enlouquecido! Não deve haver
  um aparelho eletrônico funcionando num raio de trezentos quilômetros.}
 {195}{}{Você tem razão. Acho melhor sermos cautelosos e seguirmos caminhos
  separados. Se eu fosse você, faria algo a respeito dessas histórias. A
@@ -133,7 +133,7 @@
 {198}{}{Deixe-me adivinhar: alguém lhe contou
  do meu ronco. Paciência. Cuide-se.}
 {199}{}{E é. Bom, estou de saída. Cuide-se.}
-{200}{}{Fique onde está. Não sei se você está mancomunado com
+{200}{}{Fique onde está. Não sei se você está de conluio com
  aqueles mutantes, mas, se estiver, eu mato você.}
 {201}{}{Que mutantes?}
 {202}{}{Quem é você?}

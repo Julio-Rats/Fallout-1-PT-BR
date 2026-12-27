@@ -12,7 +12,7 @@
 {110}{}{Experimente estas palavras... Caia morto!}
 {111}{}{Alguém com o seu intelecto certamente percebe que isso não vai resolver nada.}
 {112}{}{Com prazer.}
-{113}{}{Está afirmando que conversar não vai resolver nada? Você é mais tolo do que eu pensava.}
+{113}{}{Está afirmando que conversar não vai resolver nada? A sua tolice é maior do que eu pensava.}
 {114}{}{Embora você seja um tolo, eu me referia à sua maneira de usar as palavras.}
 {115}{}{Ah, o tolo enfim percebe alguma coisa.}
 {116}{}{As palavras têm o seu limite. Isto vai resolver mais.}

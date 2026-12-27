@@ -26,4 +26,4 @@
  boa parte dos músculos e do cérebro parece ter se deteriorado.
  No entanto, indicadores genéticos levam você a crer que ele
  descende, como você, daqueles que entraram nas Vaults.}
-{300}{}{Você foi atingido por radiação!}
+{300}{}{A radiação atingiu você!}

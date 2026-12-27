@@ -5,7 +5,7 @@
 {104}{}{Não estamos contratando, fale com os mercadores.}
 {105}{}{O serviço de guarda tem sido bem calmo ultimamente.}
 {106}{}{Este é o alojamento dos guardas! Nada de vadios.}
-{107}{}{Você é novo?}
+{107}{}{Chegou agora?}
 {108}{}{Me deixe em paz, estou cansado.}
 {109}{}{Alguém topa um jogo de cartas?}
 {110}{}{Quem quer o meu turno da noite?}

@@ -40,7 +40,7 @@ daqui fica a Catedral, onde os Filhos têm o seu centro religioso.}
 {129}{}{Os Filhos adoram algum tipo de deus na Catedral
  deles, ao sul. Eles têm um hospital, mas são um 
  pouco esquisitos demais para ser gente honesta.}
-{130}{}{Você foi avisado para manter as armas sob controle!}
+{130}{}{Já avisamos você para manter as armas sob controle!}
 {131}{}{É melhor guardar as suas armas enquanto estiver aqui.}
 {132}{}{Um ladrão, é? Vou mostrar o que fazemos com a sua laia aqui!}
 {133}{}{[Concluído]}

@@ -13,10 +13,10 @@
 {110}{}{Paz, irmão! Só estou conhecendo o lugar.}
 {111}{}{Não tenho interesse em impressionar você.
  Se tem algo inteligente a dizer, diga!}
-{112}{}{Partir para cima? Meu senhor, não sou chegada em menininhos magricelas.}
+{112}{}{Partir para cima? Não sou chegada em menininhos magricelas.}
 {113}{}{O que você quer?}
 {114}{}{Você fala demais.}
-{115}{}{Você quer morrer, e eu quero matar alguém. Por mim, fechado.}
+{115}{}{Você quer morrer, e eu quero matar. Por mim, fechado.}
 {116}{}{Uaa!}
 {117}{}{Cara, eu já falei com você! Vai levar essa merda para outro lugar!}
 {118}{}{garoto}
@@ -39,7 +39,7 @@
 {130}{}{Qual é o seu problema, parceiro?}
 {131}{}{Quero falar com quem manda aqui.}
 {132}{}{Pode deixar. A única coisa que tenho vontade de louvar é uma garrafa de Rad Scorpion.}
-{133}{}{Tudo bem. O primeiro de nós que disser essa palavra morre. Fechado?}
+{133}{}{Tá. O primeiro que disser essa palavra morre. Fechado?}
 {134}{}{Olá, moça. Eu sou Ton, uma tonelada do guerreiro mais
  durão do Mestre. Também fui evoluído pelo VEF e virei
  algo que você precisa conhecer. Vamos nessa, gata.}
@@ -61,13 +61,13 @@
 {144}{}{Eu crio o problema que quiser, onde quiser. Então vamos começar logo essa bagunça!}
 {145}{}{Ver você sofrer. Vamos lá, hombre, me dê o que eu quero.}
 {146}{}{Cuidado com o que deseja. Você pode não gostar do que vai receber.}
-{147}{}{Prefiro ser seu amigo.}
+{147}{}{Prefiro a sua amizade.}
 {148}{}{Você não vale o meu tempo.}
 {149}{}{Vá em frente. Dê o primeiro golpe. O último é meu.}
 {150}{}{Tudo bem. Acabou a conversa. A primeira jogada é sua.}
 {151}{}{Eu só queria conversar.}
 {152}{}{Você já era...}
-{153}{}{Merda! Você é mais burro que os zumbis! Cai fora daqui!}
+{153}{}{Merda! Nem os zumbis são tão burros! Cai fora daqui!}
 {154}{}{O Mestre quer paz, e quer que a gente consiga a
  paz para ele, então vamos nos divertir. Capisce?}
 {155}{}{É, mas deve ter mais coisa rolando além disso.}
@@ -92,7 +92,7 @@
 {167}{}{Não é atitude. É um estilo de morte.}
 {168}{}{Aqui a gente não bebe. Os Nightkin não gostam. É melhor
  você se informar mais antes de falar com Ton de novo.}
-{169}{}{Você é maluco! Eu quase podia gostar de você, só que tenho a
+{169}{}{Você pirou! Eu quase podia gostar de você, só que tenho a
  sensação de que quem anda com você não vive muito. Some daqui.}
 {170}{}{Fique no meio disso por meses e você acaba tão
  maluco quanto eles. O que você quer de Ton?}
@@ -109,7 +109,7 @@
 {177}{}{Vadia! Você não sabe o que está perdendo! Fora daqui!}
 {178}{}{A vida é curta demais para isso. Deixa eu te mostrar por que você não vai querer esperar.}
 {179}{}{Mas eu quero alguém que saiba o que está acontecendo.}
-{180}{}{Não, obrigada. Mas eu não me importaria em ser sua amiga.}
+{180}{}{Não, obrigado(a). Mas aceito a sua amizade.}
 {181}{}{Cai fora, seu lixo.}
 {182}{}{Claro.}
 {183}{}{A vida É mais curta do que você pensa. Morra, babaca!}

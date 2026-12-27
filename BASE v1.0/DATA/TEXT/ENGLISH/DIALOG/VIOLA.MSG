@@ -44,7 +44,7 @@
 {143}{}{Eu sei quem você é. Perdoe a minha grosseria, mas não falo com assassinos psicóticos. Adeus.}
 {144}{}{A minha reputação foi muito exagerada. A Catedral julga as pessoas por boatos e insinuações?}
 {145}{}{Assassino psicótico? Quem, eu?!}
-{146}{}{Meu bem, não sou psicótico, sou só maluco, e, se você não responder às minhas perguntas, vou provar!}
+{146}{}{Meu bem, não é psicose, é maluquice mesmo, e, se você não responder às minhas perguntas, vou provar!}
 {147}{}{Não crio laços de lealdade facilmente. E também não os rompo facilmente. Não vou lhe contar nada.}
 {148}{}{Ótimo. Então podemos nos deixar em paz e ficar quites.}
 {149}{}{Louvar o Mestre não vai salvar a minha vida. Vá em frente, faça. Nada posso fazer para impedir você.}
@@ -165,14 +165,14 @@
 {264}{}{Quem manda aqui?}
 {265}{}{Dá um tempo, irmã! Ninguém serve a outra pessoa sem uma arma apontada para a cabeça!}
 {266}{}{É perigoso deixar um cão raivoso entrar em casa só porque não se vê a saliva dele. Adeus.}
-{267}{}{Então você foi difamado, porque o Boneyard inteiro conta histórias de terror a seu respeito. E não tenho vontade nenhuma de descobrir se são verdadeiras. Adeus.}
+{267}{}{Então andaram difamando você, porque o Boneyard inteiro conta histórias de terror a seu respeito. E não tenho vontade nenhuma de descobrir se são verdadeiras. Adeus.}
 {268}{}{Nenhuma luta vem sem um preço, e a maior das lutas inevitavelmente cobra o maior custo. Esse é o paradoxo da paz, receio. São palavras para refletir, de qualquer modo. Adeus.}
 {269}{}{É um paradoxo. Claro que era, mas os maiores males podem levar ao maior bem. Basta que haja inteligência e coragem por parte de quem sobrevive. São palavras para refletir, de qualquer modo. Adeus.}
 {270}{}{Não devemos julgar as pessoas pela aparência física. O objetivo do Mestre é nobre, e é só isso que preciso saber. Quanto ao que os outros dizem, pergunte a eles.}
 {271}{}{Talvez um pouco. A visão do Mestre é tão ambiciosa e brilhante que imagino que possam me perdoar algumas dúvidas. Se desanimei você, peço desculpas. Sugiro que procure almas mais firmes do que a minha para instruí-lo. Adeus.}
 {272}{}{É claro que existe um Mestre! Por que não existiria? Fazemos muitas coisas, até algumas de que não me orgulho muito, mas enganar não é uma delas. A visão de Paz e Unidade do Mestre é verdadeira. Adeus.}
 {273}{}{Não há nada de vago em 'eu não sei'. Adeus, senhor.}
-{274}{}{Não há nada de vago em 'eu não sei'. Adeus, senhorita].}
+{274}{}{Não há nada de vago em 'eu não sei'. Adeus, senhorita.}
 {275}{}{De nada, senhor. Que o Mestre o abençoe com sabedoria.}
 {276}{}{De nada, senhorita. Que o Mestre a abençoe com sabedoria.}
 {277}{}{É um homem inteligente e tem a confiança do Mestre. Isso devia bastar. Que o Mestre abençoe você com sabedoria. Adeus.}

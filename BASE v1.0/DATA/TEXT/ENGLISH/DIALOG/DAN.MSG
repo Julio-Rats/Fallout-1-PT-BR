@@ -40,7 +40,7 @@
 {127}{}{Caramba, como você é feio, seu filho da mãe!}
 {128}{}{Se você diz...}
 {129}{}{Bom, pelo menos eu não tenho um traseiro mutante no lugar da cara. Sua mãe deve ter sido uma brahmin,
- e seu pai, um rato; só assim para alguém sair feio desse jeito. Ora, cê é mais feio do que eu!}
+ e seu pai, um rato; só assim para alguém sair feio desse jeito. Ora, a sua cara é mais feia do que a minha!}
 {130}{}{Ninguém fala da minha mãe desse jeito! Prepare-se para morrer!}
 {131}{}{É, nada mal. Bom, tenho lugares para ir e gente para surrar. Até mais, Dan.}
 {132}{}{Ah, claro, é uma boa frase, mas todo mundo usa. Cê tá
@@ -84,7 +84,7 @@
 {169}{}{Isso não é motivo para ser tão cruel com ele.}
 {170}{}{O que tem de errado em roubar?}
 {171}{}{Ah, aí é diferente! Seja duro com ele!}
-{172}{}{Cê é doido? É o jeito mais rápido de apodrecer numa
+{172}{}{Cê pirou? É o jeito mais rápido de apodrecer numa
  cela ou ser exilado sem comida, roupa nem armas.}
 {173}{}{Isso ainda não justifica o jeito como você trata o garoto!}
 {174}{}{Ah, tá.}

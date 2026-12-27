@@ -11,7 +11,7 @@
 {110}{}{Ah, bom. Adeus.}
 {111}{}{Tá. Pode entrar.}
 {112}{}{Conheço todos os sócios do Sr. Hightower e nunca vi você antes, então é melhor ir embora. Agora.}
-{113}{}{Ih, cara, você está encrencado! O Sr. H odeia quando alguém se
+{113}{}{Ih, cara, você se encrencou! O Sr. H odeia quando alguém se
  atrasa. Vou deixar que ele mesmo lhe dê a bronca. Pode entrar.}
 {114}{}{Você não vai entrar aqui. Cai fora, vadio!}
 {115}{}{Não quero confusão aqui, então é melhor você ir embora agora.}

@@ -81,7 +81,7 @@
 {303}{}{Hng!}
 {304}{}{Pare com isso!}
 {305}{}{E este lugar? Aqui não é o seu lar?}
-{306}{}{Concordo. Total e absolutamente. Você está certo... [ela
+{306}{}{Concordo. Total e absolutamente. Você tem razão... [ela
  faz uma pausa] O que você disse? Ah, deixa pra lá.}
 {307}{}{[encarando você intensamente] Eu matarei você por isso! Vou deixar o seu
  sangue vermelho. Espere aí. O sangue já é vermelho, como posso deixá-lo

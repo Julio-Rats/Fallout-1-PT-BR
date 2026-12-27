@@ -5,7 +5,7 @@
  ninguém, mas não vou ajudar você.}
 {104}{}{Falta de inteligência não é desculpa para o que
  você fez. Vá embora, não vou mais falar com você.}
-{105}{}{Nossa, você está gravemente ferido. Venha, deixe-me ajudar.}
+{105}{}{Nossa, os seus ferimentos são graves. Venha, deixe-me ajudar.}
 {106}{}{Que bom ver você de novo, }
 {107}{}{. Como vai
  a busca?}
@@ -19,7 +19,7 @@
 {113}{}{O que posso fazer por você?}
 {114}{}{Preciso de cura.}
 {115}{}{Preciso de umas drogas.}
-{116}{}{Preciso de mais stimpaks.}
+{116}{}{Preciso de mais Stimpaks.}
 {117}{}{Dã!}
 {118}{}{Dã!}
 {119}{}{Não tenho autorização para lhe dar nenhuma. Desculpe.}
@@ -31,18 +31,18 @@
  Mas não conte a ninguém que eu lhe dei isto.
  São extremamente viciantes e perigosas.}
 {124}{}{Obrigado(a).}
-{125}{}{Os stimpaks estão sendo racionados. Pode pegar
+{125}{}{Os Stimpaks estão sendo racionados. Pode pegar
  o que temos no armário médico da parede. Leve
  quantos precisar, mas use com moderação. Vai
  demorar até conseguirmos mais para você.}
 {126}{}{Hum. Vamos ver se você se machucou.}
 {127}{}{Você me parece bem. Volte se precisar de cura.}
-{128}{}{Você parece ferido. Venha, deixe-me ajudar.}
+{128}{}{Parece que você se feriu. Venha, deixe-me ajudar.}
 {129}{}{Se precisar de cura, volte aqui ou use
- alguns dos stimpaks que temos. Você
- pode pegar mais stimpaks na parede.}
+ alguns dos Stimpaks que temos. Você
+ pode pegar mais Stimpaks na parede.}
 {130}{}{Deite-se aqui, e vamos começar o processo de cura.}
-{131}{}{Você está totalmente curado. Cuide-se daqui para
+{131}{}{Pronto, cura completa. Cuide-se daqui para
  a frente, mas volte se precisar de mais cura. }
 {132}{}{Os sensores médicos detectaram um envenenamento letal por
  radiação. Quer que tentemos um tratamento? Vai demorar um pouco.}
@@ -88,4 +88,4 @@
 {1000}{}{Medico}
 {1001}{}{Cura}
 {1100}{}{Estou sempre aqui, para oferecer assistência e cura.}
-{1101}{}{Posso curar você se estiver ferido.}
+{1101}{}{Posso curar você se tiver algum ferimento.}

@@ -5,7 +5,7 @@
 {104}{}{Louvado seja o Mestre, pois enfim encontrei um lugar onde posso depor as minhas armas e abraçar a paz! }
 {105}{}{Parece bom. Quem me instruiria? }
 {106}{}{Estou de serviço de guarda. }
-{107}{}{Por mim, ótimo. Que tal uma instrução e uma massagem nas costas? }
+{107}{}{Por mim, ótimo. Que tal uma aula e uma massagem? }
 {108}{}{Tem algum vinho sagrado nesta espelunca? }
 {109}{}{Dane-se a paz. O Mestre está armando uma jogada pelo poder, e eu quero participar. Onde ele está? }
 {110}{}{Você dizer mim burro? }
@@ -31,7 +31,7 @@
 {130}{}{Velho hábito. Muitas coisas tentaram me matar ultimamente. O que pode me contar sobre este lugar? }
 {131}{}{Tem algum vinho sagrado nesta espelunca? }
 {132}{}{Arma? }
-{133}{}{Olá, estranho. Se você veio em busca de redenção, será bem recebido, mas eu sugeriria que guardasse a arma. }
+{133}{}{Olá, estranho. Se você veio em busca de redenção, encontrará boa acolhida, mas eu sugeriria que guardasse a arma. }
 {134}{}{Pus a minha arma a serviço da Catedral e do Mestre. Algum problema com isso? }
 {135}{}{Claro. Redenção. Parece bom. }
 {136}{}{Velho hábito. Muitas coisas tentaram me matar ultimamente. O que pode me contar sobre este lugar? }
@@ -94,7 +94,7 @@
 {194}{}{Eu queria saber quem manda aqui. }
 {195}{}{Uma massagem no corpo inteiro cairia bem, e talvez algo mais. Interessa? }
 {196}{}{Tem algum vinho sagrado nesta espelunca? }
-{197}{}{Eu queria saber como você ficaria se algum maníaco espalhasse o seu cérebro por todo este belo chão da Catedral. Vamos descobrir! }
+{197}{}{Queria saber como você ficaria com os miolos espalhados por este belo chão da Catedral. Vamos descobrir! }
 {198}{}{Você tem um ótimo senso de humor, minha criança. Só não conte piadas ao Irmão Lasher. }
 {199}{}{Há outros servos do Mestre com quem devo tomar cuidado? }
 {200}{}{Será que ela passou tempo demais no Deserto? }
@@ -107,7 +107,7 @@
 {207}{}{Você nunca esteve na Catedral antes? Este é um lugar de Paz e Unidade. Um lugar onde as diferenças são esquecidas e buscamos um futuro de unidade e prosperidade para todos. Um futuro em que os horrores que os nossos antepassados nos causaram nunca mais possam acontecer! }
 {208}{}{E como alcançamos essa Utopia perfeita? }
 {209}{}{Mas é preciso sacrificar o livre-arbítrio para criar a Utopia? }
-{210}{}{Eu gostaria de ver o Mestre e ouvir o que ele tem a dizer!. }
+{210}{}{Eu gostaria de ver o Mestre e ouvir o que ele tem a dizer! }
 {211}{}{Como você pode ter tanta certeza de que isso não é uma forma de controle mental? }
 {212}{}{Tem algum vinho sagrado nesta espelunca? }
 {213}{}{Concordo. Prefiro causar os meus próprios horrores às pessoas. }
@@ -144,7 +144,7 @@
 {244}{}{Há algo que eu deva saber antes de me encontrar com ele? }
 {245}{}{Obrigado(a). Até mais. }
 {246}{}{Padre Morpheus. Que nome bem pacífico. Quem é o assistente dele, o Irmão Assassinato? O Irmão Morte? A Irmã Matança, talvez? }
-{247}{}{Estou mais do que disposto a renascer pela minha causa. Mate-me, se precisar, mas serei redimido, e você morrerá. }
+{247}{}{Aceito de bom grado renascer pela minha causa. Mate-me, se precisar, mas terei a redenção, e você morrerá. }
 {248}{}{Garoto, de um jeito ou de outro, você vai abrir o bico agora mesmo! }
 {249}{}{Eu ficaria feliz se você só calasse a boca. Vocês, zumbis, estão me dando dor de cabeça. }
 {250}{}{Você tem coragem, garoto. Admiro isso. Talvez eu não mate você. }
@@ -224,7 +224,7 @@
 {324}{}{Tô fora! }
 {325}{}{Eu mandei você calar a boca. Por que não me ouve? }
 {326}{}{Acho que o único jeito de ter paz e sossego é matar todos vocês! Morram!! }
-{327}{}{Você terá que encontrar sozinho a resposta para essa pergunta. Louvado seja o Mestre! Louvada seja a Chama Sagrada! }
+{327}{}{Você terá que encontrar por conta própria a resposta para essa pergunta. Louvado seja o Mestre! Louvada seja a Chama Sagrada! }
 {328}{}{O batismo vai transformar todos nós e aproximar as nossas formas físicas da própria imagem de Deus. Quando todos tivermos nos tornado Deus, todas as nossas diferenças vão desaparecer, para que enfim tenhamos paz e unidade, e nunca mais haverá guerra nem destruição! }
 {329}{}{E onde fica a pia batismal? }
 {330}{}{Parece que ele vai jogar todo mundo no Vírus VEF-2! }

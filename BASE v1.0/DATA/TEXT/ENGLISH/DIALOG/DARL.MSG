@@ -94,7 +94,7 @@
 {168}{}{Bem... Para começar, são uns 10 dias de viagem para
  sudeste. E ainda tem a radiação. Há um motivo para
  nenhum de nós ter ido à "Ordem Antiga". Sem Rad-X, você
- vai ser cozido antes mesmo de saber o que aconteceu.}
+ vai cozinhar antes mesmo de saber o que aconteceu.}
 {170}{}{Deixe-me ver se entendi...}
 {171}{}{A maioria do povo da superfície acha que é só um grande buraco
  radioativo. Daí veio o nome Glow, e alguns até o chamam de

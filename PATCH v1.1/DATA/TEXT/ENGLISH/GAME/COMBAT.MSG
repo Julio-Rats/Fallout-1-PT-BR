@@ -721,7 +721,7 @@
 #
 {6500}{}{. Você vai ter uma dor de cabeça amanhã, se sobreviver até lá}  
 {6501}{}{. Sua armadura não oferece proteção contra este golpe bem mirado}  
-{6502}{}{. Você sente a dor por um momento, e então a escuridão toma você..}  
+{6502}{}{. Você sente a dor por um momento, e então a escuridão toma você...}  
 {6503}{}{, passando pela sua armadura. O golpe te derruba}  
 {6504}{}{, o choque faz sua visão escurecer. Depois de um momento, você percebe que sua visão não voltou}  
 {6505}{}{. Você tem uma boa visão do seu corpo enquanto sua cabeça voa pelo ar}  
@@ -744,5 +744,5 @@
 {6522}{}{. Você sente uma sensação estranha na sua cabeça. Você percebe que é a morte cerebral iminente}  
 {6523}{}{, fazendo você se encolher}  
 {6524}{}{. Você protege a virilha e cai no chão de dor}  
-{6525}{}{. A dor é suficiente para te nocautear}  
+{6525}{}{. A dor é suficiente para te nocautear. Ai}  
 {6526}{}{. Não há palavras suficientes no universo para descrever a dor que você está sentindo neste momento}

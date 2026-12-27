@@ -117,8 +117,8 @@
 {185}{}{ sem sombra de dúvida.}
 {186}{}{ na minha humilde opinião.}
 {187}{}{ Você com certeza está sofrendo de envenenamento.}
-{188}{}{ Você foi envenenado.}
-{189}{}{ Você sabia que está envenenado?}
+{188}{}{ Há veneno no seu corpo.}
+{189}{}{ Sabia que há veneno no seu corpo?}
 {190}{}{ Você tem uma toxina mortal na corrente sanguínea.}
 {191}{}{ Você tem um leve envenenamento por radiação.}
 {192}{}{ Você tem um sério envenenamento por radiação.}

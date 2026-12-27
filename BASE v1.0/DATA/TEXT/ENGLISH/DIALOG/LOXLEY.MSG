@@ -31,8 +31,8 @@
 {127}{}{Qual é o teste?}
 {128}{}{Quer dizer que vocês vão mudar este lugar todo se eu falhar, ou tentar me matar?}
 {129}{}{Você está me ameaçando?}
-{130}{LOX_5}{É tão, tão simples. Nos Montes, você vai encontrar a casa de Daren Hightower, madurinha, no ponto para a colheita. Está pronto para a vida?! Aceita o desafio?}
-{131}{}{Estou pronto!}
+{130}{LOX_5}{É tão, tão simples. Nos Montes, você vai encontrar a casa de Daren Hightower, madurinha, no ponto para a colheita. Quer viver de verdade?! Aceita o desafio?}
+{131}{}{Vamos nessa!}
 {132}{}{Nem pensar!}
 {134}{LOX_6F}{É assim que se fala, meu bem!}
 {133}{LOX_6M}{É assim que se fala, meu chapa!}
@@ -41,7 +41,7 @@
 {137}{}{Não, vim fazer umas perguntas.}
 {138}{}{O rosto com certeza não é.}
 {139}{}{Tem razão, eu gostaria de entrar para o Círculo.}
-{140}{LOX_8}{Só isso? Umas perguntas?! Bom, ou você é incrivelmente corajoso ou é um completo imbecil. Pergunte, pergunte!... e depois lhe mostramos a porta, sim?}
+{140}{LOX_8}{Só isso? Umas perguntas?! Bom, ou a sua coragem é incrível, ou a sua burrice é total. Pergunte, pergunte!... e depois lhe mostramos a porta, sim?}
 {141}{LOX_9}{Só pode estar brincando! Acha que eu ia cair numa conversa dessas?! Fora, seu plebeu!}
 {142}{LOX_10}{Ah, mas que petulância! Só que aqui somos todos amigos, não somos?}
 {143}{}{Não vejo por quê.}
@@ -144,8 +144,8 @@
 {234}{LOX_59}{Que diabos você está fazendo aqui dentro? Fora!}
 {235}{LOX_60}{Veja, é como eu disse...}
 {236}{LOX_61}{Bom, como eu disse...}
-{237}{LOX_62}{Você é meio lento? Eu lhe disse...}
-{238}{LOX_63}{O que você é, surdo ou burro? Como eu disse...}
+{237}{LOX_62}{Você demora para entender? Eu lhe disse...}
+{238}{LOX_63}{Qual é o seu problema, surdez ou burrice? Como eu disse...}
 {239}{LOX_64}{Não tem graça nenhuma ficar me repetindo.}
 {240}{LOX_65}{Ugh! Não adianta. Está na cara que nem a marteladas essa informação vai entrar na sua cabeça-dura.}
 {241}{LOX_66}{Não. O Decker é escorregadio. Tem a cidade inteira no bolso. Dá a sua 'proteção' aos mercadores, enquanto joga uns contra os outros. Não é alguém com quem você queira se meter, mas costuma ser encontrado no Falcão Maltês.}

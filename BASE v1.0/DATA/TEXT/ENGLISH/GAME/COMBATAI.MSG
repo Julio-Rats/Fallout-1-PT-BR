@@ -1176,7 +1176,7 @@
 {2202}{}{Eu voltarei!}
 {2203}{}{Meus amigos pegarão você por mim!}
 {2204}{}{Você pagará por isto -- mais tarde!}
-{2205}{}{Nós somo os Escolhidos! Você morre mais tarde!}
+{2205}{}{Nós somos os Escolhidos! Você morre mais tarde!}
 #
 # moving in to attack
 #
@@ -4134,7 +4134,7 @@
 {5202}{}{Eu voltarei!}
 {5203}{}{Meus amigos pegarão você pra mim!}
 {5204}{}{Você paga por isto -- mais tarde!}
-{5205}{}{Nós somo os Escolhidos! Você morre mais tarde!}
+{5205}{}{Nós somos os Escolhidos! Você morre mais tarde!}
 #
 # moving in to attack
 #
@@ -5471,7 +5471,7 @@
 # target being missed (6)
 #
 {6522}{}{Isso é patético de verdade}
-{6523}{}{Você precisa de melhores chems de combate}
+{6523}{}{Você precisa de melhores drogas de combate}
 {6524}{}{Você é um perdedor ainda maior do que o Killian}
 {6525}{}{}
 {6526}{}{Esse foi seu último tiro!}

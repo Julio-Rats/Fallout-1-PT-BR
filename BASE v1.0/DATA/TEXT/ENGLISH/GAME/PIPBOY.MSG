@@ -52,11 +52,11 @@
 {307}{}{Descansar por quatro horas}
 {308}{}{Descansar por cinco horas}
 {309}{}{Descansar por seis horas}
-{310}{}{Descansar até de manhã    (06:00)}
+{310}{}{Descansar até a manhã    (06:00)}
 {311}{}{Descansar até o meio-dia  (12:00)}
-{312}{}{Descansar até de noite    (18:00)}
+{312}{}{Descansar até a noite    (18:00)}
 {313}{}{Descansar até meia-noite  (00:00)}
-{314}{}{Descansar até estar curado}
+{314}{}{Descansar até se curar}
 
 #
 # Holodisk titles
@@ -215,14 +215,14 @@
 {1027}{}{**END-PAR**}
 # -
 {1028}{}{Data do Registro: 30 de junho de 2075}
-{1029}{}{Várias linhagens de ratos brancos foram infectadas com}
+{1029}{}{Várias linhagens de camundongos foram infectadas com}
 {1030}{}{sucesso com o VEF. De novo, um aumento no tamanho}
 {1031}{}{foi notado dentro de horas e, após 9 dias, todos os}
 {1032}{}{camundongos se estabilizaram 31% maiores do que o grupo}
 {1033}{}{de controle. A dissecação revelou um maior aumento no}
 {1034}{}{tamanho do tecido muscular estriado e de certos órgãos}
 {1035}{}{internos, tais como o fígado, o coração e os rins. Em um}
-{1036}{}{achado surpreendente, os ratos infectados foram vistos}
+{1036}{}{achado surpreendente, os infectados foram vistos}
 {1037}{}{percorrendo os labirintos em menos da metade do tempo}
 {1038}{}{do grupo de controle. Mais testes serão necessários}
 {1039}{}{para confirmar esta descoberta como significativa.}
@@ -344,7 +344,7 @@
 # -
 {3043}{}{Camarillo parecia bem fisicamente, mas ele se afastou}
 {3044}{}{há cerca de uma hora, resmungando algo sobre}
-{3045}{}{Gehenna. Aquele bastardo tem todos os antirradiação.}
+{3045}{}{Gehenna. Aquele desgraçado tem todos os antirradiação.}
 {3046}{}{**END-PAR**}
 # -
 {3047}{}{Com isso, restamos Soto e eu. Não vamos conseguir ir}
@@ -414,7 +414,7 @@
 {5003}{}{como base de nossos estudos. Ao manipular a amplitude}
 {5004}{}{das ondas de luz e amplificar a frequência, nós}
 {5005}{}{conseguimos obter lasers que podem perfurar alguns}
-{5006}{}{centímetros de aço. Infelizmente, a energia para}
+{5006}{}{pés de aço. Infelizmente, a energia para}
 {5007}{}{realizar este tipo de tarefa ainda não foi completamente}
 {5008}{}{desenvolvida. Nós temos outros cientistas examinando}
 {5009}{}{isto.}
@@ -507,8 +507,8 @@
 {6073}{}{   Contagem da Radiação:  12 rads.}
 {6074}{}{   Teste para Raiva:          Limpo.}
 {6075}{}{   Gás Clorídrico:                Limpo}
-{6076}{}{   Nível de Cloro:                 ,07%}
-{6077}{}{   Conteúdo Sulfúrico:          ,02%}
+{6076}{}{   Nível de Cloro:                 0,07%}
+{6077}{}{   Conteúdo Sulfúrico:          0,02%}
 {6078}{}{   Vírus que Muda de Fase:  Limpo}
 {6079}{}{   Vírus Gama Ciclotrônico:   Limpo}
 {6080}{}{   Vírus de Evolução Forçada II:  Overdose severa}
@@ -564,15 +564,15 @@
 {7001}{}{secreta no deserto do sul da Califórnia. Um típico PE,}
 {7002}{}{eu me lembro principalmente da sua força. Quando chegou}
 {7003}{}{a hora da revolução, respeitei suas convicções. Ele ficou}
-{7004}{}{para trás, para ajudar aqueles que estavam incapacitados e}
+{7004}{}{para trás, para ajudar os que estavam incapacitados e}
 {7005}{}{feridos, até mesmo os cientistas. Ele pôs o meu bem-estar}
-{7006}{}{e o de minha mãe nas mãos do seu melhor amigo e nos ordenou}
+{7006}{}{e o de minha mãe nas mãos do melhor amigo e ordenou}
 {7007}{}{que fôssemos para o deserto com os outros rebeldes.}
 {7008}{}{**END-PAR**}
 # -
 {7009}{}{Nós, muito poucos, marchamos para o deserto. O único}
-{7010}{}{pensamento que vinha na minha cabeça era de que eu nunca}
-{7011}{}{veria meu pai novamente. Ele sabia que, se ficasse para trás,}
+{7010}{}{pensamento na minha cabeça era que eu nunca}
+{7011}{}{mais veria meu pai. Ele sabia que, se ficasse para trás,}
 {7012}{}{morreria. E, mesmo assim, ele ficou. Ele respeitava a}
 {7013}{}{bandeira, o comandante-chefe e o distintivo que usava.}
 {7014}{}{**END-PAR**}
@@ -582,14 +582,14 @@
 # -
 {7017}{}{Ele morreu pelos pecados dos outros. Isso nunca mais}
 {7018}{}{acontecerá conosco. Nós nos tornaremos autossuficientes.}
-{7019}{}{Nos tornaremos guardiões do conhecimento e das tradições.}
+{7019}{}{Seremos guardiões do conhecimento e das tradições.}
 {7020}{}{Nós sobreviveremos ao fim da civilização. Nós assumiremos}
 {7021}{}{a responsabilidade por nossas ações, e nós}
 {7022}{}{responsabilizaremos os outros pelas ações deles.}
 {7023}{}{**END-PAR**}
 # -
 {7024}{}{Isso eu prometo a você, Maxson, meu filho. A Irmandade do}
-{7025}{}{Aço faz jus ao nome. Nós somos uma Irmandade. Ao contrário}
+{7025}{}{Aço faz jus ao nome. Somos uma Irmandade. Ao contrário}
 {7026}{}{do meu pai, nós estaremos lado a lado com aqueles que}
 {7027}{}{partilham das nossas convicções e crenças. Nós somos}
 {7028}{}{Aço. Nós somos duros. Nós fomos afiados até o corte.}
@@ -646,13 +646,13 @@
 {9005}{}{**END-PAR**}
 # -
 {9006}{}{O inferno começou quando nós finalmente descobrimos}
-{9007}{}{o que esses cientistas bastardos estavam fazendo.}
+{9007}{}{o que esses cientistas desgraçados estavam fazendo.}
 {9008}{}{O Coronel se trancou em seu escritório e parece estar}
 {9009}{}{tendo algum tipo de colapso. Os homens estão gritando}
 {9010}{}{por sangue. Eles estão me procurando por respostas, e}
 {9011}{}{eu não tenho certeza do que fazer. Alguém tem que}
 {9012}{}{fazer alguma coisa antes que este lugar afunde em um}
-{9013}{}{banho de sangue anarquista.}
+{9013}{}{banho de sangue anárquico.}
 {9014}{}{**END-PAR**}
 # -
 {9015}{}{• 12 de outubro de 2077}
@@ -723,7 +723,7 @@
 {9074}{}{de von Felden quando perdemos completamente o contato.}
 {9075}{}{Eu tenho o pressentimento de que o centro de pesquisas}
 {9076}{}{foi duramente atingido. Eu não sei por que, apenas}
-{9077}{}{intuição. Parece inimaginável que não tenhamos sido um alvo.}
+{9077}{}{intuição. Parece inimaginável não termos sido um alvo.}
 {9078}{}{Tenho certeza de que a China vai compensar esse}
 {9079}{}{descuido em breve. Por sorte, nós movemos as nossas}
 {9080}{}{famílias para dentro da instalação anteontem. Nós não}
@@ -1009,13 +1009,13 @@
 {13005}{}{**END-PAR**}
 # -
 {13006}{}{O inferno começou quando nós finalmente descobrimos}
-{13007}{}{o que esses cientistas bastardos estavam fazendo.}
+{13007}{}{o que esses cientistas desgraçados estavam fazendo.}
 {13008}{}{O Coronel se trancou em seu escritório e parece estar}
 {13009}{}{tendo algum tipo de colapso. Os homens estão gritando}
 {13010}{}{por sangue. Eles estão me procurando por respostas, e}
 {13011}{}{eu não tenho certeza do que fazer. Alguém tem que}
 {13012}{}{fazer alguma coisa antes que este lugar afunde em um}
-{13013}{}{banho de sangue anarquista.}
+{13013}{}{banho de sangue anárquico.}
 {13014}{}{**END-PAR**}
 # -
 {13015}{}{• 12 de outubro de 2077}
@@ -1086,7 +1086,7 @@
 {13074}{}{de von Felden quando perdemos completamente o contato.}
 {13075}{}{Eu tenho o pressentimento de que o centro de pesquisas}
 {13076}{}{foi duramente atingido. Eu não sei por que, apenas}
-{13077}{}{intuição. Parece inimaginável que não tenhamos sido um alvo.}
+{13077}{}{intuição. Parece inimaginável não termos sido um alvo.}
 {13078}{}{Tenho certeza de que a China vai compensar esse}
 {13079}{}{descuido em breve. Por sorte, nós movemos as nossas}
 {13080}{}{famílias para dentro da instalação anteontem. Nós não}
@@ -1150,7 +1150,7 @@
 {14018}{}{conhecimento destas descobertas e, no interesse da}
 {14019}{}{segurança nacional, transferiu uma equipe para o local}
 {14020}{}{para assegurar e supervisionar o projeto, o qual foi}
-{14021}{}{agora apelidado de projeto VEF (Vírus de Evolução Forçada).}
+{14021}{}{agora apelidado de VEF (Vírus de Evolução Forçada).}
 {14022}{}{**END-PAR**}
 #
 {14023}{}{2077. O VEF está quase concluído. Os testes em animais}
@@ -1252,7 +1252,7 @@
 {17009}{}{**END-PAR**}
 #
 {17010}{}{Sob a vasta metrópole de Bakersfield, situa-se a}
-{17011}{}{magnificência tecnológica da Vault 12. Construída com todas}
+{17011}{}{magnificência tecnológica da Vault 12. Feita com todas}
 {17012}{}{as comodidades em mente para os futuros moradores da}
 {17013}{}{Vault, a Vault 12 recebeu o prêmio "Pressed Vault Suit"}
 {17014}{}{pela atenção à preparação. Enterrada bem fundo no solo,}
@@ -1308,12 +1308,12 @@
 {18002}{}{Mensagem enviada: Patrulha dos Reguladores para base}
 {18003}{}{dos Reguladores, responda. Está na escuta? Câmbio.}
 {18004}{}{**END-PAR**}
-{18005}{}{Mensagem recebida: Aqui é a base dos Reguladores, Regulador}
+{18005}{}{Mensagem recebida: Base dos Reguladores, Regulador}
 {18006}{}{Principal Caleb respondendo. Algum relatório? Câmbio.}
 {18007}{}{**END-PAR**}
 {18008}{}{Mensagem enviada: Senhor, sim senhor! Regulador de}
 {18009}{}{Segunda Classe Cravotta relatando. Nós apreendemos o}
-{18010}{}{garoto Zimmerman tentando se infiltrar no nosso perímetro}
+{18010}{}{garoto Zimmerman tentando se infiltrar no perímetro}
 {18011}{}{de novo, senhor. Quais as ordens? Câmbio.}
 {18012}{}{**END-PAR**}
 {18013}{}{Mensagem recebida: Merda! De novo! Bem, essa é a última}
@@ -1325,7 +1325,7 @@
 {18019}{}{**END-PAR**}
 {18020}{}{Mensagem recebida: Afirmativo, Regulador. E eu quero}
 {18021}{}{um serviço bem sujo. Empale-o nos postes de}
-{18022}{}{guarda lá na frente - ah, e arranque a língua dele, para que}
+{18022}{}{guarda lá na frente - ah, e arranque a língua, para que}
 {18023}{}{ele não possa falar enquanto nós "tentamos" salvar}
 {18024}{}{esse imbecil. Câmbio?}
 {18025}{}{**END-PAR**}

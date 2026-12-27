@@ -201,7 +201,7 @@
 {274}{BUTCH67}{Bom, você é um gênio, né? O trabalho é este: descubra
  quem está roubando as minhas caravanas. Dinheiro, muito.
  Falhou, dor, muita. Entendeu? Agora dá o fora daqui!}
-{275}{butch67a}{Nossa, como você é burro. Não tenho tempo para isso. Vá falar com o Rutger.}
+{275}{butch67a}{Nossa, quanta burrice. Não tenho tempo para isso. Vá falar com o Rutger.}
 {276}{BUTCH68}{Vá falar com o Rutger. Ele pode contar mais sobre essas porcarias.}
 {277}{butch69}{Como eu já disse...}
 {502}{butch69a}{Como eu já disse...}
@@ -228,7 +228,7 @@
  Isso é que é trocar o estranho pelo esquisito.}
 {290}{BUTCH82}{Ele é o chefe da Caravana Carmesim. Na minha opinião, é maluco.}
 {291}{BUTCH83}{Você não sabe onde ficam os seus próprios pés?}
-{292}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{292}{BUTCH84}{Sou eu. Não enxerga, não?}
 {293}{BUTCH85}{Ahn, a Beth é a gerente da Loja de Armas. Ela ouve um
  monte de boatos, se você curte esse tipo de coisa.}
 {294}{BUTCH86}{O Rutger é o meu assistente.}
@@ -385,7 +385,7 @@
  Isso é que é trocar o estranho pelo esquisito.}
 {1109}{BUTCH82}{Ele é o chefe da Caravana Carmesim. Na minha opinião, é maluco.}
 {1110}{BUTCH83}{Você não sabe onde ficam os seus próprios pés?}
-{1111}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{1111}{BUTCH84}{Sou eu. Não enxerga, não?}
 {1112}{BUTCH85}{Ahn, a Beth é a gerente da Loja de Armas. Ela ouve um
  monte de boatos, se você curte esse tipo de coisa.}
 {1113}{BUTCH86}{O Rutger é o meu assistente.}
@@ -431,7 +431,7 @@
  Os preços são bem altos e a qualidade é ruim.}
 {1135}{butch110}{O que você quer com aqueles malucos? Nossa, toda aquela
  pregação de paz e aqueles abraços em árvores. Me dá náusea.}
-{1136}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{1136}{BUTCH84}{Sou eu. Não enxerga, não?}
 {1137}{BUTCH75}{O Falcão Maltês é uma casa noturna no
  lado oeste. A Hope canta lá. Que boneca.}
 {1138}{BUTCH75}{O Falcão Maltês é uma casa noturna no

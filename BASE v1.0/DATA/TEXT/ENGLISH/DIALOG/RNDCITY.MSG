@@ -3,4 +3,4 @@
 {102}{}{Um grupo de saqueadores hostis surge de repente!}
 {103}{}{Um grande grupo de ratos vem correndo pelas ruas!}
 {104}{}{Um grupo de membros hostis de uma gangue surge de repente!}
-{105}{}{De repente, você é atacado por ratos!}
+{105}{}{De repente, ratos atacam você!}

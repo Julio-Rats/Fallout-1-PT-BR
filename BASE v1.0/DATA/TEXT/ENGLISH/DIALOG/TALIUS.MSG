@@ -13,7 +13,7 @@
 {112}{}{Saudações para você também. Eu me chamo }
 {113}{}{. Como você veio parar nos domínios dos Seguidores?}
 {114}{}{Pode me contar como alguém com as suas alterações entrou para os Seguidores?}
-{115}{}{Vejo que você é um tanto lento. Eu também já tive a
+{115}{}{Vejo que você demora um pouco para entender. Eu também já tive a
  sua inteligência. Mas, graças aos ensinamentos dos
  Seguidores, consegui superar as minhas limitações.}
 {116}{}{Não sabe.}
@@ -21,7 +21,7 @@
 {118}{}{Peço desculpas. Às vezes me deixo levar. Gostaria de uma ajuda para o cérebro?}
 {119}{}{É. Do seu!}
 {120}{}{Você juda. Você juda!}
-{121}{}{Tome. Pegue estas pílulas bonitas. Deixam você mais esperto.}
+{121}{}{Tome. Pegue estas pílulas bonitas. Fazem bem para a inteligência.}
 {122}{}{Sim, }
 {123}{}{. Entusiasma-me que reconheça a alcunha que lhe
  foi dada. Como posso ajudar nesta bela manhã?}
@@ -50,7 +50,7 @@
 {142}{}{Onde ficava esse lugar?}
 {143}{}{Você achou um modo de resolver o problema?}
 {144}{}{Mas por que Necrópolis?}
-{145}{}{Sim. O supervisor da comunidade me deu uma escopeta e
+{145}{}{Sim. O supervisor da comunidade me deu uma espingarda e
  alguns cartuchos. Porém, eles se perderam há muitos
  anos. Como nunca encontrei nada, não pude voltar.}
 {146}{}{Que horror mesmo. Eu queria poder fazer alguma coisa.}
@@ -167,8 +167,8 @@
  soube que acordei aqui e que o bom médico cuidou de mim.}
 {226}{}{Lamento muito a sua provação. Vou encontrar
  quem fez isso com você e remediar a situação.}
-{227}{}{Lamento ouvir isso. Infelizmente, estou
- muito ocupado tentando sobreviver. Adeus.}
+{227}{}{Lamento ouvir isso. Infelizmente, ando
+ sem tempo, tentando sobreviver. Adeus.}
 {228}{}{Por favor, faça justiça contra o infame que
  procura minar a confiança dos Seguidores.}
 {229}{}{Excelente trabalho em remover do nosso meio aquela dissimulada, a Heather.}

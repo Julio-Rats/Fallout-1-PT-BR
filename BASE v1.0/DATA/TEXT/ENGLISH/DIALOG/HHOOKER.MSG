@@ -19,7 +19,7 @@
 {113}{}{Quem é você?}
 {114}{}{Eu conheço você?}
 {115}{}{Estou meio enjoado.}
-{116}{}{As bebidas são por minha conta, quer dizer, pela sua.}
+{116}{}{As bebidas são por minha conta, quer dizer, por sua.}
 {117}{}{Por que tem dois de você?}
 {118}{}{Fica parado, rapaz!}
 # laddy is male

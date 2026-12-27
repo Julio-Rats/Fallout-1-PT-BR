@@ -22,14 +22,14 @@
 {115}{MORP04}{ Ahh... Heh, heh heh. Deve ter sido o Lasher. Ele adora
  meter os fiéis em encrenca. É o seu dia de sorte, meu
  ignorante amiguinho. Você pode sair agora sem incidentes. }
-{116}{MORP04A}{ Você foi avisado. Guardas! }
+{116}{MORP04A}{ Eu avisei você. Guardas! }
 {117}{MORP05A}{ Você mente pateticamente. Diga-me o verdadeiro motivo de
- estar aqui agora... antes que eu mande esfolar você vivo. }
+ estar aqui agora... antes que eu mande arrancar a sua pele. }
 {118}{}{Não, é sério! Eu me perdi!}
 {119}{}{Tudo bem, você me pegou. Vim oferecer um acordo.}
 {120}{}{Só estou dando uma olhada.}
-{121}{MORP06}{ Desconfio que você seja um espião enviado
- pelos Seguidores. Posso estar enganado, mas
+{121}{MORP06}{ Desconfio que você esteja espionando
+ para os Seguidores. Posso estar enganado, mas
  não corro riscos. Você deve ser eliminado. }
 {122}{MORP07}{ O que você poderia ter para me oferecer? }
 {123}{}{Sou de uma Vault. Você sabe o que é isso, certo?}
@@ -61,8 +61,8 @@
 {143}{MORP13}{ Isso não é da sua conta. Mas, se você é mesmo de uma
  Vault, o Mestre vai descobrir. Guardas! Venha comigo.}
 {144}{MORP14}{Pode ficar com a sua vida. Agora, diga-me o que sabe. }
-{145}{}{Sou de uma Vault, e estou disposto
- a dar a localização ao Mestre.}
+{145}{}{Sou de uma Vault, e aceito
+ dar a localização ao Mestre.}
 {146}{}{Ou o quê?}
 {147}{}{Não vou contar nada a você.}
 {148}{MORP15}{ Não? Então vou arrancar a informação de você. Guardas! }
@@ -88,7 +88,7 @@
 {164}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
 {165}{MORP23}{ Que surpresa. Agora diga-me
  por que está aqui. }
-{166}{}{Sou de uma Vault, e estou disposto a dar a localização ao Mestre.}
+{166}{}{Sou de uma Vault, e aceito dar a localização ao Mestre.}
 {167}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
 {168}{}{Você não intimida muito.}
 {169}{}{Não vou contar nada a você.}
@@ -99,7 +99,7 @@
 {173}{}{Acho que uma bala na cabeça resolve.}
 {174}{MORP26}{ Eis o seu acordo: diga-me o que sabe, e poderá
  sair daqui andando com as duas pernas.}
-{175}{}{Sou de uma Vault, e estou disposto a dar a localização ao Mestre.}
+{175}{}{Sou de uma Vault, e aceito dar a localização ao Mestre.}
 {176}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
 {177}{}{Você não intimida muito.}
 {178}{}{Não vou contar nada a você.}
@@ -127,12 +127,12 @@
  melhor, mais plena do que a atual, marcada pela privação e pelo conflito. }
 {196}{}{Está brincando, certo?}
 {197}{}{E vocês encontraram esse nível mais alto?}
-{198}{MORP33}{[Com raiva]Ora, seu!...[Com calma]Está perdoado. Nem todos são
+{198}{MORP33}{[Com raiva]Ora, seu!...[Com calma]Eu perdoo você. Nem todos são
  capazes de ver a luz. Mas diga-me, criança, por que se juntou a nós? }
 {199}{}{Eu tinha que ver se isto era mesmo a piada que me contaram. Agora eu sei.}
 {200}{}{Desculpe. Acho que passei dos limites.}
 {201}{morp34}{Você não sabe de nada.}
-{202}{MORP35}{ Sim, passou, mas está perdoado.
+{202}{MORP35}{ Sim, passou, mas eu perdoo você.
  Agora, se não há mais perguntas,
  tenho trabalho a fazer. }
 {203}{}{Na verdade, tenho mais algumas.}

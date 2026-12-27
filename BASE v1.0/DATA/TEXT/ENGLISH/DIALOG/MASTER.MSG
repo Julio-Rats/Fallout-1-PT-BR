@@ -115,7 +115,7 @@
  mutante. Quem recusar essa oportunidade será esterilizado
  e libertado. Quem resistir será executado.}
 {180}{}{Você é muito doente. É hora de sacrificar o bicho.}
-{181}{}{Hum, não gosto muito da ideia de ser executado... Eu me junto a vocês.}
+{181}{}{Hum, não gosto muito da ideia de morrer... Eu me junto a vocês.}
 {182}{Mast33}{Todos temos preconceitos, não temos? Cada um se importa
  mais com a própria comunidade do que com os outros.
  Nós não mudamos, e lhe digo mais uma coisa...}
@@ -140,8 +140,8 @@
 {196}{}{Vou ativar um dispositivo nuclear nesta Vault. Ele vai
  explodir em breve e mandar todos vocês para o inferno!}
 {197}{}{Vou matar você, e aí vai ser difícil continuar, certo?}
-{198}{}{Convenci a Irmandade do Aço a invadir este lugar se eu fosse
- capturado e não me libertassem. Eles vão chegar a qualquer momento.}
+{198}{}{Convenci a Irmandade do Aço a invadir este lugar se vocês me
+ capturassem e não me libertassem. Eles vão chegar a qualquer momento.}
 {199}{Mast39}{Talvez você esteja dizendo a verdade. Não
  importa, mas vou deixar você ir por enquanto.}
 {200}{Mast40}{Você está mentindo. Será a última mentira que vai contar. }

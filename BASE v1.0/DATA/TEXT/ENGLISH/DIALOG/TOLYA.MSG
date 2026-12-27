@@ -34,7 +34,7 @@
 {123}{}{Sim, vamos a Shady Sands de vez em quando. Isso traz
  um pouco de emoção à vida de todos os envolvidos.}
 {124}{}{E Junktown?}
-{125}{}{Ora, Junktown fica só um pouquinho ao sul daqui. Ande algumas
- milhas e vire à direita no cacto moribundo. Não tem erro!}
+{125}{}{Ora, Junktown fica só um pouquinho ao sul daqui. Ande alguns
+ quilômetros e vire à direita no cacto moribundo. Não tem erro!}
 {126}{}{Você também disse que visita Shady Sands.}
 {127}{}{Não me incomode agora. Estou me preparando para o próximo saque.}

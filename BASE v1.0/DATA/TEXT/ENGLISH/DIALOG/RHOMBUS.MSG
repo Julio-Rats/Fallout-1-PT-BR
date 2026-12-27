@@ -75,7 +75,7 @@
 {174}{}{Tá bom, valeu.}
 {175}{}{Vai mesmo, pode apostar.}
 {176}{Rhom30}{Você mente, Iniciado! É assim que lidamos com ladrões...}
-{177}{Rhom32}{Ou você é burro, ou está zombando de mim. Seja como for, não vou perder o meu tempo.}
+{177}{Rhom32}{Ou é burrice sua, ou está zombando de mim. Seja como for, não vou perder o meu tempo.}
 {178}{Rhom33}{Fale com o Talus, o meu segundo no comando. Ele pode contar mais sobre isso.}
 {179}{Rhom34}{Eu disse...}
 {180}{Rhom35}{Como acabei de dizer...}

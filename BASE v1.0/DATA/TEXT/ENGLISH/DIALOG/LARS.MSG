@@ -92,7 +92,7 @@
 {160}{}{O Killian me mandou para ajudar a expulsar o Gizmo da cidade.}
 {161}{}{O Killian me mandou. Vamos derrubar o Gizmo.}
 {162}{}{Obrigado por toda a ajuda. Aqui estão 500
- tampinhas. Você sempre será bem-vindo em Junktown.}
+ tampinhas. As portas de Junktown estão sempre abertas para você.}
 {163}{}{O quê? Hmm. É o que vamos ver. Vou mandar uns homens fazerem
  uma emboscada para quando eles tentarem. Você vai estar lá?}
 {164}{}{Não, obrigado(a), já fiz a minha boa ação do dia.}

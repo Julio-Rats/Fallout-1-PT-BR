@@ -94,7 +94,7 @@
  Não volto lá desde que me feri, mas talvez você encontre
  lá o que procura. Alguém disse que tentou ir à Vault para
  dar uma olhada, mas estava escuro, e o elevador estava
- quebrado. Espero que você esteja mais preparado.}
+ quebrado. Espero que o seu preparo seja melhor.}
 {144}{}{Olá de novo. Espero que esteja tudo bem com você. Posso ajudar em alguma coisa?}
 {145}{}{Você não dorme nunca?}
 {146}{}{Bom, eu cochilo quando você não está por perto. Além disso, acho o
@@ -105,7 +105,7 @@
 {148}{}{Há um médico por aqui?}
 {149}{}{Lugares pequenos como Shady Sands não conseguiriam sobreviver sem
  a ajuda de um curandeiro. O nosso médico, Razlo, mora na casa mais
- ao sul. Se você estiver gravemente ferido, procure-o. Tente não
+ ao sul. Se você tiver ferimentos graves, procure-o. Tente não
  incomodá-lo à noite. Ele fica bem rabugento quando não dorme.}
 {150}{}{Você ganha 250 pontos de experiência pelo
  conhecimento que obteve de Katrina.}

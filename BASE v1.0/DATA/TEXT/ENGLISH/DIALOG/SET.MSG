@@ -97,7 +97,7 @@
 {169}{Set19}{Olhe antes de chiar. Você vai gostar. Seria
  uma pena me irritar, agora... que tô feliz.}
 {170}{}{Peço desculpas pelo meu desabafo,
- mas estou um pouco preocupado aqui.}
+ mas isso me preocupa um pouco.}
 {171}{}{Desculpe, sem problema.}
 {172}{}{Ei, não vou me contentar com sobras}
 {173}{Set20}{[Gemido] Tá, tá. Siga o Garret, e vá mostrando os dentinhos brancos também.

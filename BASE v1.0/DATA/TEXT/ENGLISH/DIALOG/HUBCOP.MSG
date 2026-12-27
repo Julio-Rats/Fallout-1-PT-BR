@@ -7,7 +7,7 @@
 
 {101}{}{Saudações! É bom ter cuidado com... ahn, quer dizer, cuidado... (o policial
  lança um olhar estranho aos outros e inclina a cabeça na sua direção.)}
-{102}{}{Olá, estranho... Espere! Eu conheço você! Você é procurado por roubo! Não se mexa!}
+{102}{}{Olá, estranho... Espere! Eu conheço você! Há um mandado contra você por roubo! Não se mexa!}
 # Stranger is the player. Consider Male.
 
 {103}{}{Tá, eu me rendo.}

@@ -133,7 +133,7 @@ Que pena. Tem certeza de que não quer nem ouvir qual é o trabalho?}
 {198}{DECK_44}{Como eu falei...}
 {199}{DECK_45}{Já disse a você...}
 {200}{DECK_46}{Você não estava me ouvindo? Eu disse...}
-{201}{DECK_47}{Fique avisado: não costumo me repetir.}
+{201}{DECK_47}{Fica o aviso: não costumo me repetir.}
 {202}{DECK_48}{Não vou dizer isso de novo.}
 {203}{DECK_49}{Você não precisa saber mais nada sobre mim.}
 {204}{DECK_50}{A maioria das pessoas não sai por aí usando o nome da minha organização levianamente. Nós controlamos o Hub.}

@@ -8,7 +8,7 @@
 {107}{}{Ah, desculpe. Vou guardar.}
 {108}{}{Só estou de passagem. Não preciso me identificar aqui.}
 {109}{}{Morra! Morra! Morra! Eu sempre quis dizer isso.}
-{110}{}{Não admito que falem assim comigo. Você será punido.}
+{110}{}{Não admito que falem assim comigo. Você vai pagar por isso.}
 {111}{}{Pare! O que veio fazer aqui, 'criança'?}
 {112}{}{Hng!}
 {113}{}{Eu, ahn, estou fazendo umas coisas.}

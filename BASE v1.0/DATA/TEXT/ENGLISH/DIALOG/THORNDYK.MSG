@@ -63,7 +63,7 @@
  algo de que eu me gabaria. Agora, por favor, com licença.}
 {151}{}{Infelizmente, os seus ferimentos talvez estejam além da minha capacidade de cura. Dizem que a
  Chama Sagrada pode guiar os amaldiçoados pela idiotice e levá-los à redenção; rezarei por você.}
-{152}{}{Você está ferido. Deixe a conversa para depois... Por favor, deixe-me curá-lo...}
+{152}{}{Você tem ferimentos. Deixe a conversa para depois... Por favor, deixe-me curá-lo...}
 {153}{}{Não é muito gentil com os pacientes, hein, Doutor?}
 {154}{}{Eu gostaria muito de saber sobre isso.}
 {155}{}{Quanto você cobra?}

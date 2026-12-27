@@ -10,7 +10,7 @@
  Você pode viajar conosco até lá, por segurança, se quiser.}
 {108}{}{Claro, parece bom.}
 {109}{}{Não, obrigado(a).}
-{110}{}{Ah, desculpe... não percebi que você era tão burro.}
+{110}{}{Ah, desculpe... não percebi que a sua burrice era tanta.}
 {111}{}{Deve levar só um dia, mais ou menos. Vamos!}
 {112}{}{ShadyW.map}
 {113}{}{Pouca gente enfrenta o deserto sem companhia. Quem é você?}

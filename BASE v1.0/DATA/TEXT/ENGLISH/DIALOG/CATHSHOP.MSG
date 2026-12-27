@@ -1,6 +1,6 @@
 {100}{}{Você vê um lojista.}
 {101}{}{A Chama Sagrada não aprecia ladrões e canalhas
- em sua casa de adoração. Você será punido!}
+ em sua casa de adoração. Você vai pagar por isso!}
 {102}{}{Hng!}
 {103}{}{Eu não estava roubando, juro!}
 {104}{}{Por que não conta isso à Chama Sagrada quando a encontrar, depois da sua 'punição'?}

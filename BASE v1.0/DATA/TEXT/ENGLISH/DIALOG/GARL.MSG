@@ -1,7 +1,7 @@
 {100}{}{Você vê à sua frente Garl, líder dos Saqueadores.}
-{101}{}{Você acha que pode vir aqui sem ser desafiado?
+{101}{}{Você acha que pode vir aqui sem ninguém desafiar você?
  Aqui, o lar dos seus piores inimigos?
- Queremos ver você morto. Eu mesmo vou
+ Queremos ver a sua morte. Eu mesmo vou
  arrancar o seu coração do peito e comê-lo
  diante dos meus orgulhosos guerreiros!}
 {102}{}{Eu matei você!}

@@ -95,8 +95,8 @@
 {309}{}{Um grupo de membros hostis de uma gangue surge de repente!}
 {310}{}{Um pequeno grupo de saqueadores ataca!}
 {311}{}{Um pequeno grupo de membros de uma gangue ataca!}
-{312}{}{De repente, você é atacado por ratos!}
-{313}{}{De repente, você é atacado por um enxame de Louva-a-deus!}
+{312}{}{De repente, ratos atacam você!}
+{313}{}{De repente, um enxame de Louva-a-deus ataca você!}
 # Some special encounter text
 {314}{}{Ei! Eles existem mesmo.}
 {315}{}{Você vê um caminhão capotado ao longe.}

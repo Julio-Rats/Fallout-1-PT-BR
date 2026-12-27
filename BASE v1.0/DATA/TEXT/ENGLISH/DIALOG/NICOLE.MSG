@@ -36,7 +36,7 @@
 {135}{}{Lamento ter falado com você.}
 {136}{}{Tá, desculpe.}
 {137}{Nic_12}{Certo. Não temos tempo para bancar a babá. Deixe-nos.}
-{138}{Nic_13}{Desculpas aceitas. Por favor, lembre-se de que você é um convidado aqui. Agora, há mais alguma coisa?}
+{138}{Nic_13}{Desculpas aceitas. Por favor, lembre-se de que você está aqui como visita. Agora, há mais alguma coisa?}
 {139}{}{Posso fazer mais algumas perguntas?}
 {140}{}{Não, já vou indo.}
 {141}{Nic_14}{Desejamos tudo de bom nas suas próximas jornadas. Fique à vontade para usar a nossa base o quanto quiser.}
@@ -111,7 +111,7 @@
 {210}{}{E você acha que a violência nunca é boa?}
 {211}{}{Então responder a mais perguntas não pode fazer mal, certo?}
 {212}{}{Bom, tenho que ir.}
-{213}{Nic_35}{[Suspiro] Você simplesmente não está preparado para entender as diferenças. Tá. Então por que não pensa um pouco e depois volta para conversar?}
+{213}{Nic_35}{[Suspiro] Você simplesmente ainda não consegue entender as diferenças. Tá. Então por que não pensa um pouco e depois volta para conversar?}
 {214}{Nic_36}{Não restam muitos lá no sul. A radiação poluiu quase tudo. A maioria dos que restaram nos seguiu para criar a organização.}
 {215}{}{Como a sua família sobreviveu?}
 {216}{}{Ainda há tanta radioatividade lá? Depois de 80 anos?}

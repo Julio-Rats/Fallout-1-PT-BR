@@ -12,5 +12,5 @@
 {110}{}{Oi, Irmão }
 {111}{}{.}
 {200}{}{Só Escribas e Paladinos podem entrar nesta sala.}
-{201}{}{Você foi avisado. Agora vamos dar um jeito em você.}
+{201}{}{Nós avisamos. Agora vamos dar um jeito em você.}
 {202}{}{Desculpe, só membros da Irmandade podem entrar aqui.}

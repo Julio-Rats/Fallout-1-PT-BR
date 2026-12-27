@@ -299,7 +299,7 @@
 {317}{}{Já precisa de alguma coisa?}
 {318}{}{Há quanto tempo! O que vai querer hoje?}
 {319}{}{Faz tempo, espero que tenha passado bem.}
-{320}{}{Vejo que ainda está vivo. Eu já estava ficando preocupada. O que vai querer hoje?}
+{320}{}{Vejo que você sobreviveu. Eu já estava ficando preocupada. O que vai querer hoje?}
 {321}{}{Aí está você! Faz mais de uma semana desde a sua última
  visita. Não suma, você É o meu cliente preferido!}
 {322}{}{Sim?}
@@ -356,7 +356,7 @@
 {365}{}{Fazendo estoque de munição? Boa ideia. Nunca é demais.}
 {366}{}{Só o essencial, certo? Tchau!}
 {367}{}{Bom, achei que você não fosse comprar nada.}
-{368}{}{Obrigada pela preferência, até que você não é tão mau.}
+{368}{}{Obrigada pela preferência, até que você é gente boa.}
 {369}{}{Obrigada pela mercadoria.}
 {370}{}{Tenha um bom dia.}
 {371}{}{Tchau.}

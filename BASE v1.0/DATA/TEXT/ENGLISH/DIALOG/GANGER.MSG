@@ -30,7 +30,7 @@
 {120}{}{Por que você quer ser guarda dele?}
 {121}{}{Tchau.}
 {122}{}{Eu falei que é só isso que eu vou te contar. Agora vaza.}
-{123}{}{Cê é doido. Que lugar cê pensa que é este? Melhor ir embora.}
+{123}{}{Cê pirou. Que lugar cê pensa que é este? Melhor ir embora.}
 {124}{}{Não, eu quero entrar.}
 {125}{}{Tá, vou dar o fora daqui.}
 {126}{}{Acho que não. Some antes que eu chame a

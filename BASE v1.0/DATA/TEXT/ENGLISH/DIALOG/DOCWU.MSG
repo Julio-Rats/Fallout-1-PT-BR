@@ -7,7 +7,7 @@
 {107}{}{Quero fazer umas perguntas.}
 {108}{}{Só me conserte, tá, doutor?}
 {109}{}{O seu jeito com pacientes é um lixo.}
-{110}{}{Doutor, preciso muito beber alguma coisa! Tem álcool para curativo?}
+{110}{}{Doutor, preciso beber! Tem álcool de curativo aí?}
 {111}{}{Continue assim, e quem vai precisar de médico é você.}
 {112}{}{Ai! Oooo! Hnnh!}
 {113}{}{O que você quer?! Vocês, babacas, não aprendem nunca? Cansei de gastar meu talento
@@ -100,5 +100,5 @@
  isso, imbecil, se ficar bem quieto!}
 {182}{}{Cinco ossos quebrados, no mínimo, e você perdeu muito
  sangue. Ser idiota faz mal à saúde! Quer se consertar?}
-{183}{}{Depende do que você chama de "consertar". Pode me tratar, doutor.}
+{183}{}{Depende do que é "consertar". Pode me tratar, doutor.}
 {184}{}{Mim ir.}

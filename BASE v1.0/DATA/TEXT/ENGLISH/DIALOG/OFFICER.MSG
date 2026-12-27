@@ -60,7 +60,7 @@
 {144}{}{Olhe o linguajar, ou vou prender
  você por desacato à autoridade.}
 {145}{}{É, tá bom. A gente se vê por aí.}
-{146}{}{Chega. Estou farto de você me importunar.}
+{146}{}{Chega. Já cansei de você me importunar.}
 {147}{}{Hum. Possivelmente. O meu trabalho devia ser agir
  com imparcialidade, mas talvez eu tenha passado dos
  limites desta vez. Vou tentar melhorar no futuro.}

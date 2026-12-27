@@ -17,7 +17,7 @@
 {111}{}{Ahn.}
 {112}{}{Eu não disse que ia. Só é melhor nos deixar em paz.}
 {113}{}{Vou tentar não causar problemas.}
-{114}{}{Estou cansado de gentinha como você. Prepare-se para encontrar o seu criador.}
+{114}{}{Já cansei de gentinha como você. Prepare-se para encontrar o seu criador.}
 {115}{}{Olha, Shady Sands não precisa da sua laia do Hub,
  ou de Junktown, ou de onde quer que você tenha
  vindo. Estamos muito bem por conta própria.}

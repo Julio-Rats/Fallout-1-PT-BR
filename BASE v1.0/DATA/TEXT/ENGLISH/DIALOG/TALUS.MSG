@@ -165,7 +165,7 @@
 {198}{}{Bom, vejo que temos uma nova aquisição brilhante na nossa ordem,
  afinal... [Talus olha de lado para você.] Não venha com arrogância
  para cima de mim, Iniciado. Não estou de bom humor nem tenho paciência!}
-{199}{}{Achei que você fosse mais esperto. Não tenho que lhe dar
+{199}{}{Achei que você tivesse mais juízo. Não tenho que lhe dar
  nada. Sorte sua eu não expulsar você daqui agora mesmo.
  Acho que você devia sair, antes que eu mude de ideia.}
 {200}{}{Tudo bem. Qualquer coisa que você descobrir vai ajudar.}
@@ -214,7 +214,7 @@
  olhos... Foi o que pensei. Você devia largar as drogas, elas
  podem acabar com você. Se não se cuidar, vai terminar como
  os vadios do Hub. Então, do que é que você precisava?}
-{401}{}{Vocês têm um médico? Estou ferido.}
+{401}{}{Vocês têm um médico? Estou com ferimentos.}
 {402}{}{Vocês têm um médico?}
 {403}{}{Já terminei de escalar aquela montanha.}
 {404}{}{Onde fica o seu médico?}

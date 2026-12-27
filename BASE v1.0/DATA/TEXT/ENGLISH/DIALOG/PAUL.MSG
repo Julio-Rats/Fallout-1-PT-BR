@@ -2,14 +2,14 @@
 {101}{}{Ahhh, então você é o novo iniciado. Boas-vindas a bordo. O que posso fazer por você?}
 {102}{}{Quem é você e o que faz aqui?}
 {103}{}{Onde posso conseguir umas armas?}
-{104}{}{O Vree me disse que eu podia ver uma arma nova.}
+{104}{}{A Vree me disse que eu podia ver uma arma nova.}
 {105}{}{Você tem um Chip de Água?}
 {106}{}{Você tem alguma peça de Power Armor?}
 {107}{}{Quêêê?}
 {108}{}{Nada, obrigado(a).}
 {109}{}{Sou Paul, chefe do Desenvolvimento de Armas de Energia.}
 {110}{}{Que tipo de Armas de Energia?}
-{111}{}{Você tem a Pistola Laser que o Vree projetou?}
+{111}{}{Você tem a Pistola Laser que a Vree projetou?}
 {112}{}{Laser, plasma... é só dizer o nome que eu já construí... ou pelo menos reconstruí.}
 {113}{}{Alguma chance de eu conseguir uma?}
 {114}{}{Que ótimo. Continue com o bom trabalho. Tchau.}
@@ -38,7 +38,7 @@
 {132}{}{Valeu, preciso ir andando.}
 {133}{}{Posso fazer mais algumas perguntas?}
 {134}{}{Um Chip de Água? Aqueles dos velhos abrigos da Vault-Tec?}
-{135}{}{Sim!.. Você tem um?}
+{135}{}{Sim!... Você tem um?}
 {136}{}{Não. Aquelas coisas eram um lixo, viviam dando defeito. Não purificamos
  a nossa própria água aqui. Ela é entregue por caravanas do Hub.}
 {137}{}{Tá. Valeu. Bom, preciso continuar procurando um. Tchau.}
@@ -56,7 +56,7 @@
 {148}{}{. Em que posso ajudar?}
 {149}{}{Quem é você e o que faz aqui?}
 {150}{}{Onde posso conseguir umas armas?}
-{151}{}{O Vree me disse que eu podia ver uma arma nova.}
+{151}{}{A Vree me disse que eu podia ver uma arma nova.}
 {152}{}{Você tem um Chip de Água?}
 {153}{}{Você tem alguma peça de Power Armor?}
 {154}{}{Quêêê?}

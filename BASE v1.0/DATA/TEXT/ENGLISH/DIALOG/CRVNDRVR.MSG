@@ -42,11 +42,11 @@
 {138}{}{Ralé.}
 {139}{}{Não contratamos bêbados.}
 {140}{}{Não contratamos drogados.}
-{141}{}{(Você é ignorado)}
+{141}{}{(Ignoram você)}
 {142}{}{Volte quando passar o efeito.}
 {143}{}{Seu doente. Volte para os currais.}
-{144}{}{Parecia bem? Nunca se abandona uma caravana, nem que falte só uma milha para o destino. Você
- foi contratado para protegê-la a viagem inteira; se não, teríamos arranjado outra pessoa.}
+{144}{}{Parecia bem? Nunca se abandona uma caravana, nem que falte só um quilômetro para o destino. Contratamos
+ você para protegê-la a viagem inteira; se não, teríamos arranjado outra pessoa.}
 {145}{}{Bom, ninguém me disse que eu não podia sair!}
 {146}{}{Desculpe, isso não vai acontecer nunca mais.}
 {147}{}{Vá se ferrar.}
@@ -90,7 +90,7 @@
 {182}{}{8}
 {183}{}{18}
 {184}{}{28}
-{185}{}{. Avise quando estiver pronto para partir. O pagamento é o de sempre, 400 tampinhas.}
+{185}{}{. Avise quando quiser partir. O pagamento é o de sempre, 400 tampinhas.}
 {186}{}{Desculpe, mas já cometi o erro de dar uma chance a você da última vez que pisou na bola.}
 {187}{}{Ótimo, qual rota você quer pegar?}
 {188}{}{Oi. A caravana só parte amanhã. Volte

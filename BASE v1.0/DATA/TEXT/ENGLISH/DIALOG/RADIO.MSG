@@ -15,7 +15,7 @@
  que fiquei, ahn, meio tonto depois daquela queda.}
 {111}{}{Entendido, patrulha. Quais são as suas coordenadas?}
 {112}{}{224 por 104.}
-{113}{}{Quatro milhas, sul-sudoeste.}
+{113}{}{Seis quilômetros, sul-sudoeste.}
 {114}{}{Setor Gama, em Ômicron-Delta-Beta.}
 {115}{}{Entendido, patrulha. Comando, desligo.}
 {116}{}{Entendido, patrulha. Estamos enviando reforços.}

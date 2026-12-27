@@ -31,7 +31,7 @@
 {122}{}{Preciso de cura.}
 {123}{}{Hnngh!}
 {124}{}{Hmmm. Acho que já vi brahmins com mais neurônios
- do que você. Bom, vamos ver se você está ferido.}
+ do que você. Bom, vamos ver se você se feriu.}
 {125}{}{Bom, para mim você parece bem. Mais tarde, talvez?}
 {126}{}{Vamos ver aqui.}
 {127}{}{Já lhe dei tudo o que podia. Boa sorte.}
@@ -52,7 +52,7 @@
 {141}{}{Posso ajudar?}
 {142}{}{Não.}
 {143}{}{Preciso de cura.}
-{144}{}{Fui envenenado!}
+{144}{}{Estou com veneno no corpo!}
 {145}{}{O que você sabe sobre os Radscorpions?}
 {146}{}{Tenho uma amostra do veneno do
  Radscorpion, dá para fazer algo com ela?}
@@ -96,7 +96,7 @@
 {167}{}{Hnn.}
 {168}{}{Hnn?! O que é isso? Ótimo, sou acordado pela
  grande fera resmungona do norte. Volte de manhã.}
-{169}{}{Você está ferido?}
+{169}{}{Você se feriu?}
 {170}{}{Sim.}
 {171}{}{Não.}
 {172}{}{Vai estar, se continuar me impedindo

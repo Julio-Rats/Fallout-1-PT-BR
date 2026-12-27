@@ -3,4 +3,4 @@
 {102}{}{Salve, Iniciado! Espero que as suas patrulhas tenham ido bem.}
 {103}{}{Alto! Se ainda não falou com o nosso Capitão, faça isso e depois vá!}
 {104}{}{Alto! Reconheço você e não confio em você. O aviso é justo:
- se nos causar problemas, será morto a tiros. Agora ande!}
+ se nos causar problemas, vamos atirar para matar. Agora ande!}

@@ -7,7 +7,7 @@
 {106}{JAIN01}{Eu dificilmente seria a sua mãe.}
 {107}{}{Num é?}
 {108}{}{Cocô!}
-{109}{JAIN02}{Como ousa falar comigo desse jeito?! Você será punido pela sua insolência! Guardas!}
+{109}{JAIN02}{Como ousa falar comigo desse jeito?! Você vai pagar pela sua insolência! Guardas!}
 {110}{JAIN03}{Talvez um dos nossos sacerdotes trate da educação que lhe falta. Saia agora.}
 {111}{JAIN04}{Você estudou os sacramentos, criança?}
 {112}{}{Sim.}
@@ -19,7 +19,7 @@
 {118}{}{É óbvio que gentileza e bom humor não fazem parte desta religião.}
 {119}{}{Desculpe, acho que já vou embora.}
 {120}{JAIN08}{Você pagará por essas palavras heréticas.}
-{121}{JAIN09}{As suas palavras não condizem com a sua convicção. Elas ardem com a heresia que há aí dentro. Você será purificado e depois esquecido.}
+{121}{JAIN09}{As suas palavras não condizem com a sua convicção. Elas ardem com a heresia que há aí dentro. Você terá a purificação e, depois, o esquecimento.}
 {122}{JAIN10}{Então por que está aqui? O que traz você aos Filhos da Catedral?}
 {123}{}{Busco o conhecimento. Gostaria de aprender mais.}
 {124}{}{Preciso saber como incendiar este lugar, então estava procurando pontos fracos na estrutura.}
@@ -39,7 +39,7 @@
 {138}{}{Ah, claro, aposto que tem muita reconstrução acontecendo e que os seus cálices transbordam de realização.}
 {139}{}{Acho que não. Isso me cheira mal.}
 {140}{JAIN15}{Acredite no que quiser. Só faça isso em outro lugar. Pode ir.}
-{141}{JAIN17}{Zombar da nossa causa sagrada não é bem-visto. Você será punido se continuar.}
+{141}{JAIN17}{Zombar da nossa causa sagrada não é bem-visto. Haverá punição se você continuar.}
 {142}{}{E quem vai me punir? Uuh, eu gostaria de pedir o chicote mais duro, se não se importar.}
 {143}{}{Desculpe.}
 {144}{JAIN18}{Quando os Filhos caminharem pela terra renascida, a sua laia desaparecerá, herege. Saia agora.}
@@ -68,7 +68,7 @@
 {167}{}{Ug luk to ruk?}
 {168}{}{Uuuk!}
 {169}{JAIN28}{Você já teve potencial. Não é mais bem-vindo aqui.}
-{170}{JAIN29}{Você não é bem-vindo aqui. Por favor, saia.}
+{170}{JAIN29}{A sua presença não é bem-vinda aqui. Por favor, saia.}
 {171}{JAIN30}{O que traz você aqui?}
 {172}{}{Matei o Mestre, e acredito que ele se fazia passar pela Chama Sagrada.}
 {173}{}{Vocês foram libertados da opressão do Mestre.}
@@ -79,7 +79,7 @@
 {178}{}{O Mestre. Ele ia unir os mutantes e dominar o mundo.}
 {179}{}{Não se preocupe com isso.}
 {180}{JAIN33}{Você parece estar delirando. Sugiro que procure um conselheiro para resolver os seus problemas.}
-{181}{JAIN204}{Eu mandei você sair. Você é surdo ou débil?}
+{181}{JAIN204}{Eu mandei você sair. O seu problema é surdez ou burrice?}
 {182}{JAIN200}{Saia desta sala imediatamente, ou mandarei purificarem você com a chama sagrada.}
 {183}{JAIN202}{Não há ninguém maior do que a Chama Sagrada, e nós somos Seus servos.}
 {184}{}{É mesmo? Uau. E qual seria o motivo para alguém entrar na sua ordem?}

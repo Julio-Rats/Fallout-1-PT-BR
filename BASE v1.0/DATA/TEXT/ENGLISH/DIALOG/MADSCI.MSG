@@ -44,7 +44,7 @@
 {134}{}{O quê? É a coisa mais ridícula que já ouvi! [olha
  para você com desconfiança] Quem é você de verdade?}
 {135}{}{Ah, desculpe. Tenho que ir agora.}
-{136}{}{Eu sou novo... ahn... aqui... Me mandaram ver como você está indo.}
+{136}{}{Eu comecei há pouco... ahn... aqui... Me mandaram ver como você está indo.}
 {137}{}{Já lhe disse, o Mestre me mandou ver como você está indo.}
 {138}{}{Vim remover o seu baço... sem anestesia!}
 {139}{}{Tudo bem, então. E como está indo?}

@@ -51,9 +51,9 @@
  deve ter pago uma boa grana por esse serviço. Veio atrás de trabalho, talvez?}
 {142}{}{Já ouvi falar de você. Você é a vadia que apagou o Killian e o Gizmo. Isso é que é jeito de
  resolver um problema... Então, o que traz você ao Falcão Maltês? Está procurando trabalho?}
-{143}{}{Já ouvi falar de você. Você é o desgraçado que apagou o Killian e o Gizmo. Isso é que é jeito
+{143}{}{Já ouvi falar de você. Foi você quem apagou o Killian e o Gizmo. Isso é que é jeito
  de resolver um problema... Então, o que traz você ao Falcão Maltês? Está procurando trabalho?}
-{144}{}{Já ouvi falar de você. Está ficando bem conhecido. O que traz você ao Hub?}
+{144}{}{Já ouvi falar de você. O seu nome está ficando conhecido. O que traz você ao Hub?}
 {145}{}{Estou procurando um Chip de Água.}
 {146}{}{Preciso falar com o Decker.}
 {147}{}{É você que comanda este lugar? }
@@ -406,7 +406,7 @@
 {430}{}{Ainda vivo, pelo que vejo! Bom, não deve ter feito novos
  amigos ultimamente. Espero que fique de olho neles.}
 {431}{}{(Kane parece bem satisfeito consigo mesmo. Ele só fica ali parado com um sorriso maligno.)}
-{432}{}{Ora! Estou muito surpreso de ver você vivo. Sobreviveu, isso é impressionante.
+{432}{}{Ora! Estou muito surpreso de ver você de volta. Sobreviveu, isso é impressionante.
  Acho que vou deixar você viver, isso você mereceu. Agora pé na estrada.}
 {433}{}{Nem pense nisso.}
 {434}{}{Eu nunca erro.}
@@ -416,7 +416,7 @@
 {438}{}{É melhor sair.}
 {439}{}{Não seja burro.}
 {440}{}{Você vai se arrepender.}
-{441}{}{Ou você é corajoso ou é 'muito' burro para dar as caras aqui,
+{441}{}{Ou você tem coragem ou 'muita' burrice para dar as caras aqui,
  mas não se preocupe, uma hora a gente passa para dar um 'oi'.}
 {442}{}{(Kane apenas encara você com raiva.)}
 {443}{}{Você sobreviveu à minha festa de despedida... Não sei como conseguiu,

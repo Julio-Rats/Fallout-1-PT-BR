@@ -14,7 +14,7 @@
 {111}{}{Então mostre o passe.}
 {112}{}{Eu, ahn, deixei no meu outro manto.}
 {113}{}{Está bem aqui, grampeado na frente da minha arma.}
-{114}{}{Então apresse-se com a sua tarefa, mas fique avisado de que estou de olho em você.}
+{114}{}{Então apresse-se com a sua tarefa, mas fica o aviso de que estou de olho em você.}
 {115}{}{Sim, irmãozinho. O que precisa de mim?}
 {116}{}{Sim, irmãzinha. O que precisa de mim?}
 {117}{}{Hng!}

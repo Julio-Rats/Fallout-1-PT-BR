@@ -9,7 +9,7 @@
  aos nossos supervisores. Você devia saber disso.}
 {107}{}{Sou uma pessoa de grande importância.}
 {108}{}{Desculpe o incômodo.}
-{109}{}{Sou novo aqui.}
+{109}{}{Cheguei há pouco.}
 {110}{}{Quem diabos é você para me fazer perguntas?! A sua
  sorte é que não denuncio você à chama sagrada!!}
 {111}{}{Transferindo os relatórios, é claro.}
@@ -39,12 +39,12 @@
 {132}{}{Morpheus me mandou aqui com uma mensagem para o Mestre.}
 {133}{}{Faço parte da Alta Ordem. Só o Mestre e Morpheus
  sabem de mim, para garantir a minha segurança lá
- fora. Mas fui chamado de volta por ordem do Mestre.}
+ fora. Mas o Mestre me chamou de volta.}
 {134}{}{Por favor, perdoe-me. Peço desculpas por questionar você. Por favor,
  siga com os seus afazeres e, se eu puder ser útil, avise-me.}
 {135}{}{Não sei quem é você, e o seu lugar não é aqui. Guardas!!!}
 {136}{}{Quem é você e o que está fazendo aqui embaixo?}
-{137}{}{Sou um devoto e me perdi.}
+{137}{}{Sou fiel ao Mestre e me perdi.}
 {138}{}{Morpheus me mandou com uma mensagem para o Mestre.}
 {139}{}{Procuro uma alma solitária para mandar para o céu.}
 {140}{}{Urk!}

@@ -118,7 +118,7 @@
 {194}{}{Muito bem. Posso fazer mais algumas perguntas?}
 {195}{}{Bom, na verdade, está uma droga.}
 {196}{}{Sim, obrigado(a), mas tenho que ir.}
-{197}{Gen_32}{Lamento não sermos o que você está acostumado, mas podia mostrar um pouco de autodisciplina. }
+{197}{Gen_32}{Lamento não sermos o que você costuma ver, mas podia mostrar um pouco de autodisciplina. }
 {198}{}{Desculpe. Posso fazer mais algumas perguntas?}
 {199}{}{Por quê? Este lugar é uma piada?}
 {200}{}{Preciso ir andando. Tchau.}
@@ -161,7 +161,7 @@
 {235}{Gen_51}{Não tenho o hábito de me repetir. Então abra bem os ouvidos.}
 {236}{Gen_52}{Olha, eu já lhe falei. Não é culpa minha se você não entendeu.}
 {237}{Gen_52a}{É onde você está. Se quer a versão completa, fale com a Vree.}
-{238}{Gen_52b}{O Mathia é o meu assistente.}
+{238}{Gen_52b}{A Mathia é a minha assistente.}
 {239}{Gen_53}{Ah, é um bom garoto, mesmo que queira ser Escriba.}
 {240}{Gen_54}{A Vree é a Escriba-Chefe. Ela costuma ficar na Biblioteca, sempre gosta de conversar. }
 {241}{Gen_55}{Guardamos lá os projetos de armas e a história.}
@@ -201,7 +201,7 @@
 {273}{Gen_84a}{Estou avisando: não interfira.}
 {274}{Gen_85}{Ha! Você se esquece. Eu já ensinei essas coisas.}
 {275}{Gen_86}{Ao contrário do que dizem, não queremos soldados sem cérebro nenhum.}
-{276}{Gen_87}{Bom, sugiro que fale com o meu assistente, o Mathia, sobre isso.}
+{276}{Gen_87}{Bom, sugiro que fale com a minha assistente, a Mathia, sobre isso.}
 
 
 {300}{}{Talvez você possa me dizer? Todo mundo aqui parece estar com os nervos à flor da pele. É
@@ -337,7 +337,7 @@
 {1033}{}{Chip}
 
 {1100}{Gen_52a}{É onde você está. Se quer a versão completa, fale com a Vree.}
-{1101}{Gen_52b}{O Mathia é o meu assistente.}
+{1101}{Gen_52b}{A Mathia é a minha assistente.}
 {1102}{Gen_53}{Ah, é um bom garoto, mesmo que queira ser Escriba.}
 {1103}{Gen_54}{A Vree é a Escriba-Chefe. Ela costuma ficar na Biblioteca, sempre gosta de conversar. }
 {1104}{Gen_55}{Guardamos lá os projetos de armas e a história.}

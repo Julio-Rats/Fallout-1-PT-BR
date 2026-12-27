@@ -10,9 +10,9 @@
  explorando e não quero fazer mal a vocês.}
 {105}{}{O que você tem com isso?}
 {106}{}{Meus motivos só dizem respeito a mim.}
-{107}{}{Venho de uma Vault a oeste. Meu povo está
- morrendo de sede e preciso encontrar um chip
- purificador de água para que eles sobrevivam.}
+{107}{}{Venho de uma Vault a oeste. Meu povo
+ está morrendo de sede, e preciso de um
+ chip purificador de água para salvá-lo.}
 {108}{}{Estou salvando um povo inteiro da destruição!}
 {109}{}{Shady Sands? Opa, me perdi! Já estou indo embora.}
 {110}{}{Hunh?}
@@ -39,7 +39,7 @@
 {124}{}{Não quero fazer mal a vocês, de verdade.}
 {125}{}{Não se preocupe, estou indo embora.}
 {126}{Ara_6}{Você é muito insolente. Acho que deveria ir
- embora. Não volte. Você não será bem-vindo.}
+ embora. Não volte. A sua presença não será bem-vinda.}
 {127}{Ara_7}{Que assim seja, andarilho. Seth mostrará a saída.}
 {128}{Ara_8}{Você deve me achar muito ingênuo, andarilho.
  Venceu as montanhas por conta própria?}
@@ -67,7 +67,7 @@
  bem longe a oeste. Meu povo está lá há 80 anos.}
 {142}{}{Por que você quer saber?}
 {143}{Ara_13}{Andarilho, vou acreditar em você... por enquanto. Você pode entrar em
- Shady Sands, mas fique avisado de que cada movimento seu será observado.}
+ Shady Sands, mas fica o aviso de que cada movimento seu será observado.}
 {144}{Ara_14}{Não admito que mintam para mim, andarilho.}
 {145}{}{Não tenho que dizer nada a você.}
 {146}{}{Não quero fazer mal a vocês, de verdade.}

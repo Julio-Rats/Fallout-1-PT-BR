@@ -5,7 +5,7 @@
 {104}{}{Você tem um Chip de Água?}
 {105}{}{Nada, tchau.}
 {106}{}{Shek.}
-{107}{}{Claro, ótimo. Está contratado. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir. Mais alguma coisa?}
+{107}{}{Claro, ótimo. O trabalho é seu. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir. Mais alguma coisa?}
 {108}{}{Não.}
 {109}{}{Sim, você tem um Chip de Água?}
 {110}{}{Vé?}

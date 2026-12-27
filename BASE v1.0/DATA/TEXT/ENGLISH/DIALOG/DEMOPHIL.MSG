@@ -33,7 +33,7 @@
 {123}{}{Ah, o cara era alto, de cabelo escuro, com um
  pouco de grisalho nos lados. Estava todo vestido
  de couro preto, como se isso fosse uma boa
- ideia no deserto, e levava uma escopeta.}
+ ideia no deserto, e levava uma espingarda.}
 {124}{}{Tinha um sotaque engraçado. O cachorro era o companheiro
  constante dele, seguia o homem por toda parte.}
 {125}{}{Valeu pela fofoca.}

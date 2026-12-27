@@ -44,7 +44,7 @@
 {140}{}{Onde está o Mestre?}
 {141}{}{Só estou procurando um amigo.}
 {142}{}{Terminar o que a bomba começou.}
-{143}{}{Cara, fica longe dele! Ele é completamente.. nem sei se dá pra descrever. Imagina a pessoa que você menos queria conhecer na Terra. O Lasher é pior.}
+{143}{}{Cara, fica longe dele! Ele é completamente... nem sei se dá pra descrever. Imagina a pessoa que você menos queria conhecer na Terra. O Lasher é pior.}
 {144}{}{Ele e o Morpheus se dão bem?}
 {145}{}{E o que ele fez? O que o torna tão ruim?}
 {146}{}{Você ainda não me conheceu, amigo.}
@@ -56,7 +56,7 @@
 {152}{}{É? Que tipo de informação?}
 {153}{}{Há um espião aqui. Preciso falar com o responsável agora mesmo.}
 {154}{}{Eu poderia contar, mas teria que matar você.}
-{155}{}{Ahn.. bom.. não posso falar disso.}
+{155}{}{Ahn... bom... não posso falar disso.}
 {156}{}{Alguém na Catedral vai morrer logo. Talvez muita gente.}
 {157}{}{Certo. Não me importa quem você é. Agora sai da minha frente!}
 {158}{}{Pessoal! Acabem com esse babaca agora!}
@@ -79,7 +79,7 @@
 {175}{}{Só estou procurando um amigo.}
 {176}{}{Ver a sua cabeça cair dos ombros, para eu chutá-la por esta sala como uma bola de futebol, até o seu crânio virar pedacinhos!}
 {177}{}{Se você não estivesse com esse manto, eu te matava. Do jeito que está, eu quero te matar. Sai de perto de mim. Agora.}
-{178}{}{Você não é Nightkin. Guardas! Temos um espião..}
+{178}{}{Você não é Nightkin. Guardas! Temos um espião...}
 {179}{}{De que buraco te tiraram? E por que não volta pro lugar de onde veio? Sai daqui!}
 {180}{}{A gente tá se preparando pra guerra! Vamos salvar o mundo! Pra encher ele com essa merda toda de Paz e Unidade.}
 {181}{}{Guerra? Qual é o primeiro passo?}
@@ -100,7 +100,7 @@
 {196}{}{Onde está o Mestre?}
 {197}{}{Quem manda aqui?}
 {198}{}{E quem quer saber de alguma coisa? Só gosto de sentir o cheiro do medo da pessoa antes de matá-la. Cara, que barato!}
-{199}{}{Ouvi dizer que a gente tá indo pro Norte, ou planejando ir em breve. Não contam muito, só a merda de sempre. Mas por que a gente tá falando disso aqui, na frente de todo mundo? Você deve ser maluco!}
+{199}{}{Ouvi dizer que a gente tá indo pro Norte, ou planejando ir em breve. Não contam muito, só a merda de sempre. Mas por que a gente tá falando disso aqui, na frente de todo mundo? Você deve ter pirado!}
 {200}{}{[Ri] Eu prefiro foder com alguém a ser fodido. Mas a gente não devia falar assim na frente de todo mundo. Os zumbis não gostam.}
 {201}{}{Sabe, tem muita gente por aqui que pensa assim. Vai amolar eles.}
 {202}{}{Não vou te dizer nada, amigo. Vai pro Inferno.}
@@ -128,8 +128,8 @@
 {224}{}{Ele tem bebida aí? Tem alguma coisa boa neste lugar?}
 {225}{}{Hmm, um bom lugar reservado, ninguém para me incomodar quando eu o matar.}
 {226}{}{Você só pode estar brincando. Os Nightkin são assassinos. Se olhar torto pra eles, cortam pedaços do seu corpo, cozinham e te fazem comer um por um. Não dá pra matar eles. São os executores do Mestre, e vão despedaçar o mundo por ele. E não digo mais nada!}
-{227}{}{Não tem mais nada pra contar, e, se você for esperto, não vai querer saber!}
-{228}{}{Sei lá. Eu mesmo já procurei! Dizem que o Morpheus tem um estoque, mas os Nightkin guardam o principal. Conheci uns caras que saíram atrás de passagens secretas e nunca mais foram vistos. Depois de um tempo parei de procurar, e, se você for esperto, nem começa! Não vale a pena!}
+{227}{}{Não tem mais nada pra contar, e, se você tiver juízo, não vai querer saber!}
+{228}{}{Sei lá. Eu mesmo já procurei! Dizem que o Morpheus tem um estoque, mas os Nightkin guardam o principal. Conheci uns caras que saíram atrás de passagens secretas e nunca mais foram vistos. Depois de um tempo parei de procurar, e, se você tiver juízo, nem começa! Não vale a pena!}
 {229}{}{Você só pode estar brincando. Fala com os zumbis, cara!}
 {230}{}{Talvez vocês se mereçam, afinal!}
 {231}{}{Não tem bebida nenhuma, cara! A vida é mais filha da puta que o Lasher! Agora, por que não acha outra pessoa pra conversar, seu merdinha? Sai daqui!}
@@ -150,7 +150,7 @@
 {243}{}{É, você deixou isso bem claro.}
 {244}{}{Eu me importo. Se alguém se chamasse de 'Mestre' e tentasse beijar a minha bunda, eu o mataria.}
 {245}{}{Porque faço bem o meu trabalho. Matei três vermes do Apocalipse no último mês. Ninguém me enche o saco. Quer tentar?}
-{246}{}{Estou impressionado(a). Um cara como você deve saber a verdade sobre o que acontece por aqui..}
+{246}{}{Que impressionante. Um cara como você deve saber a verdade sobre o que acontece por aqui...}
 {247}{}{Apocalipse, é? Eles são durões?}
 {248}{}{Três? Só isso? Você devia ver a minha contagem de corpos!}
 {249}{}{Não.}
@@ -170,8 +170,8 @@
 {263}{}{Onde está o Mestre?}
 {264}{}{Só estou procurando um amigo.}
 {265}{}{Ouvi dizer que a bebida daqui é muito boa.}
-{266}{}{Peraí, você não é aquele cara que.. ah, merda, tô fora!}
-{267}{}{Peraí, você não é aquela mulher que.. ah, merda, tô fora!}
+{266}{}{Peraí, você não é aquele cara que... ah, merda, tô fora!}
+{267}{}{Peraí, você não é aquela mulher que... ah, merda, tô fora!}
 {268}{}{Não sou amigo de ninguém. Não sou desse tipo. [longa pausa] Sugiro que você saia da minha frente, agora.}
 {269}{}{Se a gente tentar alguma coisa aqui, os Nightkin vão fazer picadinho de nós. Talvez a gente possa se encontrar lá fora mais tarde.}
 {270}{}{Talvez. Ou talvez nós dois possamos largar essa atitude e só conversar. Tipo sobre o que está acontecendo por aqui.}

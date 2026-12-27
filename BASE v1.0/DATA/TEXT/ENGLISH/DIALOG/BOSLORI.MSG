@@ -19,8 +19,8 @@
 {119}{}{Mas é claro, só que custa muito caro e leva bastante tempo.}
 {120}{}{Detalhes?}
 {121}{}{Tá, deixa pra lá.}
-{122}{}{Bem, posso ajudar a deixar você mais forte, mais perceptivo,
- aumentar a sua resistência, melhorar o seu aprendizado e
+{122}{}{Bem, posso ajudar a aumentar a sua força, a sua percepção
+ e a sua resistência, melhorar o seu aprendizado e
  aumentar a sua destreza. Sobre qual deles você quer mais
  informações? Só posso fazer cada operação uma vez.}
 {126}{}{Certo, sobre qual operação você quer conversar?}
@@ -55,7 +55,7 @@
  agora mesmo. (Ela aplica o gás, e você apaga aos poucos.)}
 {156}{}{E então, como estamos nos sentindo? (Você
  já percebe a diferença.) Você fala bastante
- enquanto dorme. Está liberado! Bom dia.}
+ enquanto dorme. Já pode ir! Bom dia.}
 {159}{}{Sai o velho, entra o novo... (Você
  cai como uma pedra em um abismo.)}
 {161}{}{Você parece igualzinho, mas como se sente? (Todos
@@ -63,8 +63,8 @@
  você está ocupando um leito valioso. Vá andando!}
 {164}{}{Espero que você tenha um coração... (Ela
  dá uma piscadela enquanto você apaga.)}
-{166}{}{Bem, você parece um pouco mais robusto. (Você se
- sente ótimo!) Bem, avise se houver algum problema.}
+{166}{}{Bem, você parece um pouco mais forte. (Você se
+ sente muito bem!) Bem, avise se houver algum problema.}
 {168}{}{Onde fica mesmo o cérebro? O que esta coisa aqui faz? (Você
  tenta lutar contra as drogas, mas é uma batalha perdida.)}
 {170}{}{Bem, parece que coloquei tudo de volta e está tudo funcionando
@@ -73,7 +73,7 @@
  lembranças estão bem mais nítidas.) Vá com calma.}
 {174}{}{Muito bem, vamos testar isso. (As drogas são
  tão... amigáveis. O sono vem depressa.)}
-{176}{}{Certo, você está pronto para o serviço. (Você flexiona os
+{176}{}{Certo, já pode voltar à ativa. (Você flexiona os
  músculos e sente que ganhou velocidade e controle.) Só
  peço que, por favor, não estrague a minha obra-prima.}
 {200}{}{Você vê a assistente da Doutora.}

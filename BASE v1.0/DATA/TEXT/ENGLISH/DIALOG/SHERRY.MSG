@@ -3,7 +3,7 @@
 {102}{}{}
 {103}{}{Quem é você e o que está fazendo aqui?}
 {104}{}{Eu sou }
-{105}{}{. Sou novo nesta cidade.}
+{105}{}{. Acabei de chegar à cidade.}
 {106}{}{Não é da sua conta, sua rapariga!}
 {107}{}{Puwah?}
 {108}{}{Pelo jeito é, já que todo mundo sabe que este é o território dos
@@ -15,7 +15,7 @@
 {113}{}{Cai fora, seu mané, antes que um de nós resolva te arrebentar.}
 {114}{}{Nossa, desculpe.}
 {115}{}{É? Pode vir!}
-{116}{}{Coitado de você. É melhor ir andando. Aqui não é seguro,
+{116}{}{Que dó de você. É melhor ir andando. Aqui não é seguro,
  ainda mais pra alguém como você, que não ia entender.}
 {117}{}{Somos nós! Somos a gangue mais barra-pesada da cidade. Na
  verdade, somos a única gangue. Mas ninguém mexe com a gente.}

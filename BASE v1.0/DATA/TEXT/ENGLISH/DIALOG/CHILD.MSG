@@ -4,7 +4,7 @@
 {103}{}{Onde estão os seus pais?}
 {104}{}{Erf.}
 {105}{}{Sei lá. Por aí em algum lugar.}
-{106}{}{Você é engraçado!}
+{106}{}{Você me faz rir!}
 {107}{}{Ei, você vai matar alguém?}
 {108}{}{Sim.}
 {109}{}{Não!}

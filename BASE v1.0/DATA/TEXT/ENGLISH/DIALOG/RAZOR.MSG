@@ -77,7 +77,7 @@
 {176}{}{... os Reguladores. Foram eles que mataram o Josh! Eu nunca faria nada para machucar o Josh. São os Reguladores que mandam em Adytum, não o Zimmerman.}
 {177}{}{Que tentativa patética de se safar na conversa.}
 {178}{}{Por que os Reguladores matariam o filho do Zimmerman?}
-{179}{}{O Josh morava aqui comigo... é... Eu... quer dizer, com a gente. Ele sabia a verdade por trás do que estava acontecendo. Os Reguladores disseram que, se ele tentasse falar com o pai ou voltar a Adytum, eles o matariam. Riram dele... tinham tanta certeza de que ele não conseguiria chegar ao pai....}
+{179}{}{O Josh morava aqui comigo... é... Eu... quer dizer, com a gente. Ele sabia a verdade por trás do que estava acontecendo. Os Reguladores disseram que, se ele tentasse falar com o pai ou voltar a Adytum, eles o matariam. Riram dele... tinham tanta certeza de que ele não conseguiria chegar ao pai...}
 {180}{}{Eles o mataram? O que ele fez?}
 {181}{}{Como vai o nosso plano?}
 {182}{}{Ainda estou tentando acertar tudo.}
@@ -91,7 +91,7 @@
 {190}{}{O que houve?}
 {191}{}{Eles mataram o Zimmerman!}
 {192}{}{A... Quê?}
-{193}{}{....Agora não temos escolha a não ser conseguir aquelas armas com os Gun Runners. Você vai nos ajudar?}
+{193}{}{... Agora não temos escolha a não ser conseguir aquelas armas com os Gun Runners. Você vai nos ajudar?}
 {194}{}{Sim.}
 {195}{}{Não.}
 {196}{}{Obrigada. Que os Deuses estejam com você na sua jornada.}
@@ -103,7 +103,7 @@
 {202}{}{Bom, obrigada de novo pela sua ajuda. Adeus.}
 {203}{}{Ótimo. Vamos.}
 {204}{}{Não acho uma boa ideia, mas você pode tentar.}
-{205}{}{Que desgraça de pessoa! Sem os Gun Runners, nunca teremos nem a chance de nos armar. Suma daqui, você não é bem-vindo aqui.}
+{205}{}{Que desgraça de pessoa! Sem os Gun Runners, nunca teremos nem a chance de nos armar. Suma daqui, a sua presença não é bem-vinda aqui.}
 {206}{}{Desculpe.}
 {207}{}{Vá se ferrar.}
 {208}{}{Vou falar com o Zimmerman e entregar a ele este holodisco, vai ficar tudo bem.}
@@ -111,7 +111,7 @@
 {210}{}{A... Quê?}
 {211}{}{Vá em frente. O funeral é seu. Sem aquelas armas, não temos com que nos garantir.}
 {212}{}{Vá embora!}
-{213}{}{Você não é bem-vindo aqui.}
+{213}{}{A sua presença não é bem-vinda aqui.}
 {214}{}{Suma daqui.}
 {215}{}{Obrigado(a).}
 {216}{}{O meu povo está livre.}

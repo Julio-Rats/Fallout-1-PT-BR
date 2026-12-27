@@ -36,7 +36,7 @@
 {131}{}{Ora, negociamos quase tudo que você puder imaginar: drogas, pneus, armas, balas, comida, brahmins, terra e até sucata de metal.}
 {132}{}{Terra? Sucata de metal?}
 {133}{}{Ahn... que fascinante, mas tenho que ir.}
-{134}{}{Você se surpreenderia com o que tem procura por aí. Algo que não vale nada num lugar pode ser uma mercadoria muito cobiçada num povoado a 10 milhas de distância.}
+{134}{}{Você se surpreenderia com o que tem procura por aí. Algo que não vale nada num lugar pode ser uma mercadoria muito cobiçada num povoado a 15 quilômetros de distância.}
 {135}{}{Tá, chega dessa conversa chata de mercador. Onde fica a porta?}
 {136}{}{Obrigado(a), tchau.}
 {137}{}{Pode me falar do trabalho que foi anunciado?}
@@ -122,7 +122,7 @@
 {215}{}{É verdade, eu estava lá e vi. Vou trazer provas.}
 {216}{}{Certo, não acredite em mim.}
 {217}{}{Tenho que ir.}
-{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver....... Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão os seus 500 em grana do Hub. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, será sempre bem-vindo.}
+{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver....... Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão os seus 500 em grana do Hub. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, a porta está sempre aberta.}
 {219}{}{Por favor, não alimente a paranoia do Butch. Ele é meio sensível quando o assunto é o Deathclaw. Agora me diga, você descobriu mesmo alguma coisa? Foram os Mercadores de Água?}
 {220}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
 {221}{}{Na verdade, foi um grupo de mutantes ENORMES.}
@@ -163,7 +163,7 @@
 {257}{}{As coisas vão muito bem! Não houve mais ataques daqueles malditos mutantes, e o comércio voltou a ser o que era. Na verdade, está bem melhor do que antes. Obrigado por perguntar.}
 {258}{}{Ei, ouvi dizer que você destruiu a base onde ficavam todos aqueles malditos mutantes! Bom trabalho! Pena que não conseguiu encontrar o líder deles.}
 {259}{}{É! Mais alguma coisa para matar. Onde será que o Mestre se esconde?}
-{260}{}{Sim, preciso destruir o Mestre. Não posso dar ao mal a chance de se espalhar ainda mais. Onde será que o Mestre se esconde?}
+{260}{}{Sim, preciso destruir o Mestre. Não posso deixar o mal se espalhar ainda mais. Onde será que ele se esconde?}
 {261}{}{O Mestre está prestes a encontrar o seu criador.}
 {262}{}{Tem razão! Onde será que o Mestre se esconde?}
 {263}{}{Primeiro preciso de uma grana. Tem algum trabalho?}
@@ -189,7 +189,7 @@
 {283}{}{Tem razão, vou bisbilhotar mais um pouco.}
 {284}{}{Tudo bem, eu aceito o trabalho.}
 {285}{}{Ótimo. Não deixe de perguntar por aí.}
-{286}{}{Bom, tá. É só falar com o nosso condutor de caravanas perto da porta da frente quando estiver pronto para partir. Enquanto você fizer um bom trabalho, os nossos condutores vão contratar você.}
+{286}{}{Bom, tá. É só falar com o nosso condutor de caravanas perto da porta da frente quando quiser partir. Enquanto você fizer um bom trabalho, os nossos condutores vão contratar você.}
 {287}{}{É claro! Não precisa falar comigo. É só falar com o nosso condutor de caravanas.}
 {288}{}{[MAIS]}
 {289}{}{Bom, claro, podemos estar perdendo muitas caravanas, mas é uma porcentagem muito pequena do nosso negócio total. A chance de você estar numa caravana atacada por seja lá o que for que está capturando ou destruindo 'completamente' as nossas caravanas é muito pequena. Quem ou o que quer que esteja fazendo isso deve ter uma força bem grande, ou muito mortífera.}

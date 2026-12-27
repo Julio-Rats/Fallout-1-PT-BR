@@ -3,5 +3,5 @@
 {102}{}{É preciso coragem para se aventurar fora da Vault.}
 {103}{}{O Supervisor diz que o mundo lá fora é perigoso.}
 {104}{}{Tome cuidado ao viajar fora da Vault.}
-{105}{}{Não se esqueça de ver o médico se estiver ferido.}
+{105}{}{Não se esqueça de ver o médico se tiver algum ferimento.}
 {106}{}{O Supervisor garante que todos sejam bem cuidados na Vault.}

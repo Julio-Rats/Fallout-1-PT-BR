@@ -17,7 +17,7 @@
 {113}{}{O que você está fazendo fora da sua cela de proteção?}
 {114}{}{Zug-zug!}
 {115}{}{Dando uma volta.}
-{116}{}{Não sou prisioneiro aqui.}
+{116}{}{Ninguém me prendeu aqui.}
 {117}{}{Não, obrigada, já tenho namorado.}
 {118}{}{Você devia estar na sua cela. Os guardas nos mantêm aqui para a nossa
  proteção. Os robôs foram programados para atacar normais sem escolta. Depois

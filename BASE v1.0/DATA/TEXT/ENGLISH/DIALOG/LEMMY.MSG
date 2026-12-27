@@ -50,7 +50,7 @@
 {141}{}{Quero fazer mais algumas perguntas.}
 {142}{}{Obrigado(a).}
 {143}{}{Claro, o que mais você quer saber?}
-{144}{}{Você sabe alguma coisa sobre Chips de Água que possa me contar?}
+{144}{}{O que você pode me contar sobre Chips de Água?}
 {145}{}{O que você sabe sobre o Decker?}
 {146}{}{Você sabe algo sobre as caravanas desaparecidas?}
 {147}{}{Bom, estou procurando uma certa mercadoria, se é que me entende.}

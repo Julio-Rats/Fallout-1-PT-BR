@@ -20,7 +20,7 @@
 {116}{}{Busco a orientação da Catedral.}
 {117}{}{Vim falar sobre o tratamento que você dá às Crianças.}
 {118}{}{Eu só queria conversar.}
-{119}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{119}{}{Bela vara! É por isso que chamam você de Lasher?}
 {120}{}{Que tal nunca mais ser incomodado? Posso dar um jeito nisso!}
 {121}{}{Sei lá. Por que mim vir? Você saber?}
 {122}{}{Como ousa entrar no meu santuário com uma arma na mão?! Imbecil! Saia!}
@@ -30,14 +30,14 @@
 {125}{}{Busco a orientação da Catedral.}
 {126}{}{Vim falar sobre o tratamento que você dá às Crianças.}
 {127}{}{Eu só queria conversar.}
-{128}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{128}{}{Bela vara! É por isso que chamam você de Lasher?}
 {129}{}{Você não gosta de armas em punho. Vai odiar o que vou fazer com esta agora!}
 {130}{}{Sair? Sair por onde?}
 {131}{}{Os meus aposentos não são abertos a quem não foi consagrado. Devo pedir que saia imediatamente.}
-{132}{}{Perdoe a minha intromissão, mas tenho perguntas importantes.}
+{132}{}{Perdoe a intromissão, mas tenho perguntas importantes.}
 {133}{}{Vim falar sobre o tratamento que você dá às Crianças.}
 {134}{}{Eu queria perguntar sobre a consagração.}
-{135}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{135}{}{Bela vara! É por isso que chamam você de Lasher?}
 {136}{}{Este lugar não parece consagrado. Ainda não matei ninguém aqui.}
 {137}{}{Você burro! Mim ter muita con...sa...gra...ção...}
 {138}{}{Esse é um privilégio reservado apenas aos servos mais fiéis. Só o batismo é uma honra maior.}
@@ -158,7 +158,7 @@
  e quase nos destruiu. Mas muitos bendizem a Luz, pois dizem que ela deu à luz o Mestre.}
 {219}{}{ Não sei essas coisas com certeza e nunca tive o privilégio
  de vê-lo. Agora, se me der licença, tenho trabalho a fazer.}
-{220}{}{Para começar, você nem era muito bem-vindo aqui. Já vai tarde.}
+{220}{}{Para começar, a sua presença nem era muito bem-vinda aqui. Já vai tarde.}
 {221}{}{Já ensinei, mas muitos dos métodos foram abandonados em favor do barulho que você ouve
  no anfiteatro do Auditório. É uma fonte de amargura para mim. Felizmente, ainda posso
  instruir as crianças. Agora, se me der licença, tenho que preparar as lições delas.}

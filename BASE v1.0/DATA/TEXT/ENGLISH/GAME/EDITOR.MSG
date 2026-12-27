@@ -245,7 +245,7 @@
 # Karma description strings
 #
 {1100}{}{Esta estatística representa sua reputação geral. Quanto maior o número, mais as pessoas conhecem e respeitam você. Se for negativa, alguns odeiam você por suas más ações.}
-{1101}{}{Você matou muitas pessoas. Em geral, não é bom ficar famoso por isso. Mas quem vive fora da lei gostará um pouco mais de você.}
+{1101}{}{Você matou muitas pessoas. Em geral, não é bom ter fama por isso. Mas quem vive fora da lei gostará um pouco mais de você.}
 {1102}{}{Suas ações mostraram que você defende o povo. Sua guerra contra o mal e a vilania é bem conhecida. Pessoas honradas respeitarão mais você.}
 {1103}{}{Você matou crianças, a juventude da terra devastada. Isto é visto como algo realmente ruim. Que pessoa má, muito má.}
 {1104}{}{Você adora Nuka-Cola, o refri do mundo pós-nuclear.}

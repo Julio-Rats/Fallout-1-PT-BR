@@ -47,11 +47,11 @@
 {131}{}{E...}
 {132}{}{Sem problema.}
 {133}{}{Ah. Quase me esqueci. Tome umas coisas pelo seu trabalho.
- [Miles lhe entrega algumas tampinhas e alguns stimpaks.]}
+ [Miles lhe entrega algumas tampinhas e alguns Stimpaks.]}
 {134}{}{Conseguiu levar as peças para o Smitty?}
 {135}{}{[Miles pega de você as peças consertadas] Parece que o Smitty fez um ótimo
  trabalho. Obrigado pela ajuda, e tome umas coisas pelo seu trabalho.}
-{136}{}{[Miles lhe entrega algumas tampinhas e alguns stimpaks.]}
+{136}{}{[Miles lhe entrega algumas tampinhas e alguns Stimpaks.]}
 {137}{}{Se um dia voltar para estes lados, talvez queira procurar
  o Smitty e eu. Talvez possamos ajudar com alguns ajustes
  no seu equipamento. O Smitty faz maravilhas com certas

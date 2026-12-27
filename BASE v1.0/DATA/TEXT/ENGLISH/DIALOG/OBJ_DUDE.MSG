@@ -115,9 +115,9 @@
 {4705}{}{É aqui que nós vivemos. Você devia saber disso.}
 {4706}{}{É aqui que nós vivemos. Você devia saber disso.}
 {4607}{}{O médico fica no primeiro andar, no laboratório médico. Vá até lá
- se estiver ferido.}
+ se tiver algum ferimento.}
 {4608}{}{O médico fica no primeiro andar, no laboratório médico. Vá até lá
- se estiver ferido.}
+ se tiver algum ferimento.}
 {4609}{}{A biblioteca fica na ala oeste do terceiro andar. É lá que ficam os
  computadores de pesquisa.}
 
@@ -459,7 +459,7 @@
 {16107}{}{Ele é o líder da nossa comunidade e um verdadeiro herói. Você
  sempre o encontra trabalhando no salão comunitário.}
 {16108}{}{Ele trabalha com Aradesh para garantir a nossa segurança.}
-{16109}{}{O nosso Médico. Procure-o se estiver ferido.}
+{16109}{}{O nosso Médico. Procure-o se tiver algum ferimento.}
 
 #
 # SHADYW.MAP
@@ -489,7 +489,7 @@
 {16707}{}{Ele é o líder da nossa comunidade e um verdadeiro herói. Você
  sempre o encontra trabalhando no salão comunitário.}
 {16708}{}{Ele trabalha com Aradesh para garantir a nossa segurança.}
-{16709}{}{O nosso Médico. Procure-o se estiver ferido.}
+{16709}{}{O nosso Médico. Procure-o se tiver algum ferimento.}
 
 # GLOWENT.MAP  (17200)
 

@@ -3,7 +3,7 @@
 {102}{}{Desculpe. Volto outra hora.}
 {103}{}{Eu vou voltar.}
 {104}{}{Como eu ia saber os seus horários?}
-{105}{}{Uhhh?.}
+{105}{}{Uhhh?}
 {106}{Vree01}{Não levante a voz para mim. Vou ter que chamar
  um dos Irmãos para ensinar bons modos a você?}
 {107}{}{Desculpe.}

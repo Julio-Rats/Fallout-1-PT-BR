@@ -37,7 +37,7 @@
 {125}{}{Tem certeza de que quer que eu indique o caminho das cavernas dos Radscorpions? Eu não posso ir, mas posso mostrar o caminho.}
 {126}{}{Sim.}
 {127}{}{Não.}
-{128}{}{Tá, é só me avisar quando estiver pronto para ir às cavernas.}
+{128}{}{Tá, é só me avisar quando quiser ir às cavernas.}
 {129}{}{[Concluído]}
 {130}{}{Uh-hum.}
 {131}{}{Nã-hã.}
@@ -119,7 +119,7 @@
 {1107}{}{Ele é o líder da nossa comunidade e um verdadeiro herói.
  Você sempre o encontra trabalhando no salão comunitário.}
 {1108}{}{Sou eu. Trabalho com Aradesh para garantir a segurança de todos.}
-{1109}{}{O nosso Médico. Procure-o se estiver ferido.}
+{1109}{}{O nosso Médico. Procure-o se tiver algum ferimento.}
 {1110}{}{Você está nela.}
 {1111}{}{Criaturas horríveis, com um veneno mortal.}
 {1112}{}{Criaturas horríveis, com um veneno mortal.}

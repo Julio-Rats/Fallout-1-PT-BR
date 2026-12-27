@@ -20,7 +20,7 @@
 {118}{}{Arook.}
 {119}{}{Nada, é? Acho que você está escondendo alguma
  coisa. Fale logo, antes que veja as suas tripas.}
-{120}{}{Na verdade, sou marciano.}
+{120}{}{Na verdade, vim de Marte.}
 {121}{}{Vim acabar com a guerra das gangues.}
 {122}{}{Não estou tramando nada.}
 {123}{}{Estou tramando ISTO! *paf*}
@@ -45,7 +45,7 @@
  rápido. Pode ser a diferença entre sair
  daqui andando e virar residente permanente.}
 {136}{}{Eu gostaria de morar aqui.}
-{137}{}{Na verdade, sou um Ripper disfarçado.}
+{137}{}{Na verdade, faço parte dos Rippers, em segredo.}
 {138}{}{Quero trazer paz às gangues.}
 {139}{}{Ir embora.}
 {140}{}{Nada de especial. Só olhando o

@@ -38,7 +38,7 @@
 {125}{}{Tá, tchau.}
 {126}{}{Lamento muito ouvir isso. Se mudar de ideia, me avise, mas não posso esperar por muito tempo.}
 {127}{}{Tá, eu faço. Só espere eu buscar uns suprimentos.}
-{128}{}{Você é louco.}
+{128}{}{Você enlouqueceu.}
 {129}{}{Tchau.}
 {130}{}{Ótimo! Aqui está a primeira parte do seu pagamento. [O Xerife lhe dá 300 tampinhas]}
 {131}{}{O quê? Você espera que eu fique parado enquanto ele mata gente inocente?

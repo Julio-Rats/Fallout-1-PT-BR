@@ -15,7 +15,7 @@
 {113}{}{Só direi isso ao chefe da sua ordem. Leve-me à Irmandade.}
 {114}{}{Quer?}
 {115}{}{Alto! Reconheço você e não confio em você. O aviso é justo:
- se nos causar problemas, será morto a tiros. Agora ande!}
+ se nos causar problemas, vamos atirar para matar. Agora ande!}
 {116}{}{Alto! Quem vem lá! Diga o seu nome e o que quer aqui!}
 # TRANSLATION NOTES
 # The player-character's name is inserted after line 117, and then has
