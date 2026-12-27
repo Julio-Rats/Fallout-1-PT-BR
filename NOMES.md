@@ -256,7 +256,7 @@ ideia decidir juntos (?).
 | liquor | birita / bebida forte | T | FALCON1 |
 | Inner Mysteries | Mistérios Interiores | T | FRANCIS |
 | Crusade | Cruzada | T | FRANCIS |
-| nomes de perícias e atributos | os mesmos de GAME (Armas Pequenas, Furtivo, Gazua, Sobrevivência, Lábia...) | T | GENCHAT |
+| nomes de perícias e atributos | os mesmos de GAME (Armas Pequenas, Furtividade, Arrombamento, Sobrevivência, Lábia...) | T | GENCHAT |
 | World War II | Segunda Guerra Mundial | T | GENDISK |
 | Psychic Nullifier / Nullifier | Anulador (Psíquico) | T | GIDEON |
 | Red Pass Key | Chave de Acesso Vermelha | T | GLO4WEAP |
@@ -623,7 +623,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Tag! (benefício) | Perícia! | T | `PERK` |
 | Speech | Lábia | T | `SKILL`, GENCHAT |
 | Outdoorsman | Sobrevivência | T | `SKILL`, GENCHAT |
-| Sneak / Lockpick / Steal / Gambling | Furtivo / Gazua / Roubar / Jogatina | T | `SKILL`, `SKILLDEX`, GENCHAT |
+| Sneak / Lockpick / Steal / Gambling | Furtividade / Arrombamento / Roubo / Jogatina | T | `SKILL`, `PERK`, GENCHAT; nos botões (`SKILLDEX`): FURTIVO, ARROMBAR, ROUBAR |
 | Damage Threshold | Limiar de Dano | T | `STAT` |
 | Carry Weight | Carga Máxima | T | `STAT`, `EDITOR` |
 | Melee Damage | Dano Corpo a Corpo (na ficha: Corpo a Corpo) | T | `STAT`, `EDITOR` |

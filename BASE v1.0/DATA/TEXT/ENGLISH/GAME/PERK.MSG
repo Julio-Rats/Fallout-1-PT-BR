@@ -86,7 +86,7 @@
 {213}{}{Quando você é resistente, sofre menos dano. Cada nível deste benefício soma +10% à sua resistência geral ao dano.}
 {214}{}{Conhecido como Mula. Você pode carregar mais 50 lbs. de equipamento para cada nível deste benefício.}
 {215}{}{O talento de acertar coisas a distâncias maiores. Cada nível deste benefício dá +2 de Percepção para calcular os modificadores de alcance. Matar de longe nunca foi tão fácil!}
-{216}{}{Com este benefício, você consegue se mover rápido e em silêncio. Dá para usar Furtivo e correr ao mesmo tempo. Sem ele, correr cancelaria o modo Furtivo.}
+{216}{}{Com este benefício, você consegue se mover rápido e em silêncio. Dá para usar Furtividade e correr ao mesmo tempo. Sem ele, correr cancelaria a Furtividade.}
 {217}{}{Você domina a vida ao ar livre. Este benefício permite sobreviver em ambientes hostis. Você ganha +20% em Sobrevivência, para se virar na natureza, em cada nível deste benefício.}
 {218}{}{Você dominou um aspecto da negociação: comprar bem mais barato que uma pessoa comum. Com este benefício, você recebe um desconto de 25% em lojas ou trocas.}
 {219}{}{Cada nível de Estudioso dá +2 pontos de perícia quando você ganha um novo nível de experiência. Este benefício rende mais no início da aventura.}
@@ -96,7 +96,7 @@
 {223}{}{Você estudou outros seres humanos e entende como reagem a você. Você verá o nível de reação da pessoa com quem fala durante uma conversa aprofundada.}
 {224}{}{O Carrasco anda pela terra! No combate corpo a corpo, todos os seus golpes viram golpes críticos, causando destruição e caos.}
 {225}{}{Você dominou a arma de fogo como fonte de dor. Com este benefício, todo acerto com arma à distância vira um golpe crítico se você também passar em um teste de Sorte.}
-{226}{}{Com o Furtivo ativo, acertar um inimigo pelas costas com um ataque corpo a corpo causa o dobro do dano. Morte Silenciosa é esse tipo de benefício.}
+{226}{}{Com a Furtividade ativa, acertar um inimigo pelas costas com um ataque corpo a corpo causa o dobro do dano. Morte Silenciosa é esse tipo de benefício.}
 {227}{}{Cada nível de Garoto de Ação (ou Garota, se preferir) dá um PA a mais em cada turno de combate. Você pode usar esses PAs em qualquer tarefa.}
 {228}{}{Bloqueio Mental é a capacidade de ignorar qualquer interferência mental externa. Você deve ter aprendido isso com um guru de passagem, ou em uma noite longa demais no bar.}
 {229}{}{Cada nível deste benefício dá mais 4 Pontos de Vida. Pode não parecer muito, mas toda ajuda é bem-vinda.}
@@ -104,12 +104,12 @@
 {231}{}{Humm! Tem gosto de frango. Você ganhou imunidade a veneno, o que dá +25% na sua Resistência a Veneno.}
 {232}{}{Este benefício dá um bônus único de +20% nas perícias Reparo e Ciência. Estudar um pouco de madrugada nunca fez mal a ninguém, muito menos a você.}
 {233}{}{O benefício Médico dá um bônus único de +20% nas perícias Primeiros Socorros e Medicina. Perícias de cura são sempre úteis.}
-{234}{}{O Mestre Ladrão tem um bônus único de +10% nas perícias Furtivo, Gazua, Roubar e Armadilhas. Roube dos ricos e dê a você.}
+{234}{}{O Mestre Ladrão tem um bônus único de +10% nas perícias Furtividade, Arrombamento, Roubo e Armadilhas. Roube dos ricos e dê a você.}
 {235}{}{Ser um Orador dá um bônus único de +20% nas perícias Lábia e Negociação. Quem tem boca vai a Roma, e tudo mais.}
 {236}{}{Cada nível do benefício Vai Longe! dá +2 de Força às suas armas arremessadas, só para calcular o alcance.}
 {237}{}{Com este benefício, os membros do seu grupo são destacados em verde no combate, em vez de vermelho. Personagens em vermelho ainda podem não ser hostis.}
 {238}{}{Você rouba muito melhor que um ladrão comum. Com este benefício, você rouba como os melhores, pois ignora modificadores de tamanho e de posição ao roubar de uma pessoa.}
-{239}{}{Quando o sol se põe, ou em uma área mal iluminada, você se move como um Fantasma. Sua perícia Furtivo ganha +20% no escuro.}
+{239}{}{Quando o sol se põe, ou em uma área mal iluminada, você se move como um Fantasma. Sua perícia Furtividade ganha +20% no escuro.}
 {240}{}{As pessoas sempre veem sua reputação como positiva. Sem este benefício, uma reputação muito negativa teria um efeito ruim sobre pessoas de bem. Também funciona com boa reputação e pessoas más.}
 {241}{}{Você acha mais munição que um sobrevivente comum do pós-guerra. Este benefício dobra a munição achada em encontros aleatórios.}
 {242}{}{A marca do Explorador é buscar locais novos e interessantes. Com este benefício, você tem mais chance de achar lugares ou povos especiais.}

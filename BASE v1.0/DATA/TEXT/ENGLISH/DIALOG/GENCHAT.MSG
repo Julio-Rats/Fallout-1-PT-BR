@@ -23,9 +23,9 @@
 {122}{}{ pontos de perícia em Arremesso.}
 {123}{}{ pontos de perícia em Primeiros Socorros.}
 {124}{}{ pontos de perícia em Medicina.}
-{125}{}{ pontos de perícia em Furtivo.}
-{126}{}{ pontos de perícia em Roubar.}
-{127}{}{ pontos de perícia em Gazua.}
+{125}{}{ pontos de perícia em Furtividade.}
+{126}{}{ pontos de perícia em Roubo.}
+{127}{}{ pontos de perícia em Arrombamento.}
 {128}{}{ pontos de perícia em Armadilhas.}
 {129}{}{ pontos de perícia em Ciência.}
 {130}{}{ pontos de perícia em Reparo.}
@@ -41,9 +41,9 @@
 {140}{}{Você ganha um ponto de perícia em Arremesso.}
 {141}{}{Você ganha um ponto de perícia em Primeiros Socorros.}
 {142}{}{Você ganha um ponto de perícia em Medicina.}
-{143}{}{Você ganha um ponto de perícia em Furtivo.}
-{144}{}{Você ganha um ponto de perícia em Roubar.}
-{145}{}{Você ganha um ponto de perícia em Gazua.}
+{143}{}{Você ganha um ponto de perícia em Furtividade.}
+{144}{}{Você ganha um ponto de perícia em Roubo.}
+{145}{}{Você ganha um ponto de perícia em Arrombamento.}
 {146}{}{Você ganha um ponto de perícia em Armadilhas.}
 {147}{}{Você ganha um ponto de perícia em Ciência.}
 {148}{}{Você ganha um ponto de perícia em Reparo.}

@@ -12,9 +12,9 @@
 {105}{}{Arremesso}
 {106}{}{Primeiros Socorros}
 {107}{}{Medicina}
-{108}{}{Furtivo}
-{109}{}{Gazua}
-{110}{}{Roubar}
+{108}{}{Furtividade}
+{109}{}{Arrombamento}
+{110}{}{Roubo}
 {111}{}{Armadilhas}
 {112}{}{Ciência}
 {113}{}{Reparo}
@@ -25,7 +25,7 @@
 #
 #   SKILL DESCRIPTIONS
 #
-{200}{}{Uso, cuidado e conhecimento geral de armas de fogo pequenas. Pistolas, SMGs e rifles.}
+{200}{}{Uso, cuidado e conhecimento geral de armas de fogo pequenas. Pistolas, submetralhadoras e rifles.}
 {201}{}{Operação e manutenção de armas realmente grandes. Miniguns, Lançadores de Foguetes, Lança-chamas e similares.}
 {202}{}{O cuidado e o uso de armas de energia. Como armar e operar armas com tecnologia laser ou plasma.}
 {203}{}{Uma combinação de artes marciais, boxe e outras lutas corpo a corpo. Combate com as mãos e os pés.}
@@ -39,7 +39,7 @@
 {211}{}{Encontrar e remover armadilhas. Também a colocação de explosivos para demolição.}
 {212}{}{Abrange várias perícias de alta tecnologia, como computação, biologia, física e geologia.}
 {213}{}{A aplicação prática da perícia Ciência. O conserto de equipamentos, máquinas e eletrônicos quebrados.}
-{214}{}{A capacidade de se comunicar de maneira prática e eficiente. A arte de convencer os outros de que você tem razão. A capacidade de mentir sem ser pego.}
+{214}{}{A capacidade de se comunicar de maneira prática e eficiente. A arte de convencer os outros de que você tem razão. A capacidade de mentir sem que descubram.}
 {215}{}{Comércio e tarefas relacionadas. A capacidade de conseguir preços melhores pelo que você vende e mais baixos pelo que você compra.}
 {216}{}{O conhecimento e a prática em apostas. A perícia com cartas, dados e outros jogos.}
 {217}{}{Conhecimento prático da vida ao ar livre e a capacidade de viver da terra. O conhecimento de plantas e animais.}

@@ -30,4 +30,4 @@
 {26}{}{Não há mais espaço para esse item.}
 {27}{}{Ok, é uma boa troca.}
 {28}{}{Não, sua oferta não é boa o bastante.}
-{29}{}{Você ganha %d pontos de experiência por usar a perícia Roubar com sucesso.}
+{29}{}{Você ganha %d pontos de experiência por usar a perícia Roubo com sucesso.}
