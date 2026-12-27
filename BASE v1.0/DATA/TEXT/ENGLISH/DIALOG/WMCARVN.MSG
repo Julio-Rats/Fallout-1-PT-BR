@@ -1,0 +1,128 @@
+{100}{}{Você vê um Condutor de Caravana.}
+{101}{}{Oi, se você quer trabalho em uma das nossas caravanas, fale com a Mestre Mercadora. Ela fica naquele prédio a leste.}
+{102}{}{Desculpe, mas você precisa falar com a Mestre Mercadora.}
+{103}{}{Que bom, você teve a aprovação. Eu sabia que não ia ser problema. Ela anda tão atarefada desde que o
+ Daren Hightower começou a se esconder no escritório. Homem estranho. Saímos mais ou menos a cada cinco
+ dias. Ou seja, nos dias 1, 5, 10, 15, 20 e 25. No momento, só vamos a Junktown e ao LA Boneyard.}
+{104}{}{E qual é o pagamento?}
+{105}{}{Hum.}
+{106}{}{O nosso pagamento é de 200 em grana do Hub. Não é grande coisa, mas saímos com frequência, e as nossas rotas não são
+ muito perigosas. E sim, como todo mundo, isso é por trecho, mas é claro que você não precisa fazer a ida e a volta. }
+{107}{}{Partimos hoje. Você tem interesse?}
+{108}{}{Data da nossa partida: }
+{109}{}{Vazio}
+{110}{}{}
+{111}{}{. Tem interesse?}
+{112}{}{Ainda vou lhe dar um trabalho, mesmo que... deixa pra lá. Você tem interesse?}
+{113}{}{Claro. }
+{114}{}{Não.}
+{115}{}{Talvez.}
+{116}{}{Yaya.}
+{117}{}{Tae?}
+{118}{}{Ah, tá. Sem problema. É só me avisar se mudar de ideia.}
+{119}{}{Eu queria que você se decidisse.}
+{120}{}{Bom, é só aparecer se decidir trabalhar para nós. Ou seja, nos dias 1, 5 e assim por diante. Tchau.}
+{121}{}{Desculpe, mas não posso contratar você se não conseguir se comunicar direito com o resto da equipe.}
+{122}{}{Por favor, volte quando estiver se sentindo melhor.}
+{123}{}{Ahn, você está bem? Acho que precisa comer alguma coisa, mas não vá ao Bob.}
+{124}{}{Eu disse cai fora!}
+{125}{}{Você me decepcionou muito... roubando! Por que foi fazer isso?}
+{126}{}{Porque eu sou um monstro verde e malvado do espaço, e eu sou... 'mau'!}
+{127}{}{Eu não queria, mas estou com fome e tenho filhos para alimentar.}
+{128}{}{Vou arrancar o seu coração com uma colher! }
+{129}{}{(Render-se)}
+{130}{}{(Atacar)}
+{131}{}{Tentei ajudar você, mas acho que para algumas pessoas não há ajuda que
+ baste. Lamento dizer, mas vamos ter que fazer isto do jeito violento.}
+{132}{}{Eu entendo, mas isso não justifica. Ainda assim, vou ter que pedir que
+ você saia. Não podemos contratar quem não controla as próprias tentações.}
+{133}{}{Você acha mesmo que vou cair nessa conversa fiada? Guardas!}
+{134}{}{Desculpe, mas às vezes um tempinho na cela cura uma pessoa.
+ Guardas! Tentem 'não' matar. Você vai se render aos meus guardas?}
+{135}{}{Vejo você no inferno!}
+{136}{}{Sim. Me desculpe.}
+{137}{}{O quê? Vai arrumar outra briga?}
+{138}{}{Desculpe, mas você precisa sair imediatamente, ou serei obrigada a chamar a polícia!}
+{139}{}{Guardas! Polícia!}
+{140}{}{Acho que cê devia ir embora...}
+{141}{}{Desculpe, mas não tenho permissão para contratar você.}
+{142}{}{Por favor, você está dificultando as coisas para mim.}
+{143}{}{Por favor, saia.}
+{144}{}{Intrigante, mas você não faz o meu tipo.}
+{145}{}{Excelente! O pagamento será de 200 em grana do Hub. Qual rota você prefere?}
+{146}{}{Fabuloso. Por favor, venha no }
+{147}{}{dia 1}
+{148}{}{dia 5}
+{149}{}{dia 10}
+{150}{}{dia 15}
+{151}{}{dia 20}
+{152}{}{dia 25}
+{153}{}{. É quando você parte. Como sempre, o pagamento é de 200 em grana do Hub.}
+{154}{}{Certo.}
+{155}{}{Desculpe, não posso esperar.}
+{156}{}{É uma tragédia. Perdemos a caravana inteira, mas você sobreviveu? Isso não devia ter
+ acontecido. Não sei o que houve lá fora, mas não podemos mais contratar você. Desculpe.}
+{157}{}{Junktown}
+{158}{}{Boneyard de L.A. }
+{159}{}{Hum, agora não. Talvez outra hora.}
+{160}{}{Excelente, vou chamar o resto da equipe.}
+{161}{}{Ótimo.}
+{162}{}{Podem ir. Boa sorte!}
+{163}{}{Tente evitar encrenca, não vá atrás dela.}
+{164}{}{Tome cuidado, não gosto da cara do Boneyard. É sinistro.}
+{165}{}{Que bom. Aquelas pistas pretas são bem estranhas, mas são ótimas para viajar.}
+{166}{}{Acho que há umas gangues por lá. Eu teria muito cuidado com quem você conversa.}
+{167}{}{Ótimo. Junktown é um lugar decente.}
+{168}{}{Ah, mande um 'oi' para aquele... Kill... como era mesmo? Esqueci
+ o nome, mas é um sujeito decente. Como será que ele está?}
+{169}{}{Lugar interessante. Ouvi dizer que lá há um médico malvado que reanima os mortos, ou coisa assim.}
+{170}{}{Por que raios você abandonou a última caravana? Não aconteceu
+ nada de terrível com ela, mas podia ter acontecido.}
+{171}{}{Posso ter outra chance?}
+{172}{}{Nada.}
+{173}{}{Não estou nem aí!}
+{174}{}{Ig wa neeka rooola?}
+{175}{}{Lig.}
+{176}{}{Desculpe, você falhou comigo de novo. Não parece ter muita
+ responsabilidade, e isso não combina muito com o nosso ramo.}
+{177}{}{Por que eu daria?}
+{178}{}{Não devia.}
+{179}{}{Porque, se não der, vou abrir um buraco na sua cabeça.}
+{180}{}{Eu tinha coisas melhores para fazer do que ficar numa caravana idiota.}
+{181}{}{Eu não sabia que não podia sair. Tudo parecia bem.}
+{182}{}{Entendi... você tinha usado drogas. Bom, viva essa vida, se é o que quer.}
+{183}{}{Lamento que você pense assim.}
+{184}{}{Me surpreende que você nunca tenha feito uma caravana antes, mas acho
+ que não houve nenhum dano... então, claro. Vou lhe dar mais uma chance.}
+{185}{}{Você fez um ótimo trabalho! Gostaria de outra caravana?}
+{186}{}{Claro.}
+{187}{}{Não.}
+{188}{}{Talvez.}
+{189}{}{Iiik!}
+{190}{}{Lub.}
+{191}{}{Vamos? Saímos hoje.}
+{192}{}{Sim.}
+{193}{}{Não!}
+{194}{}{Ack!}
+{195}{}{Se não, passo para outra pessoa, não se preocupe. Você
+ não tem obrigação... até partir com a caravana, certo?}
+{196}{}{Você chegou um pouco cedo. A próxima caravana só sai no }
+{197}{}{dia 1}
+{198}{}{dia 5}
+{199}{}{dia 10}
+{200}{}{dia 15}
+{201}{}{dia 20}
+{202}{}{dia 25}
+{203}{}{. Volte nesse dia, se ainda quiser o trabalho. }
+{204}{}{janeiro }
+{205}{}{fevereiro }
+{206}{}{março }
+{207}{}{abril }
+{208}{}{maio }
+{209}{}{junho }
+{210}{}{julho }
+{211}{}{agosto }
+{212}{}{setembro }
+{213}{}{outubro }
+{214}{}{novembro }
+{215}{}{dezembro }

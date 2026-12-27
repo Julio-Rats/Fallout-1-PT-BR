@@ -1,0 +1,30 @@
+{100}{}{Ai, meu Deus! Você o matou!}
+{101}{}{Hng!}
+{102}{}{Azar o seu.}
+{103}{}{Ele era meu inimigo. Tive que matá-lo.}
+{104}{}{Desculpe. Eu não sabia que ele era tão próximo de você.}
+{105}{}{Você não tinha que matá-lo! [Sarah soluça.] Me deixe em paz.}
+{106}{}{Ele era o meu amor. Era o meu melhor amigo.
+ Não acredito que você fez isso com ele.}
+{107}{}{Mais uma vez, peço desculpas. Como eu ia adivinhar que ele
+ significava tanto para você? Olhe para ele. É um mutante.}
+{108}{}{Vou matar todos da espécie dele.}
+{109}{}{Ele era um ser humano. O único jeito de ele
+ sobreviver era ser mergulhado. Você o matou.}
+{110}{}{Desculpe.}
+{111}{}{Ah, paciência. Pelo menos é mais um para o meu contador de mortes.}
+{112}{}{Babaca.}
+{113}{}{O que você está fazendo fora da sua cela de proteção?}
+{114}{}{Zug-zug!}
+{115}{}{Dando uma volta.}
+{116}{}{Não sou prisioneiro aqui.}
+{117}{}{Não, obrigada, já tenho namorado.}
+{118}{}{Você devia estar na sua cela. Os guardas nos mantêm aqui para a nossa
+ proteção. Os robôs foram programados para atacar normais sem escolta. Depois
+ que eu for mergulhada, vou poder dedicar o meu tempo a ajudar a Unidade.}
+{119}{}{É, tá. Que seja. Divirta-se.}
+{120}{}{Você quer fazer isso?}
+{121}{}{Claro, é a melhor chance que a humanidade tem de sobreviver.}
+{122}{}{Uau! Acho que você pode se meter em muita
+ encrenca. Por favor, não fique perto de mim.}
+{123}{}{Dá licença, estamos conversando aqui!}

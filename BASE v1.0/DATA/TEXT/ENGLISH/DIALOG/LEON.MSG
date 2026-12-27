@@ -1,0 +1,5 @@
+{100}{}{Você vê Leone.}
+{101}{}{Se quer companhia, alugue uma puta. Estou ocupado.}
+{102}{}{Não até o chefe mandar. É só ignorar que ele vai embora.}
+{103}{}{Não até o chefe mandar. É só ignorar que ela vai embora.}
+{105}{}{Dá um tempo. Qualquer um pode arrebentar um joelho ou quebrar uns dedos. Só que isso não choca mais as pessoas como antes.}

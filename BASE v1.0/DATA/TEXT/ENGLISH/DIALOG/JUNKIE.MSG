@@ -1,0 +1,4 @@
+{100}{}{Você vê um drogado.}
+{101}{}{Olha só as cores!}
+{102}{}{Ohhhhh uauuuuuu! Estou comendo a minha própria cara...}
+{103}{}{Mamãe?}

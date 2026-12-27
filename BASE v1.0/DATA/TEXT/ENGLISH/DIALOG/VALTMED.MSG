@@ -1,0 +1,3 @@
+{100}{}{Este é o Laboratório Médico de Emergência da Vault--EML. Ele
+ existe para que todos os ferimentos e doenças graves possam ser
+ tratados. Deve haver um médico de plantão 24 horas por dia.}

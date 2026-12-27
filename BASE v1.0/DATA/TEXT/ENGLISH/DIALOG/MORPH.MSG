@@ -1,0 +1,262 @@
+{100}{}{Você vê Morpheus.}
+{101}{MORP02}{Não me lembro de ter convidado ninguém para o meu
+ quarto. E, no entanto, tenho visita. Por quê?}
+{102}{}{Ah, desculpe. Parece que me perdi.}
+{103}{}{Porque tenho um belo negócio para você...}
+{104}{}{Eu sou }
+{105}{}{. E o seu?}
+{106}{}{Um dos Irmãos me mandou aqui em cima.}
+{107}{}{Mãe?}
+{108}{MORP02A}{Não. Sou o Padre Morte...}
+{109}{MORP03}{Bem, criança, é muito perigoso explorar lugares
+ aos quais você não pertence. Aonde você ia para
+ acabar nos meus aposentos particulares?}
+{110}{}{É a minha primeira vez aqui, e eu estava procurando o banheiro.
+ Um dos outros Sumos Sacerdotes me mandou aqui em cima.}
+{111}{}{Eu estava procurando o confessionário, e um
+ dos Sumos Sacerdotes me mandou aqui em cima.
+ Desculpe mesmo por ter vindo parar aqui!}
+{112}{}{Bom, na verdade não me perdi.}
+{113}{}{Eu estava vindo matar você.}
+{114}{}{Esqueci. Já vou embora.}
+{115}{MORP04}{ Ahh... Heh, heh heh. Deve ter sido o Lasher. Ele adora
+ meter os fiéis em encrenca. É o seu dia de sorte, meu
+ ignorante amiguinho. Você pode sair agora sem incidentes. }
+{116}{MORP04A}{ Você foi avisado. Guardas! }
+{117}{MORP05A}{ Você mente pateticamente. Diga-me o verdadeiro motivo de
+ estar aqui agora... antes que eu mande esfolar você vivo. }
+{118}{}{Não, é sério! Eu me perdi!}
+{119}{}{Tudo bem, você me pegou. Vim oferecer um acordo.}
+{120}{}{Só estou dando uma olhada.}
+{121}{MORP06}{ Desconfio que você seja um espião enviado
+ pelos Seguidores. Posso estar enganado, mas
+ não corro riscos. Você deve ser eliminado. }
+{122}{MORP07}{ O que você poderia ter para me oferecer? }
+{123}{}{Sou de uma Vault. Você sabe o que é isso, certo?}
+{124}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
+{125}{}{O Mestre me mandou aqui. Ele quer que eu espione você.}
+{126}{morp08}{Continue.}
+{127}{}{Eu gostaria de dar ao seu mestre algumas
+ informações sobre a minha Vault.}
+{128}{}{Tenho informações para o Mestre sobre a minha Vault.}
+{129}{}{Não tão depressa. Quero saber o que posso ganhar pelas minhas informações.}
+{130}{MORP09}{ Eu não tenho mestre, seu imbecil! }
+{131}{}{Então como você chama o Mestre? Ele não controla você?}
+{132}{}{Pois parece mesmo que o Mestre controla você.}
+{133}{}{Ei. Olhe os insultos!!}
+{134}{}{Parece que toquei num ponto sensível.}
+{135}{MORP10}{ Ninguém me controla. Ele
+ e eu somos... sócios. }
+{136}{}{É, tá bom. Você é um cachorrinho de coleira curta.}
+{137}{}{Não importa. Tenho informações
+ sobre uma Vault que ele ia querer.}
+{138}{}{Ele dá as ordens, certo? E
+ você obedece sem questionar.}
+{139}{MORP11}{ Não tolero
+ insultos. Guardas! }
+{140}{MORP12}{ Certo. Vou levar você ao Mestre. Mas,
+ se estiver mentindo, ele vai saber. }
+{141}{}{Tá, tudo bem.}
+{142}{}{Você não vai me levar a lugar nenhum!}
+{143}{MORP13}{ Isso não é da sua conta. Mas, se você é mesmo de uma
+ Vault, o Mestre vai descobrir. Guardas! Venha comigo.}
+{144}{MORP14}{Pode ficar com a sua vida. Agora, diga-me o que sabe. }
+{145}{}{Sou de uma Vault, e estou disposto
+ a dar a localização ao Mestre.}
+{146}{}{Ou o quê?}
+{147}{}{Não vou contar nada a você.}
+{148}{MORP15}{ Não? Então vou arrancar a informação de você. Guardas! }
+{149}{MORP16}{ E quem seriam os meus inimigos? }
+{150}{}{Bom, os Seguidores, para começar.}
+{151}{}{De onde estou, parece que é todo mundo.}
+{152}{MORP17}{ Diga-me o que sabe. }
+{153}{}{Acho que não. Leve-me ao Mestre. A ele eu conto.}
+{154}{}{Digamos que sei de algo que pode ajudar você contra eles.}
+{155}{MORP18}{ Dê-me a informação, ou terá uma morte lenta... e arrastada. }
+{156}{}{Acha que o Mestre ficaria feliz se você matasse um morador da Vault?}
+{157}{}{Só falo com o Mestre.}
+{158}{MORP19}{ Ahh... Então é você o morador da Vault de quem tenho ouvido
+ falar. Surpreso? Tenho as minhas fontes. Agora vou levar você
+ como presente ao Mestre. Ele vai ficar muito satisfeito. }
+{159}{}{Que tal nós tirarmos você daqui dentro de um saco, em vez disso?}
+{160}{}{E eu também.}
+{161}{MORP20}{ Um espião? Que tolice a sua. Vai ser difícil fazer
+ o relatório a ele depois de morto, não vai? }
+{162}{MORP21}{ Você mente mal. Agora,
+ diga-me o que quer. }
+{163}{}{Sou de uma Vault. Você sabe o que é isso, certo?}
+{164}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
+{165}{MORP23}{ Que surpresa. Agora diga-me
+ por que está aqui. }
+{166}{}{Sou de uma Vault, e estou disposto a dar a localização ao Mestre.}
+{167}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
+{168}{}{Você não intimida muito.}
+{169}{}{Não vou contar nada a você.}
+{170}{MORP24}{ Ah, é mesmo? E como pretende fazer isso? Com a sua
+ inteligência estonteante e a sua língua afiada? }
+{171}{}{Não, com isto...}
+{172}{}{Contra você, isso seria fácil demais. Vou pelo caminho mais desafiador.}
+{173}{}{Acho que uma bala na cabeça resolve.}
+{174}{MORP26}{ Eis o seu acordo: diga-me o que sabe, e poderá
+ sair daqui andando com as duas pernas.}
+{175}{}{Sou de uma Vault, e estou disposto a dar a localização ao Mestre.}
+{176}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
+{177}{}{Você não intimida muito.}
+{178}{}{Não vou contar nada a você.}
+{179}{MORP27}{ Quem faz as perguntas sou eu, não você.
+ Agora, diga-me o que está fazendo aqui. }
+{180}{}{Só me perdi.}
+{181}{}{Vim propor um acordo.}
+{182}{morp28}{Sim?}
+{183}{}{Oi. Entrei há pouco para os Filhos e queria
+ saber se posso fazer umas perguntas.}
+{184}{}{Deixa pra lá.}
+{185}{}{Nuhhh?}
+{186}{morp29}{É claro, criança.}
+{187}{}{Obrigado(a)...}
+{188}{}{Deixa pra lá.}
+{189}{}{Quais são os planos dos Filhos?}
+{190}{}{Mudei de ideia. Chega de perguntas.}
+{191}{}{O que você diria se eu contasse que sou de uma Vault?}
+{192}{MORP31}{ Os nossos planos? Somos os mensageiros da evolução, criança. Seguimos
+ o Mestre em sua busca sem fim para curar a terra e as pessoas.}
+{193}{}{É mesmo? E que tipo de evolução você ensina?}
+{194}{}{Que tipo de cura?}
+{195}{MORP32}{ Sabemos que há um nível mais alto, um lugar glorioso que a humanidade
+ deve se esforçar para alcançar. O nosso objetivo é encontrar uma vida
+ melhor, mais plena do que a atual, marcada pela privação e pelo conflito. }
+{196}{}{Está brincando, certo?}
+{197}{}{E vocês encontraram esse nível mais alto?}
+{198}{MORP33}{[Com raiva]Ora, seu!...[Com calma]Está perdoado. Nem todos são
+ capazes de ver a luz. Mas diga-me, criança, por que se juntou a nós? }
+{199}{}{Eu tinha que ver se isto era mesmo a piada que me contaram. Agora eu sei.}
+{200}{}{Desculpe. Acho que passei dos limites.}
+{201}{morp34}{Você não sabe de nada.}
+{202}{MORP35}{ Sim, passou, mas está perdoado.
+ Agora, se não há mais perguntas,
+ tenho trabalho a fazer. }
+{203}{}{Na verdade, tenho mais algumas.}
+{204}{}{Não, obrigado(a).}
+{205}{MORP36}{ É claro. Por favor. Continue.}
+{206}{MORP37}{ Sim, mas está... perdoado.
+ Vá em paz, criança. }
+{207}{MORP38}{ Não, mas, com fé e esperança, temos certeza
+ de que vamos encontrá-lo. Mas você já
+ devia saber de tudo isso, criança.}
+{208}{}{Eu sei, mas só mais algumas perguntas, por favor.}
+{209}{}{Eu sei. Adeus.}
+{210}{MORP39}{ Para começar, curamos o corpo físico. Você certamente já viu os nossos
+ hospitais. Depois oferecemos esperança e cura para o espírito. }
+{211}{}{Uau. Quase acreditei. Você é bom!}
+{212}{}{Onde ficam esses hospitais?}
+{213}{MORP40}{ O nosso glorioso esforço acaba de chegar a Adytum e, é
+ claro, o Hub resplandece com o nosso trabalho lá. Mas
+ tenho a sensação de que você quer perguntar mais. }
+{214}{MORP41}{ Estes são dias maravilhosos. Junktown agora se junta
+ a Adytum e ao Hub em nossa busca para salvar corpo
+ e alma. Quer saber mais alguma coisa, criança? }
+{215}{}{Para falar a verdade...}
+{216}{}{Nada. Tenho que ir.}
+{217}{MORP42}{ A visão dos Filhos agora se estende de Adytum ao Hub e a Junktown,
+ e já acaricia suavemente Shady Sands. Por que a pergunta? }
+{218}{}{Só curiosidade. Posso fazer mais algumas perguntas?}
+{219}{}{Nada. Tenho que ir.}
+{220}{MORP42A}{ Você é o quê? }
+{221}{}{Você me ouviu. Leve-me ao Mestre agora!}
+{222}{MORP42B}{ Ahn, sim. Bem. Por
+ favor, siga-me. }
+{223}{MORP42C}{ Ah, criança, você não diz coisa com coisa. Por
+ favor, procure um dos nossos médicos e peça ajuda. }
+{224}{MORP45}{ Criança, fale com o Lasher.
+ Ele vai ajudar com isso. }
+{225}{MORP46}{ Eu disse... }
+{226}{MORP47}{ Está com problema de
+ ouvido? Eu disse...}
+{227}{MORP48}{ Não vou me repetir! }
+{228}{MORP49}{ Não vou dizer isso de novo! }
+{229}{MORP50}{Os Nightkin vieram até nós há algum tempo. Podem ser mutantes
+ horrendos, mas são extremamente leais aos Filhos. Como todos nós.}
+{230}{MORP51}{Foi ele quem me trouxe a visão da Unidade, e é
+ ele quem trará a paz a esta terra atormentada.}
+{231}{MORP52}{Criança, você devia conhecer o
+ Auditório. É onde faço os meus sermões. }
+{232}{MORP53}{Não se preocupe com isso. Só os Sumos Sacerdotes podem entrar. }
+{233}{MORP54}{Sou apenas um humilde servo da Unidade. }
+{234}{MORP55}{Somos os sumos sacerdotes do grande Deus Sombrio. Treze de nós têm a
+ bênção de transmitir as suas poderosas palavras aos demais Filhos. }
+{235}{MORP56}{Não faço ideia do que você está falando. }
+{236}{MORP57}{Os hospitais dos Filhos da Catedral oferecem o melhor atendimento em toda
+ esta terra arrasada e dividida. Esse atendimento é vital para a Unidade.}
+{237}{MORP58}{A Unidade é a nossa busca por um nível mais alto de vida e pela união com o nosso semelhante. }
+{238}{MORP59}{É outro Sumo Sacerdote. Passa boa parte do tempo nos estudos. }
+{239}{MORP60}{O meu coração sangra por eles. Foram levados por um falso caminho. Não sabem
+ que os seus esforços só trarão dor e sofrimento aos seus semelhantes.}
+{240}{MORP61}{Nicole é a infeliz e confusa líder
+ dos Seguidores do Apocalipse. }
+{241}{MORP62}{Adytum é a cidade a nordeste de nós. }
+{242}{MORP63}{Isso não é importante. }
+{243}{MORP64}{Isso não é nada. Você pode perguntar outra coisa. }
+{244}{morp65}{Nada com que se preocupar.}
+{245}{}{Mestre, creio que o senhor vai gostar disto...}
+{500}{}{Você ganha 1000 pontos de experiência por destruir o líder dos Filhos da Catedral.}
+
+
+# Morpheus Tell-Me-Abouts generic responses
+{980}{MORP63}{Isso não é importante. }
+{981}{MORP64}{Isso não é nada. Você pode perguntar outra coisa. }
+{982}{morp65}{Nada com que se preocupar.}
+
+
+#
+# Morpheus Tell-Me-Abouts
+#
+
+
+{1000}{}{Nightkin}
+{1001}{}{Mestre}
+{1002}{}{Auditorio}
+{1003}{}{Santuario}
+{1004}{}{Morpheus}
+{1005}{}{Ordem}
+{1006}{}{Caravanas}
+{1007}{}{Hospitais}
+{1008}{}{Unidade}
+{1009}{}{Lasher}
+{1010}{}{Seguidores}
+{1011}{}{Nicole}
+{1012}{}{Adytum}
+{1013}{}{Apocalipse}
+{1014}{}{Mutantes}
+{1015}{}{Chama Sagrada}
+{1016}{}{Filhos}
+{1017}{}{Base}
+{1018}{}{Chip}
+
+{1100}{MORP50}{Os Nightkin vieram até nós há algum tempo. Podem ser mutantes
+ horrendos, mas são extremamente leais aos Filhos. Como todos nós.}
+{1101}{MORP51}{Foi ele quem me trouxe a visão da Unidade, e é
+ ele quem trará a paz a esta terra atormentada.}
+{1102}{MORP52}{Criança, você devia conhecer o
+ Auditório. É onde faço os meus sermões. }
+{1103}{MORP53}{Não se preocupe com isso. Só os Sumos Sacerdotes podem entrar. }
+{1104}{MORP54}{Sou apenas um humilde servo da Unidade. }
+{1105}{MORP55}{Somos os sumos sacerdotes do grande Deus Sombrio. Treze de nós têm a
+ bênção de transmitir as suas poderosas palavras aos demais Filhos. }
+{1106}{MORP56}{Não faço ideia do que você está falando. }
+{1107}{MORP57}{Os hospitais dos Filhos da Catedral oferecem o melhor atendimento em toda
+ esta terra arrasada e dividida. Esse atendimento é vital para a Unidade.}
+{1108}{MORP58}{A Unidade é a nossa busca por um nível mais alto de vida e pela união com o nosso semelhante. }
+{1109}{MORP59}{É outro Sumo Sacerdote. Passa boa parte do tempo nos estudos. }
+{1110}{MORP60}{O meu coração sangra por eles. Foram levados por um falso caminho. Não sabem
+ que os seus esforços só trarão dor e sofrimento aos seus semelhantes.}
+{1111}{MORP61}{Nicole é a infeliz e confusa líder
+ dos Seguidores do Apocalipse. }
+{1112}{MORP62}{Adytum é a cidade a nordeste de nós. }
+{1113}{MORP60}{O meu coração sangra por eles. Foram levados por um falso caminho. Não sabem
+ que os seus esforços só trarão dor e sofrimento aos seus semelhantes.}
+{1114}{MORP50}{Os Nightkin vieram até nós há algum tempo. Podem ser mutantes
+ horrendos, mas são extremamente leais aos Filhos. Como todos nós.}
+{1015}{morp65}{Nada com que se preocupar.}
+{1016}{morp65}{Nada com que se preocupar.}
+{1017}{morp65}{Nada com que se preocupar.}
+{1018}{morp65}{Nada com que se preocupar.}

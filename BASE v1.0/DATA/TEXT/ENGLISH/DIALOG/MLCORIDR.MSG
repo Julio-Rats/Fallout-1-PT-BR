@@ -1,0 +1,25 @@
+{100}{}{Os pelos da sua nuca se arrepiam. Você sente algo vindo
+ do corredor à frente. A bile sobe quando você reconhece
+ a massa de carne adiante: partes humanas na própria parede.
+ O pior é que ela está se movendo, chamando você.}
+{101}{}{O seu nariz começa a sangrar. Você ouve vozes na
+ cabeça. Elas chamam o seu nome. A escuridão toma os
+ seus olhos por um momento, mas você se recupera.}
+{102}{}{Uma voz chama você. Você vira a cabeça e vê a imagem de
+ uma amiga esquecida, obviamente morta. Vermes caem do
+ queixo podre dela enquanto a sua dor de cabeça aumenta.}
+{103}{}{Está ficando mais difícil avançar. O seu pé parece colado ao chão.
+ Você olha para baixo, e a carne do chão está subindo pela sua perna.
+ Dentes roem os seus joelhos. E a sua dor de cabeça só piora.}
+{104}{}{Algo chama a sua atenção, um movimento rápido no teto,
+ e então uma lasca de osso perfura o seu olho! Com ela
+ vêm os pensamentos dos mortos e dos torturados!}
+{105}{}{A dor na sua cabeça é enlouquecedora. Você sente os pecados
+ dos outros banharem a sua alma. E piora quando os seus
+ pecados respondem a eles. Como loucos, eles lutam pela sua
+ psique e, no processo, despedaçam a sua personalidade.}
+{106}{}{A sua cabeça pulsa com os pensamentos invasivos dos outros. A dor
+ cresce e cresce. De repente, como se nunca tivesse existido, a dor
+ some. Você cai no chão e chora. Mas algo não parece certo.}
+{107}{}{A dor na sua cabeça não parece tão forte quanto antes. Os
+ efeitos deste estranho corredor não parecem tão intensos.}

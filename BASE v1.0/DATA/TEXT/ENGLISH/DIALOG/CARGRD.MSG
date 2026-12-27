@@ -1,0 +1,60 @@
+{100}{}{Você vê um Guarda da Caravana.}
+{101}{}{Não acredito que perdemos o chefe. Quer voltar com
+ a gente? Ainda podemos pagar as 400 tampinhas.}
+{102}{}{É uma pena ter perdido o Condutor; o Rutger não vai
+ gostar nem um pouco. Se quiser, ainda podemos pagar
+ o mesmo para você voltar com a gente para o Hub.}
+{103}{}{Você volta com a gente? Eu conduzo
+ este troço. O pagamento é o mesmo.}
+{104}{}{Bom, não sei você, mas acho que vou esperar outra caravana. Não
+ quero voltar sozinho. Se você quiser voltar, eu vou junto, mas,
+ se eu não sobreviver, você não recebe as 400 tampinhas.}
+{105}{}{Foi bem feio. Se você quiser mesmo, consigo
+ mais 400 tampinhas se voltar comigo para o
+ Hub. É perigoso para uma pessoa só.}
+{106}{}{Você ganha mais 400 tampinhas se conseguir levar a mim e
+ à caravana em segurança de volta ao Hub, mas só se eu
+ sobreviver. Você tem que me dar cobertura se houver luta.}
+{107}{}{Tá, eu vou com você.}
+{108}{}{Não, valeu. Já chega de serviço de guarda.}
+{109}{}{Tuk.}
+{110}{}{Ótimo! Vamos dar o fora daqui!}
+{111}{}{Tá, eu entendo.}
+{112}{}{Eu me viro.}
+{113}{}{Tudo bem.}
+{114}{}{Tudo bem com você?}
+{115}{}{Acho que você precisa descansar.}
+{116}{}{Ahn, acho que você devia ver a Doutora da Irmandade.}
+{117}{}{Perdemos o chefe. Você pode voltar com a
+ gente? Ainda podemos pagar as 400 tampinhas.}
+{118}{}{O nosso Condutor era uma boa pessoa... uma perda terrível. Ainda posso
+ pagar as 400 tampinhas se quiser voltar com a gente para o Hub.}
+{119}{}{Eu levo a gente de volta, se quiser
+ vir. O pagamento é o mesmo.}
+{120}{}{Nossa, não acredito que só sobramos nós dois. Eu vou com você,
+ mas, se eu não sobreviver, você não recebe as 400 tampinhas.}
+{121}{}{Foi bem feio. Se você quiser mesmo, consigo
+ mais 400 tampinhas se voltar comigo para o
+ Hub. É perigoso demais para uma pessoa só.}
+{122}{}{Você ganha mais 400 tampinhas se conseguir levar a mim e
+ à caravana em segurança de volta ao Hub, mas só se eu
+ sobreviver. Você tem que me dar cobertura se houver luta.}
+{123}{}{Então, mudou de ideia?}
+{124}{}{Sim, aceito o trabalho.}
+{125}{}{Não.}
+{126}{}{Hra?}
+{127}{}{Desculpe, não vamos voltar para o Hub hoje.}
+{128}{}{Hum, desculpe. Acho que não precisamos de você na viagem de volta.}
+{129}{}{Fale com o nosso Condutor da Caravana se quiser ser contratado.}
+{130}{}{Oi. Se está procurando trabalho, fale
+ com o nosso Condutor da Caravana.}
+{131}{}{Ora, olá.}
+{132}{}{Desculpe, não posso falar.}
+{133}{}{Vai voltar para o Hub com a gente?}
+{134}{}{Adoro trabalhar em caravana, muita ação e muitas tampinhas.}
+{135}{}{É ótimo trabalhar para a Far Go Traders.}
+{136}{}{Gosto de trabalhar para a Far Go Traders; eles não correm riscos idiotas.}
+{137}{}{As caravanas da Caravana Carmesim são as melhores.}
+{138}{}{A Caravana Carmesim paga tão bem que vou me aposentar em um ano.}
+{139}{}{Fale com o outro guarda se quiser voltar com a gente.}  
+{140}{}{Aqui estão as suas tampinhas. Uma ajuda na volta viria a calhar, se você puder.}

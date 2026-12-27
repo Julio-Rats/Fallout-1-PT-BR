@@ -1,0 +1,21 @@
+{100}{}{Você vê um estudioso dos Seguidores do Apocalipse.}
+{101}{}{Silêncio, por favor, estou tentando estudar.}
+{102}{}{Buscamos conhecimento para nos proteger dos Filhos.}
+{103}{}{Nicole diz que conhecer nossos inimigos vai nos ajudar a vencer.}
+{104}{}{Olá.}
+{105}{}{Boas-vindas aos Seguidores do Apocalipse. Por favor, respeite a santidade da nossa Biblioteca.}
+{106}{}{Um Glorioso Dia para você.}
+{107}{}{Todo conhecimento é sagrado.}
+{108}{}{Precisamos nos proteger.}
+{109}{}{Quem sabe o que acontece debaixo da Catedral dos Filhos?}
+{110}{}{Conhecimento é vida.}
+{111}{}{Nicole nos ajuda a entender a santidade do conhecimento.}
+{112}{}{Nicole nos inspira a ressuscitar o que se perdeu.}
+{113}{}{Preciso encontrar aquele livro para a Nicole.}
+{114}{}{Katja deve estar por aqui em algum lugar. Katja!}
+{115}{}{Os Filhos foram expulsos da Catedral.}
+{116}{}{Foi você, não foi?}
+{117}{}{Agora podemos buscar com segurança o conhecimento necessário para reconstruir a civilização.}
+{118}{}{Não é glorioso que os Filhos não sejam mais uma ameaça?}
+{119}{}{Um Glorioso Dia para você.}
+

@@ -1,0 +1,13 @@
+{100}{}{Você vê um Cliente da Caravana.}
+{101}{}{Eles nunca têm o que eu quero.}
+{102}{}{Acho que a variedade está piorando.}
+{103}{}{Desculpe, não posso falar com gente de fora.}
+{104}{}{Nunca encontro o que eu quero.}
+{105}{}{Se você vir algum Redalek, me avise.}
+{106}{}{Esses preços estão passando dos limites.}
+{107}{}{Que bom que aqueles Mercadores de Água não vêm mais aqui.}
+{108}{}{Fale com Cabbot ou Darrell se tiver perguntas.}
+{109}{}{Quem recebe as pessoas é o Cabbot. Você devia falar com ele ou com o Darrell.}
+{110}{}{Prefiro a variedade da Caravana Carmesim.}
+{111}{}{O pessoal da Far Go Traders não é simpático?}
+{112}{}{A Caravana Carmesim é vulgar demais para mim.}

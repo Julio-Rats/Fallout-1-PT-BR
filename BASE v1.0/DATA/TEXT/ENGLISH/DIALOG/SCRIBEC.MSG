@@ -1,0 +1,7 @@
+{100}{}{Escriba}
+{101}{}{Saudações, Irmão }
+{102}{}{. Por que não se junta a nós na meditação?}
+{103}{}{Desculpe, Irmão }
+{104}{}{. Estamos meditando.}
+{105}{}{A tecnologia precisa ser preservada.}
+{106}{}{A meditação acalma o espírito e clareia a mente.}

@@ -1,0 +1,22 @@
+{100}{}{Você vê um carroceiro.}
+{101}{}{Hoje vai ser um dia longo!}
+{102}{}{Não estou com a menor vontade de trabalhar hoje.}
+{103}{}{Tomara que a gente não seja atacado... ou coisa pior.}
+{104}{}{Desculpe, não precisamos de mais guardas... eu acho.}
+{105}{}{Desculpe, estamos com a equipe completa.}
+{106}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+{107}{}{Tomara que a gente venda tudo.}
+{108}{}{Mal posso esperar para a gente terminar.}
+{109}{}{Estou pronto para arrebentar umas caras.}
+{110}{}{Já estamos indo!}
+{111}{}{Fez calor de verdade hoje.}
+{112}{}{Puxa, que sede.}
+{113}{}{Que dia é hoje?}
+{114}{}{Vou para o Falcão assim que terminar!}
+{115}{}{Desculpe, acabamos de voltar de uma rota.}
+{116}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+{117}{}{Hoje é dia de pagamento!}
+{118}{}{Vou direto para o Bob!}
+{119}{}{Tenho que pagar o empréstimo hoje!}
+{120}{}{Estou tão cansado.}
+{121}{}{Que viagem longa!}

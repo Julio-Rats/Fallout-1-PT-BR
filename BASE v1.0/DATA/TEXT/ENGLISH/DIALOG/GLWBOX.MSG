@@ -1,0 +1,8 @@
+{100}{}{Este parece ser o baú de alguns guardas.}
+{101}{}{Você arromba a fechadura da caixa.}
+{102}{}{Você não consegue arrombar a fechadura do cofre.}
+{103}{}{Este item é inútil no cofre.}
+{104}{}{A caixa está trancada.}
+{105}{}{Você arromba a fechadura da caixa.}
+{106}{}{Você não consegue arrombar a fechadura da caixa.}
+{107}{}{Esta habilidade é inútil na caixa.}

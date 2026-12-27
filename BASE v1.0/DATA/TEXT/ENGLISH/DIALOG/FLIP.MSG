@@ -1,0 +1,27 @@
+{100}{}{Você vê Flip.}
+{101}{}{Você vê um mutante enorme.}
+{102}{}{Arrrghhh! Morra, infiel!}
+{103}{}{Você devia estar na sala de controle. Não se demore.}
+{104}{}{Então, um humano. Que interessante. Você virá
+ comigo até o Tenente, ou morrerá aqui mesmo.}
+{105}{}{Nunca!}
+{106}{}{Tá, eu desisto. Vamos.}
+{107}{}{Lop!}
+{108}{}{Excelente. Venha comigo se quiser viver.}
+{109}{}{Tá. Vamos.}
+{110}{}{Depois de você.}
+{111}{}{Você me acha imbecil, como muitos da minha espécie. Está
+ redondamente enganado. É um problema terminal, pelo que entendo.}
+{112}{}{Nos encontramos de novo. Desta vez você não me escapa.}
+{113}{}{Não chegue perto dela! Eu mato você primeiro!}
+{114}{}{Flip, quando eu vou sair daqui?}
+{115}{}{Em breve. Muito em breve. A sua hora está chegando.}
+{116}{}{Mal posso esperar para ficarmos juntos de novo.}
+{117}{}{Você não vai se arrepender da sua decisão, minha querida. A imersão é dolorosa...}
+{118}{}{Não muito, espero.}
+{119}{}{O VEF é muito doloroso, mas você vai sobreviver.}
+{120}{}{E vai se juntar a nós. De corpo e alma.}
+{121}{}{Vamos ficar juntos de novo?}
+{122}{}{Sim, minha querida. Sim.}
+{123}{}{Eu te amo.}
+{124}{}{E eu amo você.}

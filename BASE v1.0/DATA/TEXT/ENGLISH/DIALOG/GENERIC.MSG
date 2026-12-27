@@ -1,0 +1,28 @@
+{100}{}{O que você quer?}
+{101}{}{Me deixe em paz.}
+{102}{}{O quê?}
+{103}{}{Não mexa nas minhas coisas.}
+{104}{}{Oi.}
+{105}{}{Arrrr!}
+{106}{}{Grrrrr!}
+{107}{}{Uungh.}
+{108}{}{Uhh.}
+{109}{}{Ei, você soube que apagaram o Set?}
+{110}{}{O Set morreu. O Set morreu. O Set morreu...}
+{111}{}{Tem água suficiente para todo
+ mundo. O Set garante isso.}
+{112}{}{Ouvi dizer que expulsaram os mutantes da cidade.}
+{113}{}{Desde que os mutantes foram embora, está melhor.}
+{114}{}{Olá.}
+{200}{}{Você examina a pobre criatura, mas não
+ consegue descobrir o que a deixou assim.}
+{201}{}{Parece ter sido humana um dia, ou pelo menos
+ descender de humanos. Você supõe que a deterioração
+ do corpo se deva a ácido ou radiação.}
+{202}{}{O corpo do humanoide parece ter recebido muita radiação,
+ mas ainda funciona. Embora tenha sido humano um dia,
+ parece ter voltado a um modo de vida mais animalesco.}
+{203}{}{O corpo do humanoide parece ter recebido muita radiação, e
+ boa parte dos músculos e do cérebro parece ter se deteriorado.
+ No entanto, indicadores genéticos levam você a crer que ele
+ descende, como você, daqueles que entraram nas Vaults.}

@@ -1,0 +1,17 @@
+{100}{}{Você vê um computador com um brilho fraco.}
+{101}{}{Há um fiapo de energia chegando. A maior parte da
+ energia parece ter sido desviada para manter os
+ poucos sistemas que ainda funcionam pela metade.}
+{102}{}{Você não nota nada de anormal.}
+{103}{}{Este computador está fazendo um zumbido estranho.}
+{104}{}{Um monitor ligado a este computador exibe
+ sem parar as palavras 'Falha de sistema.'.}
+{105}{}{Este computador parece ter sido atacado por um ghoul.}
+{106}{}{Luzes piscam neste computador, mas parecem aleatórias para você.}
+{107}{}{Este computador lhe dá um choque inofensivo quando você o toca.}
+{108}{}{Ao examiná-lo, você nota que este
+ computador serviu de toca para ratos.}
+{109}{}{Números aleatórios aparecem numa tela ligada a este sistema.}
+{110}{}{Este computador está fazendo o pior barulho que você
+ já ouviu. A palavra 'Jared' aparece no monitor.}
+{111}{}{Metade deste computador está preta e carbonizada por um incêndio antigo.}

@@ -1,0 +1,6 @@
+{100}{}{Há algo estranho naquela parte do piso.}
+{101}{}{Você não nota nada de especial.}
+{102}{}{Um alarme soa ao longe.}
+{103}{}{Há algum tipo de sensor aos seus pés.}
+{104}{}{Você desarma o sensor.}
+{105}{}{Você não consegue desarmar o sensor.}

@@ -1,0 +1,17 @@
+{100}{}{Você vê o Iniciado Ronald, dos Filhos da Catedral.}
+{101}{}{Você vê a Iniciada Caroline, dos Filhos da Catedral.}
+{102}{}{Você vê o Iniciado Myles, dos Filhos da Catedral.}
+{103}{}{Você vê a Iniciada Alisha, dos Filhos da Catedral.}
+{104}{}{Você vê o Iniciado Thomas, dos Filhos da Catedral.}
+{105}{}{Você vê o Iniciado Gabriel, dos Filhos da Catedral.}
+{106}{}{Você vê a Iniciada Charlene, dos Filhos da Catedral.}
+{107}{}{Você vê o Iniciado Ekdar, dos Filhos da Catedral.}
+{108}{}{Você vê o Iniciado Hopper, dos Filhos da Catedral.}
+{109}{}{Você vê o Iniciado Radek, dos Filhos da Catedral.}
+{110}{}{Aqueles Seguidores fracassados foram fáceis de matar.}
+{111}{}{Agora que os Seguidores estão fora do caminho, a reconstrução pode começar.}
+{112}{}{Ao fim desta busca, espero ser Escriba ou Erudito.}
+{113}{}{Um dia serei Erudito e sairei pregando a Unidade.}
+{114}{}{Orfeo é uma pessoa difícil de se trabalhar.}
+{115}{}{Ainda tenho medo dos Nightkin.}
+{116}{}{Os Anciões disseram que os Nightkin são nossos aliados.}

@@ -1,0 +1,5 @@
+{100}{}{Esta pessoa parece ter sido da Irmandade do Aço.}
+{101}{}{Você se pergunta por que esta pessoa de metal está aqui.}
+{102}{}{Esta pessoa parece ter sido morta por altas doses de radiação.}
+{103}{}{Você não consegue determinar o que causou a morte desta pessoa.}
+{104}{}{Esta habilidade não revela mais nenhuma informação sobre esta pessoa.}

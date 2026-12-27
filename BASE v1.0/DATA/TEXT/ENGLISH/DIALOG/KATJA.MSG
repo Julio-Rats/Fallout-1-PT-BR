@@ -1,0 +1,277 @@
+{100}{}{Você vê uma jovem esguia de rosto sujo e roupas escuras.}
+{101}{}{Você vê Katja, a ladra.}
+{102}{}{Você não é daqui. Quem é você?}
+
+# TRANSLATION NOTE
+# The player-character's name is inserted between lines 103 and 104 by the code.
+
+{103}{}{O nome é }
+{104}{}{.}
+{105}{}{Estou só viajando.}
+{106}{}{Eu poderia perguntar o mesmo a você.}
+{107}{}{E o que, posso saber, você está fazendo no Boneyard?}
+{108}{}{Você faz muitas perguntas.}
+{109}{}{Primeiro me diga quem é você.}
+{110}{}{Só estou explorando por aí.}
+{111}{}{Estou procurando outro Chip de Água para a minha Vault.}
+{112}{}{Aqui fora, a gente aprende a ter cuidado. E então, o que você faz aqui?}
+{113}{}{Tudo bem, é justo. Eu me chamo Katja. Que diferença isso faz para você?}
+{114}{}{Por que tanta hostilidade?}
+{115}{}{Ei, se vai ser grosseira, então até mais.}
+{116}{}{Estou em busca de informações. Você pode ajudar?}
+{117}{}{Poderia, mas quem está no meu território é você,
+ não o contrário. Então fale logo ou cale a boca.}
+{118}{}{Não importa, só estou viajando. Preciso de umas informações.}
+{119}{}{Um chip de purificação de água? Desculpe, não sei nada sobre
+ isso. Não se vê muita tecnologia desse tipo aqui no Boneyard,
+ a não ser, talvez, as coisas em que o Miles trabalha.}
+{120}{}{Bom, valeu mesmo assim.}
+{121}{}{Miles? Onde posso encontrá-lo, e será que ele ajudaria?}
+{122}{}{Então pode me falar mais sobre o Boneyard?}
+{123}{}{Só viajando. Essa eu já ouvi antes. Ninguém vem ao Boneyard, a não
+ ser aqueles mercadores do Hub e gente que procura uma morte rápida
+ nas mãos das gangues. O que você veio fazer aqui de verdade?}
+{124}{}{Você tem razão. Estou procurando um chip de purificação de água.}
+{125}{}{Não preciso contar nada a você.}
+{126}{}{Pode apostar. Mas isso vale para os dois lados.}
+{127}{}{Talvez. Você com certeza não é um daqueles
+ esfaqueadores das gangues. O que você quer?}
+{128}{}{Estou procurando um chip de purificação de água.}
+{129}{}{Preciso de mais informações sobre o Boneyard.}
+{130}{}{Preciso saber sobre a área em volta desta cidade.}
+{131}{}{O que você pode me dizer sobre os Blades?}
+{132}{}{O que você pode me dizer sobre os Rippers?}
+{133}{}{O que você pode me dizer sobre os Gun Runners?}
+{134}{}{O que você pode me dizer sobre os Seguidores?}
+{135}{}{O que você pode me dizer sobre Adytum?}
+{136}{}{Bom, foi legal conversar. Tenho que ir.}
+{137}{}{O Miles mora em Adytum. É um cientista, trabalha mais com química. Se
+ alguém consegue arrumar um Chip de Água ou fazer um igual, é ele.}
+{138}{}{Muito obrigado(a).}
+{139}{}{Adytum é a minha terra natal. Mas é meio chata demais para mim. É
+ uma cidade cercada e autossuficiente no lado sul do Boneyard, mas
+ não tão longe quanto a Catedral. Às vezes negociamos com o Hub.}
+{140}{}{Já lidei com eles antes. Não são tão ruins, para uma gangue. Têm
+ um esconderijo num velho clube, com alguns postos avançados. Se
+ tomar cuidado, talvez até consiga fazer alguns deles falarem.}
+{141}{}{Os Rippers são simplesmente ferozes. São um bando de filhos de primos que se
+ deliciam com tortura e assassinato. Fico longe deles, e você também devia ficar.
+ Eles chegaram a pôr minas terrestres em volta da fortaleza deles, porra.}
+{142}{}{Os Gun Runners eram uma gangue de verdade, mas amoleceram.
+ Começaram um negócio em que revendem armas que tiram das
+ vítimas ou compram do Hub. Como ninguém aqui se anima a ir
+ até o Hub, eles faturam bem, embora os preços sejam altos.}
+{143}{}{Os Seguidores do Apocalipse são um grupo de pregadores da paz que mora
+ numa grande biblioteca perto do coração do Boneyard. Por que ainda não
+ acabaram com eles, eu não sei dizer. São péssimos de briga e não entendem
+ nada do mundo real, mas, fora isso, são educados e instruídos.}
+{144}{}{O Boneyard é um lugar bem hostil. Nunca tive a oportunidade de sair daqui,
+ mas acho que a aproveitaria. Vejamos... logo ao sul daqui fica a Catedral.
+ Tem uma espécie de seita lá, mas fico longe deles. Há algo sinistro
+ acontecendo por lá. Também já ouvi falar do centro de comércio chamado
+ Hub, e as caravanas aparecem de vez em quando, mas nunca estive lá.}
+{145}{}{Eu também não pretendo ficar neste lugar por muito mais tempo.}
+{146}{}{Obrigado(a) pela informação.}
+{147}{}{Pode me contar mais alguma coisa?}
+{148}{}{Nem me fale. Se precisar de mais alguém, eu topo. É melhor
+ do que passar o resto da vida neste inferno, certo?}
+{149}{}{Sua companhia é bem-vinda, mas o deserto não é muito mais divertido.}
+{150}{}{Não se preocupe. Valeu mesmo assim.}
+{151}{}{Posso fazer mais algumas perguntas antes?}
+{152}{}{Esta área está tomada pelas três gangues... os
+ Blades, os Rippers e os Gun Runners... e também é
+ o lar dos Seguidores e da minha terra, Adytum.}
+{153}{}{Muito bem, parece que temos umas caras para arrebentar!}
+{154}{}{Olha, 90% das pessoas desta cidade se encaixam em uma ou mais de três categorias:
+ estupradores, assassinos ou ladrões. Eu sou ladra, e você até parece ter
+ educação, então fico desconfiada, tá? Chame de instinto de sobrevivência.}
+{155}{}{Então desculpe por pisar no seu calo. Acho que vou é dar o fora daqui.}
+{156}{}{Bom, posso pelo menos fazer umas perguntas?}
+{157}{}{Eu não sou daqui, então acho que não conto.}
+{158}{}{Tá, mas seja breve.}
+{159}{}{Hum. Acho que não dá para discutir com essa lógica. O que cê quer?}
+{160}{}{Posso fazer umas perguntas?}
+{161}{}{Estou procurando um chip de purificação de água. Você pode ajudar?}
+{162}{}{Valeu mesmo assim, mas já vou indo.}
+{163}{}{O que foi?}
+{164}{}{Pode tentar abrir esta fechadura?}
+{165}{}{Pode dar uma olhada nesta armadilha?}
+{166}{}{Algum conselho?}
+{167}{}{Obrigado(a) pela ajuda. Você já pode ir.}
+{168}{}{Nada ainda. Mas fique por perto.}
+{169}{}{Você de novo? Voltou para quê agora?}
+{170}{}{Só quis parar para dar um oi.}
+{171}{}{Tenho mais algumas perguntas, se você tiver um tempinho.}
+{172}{}{Está destrancada.}
+{173}{}{Tem alguma coisa esquisita naquela estante da
+ parede leste. Parece que esconde alguma coisa.}
+{174}{}{Guarde as suas armas.}
+{175}{}{Odeio cachorros.}
+{176}{}{Essa comida está cheirando bem.}
+{177}{}{Que tipos de habilidade de combate você tem?}
+{178}{}{Aprendi a brigar no tempo que passei no Boneyard. Sou boa com facas e
+ submetralhadoras. As minhas preferidas são as facas de arremesso, claro.}
+{179}{}{Tudo bem, mas não me sinto bem sem uma boa faca.}
+{180}{}{Você ganha 200 pontos de experiência por recrutar Katja, a scav do Boneyard.}
+{181}{}{O que você quer agora?}
+{182}{}{Mudei de ideia. Ainda quero a sua ajuda.}
+{183}{}{Nada. Deixa pra lá.}
+{184}{}{Estou começando a odiar este lugar de verdade.}
+{185}{}{Uau. Eu queria ter uma salsicha e um palito bem comprido.}
+{186}{}{Ai, credo. Acho que vou vomitar.}
+{187}{}{Ei, parece que aquela parede com o rasgo no reboco se mexe.}
+{188}{}{Cuidado com os Deathclaws!}
+{189}{}{Ulalá!}
+{190}{}{Saia!}
+{191}{}{Desculpe, mas eu simplesmente não entendo você. Adeus.}
+
+#
+# Katja tell-me-abouts
+#
+
+{980}{}{Não sei nada sobre isso.}
+{981}{}{Não posso dizer que já ouvi falar disso.}
+{982}{}{Não, nunca ouvi falar disso.}
+
+{1000}{}{Agua}
+{1001}{}{Boneyard}
+{1002}{}{Guerra}
+{1003}{}{Adytum}
+{1004}{}{Seguidores}
+{1005}{}{Catedral}
+{1006}{}{Chip}
+{1007}{}{Garl}
+{1008}{}{Mestre}
+{1009}{}{Unidade}
+{1010}{}{Set}
+{1011}{}{Bacia}
+{1012}{}{Necropolis}
+{1013}{}{Salao}
+{1014}{}{Biblioteca}
+{1015}{}{Supervisor}
+{1016}{}{Medico}
+{1017}{}{Cura}
+{1018}{}{Vault}
+{1019}{}{Vault-13}
+{1020}{}{Vault13}
+{1021}{}{Killian}
+{1022}{}{Gizmo}
+{1023}{}{Junktown}
+{1024}{}{Shady}
+{1025}{}{Sands}
+{1026}{}{Hub}
+{1027}{}{Cassino}
+{1028}{}{Loja}
+{1029}{}{Deathclaw}
+{1030}{}{Exodo}
+{1031}{}{Iniciados}
+{1032}{}{Paladinos}
+{1033}{}{Escribas}
+{1034}{}{Filhos}
+{1036}{}{Irmandade}
+{1037}{}{Tanques}
+{1038}{}{Militar}
+{1039}{}{Base}
+{1041}{}{Apocalipse}
+{1042}{}{Mutantes}
+{1043}{}{Morpheus}
+{1044}{}{Khans}
+{1045}{}{Tandi}
+{1046}{}{Alya}
+{1047}{}{Diana}
+{1048}{}{Gwen}
+{1049}{}{Petrox}
+{1050}{}{Tolya}
+{1051}{}{Bebida}
+{1052}{}{Drogas}
+{1053}{}{Seth}
+{1054}{}{Aradesh}
+{1055}{}{Razlo}
+{1056}{}{Zimmerman}
+{1057}{}{Reguladores}
+{1058}{}{Scavs}
+{1059}{}{Blades}
+{1060}{}{Nicole}
+{1061}{}{Tenente}
+{1062}{}{Psiquicos}
+{1063}{}{Experimentos}
+{1064}{}{Policia}
+{1065}{}{Mercadores}
+
+{1100}{}{Não sei onde você poderia encontrar uma relíquia dessas, de tecnologia antiga.}
+{1101}{}{O Boneyard dos Anjos é tudo o que resta da antiga cidade de Los Angeles.
+ Hoje em dia, está quase todo dividido entre facções em guerra.}
+{1102}{}{A Guerra trouxe miséria e morte ao mundo inteiro. Espero
+ que nada parecido aconteça de novo. Mas, pelo que tenho
+ visto, não há muita esperança para a humanidade.}
+{1103}{}{Adytum era o meu lar, mas aquela gente é paranoica e isolada
+ demais. Nunca vão sobreviver se afastando do mundo.}
+{1104}{}{Os Seguidores do Apocalipse pregam a paz e a
+ tolerância. Pena que isso não funcione neste mundo.}
+{1105}{}{A Catedral é uma construção monumental, a mais ou menos um dia de caminhada ao sul de
+ Adytum. É comandada por uma seita esquisita que adora algum tipo de deus sombrio.}
+{1106}{}{Não sei onde você poderia encontrar uma relíquia dessas, de tecnologia antiga.}
+{1107}{}{Não sei mais sobre isso do que você.}
+{1108}{}{Não sei mais sobre isso do que você.}
+{1109}{}{Não sei mais sobre isso do que você.}
+{1110}{}{Não sei mais sobre isso do que você.}
+{1111}{}{Não sei mais sobre isso do que você.}
+{1112}{}{O quê, a cidade dos mortos? Isso não é um mito?}
+{1113}{}{Não sei mais sobre isso do que você.}
+{1114}{}{Não sei mais sobre isso do que você.}
+{1115}{}{Não sei mais sobre isso do que você.}
+{1116}{}{Os Seguidores têm sempre um médico de plantão.}
+{1117}{}{Você devia procurar o médico dos Seguidores se precisa de cura.}
+{1118}{}{As Vaults não eram tipo uns grandes abrigos subterrâneos?}
+{1119}{}{As Vaults não eram tipo uns grandes abrigos subterrâneos?}
+{1120}{}{As Vaults não eram tipo uns grandes abrigos subterrâneos?}
+{1121}{}{Não sei mais sobre isso do que você.}
+{1122}{}{Não sei mais sobre isso do que você.}
+{1123}{}{Hum, uma cidadezinha ao norte do Hub, eu acho.}
+{1124}{}{Shady o quê?}
+{1125}{}{Shady Sands? Nunca ouvi falar.}
+{1126}{}{O Hub é um enorme centro de comércio, com todo tipo de loja e mercador.}
+{1127}{}{Não sei mais sobre isso do que você.}
+{1128}{}{Os Gun Runners vendem coisas, e há uma loja em Adytum.}
+{1129}{}{Ugh! Os Deathclaws estão por todo o Boneyard. Prefiro
+ nem pensar neles. São enormes e fazem jus ao nome.}
+{1130}{}{Não sei mais sobre isso do que você.}
+{1131}{}{Não sei mais sobre isso do que você.}
+{1132}{}{Não sei mais sobre isso do que você.}
+{1133}{}{Não sei mais sobre isso do que você.}
+{1134}{}{Não gosto de crianças.}
+{1136}{}{Ouvi dizer que são uma espécie de monges da alta tecnologia.}
+{1137}{}{Não sei mais sobre isso do que você.}
+{1138}{}{Não sei mais sobre isso do que você.}
+{1139}{}{Imagino que ainda exista algum resto do antigo exército.}
+{1141}{}{Você quer dizer a grande guerra? Uau, você deve ter
+ vivido numa redoma se não sabe nada sobre isso.}
+{1142}{}{Uma vez vi um rato com três olhos. É mais
+ ou menos tudo o que sei sobre mutantes.}
+{1143}{}{Acho que ele é um Sumo Sacerdote da Catedral ou coisa assim.}
+{1144}{}{Não sei mais sobre isso do que você.}
+{1145}{}{Não sei mais sobre isso do que você.}
+{1146}{}{Não sei mais sobre isso do que você.}
+{1147}{}{Não sei mais sobre isso do que você.}
+{1148}{}{Não sei mais sobre isso do que você.}
+{1149}{}{Não sei mais sobre isso do que você.}
+{1150}{}{Não sei mais sobre isso do que você.}
+{1151}{}{Não, valeu.}
+{1152}{}{Ugh. Não, prefiro não. Já vi um amigo morrer
+ de overdose de Psycho. Não foi bonito.}
+{1153}{}{Não sei mais sobre isso do que você.}
+{1154}{}{Não sei mais sobre isso do que você.}
+{1155}{}{Não sei mais sobre isso do que você.}
+{1156}{}{É o prefeito de Adytum. Um homem justo, embora meio indeciso.}
+{1157}{}{Eles vigiam Adytum e mantêm a cidade sob controle.}
+{1158}{}{Eu era scav. A gente saía à noite e tentava
+ achar coisas úteis nas ruínas do Boneyard. Um
+ trabalho muito perigoso. Mas cansei de Adytum.}
+{1159}{}{São um grupo de renegados que vive fora de Adytum.}
+{1160}{}{É a líder dos Seguidores. Uma mulher
+ inteligente e de bom coração.}
+{1161}{}{Não sei mais sobre isso do que você.}
+{1162}{}{De vez em quando tenho "intuição feminina", se é disso que você está falando.}
+{1163}{}{Não sei mais sobre isso do que você.}
+{1164}{}{Não sei mais sobre isso do que você.}
+{1165}{}{Os mercadores negociam com Adytum de vez em quando e vendem aos Gun Runners.}

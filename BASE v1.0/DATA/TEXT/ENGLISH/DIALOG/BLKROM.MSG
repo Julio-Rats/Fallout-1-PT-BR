@@ -1,0 +1,5 @@
+{100}{}{O entulho se acumulou na entrada. É pesado demais
+ para mover. Você se pergunta se o Chip de Água já
+ esteve ali. Se esteve, não está mais ao alcance.}
+{101}{}{Pedras grandes e pesadas bloqueiam o caminho para a sala.
+ Você faz força para mover uma delas, mas ela nem se mexe.}

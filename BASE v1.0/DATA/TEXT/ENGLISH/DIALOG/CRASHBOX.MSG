@@ -1,2 +1,2 @@
-{100}{}{Tem um aviso na geladeira.}
-{101}{}{A anotação diz: "Só pra fregueses".}
+{100}{}{Há um aviso na geladeira.}
+{101}{}{O aviso diz: "Só para inquilinos".}

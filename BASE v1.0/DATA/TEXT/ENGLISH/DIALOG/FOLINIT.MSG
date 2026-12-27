@@ -1,0 +1,27 @@
+{100}{}{Você vê o Iniciado Walter, dos Seguidores.}
+{101}{}{Você vê o Iniciado Nicolas, dos Seguidores.}
+{102}{}{Você vê o Iniciado William, dos Seguidores.}
+{103}{}{Você vê o Iniciado Matthew, dos Seguidores.}
+{104}{}{Você vê o Iniciado John, dos Seguidores.}
+{105}{}{Você vê a Iniciada Mellenie, dos Seguidores.}
+{106}{}{Você vê a Iniciada Jeanne, dos Seguidores.}
+{107}{}{Você vê a Iniciada Lori, dos Seguidores.}
+{108}{}{Você vê a Iniciada Sarah, dos Seguidores.}
+{109}{}{Você vê a Iniciada Christine, dos Seguidores.}
+{110}{}{Que a paz seja o seu guia nesta horrível terra devastada.}
+{111}{}{Mal posso esperar para lutar contra os Filhos}
+{112}{}{Se não der para ser Erudito, então quero ser Escriba.}
+{113}{}{Um dia quero ser Erudito.}
+{114}{}{Aquelas gangues lá fora deviam mesmo parar de brigar}
+{115}{}{Como seria o mundo com paz?}
+{116}{}{Ouvi dizer que alguém anda levando o nosso conhecimento para os Filhos.}
+{117}{}{Aqueles Nightkin me dão medo.}
+{118}{}{Só os batedores podem sair depois do pôr do sol.}
+{119}{}{De onde será que os Eruditos tiram os livros novos?}
+{120}{}{Perdemos muita gente por causa daquele espião.}
+{121}{}{Ouvi o Neil dizer que o espião provavelmente é um dos novatos.}
+{122}{}{Por favor, encontre logo o espião.}
+{123}{}{Será que a Nicole vai nos deixar mesmo usar esta técnica de luta?}
+{124}{}{Se a Amber nos visse agora, ficaria furiosa.}
+{125}{}{O Neil ficou muito feliz por você aceitar nos ensinar.}
+{126}{}{Agora posso enfrentar todos os Filhos por conta própria!}

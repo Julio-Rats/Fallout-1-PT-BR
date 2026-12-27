@@ -1,2 +1,2 @@
-{100}{}{Esta é uma cabana velha. Ela mal está de pé,
- e parece ter sido saqueada há muito tempo.}
+{100}{}{Este é um velho barraco. Mal fica de pé e
+ parece ter sido saqueado há muito tempo.}

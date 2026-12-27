@@ -1,0 +1,32 @@
+{100}{}{Você vê um computador de controle do
+ tratamento de água. Ele parou de funcionar
+ porque uma peça essencial foi removida.}
+{101}{}{A sua busca no computador de controle do tratamento de água
+ dá certo. Você encontra o Chip de Água sem problemas.}
+{102}{}{Você vasculha o computador de água. Demora um
+ pouco, mas acaba descobrindo o Chip de Água.}
+{103}{}{O computador não pode ser consertado
+ sem um Chip de Água que funcione.}
+{104}{}{Você remove com facilidade o Chip de Água do computador.
+ Você ouve parar o fluxo de água para a cidade.}
+{105}{}{Você luta com o computador por um tempo, mas não
+ consegue remover o chip. Depois de um momento, percebe
+ que se esqueceu de tirar os parafusos de travamento.}
+{106}{}{Você não removeu o chip. Talvez deva tentar de
+ novo, desta vez com um pouco mais de cuidado.}
+{107}{}{Você está longe demais para examinar com cuidado o computador de água.}
+{108}{}{Você não consegue consertar o computador.}
+{109}{}{Você não descobre nada de especial sobre o computador de água.}
+{110}{}{Você reinstala o Chip de Água no computador. Depois de um
+ momento, o computador reinicia e passa a funcionar normalmente.}
+{111}{}{Este item não pode ser usado no computador.}
+{112}{}{Você vê um computador de controle do tratamento de água. Ele está funcionando.}
+{113}{}{Você ganha }
+{114}{}{ pontos de experiência por conseguir um Chip de Água.}
+{115}{}{Você examina o computador com cuidado. A sua mente analítica descobre
+ alguns métodos que vão facilitar a remoção do Chip de Água.}
+{116}{}{Você descobre que não há como consertar o
+ computador sem reinstalar o Chip de Água.}
+{117}{}{Depois de desligar o Computador de Purificação de Água, você
+ ouve a bomba de água consertada trabalhando ao longe, trazendo
+ água do que deve ser um poço profundo sob Necrópolis.}

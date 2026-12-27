@@ -1,0 +1,22 @@
+{100}{}{Você vê George, o guarda da porta.}
+{101}{}{Posso ajudar?}
+{102}{}{qeRo vê sinhÔ tOwer!}
+{103}{}{Sim. Vim ver o Sr. Hightower.}
+{104}{}{Tenho hora marcada com o Sr. Hightower e já me atrasei muito.}
+{105}{}{Me deixe entrar.}
+{106}{}{O Sr. Hightower não recebe qualquer um.}
+{107}{}{Bom, ele quer me ver.}
+{108}{}{Como marco uma hora com ele?}
+{109}{}{Eu não sou qualquer um, seu idiota!}
+{110}{}{Ah, bom. Adeus.}
+{111}{}{Tá. Pode entrar.}
+{112}{}{Conheço todos os sócios do Sr. Hightower e nunca vi você antes, então é melhor ir embora. Agora.}
+{113}{}{Ih, cara, você está encrencado! O Sr. H odeia quando alguém se
+ atrasa. Vou deixar que ele mesmo lhe dê a bronca. Pode entrar.}
+{114}{}{Você não vai entrar aqui. Cai fora, vadio!}
+{115}{}{Não quero confusão aqui, então é melhor você ir embora agora.}
+{116}{}{Suma!}
+{117}{}{Você não vai passar por esta porta.}
+{118}{}{Por que diabos você está se esgueirando por aí?!? Guardas!!!}
+{119}{}{Saia de perto dessa porta! Ninguém entra aí sem passar por mim primeiro!}
+{120}{}{Você tem muita coragem de aparecer por aqui! Guardas!!}

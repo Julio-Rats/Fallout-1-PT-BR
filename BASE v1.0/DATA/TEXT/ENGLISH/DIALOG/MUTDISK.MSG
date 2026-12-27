@@ -1,0 +1,3 @@
+{100}{}{Você vê um disco com umas marcas estranhas.}
+{101}{}{O Pip-Boy exibe: Informação já armazenada.}
+{102}{}{O Pip-Boy exibe: Baixando dados.}

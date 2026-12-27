@@ -1,0 +1,21 @@
+{100}{}{Você vê um guarda ghoul.}
+{101}{}{Vamos levar você até o Set. Acho que ele
+ vai querer falar com você pessoalmente.}
+{102}{}{Você não devia estar aqui...}
+{103}{}{Garret me disse que tudo bem. Ele me mandou buscar
+ uma coisa no quarto do Set. Você sabe onde fica?}
+{104}{}{Tá. Então já vou indo.}
+{105}{}{Hã?}
+{106}{}{Isso não me soa bem. É melhor você vir comigo.}
+{107}{}{Acho que não.}
+{108}{}{Tá.}
+{109}{}{Acho que você não quer ir até aquele quarto.}
+{110}{}{Por que não?}
+{111}{}{Tá, eu não quero entrar naquele quarto. E agora?}
+{112}{}{Acho melhor você ir embora.}
+{113}{}{Estamos aqui para garantir que ninguém entre no quarto
+ do Set sem permissão. Não pela segurança do Set, na
+ verdade, mas pela dos outros. Mais alguma coisa?}
+{114}{}{É. Seus cadarços estão desamarrados.}
+{115}{}{Não. Valeu.}
+{116}{}{Estou de serviço. Vá embora.}

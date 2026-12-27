@@ -1,0 +1,11 @@
+{100}{}{A estante está cheia de livros de religião
+ e filosofia. Ela está muito empoeirada.}
+{101}{}{Você pega um livro, examina-o e logo o devolve 
+ à estante. A estante em si parece bem firme.}
+{102}{}{Você encontra um trinco escondido.}
+{103}{}{Isso não faz nada.}
+{104}{}{A parede ao lado da estante desliza silenciosamente para o lado.}
+{105}{}{Você mexe na estante por um
+ momento, mas não consegue nada.}
+{200}{}{A estante está cheia de livros de religião e filosofia.}
+{201}{}{O trinco não se move.}

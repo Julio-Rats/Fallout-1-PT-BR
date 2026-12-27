@@ -1,0 +1,29 @@
+{100}{}{Você vê um agricultor castigado pelo tempo.}
+{101}{}{Bom dia.}
+{102}{}{Olá.}
+{103}{}{Hubip.}
+{104}{}{Olá de novo.}
+{105}{}{O que posso fazer por você?}
+{106}{}{Qual é o seu nome?}
+{107}{}{O que você pode me dizer sobre a sua vila?}
+{108}{}{O que você está fazendo?}
+{109}{}{Nada, obrigado(a).}
+{110}{}{Eu me chamo Curtis.}
+{111}{}{A nossa vila é pequena, mas nos sustentamos. Tirando
+ os ataques dos saqueadores e um ou outro Radscorpion,
+ não temos problemas. Aradesh é um bom líder.}
+{112}{}{Sou agricultor. Irrigamos o deserto há
+ muitos anos. Embora esta terra seja dura,
+ é possível plantar com tempo e paciência.}
+{113}{}{Entendo. Vocês parecem estar indo muito bem.}
+{114}{}{Todos os seus campos estão plantados agora? Vocês
+ provavelmente se sairiam melhor com rotação de culturas.}
+{115}{}{Rotação de culturas? O que é isso?}
+{116}{}{Deixa pra lá.}
+{117}{}{Você planta só em alguns dos campos e deixa os outros recuperarem
+ parte dos nutrientes que as plantas consumiram. Os outros campos
+ voltam a ficar férteis só de revirar na terra o que crescer neles.}
+{118}{}{Hã. Nunca pensei nisso. Mas faz sentido. Boa ideia.}
+{119}{}{Posso fazer outra pergunta?}
+{200}{}{Você ganha 500 pontos de experiência por ajudar
+ a melhorar a agricultura de Shady Sands.}

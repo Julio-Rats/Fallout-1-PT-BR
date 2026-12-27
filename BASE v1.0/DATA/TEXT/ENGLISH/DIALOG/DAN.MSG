@@ -1,0 +1,137 @@
+{100}{}{Você vê Dan.}
+{101}{}{Socorro!}
+{102}{}{Ora, olá, meu amigo, e boas-vindas ao Hub. Deixa eu me apresentar,
+ me chamam de 'Dan, o Homem dos Brahmins!' Faço negócio com todos
+ os comerciantes daqui, oferecendo meus humildes serviços por um
+ precinho camarada. Então, o que posso fazer por você, }
+{103}{}{meu jovem?}
+{104}{}{meu chapa?}
+{105}{}{mocinha?}
+{106}{}{Quero entrar em uma caravana.}
+{107}{}{Ahn, que serviços você oferece, exatamente?}
+{108}{}{Por que diabos você está gritando com aquele pobre garoto?!}
+{109}{}{Urg.}
+{110}{}{Ora, eu cuido de praticamente todas as carroças e brahmins das caravanas
+ destas bandas. Se precisam de alguma coisa para as caravanas, é comigo
+ que eles falam. Ora, os Três Grandes só negociam comigo.}
+{111}{}{Quem são os Três Grandes?}
+{112}{}{Nossa, como você é importante.}
+{113}{}{Sério? Que bom. Quero entrar em uma caravana.}
+{114}{}{Bom, tenho que ir. Tchau.}
+{115}{}{O quê? Dá o fora daqui, sua ralé dos infernos! E pensar
+ que eu ia perder meu tempo com gentinha da sua laia.}
+{118}{}{Caramba, filho. Cê passou a vida trancado numa caverna ou coisa assim? Os Três Grandes
+ são os três maiores grupos de comerciantes do mundo. Bom, tá, talvez não do mundo, mas
+ eles cobrem uma área danada de grande; mais ou menos até onde a vista alcança.}
+{119}{}{Caramba, meu bem. Cê passou a vida trancada numa caverna ou coisa assim? Os Três Grandes
+ são os três maiores grupos de comerciantes do mundo. Bom, tá, talvez não do mundo, mas
+ eles cobrem uma área danada de grande; mais ou menos até onde a vista alcança.}
+{120}{}{Caramba digo eu, seu maníaco por brahmin.}
+{121}{}{Ah, eles. Achei que você estava falando de outra coisa. E como eu entro em uma caravana?}
+{122}{}{Tá, valeu. Tchau.}
+{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? Eu seria um pouco mais educado com
+ as pessoas que encontra, estranho. Para mim tanto faz, mas esta cidade está cheia de degoladores
+ que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
+{124}{}{Caramba, como você é feio, seu filho da mãe!}
+{125}{}{Que medo. Até mais.}
+{126}{}{Especial, não. Sortudo, sim; e, a não ser que cê queira ficar sem sorte, é melhor ser um pouco
+ mais educado com as pessoas que encontra. Para mim tanto faz, mas esta cidade está cheia de
+ degoladores que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
+{127}{}{Caramba, como você é feio, seu filho da mãe!}
+{128}{}{Se você diz...}
+{129}{}{Bom, pelo menos eu não tenho um traseiro mutante no lugar da cara. Sua mãe deve ter sido uma brahmin,
+ e seu pai, um rato; só assim para alguém sair feio desse jeito. Ora, cê é mais feio do que eu!}
+{130}{}{Ninguém fala da minha mãe desse jeito! Prepare-se para morrer!}
+{131}{}{É, nada mal. Bom, tenho lugares para ir e gente para surrar. Até mais, Dan.}
+{132}{}{Ah, claro, é uma boa frase, mas todo mundo usa. Cê tá
+ brincando, né? Cê não encostaria a mão no pobre do velho Dan.}
+{133}{}{Frase? Mão? Bem que você queria. Vou encostar muito mais
+ do que a mão na sua carcaça, que logo vai estar morta.}
+{134}{}{Ha! Mas eu te enganei direitinho, não foi?}
+{135}{}{É, talvez um pouco. Até que cê não é mau, garoto. Mas lembre-se de
+ controlar essa língua. Eu odiaria ver uma boa língua desperdiçada.}
+{136}{}{Claro, você que manda. Até mais, Dan.}
+{137}{}{Então, como eu entro em uma caravana?}
+{138}{}{Tchau. E fique longe dos meus brahmins, seu desgraçado imundo.}
+{139}{}{Tchau. E fique longe dos meus brahmins, sua vadia imunda.}
+{141}{}{Guardas! Polícia! Tem um louco tentando me matar!}
+{142}{}{Bom, eu não tenho vagas, mas talvez cê queira falar com os Três Grandes. Tem um quadro de vagas no
+ Mercado dos Comerciantes que pode te ajudar. É lá que eles, e outros, arranjam os homens deles.}
+{143}{}{Ah, desculpe... e as mulheres, claro.}
+{144}{}{Você não tem vagas? Você também é comerciante?}
+{145}{}{Para que lado fica o Mercado dos Comerciantes?}
+{146}{}{Tá bom, valeu.}
+{147}{}{Bom, não, não exatamente. Mas trabalho bem de perto com a maioria dos
+ grupos menores de comerciantes e sei que não estamos contratando.}
+{148}{}{Azar o seu.}
+{149}{}{Tá, até mais, Dan.}
+{150}{}{E onde fica esse Mercado dos Comerciantes?}
+{151}{}{É só seguir reto por esta rua. Fica bem no centro do Hub... não tem erro.}
+{152}{}{Isso não é da sua conta, estranho.}
+{153}{}{Vai passar a ser da minha conta, 'estranho'!}
+{154}{}{Desculpe a intromissão.}
+{155}{}{Ora, olá de novo! Como cê tá?}
+{156}{}{Quero entrar em uma caravana.}
+{157}{}{Ahn, que serviços você oferece, exatamente?}
+{158}{}{Por que diabos você estava gritando com aquele pobre garoto?!}
+{159}{}{Bem. Tchau.}
+{160}{}{Eca.}
+{161}{}{O que foi agora?}
+{162}{}{Por que diabos você estava gritando com aquele pobre garoto?!}
+{163}{}{Nada.}
+{164}{}{Eca.}
+{168}{}{Olha, pegaram aquele garoto roubando. A polícia deixou ele comigo para ver se eu dou um jeito nele.}
+{169}{}{Isso não é motivo para ser tão cruel com ele.}
+{170}{}{O que tem de errado em roubar?}
+{171}{}{Ah, aí é diferente! Seja duro com ele!}
+{172}{}{Cê é doido? É o jeito mais rápido de apodrecer numa
+ cela ou ser exilado sem comida, roupa nem armas.}
+{173}{}{Isso ainda não justifica o jeito como você trata o garoto!}
+{174}{}{Ah, tá.}
+{175}{}{Posso não ser o melhor exemplo desta droga de cidade, mas sou o único que se importa
+ e está disposto a tentar ajudar. O que foi que cê fez para melhorar a sociedade?}
+{176}{}{Matei um monte de coisas!}
+{177}{}{Desculpe, eu julguei você mal.}
+{178}{}{Você devia ter matado o pirralho de uma vez!}
+{179}{}{Bom, talvez você pudesse ser só um pouco mais legal com ele. Acho que ele está se esforçando.}
+{180}{}{Você devia dar uma boa surra nele!}
+{181}{}{Cê acha que matar gente resolve o problema de verdade?}
+{182}{}{É!}
+{183}{}{Para mim tem funcionado até agora!}
+{184}{}{Hmmm, talvez não.}
+{185}{}{Não sei.}
+{186}{}{Que decepção. Você parecia ter a cabeça no lugar. Matar
+ essa gente pode resolver o problema por um tempo, mas é
+ preciso ir à raiz dele para fazer alguma diferença.}
+{187}{}{É, tanto faz.}
+{188}{}{Ahn, tá. Tchau.}
+{189}{}{Você é um idiota.}
+{190}{}{Bom (ele faz uma pausa, olhando para o nada)... talvez cê tenha
+ razão, parceiro. Vou pensar nisso, mas não prometo nada.}
+{191}{}{Cê tá brincando? Isso só ia deixar ele mais rebelde! Meu jeito pode não ser
+ perfeito, mas pelo menos sei que vai deixar ele mais forte e responsável.}
+{192}{}{Pode apostar. Matar quem tem a doença não é o melhor caminho.
+ É preciso achar a cura, porque ela sempre volta a aparecer.}
+{193}{}{Não diga, Einstein.}
+{194}{}{Para de tagarelar! Cê tá me dando dor de cabeça!}
+{195}{}{Ahn, é, claro, camarada. Tenho que ir.}
+{196}{}{Bom, tente não resolver todos os seus problemas com uma arma. Tchau.}
+{197}{}{Droga, que calor hoje!}
+{198}{}{Billy! É melhor não estar vadiando, seu merdinha!}
+{199}{}{Billy! É melhor manter esses brahmins aquecidos
+ esta noite, ou eu arranco o seu couro!}
+{200}{}{Droga, seu pirralho! Para de tagarelar e vai trabalhar!}
+{201}{}{Eu mandei parar de vadiar!}
+{202}{}{Estou avisando, Billy!}
+{203}{}{Cê não quer que seja do jeito difícil, quer?}
+{204}{}{Desculpe, garoto, não posso falar. Tenho um negócio para tocar.}
+{208}{}{Desculpe, não posso falar. Tenho um negócio para tocar.}
+{209}{}{É bom que cê não esteja incomodando o
+ Billy; ele tem trabalho pra diabo hoje.}
+{210}{}{Cai fora, estou ocupado.}
+{211}{}{Por que as pessoas vivem me incomodando? Não tá vendo que eu tô trabalhando?}
+{212}{}{Fale com os Mercadores se quer um emprego. Não estou contratando.}
+{213}{}{Por que cê não vai brincar no Falcão Maltês? Estou ocupado.}
+{214}{}{Que diabos cê está fazendo aqui? Fora!}
+{215}{}{Eu disse fora! Não estou brincando! Eu estouro essa sua cabeça!}
+{216}{}{Vocês, marginais, nunca aprendem, né?}

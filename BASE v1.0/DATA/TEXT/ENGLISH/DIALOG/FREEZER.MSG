@@ -1,0 +1,4 @@
+{100}{}{Uma pesada geladeira militar.}
+{101}{}{Um papel desbotado na geladeira diz: Departamento
+ Federal de Investigação (FBI), Projetos Especiais,
+ Confidencial: Terminal de Segurança.}

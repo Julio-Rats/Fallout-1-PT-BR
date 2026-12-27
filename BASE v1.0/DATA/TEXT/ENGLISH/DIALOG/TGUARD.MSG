@@ -1,0 +1,39 @@
+{100}{}{Você vê um dos guardas de Shady Sands.}
+{101}{}{Ei, acho que é melhor você ir embora.
+ Não queremos a sua laia aqui.}
+{102}{}{Não acredito que Tandi desapareceu. Espero que você a encontre.
+ Aradesh sofreria muito se acontecesse algo de ruim com ela.}
+{103}{}{Obrigado por trazer Tandi de volta. É
+ um bom sinal para o futuro, não acha?}
+{104}{}{É uma pena mesmo o que houve com Tandi. Espero que Aradesh fique bem.}
+{105}{}{Boas-vindas, estranho. Não é sempre que vemos gente como você.}
+{106}{}{Ahn, valeu. Tchau.}
+{107}{}{Por que não?}
+{108}{}{Hnnng!}
+{109}{}{Não tão depressa! Esta é uma comunidade pequena. Não vemos estranhos com
+ frequência, e não precisamos muito deles, se é que você me entende. Se
+ não tiver um bom motivo para estar aqui, é melhor seguir em frente.}
+{110}{}{Ei, não vou machucar ninguém.}
+{111}{}{Ahn.}
+{112}{}{Eu não disse que ia. Só é melhor nos deixar em paz.}
+{113}{}{Vou tentar não causar problemas.}
+{114}{}{Estou cansado de gentinha como você. Prepare-se para encontrar o seu criador.}
+{115}{}{Olha, Shady Sands não precisa da sua laia do Hub,
+ ou de Junktown, ou de onde quer que você tenha
+ vindo. Estamos muito bem por conta própria.}
+{116}{}{O último comerciante do Hub nos vendeu uma bomba de irrigação
+ com defeito. Estamos fartos dos seus negócios sujos.}
+{117}{}{Você entendeu tudo errado. Eu não sou assim.}
+{118}{}{É, tá bom. É o que você diz. Só não se meta em encrenca, tá?}
+{119}{}{Problema nenhum.}
+{120}{}{É, tanto faz.}
+{121}{}{Bom, talvez não seja. Você me parece mesmo um
+ pouco diferente. Façamos assim. Você devia falar
+ com Aradesh. Ele está no centro da cidade.}
+{122}{}{Não queremos a sua laia aqui. Volte para o lugar de onde veio.}
+{123}{}{Ei, não precisa de armas. Não vemos
+ isso com bons olhos por aqui.}
+{124}{}{Ei, no fim das contas você não é uma
+ pessoa tão ruim. Tenha um bom dia.}
+{125}{}{Eu queria mesmo que você simplesmente fosse embora da cidade.}
+{126}{}{[MAIS]}

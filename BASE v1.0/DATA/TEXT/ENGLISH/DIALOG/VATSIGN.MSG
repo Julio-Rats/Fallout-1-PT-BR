@@ -1,1 +1,1 @@
-{100}{}{Você vê uma placa dizendo: SALA DE CONTROLE DO VATS - Entrada Proibida Sem Autorização}
+{100}{}{Você vê uma placa que diz: SALA DE CONTROLE DOS TANQUES - Entrada Proibida a Pessoas Não Autorizadas}

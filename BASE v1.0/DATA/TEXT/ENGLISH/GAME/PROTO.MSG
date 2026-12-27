@@ -77,7 +77,7 @@
 # Body Types
 #
 {400}{}{Bípede}
-{401}{}{Quadrupede}
+{401}{}{Quadrúpede}
 {402}{}{Robótico}
 #
 # Kill Types names
@@ -85,36 +85,36 @@
 {450}{}{Homens}
 {451}{}{Mulheres}
 {452}{}{Crianças}
-{453}{}{Super Mutantes}
+{453}{}{Supermutantes}
 {454}{}{Ghouls}
-{455}{}{Brahmin}
+{455}{}{Brahmins}
 {456}{}{Radscorpions}
 {457}{}{Ratos}
 {458}{}{Flutuadores}
 {459}{}{Centauros}
 {460}{}{Robôs}
 {461}{}{Cães}
-{462}{}{Manti}
+{462}{}{Mantis}
 {463}{}{DeathClaws}
 {464}{}{Mestre}       # Not displayed!
 #
 # Kill type info descriptions
 #
 {465}{}{Esta linha mostra o número de humanos do sexo masculino que você matou durante suas aventuras.}
-{466}{}{Esta linha mostra o número de humanas do sexo feminino que você matou durante suas aventuras.}
+{466}{}{Esta linha mostra o número de humanos do sexo feminino que você matou durante suas aventuras.}
 {467}{}{Esta linha mostra o número de crianças humanas que você matou durante suas aventuras. Você é um monstro.}
-{468}{}{O número de Super Mutantes que você matou durante suas aventuras.}
-{469}{}{Esta linha mostra o número de mutantes Ghouls masculinos e femininos que você matou durante suas aventuras.}
-{470}{}{Esta linha mostra o número de Brahmin (vacas mutantes) que você matou durante suas viagens.}
-{471}{}{O número de Radscorpions transformados que você matou durante sua aventura.}
+{468}{}{O número de Supermutantes que você matou durante suas aventuras.}
+{469}{}{Esta linha mostra o número de mutantes ghouls, homens e mulheres, que você matou durante suas aventuras.}
+{470}{}{Esta linha mostra o número de Brahmins (vacas mutantes) que você matou durante suas viagens.}
+{471}{}{O número de Radscorpions mutantes que você matou durante sua aventura.}
 {472}{}{O número de ratos que você matou. Inclui todos os membros da família dos ratos.}
 {473}{}{Este é o número de Flutuadores mutantes que você matou.}
 {474}{}{Sua contagem de Centauros mutantes mortos.}
 {475}{}{Este é o número de robôs que você destruiu ou desmontou.}
 {476}{}{O número total de cães que você enviou para o grande canil no céu.}
 {477}{}{Esta linha mostra o número total de Mantis mortas, ou grandes insetos mutantes parecidos com mantídeos, que você esmagou até agora.}
-{478}{}{Esta linha mostra que você matou o Deathclaw, e qualquer um de seus descendentes.}
-{479}{}{Não Exibido.   Erro!}
+{478}{}{Esta linha mostra que você matou o Deathclaw e qualquer um de seus descendentes.}
+{479}{}{Não Exibido. Erro!}
 
 #
 # Use text
@@ -133,7 +133,7 @@
 #
 {490}{}{Você vê: %s.}
 {491}{}{Você vê um morto: %s.}
-{492}{}{Você vê os restos do(a): %s.}
+{492}{}{Você vê os restos de: %s.}
 {493}{}{Você não vê nada fora do comum.}
 
 #
@@ -161,8 +161,8 @@
 {526}{}{Ele tem %d/%d tiros de %s.}
 {530}{}{e tem os membros incapacitados.}  # These append to lines 500-504
 {531}{}{mas tem os membros incapacitados.}
-{532}{}{e tem os membros incapacitados.}
-{533}{}{mas tem os membros incapacitados.}
+{532}{}{e têm os membros incapacitados.}
+{533}{}{mas têm os membros incapacitados.}
 # (note: hps are short for hit-points)
 {535}{}{Ele tem %d/%d PV}
 {536}{}{Ela tem %d/%d PV}
@@ -171,8 +171,8 @@
 {541}{}{Pesa %d libra.}
 {544}{}{, }
 {545}{}{.}
-{546}{}{ e esta empunhando um(a) %s.}
-{547}{}{ e esta empunhando um(a) %s com %d/%d tiros de %s.}
+{546}{}{ e está empunhando um(a) %s.}
+{547}{}{ e está empunhando um(a) %s com %d/%d tiros de %s.}
 
 #
 # Examine text error messages
@@ -184,7 +184,7 @@
 # Use text messages
 #
 {580}{}{Você usa o(a) %s.}
-{581}{}{Você usa o(a) %s em(no) %s.}
+{581}{}{Você usa o(a) %s em %s.}
 {582}{}{Isso não faz nada.}
 {583}{}{Para seu desgosto, você percebe que já está morto(a).}
 {584}{}{Ao se agachar, você percebe que já está morto(a).}
@@ -227,12 +227,12 @@
 # Book messages
 #
 {800}{}{Você lê o livro.}
-{801}{}{Você não aprende nada novo.}
+{801}{}{Você não aprende nada de novo.}
 {802}{}{Você aprende novas informações sobre ciência.}
-{803}{}{Você aprende muito sobre reparar eletrônicos quebrados.}
+{803}{}{Você aprende muito sobre consertar eletrônicos quebrados.}
 {804}{}{Você aprende novas maneiras de curar ferimentos.}
-{805}{}{Você aprende a manusear suas armas melhor.}
-{806}{}{Você aprende muito sobre sobrevivência nas regiões despovoadas.}
+{805}{}{Você aprende a manusear melhor suas armas.}
+{806}{}{Você aprende muito sobre sobrevivência em regiões despovoadas.}
 #
 # Use on messages (and some extra stuff that Jesse needed)
 #

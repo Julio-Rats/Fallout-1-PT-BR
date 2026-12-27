@@ -1,0 +1,4 @@
+{100}{}{Nunca na vida você viu uma escuridão natural
+ como esta. Ela quase parece sobrenatural.}
+{101}{}{Você mal consegue controlar o medo, mas é
+ capaz de avançar para dentro da escuridão.}

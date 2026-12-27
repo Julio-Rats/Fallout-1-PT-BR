@@ -1,0 +1,35 @@
+{100}{}{Você vê um morador da Vault sonolento.}
+{101}{}{Você vê um morador da Vault em atitude suspeita.}
+{102}{}{Ele parece estar evitando o seu olhar.}
+{103}{}{Você avista o ladrão de água!}
+{104}{}{Você ganha 500 pontos de experiência por acabar com a
+ ameaça às rações de água da Vault matando o ladrão.}
+{105}{}{Obrigado(a) por resolver esse caso. Isso vai ajudar bastante o moral.}
+{106}{}{Você ganha 1.000 pontos de experiência por capturar o ladrão de água.}
+{107}{}{Olá, }
+{108}{}{.}
+{109}{}{Olá. O que você está fazendo aqui a esta hora?}
+{110}{}{Eaah!}
+{111}{}{Eu estava preocupado com a Vault e tive um pesadelo. Não consegui
+ dormir de novo, então resolvi dar uma volta para relaxar.}
+{112}{}{Certo.}
+{113}{}{Você viu mais alguém por aqui?}
+{114}{}{Desculpe, mas estou procurando o ladrão de água
+ e preciso ver o que você está carregando.}
+{115}{}{Vi, um cara estava em atitude suspeita perto da sala das rações
+ de água. Ele me assustou. Espero que não tenha me visto.}
+{116}{}{Como ele era?}
+{117}{}{Desculpe, mas ainda preciso ver o que você está carregando.}
+{118}{}{Não consegui vê-lo direito, porque corri.}
+{119}{}{Tá. Valeu mesmo assim.}
+{120}{}{Claro. Não tenho nada a esconder.}
+{121}{}{[Revistá-lo]}
+{122}{}{Não me toque! Não tenho nada. Agora me deixe em paz!}
+{123}{}{Tá. Desculpe.}
+{124}{}{Prefere levar uma bala na cabeça?}
+{125}{}{Eu roubei a água. Desculpe. Por favor, não me machuque!}
+{126}{}{Vou levar você ao policial.}
+{127}{}{Tá, tá. Não tenho nada a esconder. Veja por si mesmo.}
+{128}{}{Bom, boa noite.}
+{129}{}{Boa noite.}
+{130}{}{Você não encontra nada.}

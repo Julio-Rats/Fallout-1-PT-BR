@@ -1,2 +1,2 @@
 {100}{}{Você vê um guarda ghoul.}
-{101}{}{Estou de plantão. Se quiser ver o Set, terá que entrar.}
+{101}{}{Estou de serviço. Se quiser ver o Set, vai ter que ser lá dentro.}

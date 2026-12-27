@@ -1,0 +1,9 @@
+{100}{}{Você vê à sua frente um holodisco.}
+{101}{}{O Pip-Boy mostra: Transferindo dados do disco.}
+{102}{}{Este parece ter sido um disco com algum tipo de entretenimento.}
+{103}{}{O disco está danificado demais para que você consiga ler alguma coisa.}
+{104}{}{Este disco parece falar de uma senha que está em outro disco.}
+{105}{}{Você vê surgir uma pequena tela, que mostra
+ trechos de algum filme da Segunda Guerra Mundial.}
+{106}{}{Este disco parece vazio.}
+{107}{}{Você joga fora este disco inútil.}

@@ -1,0 +1,9 @@
+{100}{}{A porta está trancada. É preciso um código de segurança para destrancá-la.}
+{101}{}{Você digita o código da fita e destranca a porta.}
+{102}{}{A porta não está trancada.}
+{103}{}{Você burla o código de segurança e destranca a porta.}
+{104}{}{Você não consegue destrancar a porta.}
+{105}{}{Você não consegue destrancar a porta. Talvez fosse
+ mais fácil usando um conjunto de gazuas eletrônicas.}
+{106}{}{A explosão é forte, mas nem sequer
+ amassou ou marcou a porta de segurança.}

@@ -1,0 +1,68 @@
+{100}{}{Você vê Fire.}
+{101}{}{}
+{102}{}{}
+{103}{}{Você vê um membro dos Blades.}
+{104}{}{Você vê um membro dos Blades.}
+{105}{}{Você acha que pode ser Books.}
+{106}{}{Você acha que pode ser Scars.}
+{107}{}{Você acha que pode ser Gunner.}
+{108}{}{Você acha que pode ser Twitch.}
+{109}{}{Você acha que pode ser Hammer.}
+{110}{}{Você acha que pode ser Razor.}
+{111}{}{O que cê quer, otário?}
+{112}{}{Err.}
+{113}{}{Quero entrar para os Blades.}
+{114}{}{O que eu teria que fazer para
+ haver paz entre vocês e Adytum?}
+{115}{}{Isto! *pof*}
+{116}{}{Nada. Desculpe o incômodo.}
+{117}{}{Só estou inspecionando o lugar de vocês.}
+{118}{}{Que ótimo. Mais um burro. Você fala feito um Ripper.}
+{119}{}{Rrrrr.}
+{120}{}{Arrrr.}
+{121}{}{Arrooo?}
+{122}{}{Também não gosta muito deles? Talvez a gente
+ possa usar você para um 'trabalhinho'.}
+{123}{}{Urroo.}
+{124}{}{Un nah.}
+{125}{}{Tá, fale com a mandachuva. A Razor
+ vai te explicar o que fazer.}
+{126}{}{Burro e medroso. Vou acabar com o seu sofrimento agora.}
+{127}{}{Então você é um Ripper! Eu lamentaria saber disso,
+ mas já sabia que eles eram burros. Boa noite!}
+{128}{}{Os Rippers. Aqueles degenerados do outro lado da cidade. Deixa
+ pra lá. Você é burro demais para saber de alguma coisa.}
+{129}{}{Quer entrar para os Blades? Boa sorte. Mas,
+ se achar a Razor, fale com ela sobre isso.
+ Talvez ela deixe você passar pelo batismo.}
+{130}{}{Tá bom, valeu.}
+{131}{}{Então não quero entrar!}
+{132}{}{Como assim, 'batismo'?}
+{133}{}{Você não pode simplesmente me fazer entrar para os Blades?}
+{134}{}{A sua mãe nunca quis você, e a gente também não quer.}
+{135}{}{É simples. Você vai ter que matar alguém para entrar
+ aqui. Ela vai dizer quem você precisa matar.}
+{136}{}{Tá bom, valeu.}
+{137}{}{Deixa pra lá. Não quero fazer parte da sua gangue idiota.}
+{138}{}{Não. Não posso. Eu não lidero. Só mantenho a Razor na linha.}
+{139}{}{É simples. Massacre os nossos inimigos,
+ e aí a gente dá uma folga para Adytum.}
+{140}{}{Quem são os inimigos de vocês?}
+{141}{}{É justo. Você me dá uma prova disso?}
+{142}{}{Lutar é errado! Não vou fazer isso!}
+{143}{}{Os Rippers. Aqueles Gun Runners são só um pé no saco, mas nada importante.
+ E, de todo jeito, são um bando de vendedores de conversa mole.}
+{144}{}{Tá, eu mato os Rippers.}
+{145}{}{Deixa pra lá.}
+{146}{}{Se pretende fazer isso, é melhor avisar a Razor. Senão,
+ ela arranca a sua cabeça antes que você saia daqui.}
+{147}{}{Você que sabe. Adeus.}
+{148}{}{Eu não faço os acordos. Só dou sugestões.
+ Fale com a Razor se quer um acordo.}
+{149}{}{Então matar você agora vai lhe poupar muitos anos de sofrimento.}
+{150}{}{Então inspecione isto!}
+{151}{}{Cai fora se quer viver.}
+{152}{}{Quieto. Estamos tentando pegar os Rippers de surpresa.}
+{153}{}{Se cê tem a cabeça, leve para a Razor. Ela
+ ainda quer jogar futebol. Senão, fora!}
+{154}{}{E aí, mano!}

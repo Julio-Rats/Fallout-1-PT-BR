@@ -1,0 +1,116 @@
+{100}{}{Você vê uma jovem de cabelo escuro.}
+{101}{}{Você vê Lorraine, uma Scav de Adytum.}
+{102}{}{Oi. É a sua primeira vez aqui?}
+{103}{}{É. Pode me explicar algumas coisas?}
+{104}{}{É, sim. Meu nome é }
+{105}{}{. }
+{106}{}{Uuuu?}
+{107}{}{Acho que sim. O que você precisa saber?}
+{108}{}{Quem é você?}
+{109}{}{Pode me dar umas informações sobre o Boneyard?}
+{110}{}{Fale um pouco dos outros moradores de Adytum.}
+{111}{}{O que você faz da vida?}
+{112}{}{Deixa pra lá, valeu.}
+{113}{}{Sou a Lorraine.}
+{114}{}{Posso fazer umas perguntas?}
+{115}{}{Sou uma Scav. Trabalho com o Sammael recolhendo coisas
+ das ruínas, para usarmos em construção ou em trocas.}
+{116}{}{Por que nem todo mundo aqui faz isso?}
+{117}{}{Quantos Scavs existem?}
+{118}{}{Posso perguntar sobre outra coisa?}
+{119}{}{Foi bom conversar com você.}
+{120}{}{Bom, tem os Deathclaws lá fora, e ainda os Reguladores, que tiram uma parte logo
+ de cara e mais um tanto pela proteção aqui em Adytum. Acho que as pessoas não
+ têm o dinheiro adiantado, ou a coragem de encarar um Deathclaw nos olhos.}
+{121}{}{Qual é a dos Reguladores?}
+{122}{}{Como você evita os Deathclaws?}
+{123}{}{Posso perguntar sobre outras coisas?}
+{124}{}{Obrigado(a). Tchau.}
+{125}{}{Ah, somos meia dúzia. O Sammael foi
+ o primeiro, e ainda é o melhor.}
+{126}{}{Posso perguntar sobre outras coisas?}
+{127}{}{Interessante. Valeu.}
+{128}{}{Eles mantêm a paz por aqui e controlam todo o dinheiro que
+ entra e que sai. O resto do pessoal praticamente trabalha para
+ os Reguladores, e não é o trabalho mais fácil do mundo. Muitos
+ nunca veem o que há além da cerca em volta deste lugar.}
+{129}{}{Tudo isso faz a gente se perguntar o que a Julianna tinha na cabeça.}
+{130}{}{O que você quer dizer sobre a Julianna?}
+{131}{}{Que feio. Posso perguntar outras coisas?}
+{132}{}{Obrigado(a) pelo aviso.}
+{133}{}{Ah, ela acabou se apaixonando por um Blade faz um tempo.
+ A coitadinha não pode sair da cidade, claro, e o Caleb
+ mataria o rapaz assim que o visse. Muito trágico.}
+{134}{}{Ahn... se você diz.}
+{135}{}{Posso fazer outras perguntas?}
+{136}{}{Hum. Obrigado(a) por me explicar. Tchau.}
+{137}{}{Só saímos para catar coisas depois que escurece. E somos muito
+ bons no que fazemos. O Sammael tem um pequeno teste que gosta
+ de aplicar às pessoas antes de deixar que virem Scavs.}
+{138}{}{Qual é o teste?}
+{139}{}{Ainda parece perigoso.}
+{140}{}{Entendi. Podemos voltar um pouco no assunto?}
+{141}{}{Interessante. Tchau.}
+{142}{}{O Sammael faz a pessoa se esconder em algum lugar de Adytum
+ durante o dia. Se em uma hora ele não achar o aluno, deixa
+ que a pessoa entre no próximo grupo de catadores.}
+{143}{}{Que sistema idiota!}
+{144}{}{Parece que funciona. Você ainda está viva.}
+{145}{}{Hum. Posso perguntar sobre outras coisas?}
+{146}{}{Interessante. Tchau.}
+{147}{}{Ora, vamos, será que não há nem uma pontinha
+ de romantismo em você? Sério, que pena. Amor
+ não correspondido e tudo mais. Trágico.}
+{148}{}{Hmpf. Isso mostra o quanto você sabe. Diga
+ isso ao Sammael. Se conseguir achá-lo.}
+{149}{}{Sim, mas pode ser duro. É muito
+ perigoso, ainda mais se você for pego.}
+{150}{}{Sem dúvida. Posso perguntar sobre outra coisa?}
+{151}{}{Valeu pela informação.}
+{152}{}{Uau, acho que o seu caso está um pouco além da minha ajuda.}
+{153}{}{Isto aqui era uma cidade grande, chamada Los
+ Angeles. Mas as bombas caíram com muita força.
+ Agora só existe o Boneyard dos Anjos. Nós, de
+ Adytum, só estamos tentando sobreviver nos destroços.}
+{154}{}{Pode me falar mais sobre Los Angeles?}
+{155}{}{Entendi. Valeu.}
+{156}{}{Muita gente morava aqui. Pelo que ouvi, os sobreviventes se
+ esconderam num lugar grande chamado Vault e saíram anos depois.
+ Alguns criaram os Reguladores e depois fundaram Adytum, enquanto os }
+{157}{}{outros formaram os Blades. Os Gun Runners não são daqui originalmente.}
+{158}{}{Onde fica essa Vault?}
+{159}{}{Qual é a dos Reguladores?}
+{160}{}{De onde são os Gun Runners?}
+{161}{}{}
+{162}{}{Valeu pela ajuda.}
+{163}{}{Bom, dizem que ficava em algum lugar ao sul daqui, mas não
+ sei de verdade. Acho que todos saíram porque ela quebrou.}
+{164}{}{Posso fazer mais algumas perguntas?}
+{165}{}{Hmm. Valeu.}
+{166}{}{Não tenho muita certeza. Acho que
+ vieram de algum lugar ao norte daqui.}
+{167}{}{O que você sabe sobre os Reguladores?}
+{168}{}{Posso perguntar umas outras coisas?}
+{169}{}{Obrigado(a) pela informação.}
+{170}{}{Sobre quem você quer saber?}
+{171}{}{Jon Zimmerman.}
+{172}{}{Caleb.}
+{173}{}{Miles.}
+{174}{}{Tine.}
+{175}{}{Smitty.}
+{176}{}{Ninguém.}
+{177}{}{O Zimmerman cuida da nossa cidade. Ele garante que todos
+ sejam alimentados e que cada um tenha um trabalho.}
+{178}{}{O Caleb é o líder dos Reguladores. O trabalho dele é proteger
+ Adytum. Parece que ele gosta disso um pouco mais do que devia.}
+{179}{}{Ah, o nosso químico residente. O Miles faz balas e
+ também construiu o destilador de água que garante que
+ tenhamos água limpa do poço. Agora está trabalhando
+ numa fazenda subterrânea, mas faltam algumas peças.}
+{180}{}{O Tine cuida da loja. Fica no bunker perto do portão.
+ Ele negocia por nós com os mercadores do Hub.}
+{181}{}{Hum. O Smitty é uma espécie de faz-tudo. É bom em consertos.
+ Ele funde balas e conserta coisas quebradas pela cidade.}
+{182}{}{Posso perguntar sobre outra pessoa?}
+{183}{}{Podemos falar de outro assunto?}
+{184}{}{}

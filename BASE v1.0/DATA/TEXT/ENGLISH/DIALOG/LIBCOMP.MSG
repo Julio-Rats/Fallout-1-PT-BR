@@ -1,0 +1,10 @@
+{100}{}{Este computador contém uma grande quantidade de
+ informações preservadas de antes da Grande Guerra.}
+{101}{}{Você usa o sistema de ensino do computador da Vault.}
+{102}{}{Você passa um tempo no sistema de ensino do
+ computador da Vault, mas não aprende nada de
+ importante. Agora o seu professor é o mundo lá fora.}
+{103}{}{Você passa um tempo pesquisando informações importantes.}
+{104}{}{Você passa um tempo na interweb sem fazer nada de importante.}
+{105}{}{Você mexe um pouco no computador, mas é preciso ter alguma
+ habilidade científica para tirar algo útil do terminal.}

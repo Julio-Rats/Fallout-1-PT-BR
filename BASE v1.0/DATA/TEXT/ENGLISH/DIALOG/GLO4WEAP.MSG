@@ -1,0 +1,29 @@
+{100}{}{Você vê uma porta que parece muito segura.}
+{101}{}{A habilidade não tem efeito na porta.}
+{102}{}{Você leva um choque do sistema de segurança e sofre }
+{103}{}{ pontos de dano.}
+{104}{}{Você destranca a porta com a Chave de Acesso Vermelha.}
+{105}{}{Esse item não tem efeito na porta.
+ Talvez outro item seja mais útil.}
+{106}{}{Você leva um choque do sistema de segurança e sofre }
+{107}{}{ pontos de dano.}
+{108}{}{A porta parece protegida por um campo de energia.
+ Talvez dê para desativá-lo de algum modo.}
+{109}{}{A porta parece ter uma segunda fechadura.}
+{110}{}{Você nota que há algumas marcas vermelhas na porta.}
+{111}{}{Você nota que há algumas marcas vermelhas na porta.}
+{112}{}{Você se pergunta o que poderia destrancar a porta.}
+{113}{}{Você consegue contornar o sistema de segurança.}
+{114}{}{Você ativa o sistema de segurança, leva um choque e sofre }
+{115}{}{ pontos de dano.}
+{116}{}{Você não detecta nenhuma armadilha na porta.}
+{117}{}{Você consegue contornar o sistema de segurança.}
+{118}{}{Você ativa o sistema de segurança, leva um choque e sofre }
+{119}{}{ pontos de dano.}
+{120}{}{Você não detecta nenhuma armadilha na porta.}
+{121}{}{Você leva um choque do sistema de segurança e sofre }
+{122}{}{ pontos de dano.}
+{123}{}{A porta parece protegida por um campo de energia.
+ Talvez dê para desativá-lo de algum modo.}
+{124}{}{Você consegue destrancar a porta.}
+{125}{}{Você não consegue arrombar a fechadura da porta.}

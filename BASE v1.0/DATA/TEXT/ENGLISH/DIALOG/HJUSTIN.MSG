@@ -1,0 +1,89 @@
+{100}{}{Você vê o Xerife Justin Greene.}
+{101}{}{Ora, se não é o carrasco dos inocentes. Já ouvi falar de você, e a sua sorte é que tenho um distintivo que me impede
+ de lhe meter uma bala agora mesmo. Sugiro que saia da nossa cidade... já. E fique longe das nossas crianças.}
+{102}{}{Olá, senhor! Meu nome é Justin Greene. Sou o xerife desta bela
+ cidade. Posso fazer alguma coisa pelo senhor neste belo dia?}
+{103}{}{Olá, senhora! Meu nome é Justin Greene. Sou o xerife desta bela
+ cidade. Posso fazer alguma coisa pela senhora neste belo dia?}
+{104}{}{Vamos, desembuche!}
+{105}{}{O Decker me contratou para matar um mercador e a esposa dele.}
+{106}{}{O Decker tentou me contratar para matar alguém chamado Jain.}
+{107}{}{Nada, desculpe.}
+{108}{}{Desculpe, não posso contar. Iam me matar.}
+{109}{}{Bom, obrigado. Fazemos o possível. É muito difícil numa cidade deste tamanho, mas fazemos o melhor
+ que podemos com o que temos. É duro quando os bandidos têm mais poder de fogo do que você.}
+{110}{}{Obrigado(a) mais uma vez.}
+{111}{}{Está na hora de você ir embora, assassino de crianças.}
+{112}{}{Não podemos permitir isso. Mas, se mudar de ideia, por favor, me avise.
+ O mundo lá fora é perigoso, e alguém tem que defender o que é certo.}
+{113}{}{Excelente! Eu já tinha ouvido falar do plano dele por outras fontes. Você é a confirmação
+ final de que eu precisava para agir contra ele. Vai ser difícil, e toda ajuda é bem-vinda.
+ Posso pagar 1000 tampinhas: 200 agora, e o resto quando tudo acabar. O que me diz?}
+{114}{}{Você chegou tarde demais... Droga! Eu sabia que ele era o responsável, só queria ter sabido a tempo de impedir.
+ De todo modo, você é a testemunha final de que eu precisava para agir. Vamos ter que "eliminá-lo". Vai ser difícil,
+ e toda ajuda é bem-vinda. Posso pagar 1000 tampinhas: 200 agora, e o resto quando tudo acabar. O que me diz?}
+{115}{}{Você chegou tarde demais... Como vou saber que não foi você? O Decker
+ não costuma deixar alguém saber dos planos dele e continuar vivo.}
+{116}{}{Acabei de receber a notícia de que ela já está morta... Espere aí. Como vou saber que não
+ foi você? O Decker não costuma deixar alguém saber dos planos dele e continuar vivo.}
+{117}{}{Será um prazer.}
+{118}{}{Desculpe, quero tudo adiantado.}
+{119}{}{De jeito nenhum! Vire-se sem mim.}
+{120}{}{De jeito nenhum. Você parece ser de confiança, mas não tenho como garantir que não vai nos abandonar quando a coisa
+ esquentar. Assim, um de nós precisa sobreviver para que você receba. Assim, temos uma 'pequena' garantia a mais.}
+{121}{}{Vamos lá.}
+{122}{}{Vire-se sem mim, Xerife.}
+{123}{}{Ótimo! Podemos partir assim que você estiver pronto.}
+{124}{}{Vamos nessa.}
+{125}{}{Tá, tchau.}
+{126}{}{Lamento muito ouvir isso. Se mudar de ideia, me avise, mas não posso esperar por muito tempo.}
+{127}{}{Tá, eu faço. Só espere eu buscar uns suprimentos.}
+{128}{}{Você é louco.}
+{129}{}{Tchau.}
+{130}{}{Ótimo! Avise quando estiver pronto. Vamos esperar, mas não demore demais.}
+{131}{}{O quê? Você espera que eu fique parado enquanto ele mata gente inocente?
+ Tenho uma responsabilidade com esta cidade, e não espero que você entenda.}
+{132}{}{Tem razão. Agora é a sua vez.}
+{133}{}{Como ousa me acusar?!}
+{134}{}{Não me importa o que você pensa.}
+{135}{}{Bom, ele não tentou nada.}
+{136}{}{Estávamos no Falcão, e havia muita gente por perto}
+{137}{}{Desculpe. Faz anos que o Decker joga uns contra os outros. Já não sei
+ em quem confiar. Mas a sua ajuda seria mesmo bem-vinda. Vai ser difícil,
+ mas pago 1000 tampinhas: 200 agora e 800 quando terminarmos.}
+{138}{}{Reconheço um rato pelo cheiro! A sua sorte é que não tenho provas, e sugiro que saia da cidade antes que eu encontre alguma.}
+{139}{}{Que estranho. Nunca ouvi falar de o Decker sair do escritório. Ele deve estar ficando
+ mais ousado. Aquele maldito assassino... argh! Ainda pego ele! Vamos fazer assim: você
+ nos ajuda, e eu pago 1000 tampinhas... 200 agora e 800 quando tudo acabar. O que me diz?}
+{140}{}{Essa é a maior merda de brahmin que já ouvi. O Decker nunca sai do
+ escritório. Eu sabia que havia algo errado com você. A sua sorte é que
+ não tenho provas, e sugiro que saia da cidade antes que eu encontre alguma!}
+{141}{}{Tá, vamos...}
+{142}{}{Então você veio se entregar? Estou impressionado.}
+{143}{}{Sim, sinto muito.}
+{144}{}{Me entregar? Não me faça rir.}
+{145}{}{Peguem ele!}
+{146}{}{Peguem ela!}
+{147}{}{Muito bem, já para a cela.}
+{148}{}{Fique quieto aí. Você não vai a lugar nenhum por um bom tempo.}
+{149}{}{Fugitivo! Peguem ele!}
+{150}{}{Fugitiva! Peguem ela!}
+{151}{}{Vamos?}
+{152}{}{Sim.}
+{153}{}{Não.}
+{154}{}{Ug.}
+{155}{}{Não acredito que o Decker finalmente morreu. Achei que nunca veria este dia.}
+{156}{}{Mudou de ideia? Você ainda seria útil para acabar com aquela doença de que falamos.}
+{157}{}{Eu vou.}
+{158}{}{Não, desculpe.}
+{159}{}{Fá?}
+{160}{}{Estamos de olho em você.}
+{161}{}{Quero denunciar um crime!}
+{162}{}{Você está fazendo um ótimo trabalho.}
+{163}{}{Só estou de passagem. Até mais.}
+{164}{}{Oula.}
+{165}{}{Olá de novo, senhor. O que posso fazer pelo senhor hoje?}
+{166}{}{Olá de novo, senhora. O que posso fazer pela senhora hoje?}
+{167}{}{Olá. Em que posso ajudar?}
+{168}{}{Sim?}
+{169}{}{Vá dormir até passar, tá?}

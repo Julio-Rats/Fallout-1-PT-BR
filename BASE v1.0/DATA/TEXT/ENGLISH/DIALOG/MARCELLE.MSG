@@ -1,0 +1,103 @@
+{100}{}{Você vê Marcelles.}
+{101}{}{Você vê uma mulher com cara de durona.}
+{102}{}{Graças a Deus você chegou! Um maluco fez a Sinthia de
+ refém. Ele está ameaçando matá-la! Você tem que ajudar.}
+{103}{}{Não, não me incomode.}
+{104}{}{Hum. Vou dar uma olhada.}
+{105}{}{Bosta!}
+{106}{}{Ai, nossa, espero que você consiga. Ele está no quarto dela. Ajude a Sinthia!}
+{107}{}{Você é uma pessoa incrivelmente fria. Ela pode morrer sem a sua ajuda.}
+{108}{}{Azar. É a vida.}
+{109}{}{Tudo bem, não me encha. Vou ver isso.}
+{110}{}{Ajude a Sinthia. Ela está em apuros.}
+{111}{}{Obrigada por ajudar a Sinthia. Ela não costuma dar
+ problema. Você merece uma boa noite de sono. Por
+ minha conta. Mas não me peça outra de graça.}
+{112}{}{Hnn. Bigado.}
+{113}{}{Obrigado(a).}
+{114}{}{Sem problema. Quarto 1. Venha comigo.}
+{115}{}{Aproveite a estadia. Não dê trabalho.}
+{116}{}{Você devia ter salvado a Sinthia. A culpa da
+ morte dela é sua. Espero que esteja satisfeito.}
+{117}{}{É, tanto faz.}
+{118}{}{Hnnn.}
+{119}{}{Boas-vindas à Crash House. Em que posso ajudar, estranho?}
+{120}{}{Estou procurando água.}
+{121}{}{Preciso de uma boa noite de sono.}
+{122}{}{Estou em busca de informações.}
+{123}{}{Hnnn.}
+{124}{}{É, a gente atende o seu tipo também. São
+ $25 por noite. Uma semana sai por $150.}
+{125}{}{Não.}
+{126}{}{Tábom.}
+{127}{}{Tábom. Semaaana.}
+{128}{}{É, você também. Tenha um bom dia.}
+{129}{}{Tá, obrigada. O seu quarto é o quarto 1. Venha
+ comigo. E nada de sair atirando aqui dentro, tá?}
+{130}{}{Tenha uma boa estadia.}
+{131}{}{Você precisa ter dinheiro para eu lhe alugar um quarto.}
+{132}{}{Então devia tentar o Skum Pitt. Ouvi dizer
+ que lá a bebida vem com bastante água.}
+{133}{}{Disso eu não sei, mas posso lhe alugar um quarto. É um bom lugar para
+ descansar e se recuperar. São $25 por um dia, ou $150 por semana. A
+ maioria prefere a semana. Se quer a minha opinião, você também devia.}
+{134}{}{Tá. Uma semana.}
+{135}{}{Só uma noite.}
+{136}{}{Não, obrigado(a).}
+{137}{}{Sou só gerente de hotel, meu chapa. Não me peça demais.}
+{138}{}{Tome $50, me conte o que sabe.}
+{139}{}{Sei que você está $50 mais pobre. Não faço
+ fofoca, tá? Volte se quiser um quarto.}
+{140}{}{Está pensando que eu sou o quê? Uma idiota? Se
+ vai me subornar, tenha dinheiro suficiente.}
+{141}{}{Que bom ver você de novo, o que posso fazer por você?}
+{142}{}{Quero alugar um quarto.}
+{143}{}{Hnnn.}
+{144}{}{Você já alugou o quarto 1.
+ Quer que eu mostre onde fica?}
+{145}{}{Claro.}
+{146}{}{Não.}
+{147}{}{É.}
+{148}{}{Não.}
+{149}{}{E este ainda é o seu quarto. Tenha uma boa estadia.}
+{150}{}{Você já sabe como funciona. Um dia são $25. Uma semana são $150.}
+{151}{}{Não.}
+{152}{}{Da.}
+{153}{}{Sema.}
+{154}{}{Claro. São $25 por dia, ou $150 pela semana inteira.}
+{155}{}{Tá. Uma semana.}
+{156}{}{Só uma noite.}
+{157}{}{Não, obrigado(a).}
+{158}{}{Tá. O quarto 1 é seu. Tenha uma boa estadia.}
+{159}{}{É, o que você quer?}
+{160}{}{Quero alugar um quarto.}
+{161}{}{Hnn.}
+{162}{}{Não. Vá embora.}
+{163}{}{Não gostei da sua cara. Acho que não vou lhe alugar quarto nenhum.}
+{164}{}{Preciso mesmo de um lugar para ficar.}
+{165}{}{Não. Tenha uma boa noite.}
+{166}{}{Tá. Uma noite. $100.}
+{167}{}{O quê?! Que absurdo!}
+{168}{}{Certo.}
+{169}{}{É pegar ou largar. Sim ou não?}
+{170}{}{Não.}
+{171}{}{Certo.}
+{172}{}{Ótimo. Aqui está. Quarto 1. Tenha uma
+ boa noite, a saída é às 11 horas.}
+{173}{}{Você matou o Killian, não foi?}
+{174}{}{Sim, consegui mesmo.}
+{175}{}{Não, não fui eu. Juro que não.}
+{176}{}{Hnn.}
+{177}{}{Saia! Você é burro demais para entender o que
+ fez, mas agora a minha vida é um inferno!}
+{178}{}{Seu filho da mãe. Não acredito que você matou o
+ Killian. Ele era um bom homem, e agora sobra todo
+ tipo de inferno para mim... saia, e não volte mais.}
+{179}{}{É, se você diz, mas não foi isso que ouvi. É
+ melhor se comportar por aqui, ou eu pego a
+ velha Betsy e encho o seu traseiro de chumbo.}
+{180}{}{Está tarde. Espero que não esteja me fazendo perder tempo.}
+{181}{}{Ei! Essa geladeira é só para clientes!}
+{182}{}{Não, valeu.}
+{183}{}{Marcelles avança para enfrentar o saqueador!}
+{184}{}{Ahn, nada. Deixa pra lá.}

@@ -1,0 +1,6 @@
+{100}{}{O recipiente parece trancado.}
+{101}{}{Você arromba a fechadura com destreza.}
+{102}{}{Arrombar esta fechadura está além da sua capacidade.}
+{103}{}{Você não consegue arrombar a fechadura.}
+{104}{}{O armário já está destrancado.}
+{105}{}{Você quebra as suas gazuas na fechadura.}

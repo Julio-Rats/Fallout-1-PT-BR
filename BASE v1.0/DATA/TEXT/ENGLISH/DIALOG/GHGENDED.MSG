@@ -1,0 +1,5 @@
+{100}{}{Você vê um cadáver sem vida estendido no chão.}
+{101}{}{Uma alma infeliz jaz aqui.}
+{102}{}{Os restos de um humano mutante repousam no chão.}
+{103}{}{O banquete dos carniceiros.}
+{104}{}{Parece que esta pessoa desafiou Tânatos e perdeu.}

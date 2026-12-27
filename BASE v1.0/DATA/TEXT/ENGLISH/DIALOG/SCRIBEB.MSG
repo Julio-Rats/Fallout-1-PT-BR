@@ -1,0 +1,25 @@
+{100}{}{Escriba}
+{101}{}{Vree é a pessoa que mais admiro.}
+{102}{}{Vree é tão bonita.}
+{103}{}{Sophia é muito legal.}
+{104}{}{O Derek é o máximo.}
+{105}{}{Será que o universo vai continuar se expandindo
+ ou um dia vai desabar sobre si mesmo?}
+{106}{}{Adoro aqueles livros e revistas antigos,
+ mas são tão difíceis de encontrar.}
+{107}{}{Conhecimento é poder.}
+{108}{}{A pena é mais poderosa que a espada.}
+{109}{}{A tecnologia precisa ser preservada.}
+{110}{}{A ciência é tão divertida.}
+{111}{}{Já vi uma nave alienígena uma vez.}
+{112}{}{Você sabia que o sol é, na verdade, uma grande
+ reação nuclear? Parecida com a que acabou com
+ o velho mundo, só que é fissão, não fusão.}
+{113}{}{Você sabia que um buraco negro é, na verdade, uma passagem para
+ outro universo? Tenho tudo calculado no papel. Pena que não
+ haverá mais viagens espaciais até muito depois da minha morte.}
+{114}{}{Sabia que o átomo de hidrogênio é 99,9843425% espaço vazio?}
+{115}{}{A viagem no tempo será possível um dia, e talvez possamos
+ evitar o desastre que arruinou o nosso mundo no passado.
+ Mas isso não... nos impediria de voltar, se já estivesse
+ consertado... ah, a minha cabeça dói.}

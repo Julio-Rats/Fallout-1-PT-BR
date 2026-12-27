@@ -1,0 +1,8 @@
+# this is a door. Neutral/male. no tone of voice.
+
+{100}{}{Parece haver uma fechadura nesta porta.}
+{101}{}{A porta já está destrancada.}
+{102}{}{Isso não serve para esse trabalho.}
+{103}{}{Você contorna a fechadura eletrônica.}
+{104}{}{Você não consegue contornar a fechadura eletrônica.}
+{105}{}{A porta está trancada.}

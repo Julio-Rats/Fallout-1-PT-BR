@@ -1,0 +1,30 @@
+{100}{}{Você vê Dugan, o viciado em Nuka-Cola dos Blades.}
+{101}{}{Você vê um homem muito alto e magro, de óculos.
+ Ele aperta uma garrafa de Nuka-Cola na mão.}
+{102}{}{Sim?}
+{103}{}{Só estou dando uma olhada, obrigado(a).}
+{104}{}{O que você faz por aqui?}
+{105}{}{Qual é a dessa Nuka-Cola?}
+{106}{}{Quem manda por aqui?}
+{107}{}{Ah, deixa pra lá.}
+{108}{}{Dã, Cola, bom?}
+{109}{}{Bom, então pare de me fazer perder tempo.}
+{110}{}{Eu filosofo bastante sobre a vida e ajudo os Blades
+ a entender o verdadeiro significado da Nuka-Cola.}
+{111}{}{O que a Nuka-Cola tem de tão bom?}
+{112}{}{Só isso? Não parece ajudar muito ninguém.}
+{113}{}{Quanto disso você bebe?}
+{114}{}{Posso perguntar outra coisa?}
+{115}{}{Ah, tá. A gente se vê.}
+{116}{}{É a essência da vida... Bom, na verdade, se eu não beber
+ de hora em hora, fico com uma dor de cabeça terrível.}
+{117}{}{E daí? [Dugan ergue as sobrancelhas para você.]}
+{118}{}{Uns 5 litros por dia.}
+{119}{}{É com a Razor que você vai querer falar.}
+{120}{}{Eu sou a pessoa mais burra que já conheci... bom, tirando você. Sai daqui!}
+{121}{}{Preciso de outra Nuka-Cola!}
+{122}{}{Para onde foi o meu cabelo?!}
+{123}{}{Água Gaseificada, Corante Caramelo, Aspartame, Ácido Fosfórico, Benzoato de
+ Potássio (Para Proteger o Sabor), Aromas Naturais, Ácido Cítrico, Cafeína}
+{124}{}{Pena que acabou a Diet.}
+{125}{}{Para onde foram aquelas baixinhas?}

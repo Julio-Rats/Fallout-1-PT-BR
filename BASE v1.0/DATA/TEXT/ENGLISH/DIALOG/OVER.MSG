@@ -1,0 +1,320 @@
+{100}{}{Você vê o Supervisor.}
+{101}{}{Ahh, você chegou. Bom. Quer dizer, só é bom que você tenha chegado.
+ Temos um problema. Um problemão. O chip de controle do nosso sistema
+ de purificação de água entregou os pontos. Não conseguimos fazer
+ outro, e o processo é complicado demais para improvisar. Em poucas
+ palavras, a nossa água potável está acabando. Sem água, sem Vault.
+ Nós dois sabemos que tivemos as nossas diferenças enquanto você
+ crescia. Você tem alma de viajante... desejos que a Vault simplesmente
+ não consegue satisfazer. E você sabe que, para mim, este talvez seja
+ o último lugar seguro que existe, então sempre me preocupo com quem
+ quer sair em busca de aventuras. Ei, se todos fossem embora, eu ficaria
+ sem emprego! Falando sério, isto é crucial para a nossa sobrevivência.
+ E, francamente, acho que você é a única esperança que temos. Você
+ precisa encontrar outro chip de controle para nós.}
+{102}{Over_0a}{Há uma foto no seu PIP para ajudar a identificá-lo.}
+{103}{Over_1}{Você tem três meses para trazer o chip
+ antes que a água da Vault acabe.}
+{104}{}{Um mês... dois... quatro... cinco... seis...}
+{105}{Over_2}{Você tem dois meses, talvez menos, antes que a
+ água da Vault acabe. Precisamos desse chip!}
+{106}{Over_3}{Calculamos que temos de quatro a cinco meses antes
+ que a água da Vault acabe. Precisamos desse chip!}
+{107}{Over_4}{Aqui estão alguns equipamentos de que você deve precisar.}
+{108}{Over_4a}{Se não fosse necessário, eu nunca pediria. E, se você não fizer isto, não
+ sei quem mais poderia. Ajude-nos. Você é a nossa única... chance, eu acho.}
+{109}{Over_5}{Se precisar de ajuda, volte aqui. Claro que faremos tudo o que pudermos. Mas
+ não temos muito tempo. Tome cuidado, encontre aquele chip e volte para cá.}
+{110}{Over_6}{Marcamos no seu mapa a localização de outra Vault. Não é um mau
+ lugar para começar, eu acho. Mas, enfim, o que é que eu sei do
+ mundo lá fora? Eu... olha. V-Você sabe que é importante para
+ mim e para... Eu-eu realmente... apenas tome cuidado, tá?}
+{111}{Over_7}{Você voltou! E sem faltar nenhum pedaço! Como vai a busca?}
+{112}{}{Não muito bem, mas notei que o nível de radiação está baixo. Por que não tiramos logo as pessoas da Vault?}
+{113}{}{Ainda não encontrei o chip. Não podemos simplesmente fazer outro?}
+{114}{}{Nada ainda.}
+{115}{}{Nã.}
+{116}{Over_8}{Olha, sei que deve ser difícil. Mas contamos com você. E o
+ nosso tempo está acabando. Por favor! Continue tentando!}
+{117}{Over_9}{Ahh, você nunca me ouviu mesmo. Não temos mais as peças
+ necessárias. Já usamos todos os suprimentos exigidos.}
+{118}{}{Ah, tá. Valeu.}
+{119}{Over_10}{Já discutimos isso antes. Você devia saber agora, depois
+ de estar lá fora! Acha que nós aqui conseguiríamos sobreviver
+ àquilo? Além disso, eu ficaria sem emprego! Sou da gerência!
+ Não é como se eu soubesse fazer algo útil!}
+{120}{}{Nisso nós concordamos.}
+{121}{Over_12}{E então, está com o chip?}
+{122}{}{Ainda não. Desculpe.}
+{123}{}{Continuo achando que devíamos juntar todo mundo e ir embora daqui.}
+{124}{}{Não, mas tenho um monte de outras coisas para contar!}
+{125}{}{Nã.}
+{126}{Over_13}{[O Supervisor suspira.] Não precisa se desculpar. Sei que está fazendo o
+ melhor que pode, e isso significa muito. Mas não pode desistir agora.}
+{127}{Over_14}{Este não é o melhor momento para discutir isso. Consiga o chip, nos dê essa
+ opção. A maioria dessas pessoas, inclusive eu, não vai sobreviver lá fora.}
+{128}{}{Tá, vou ver se consigo encontrá-lo.}
+{129}{Over_16}{Não temos tempo nem opções. Sei que é muita responsabilidade
+ para você, mas não temos escolha. Precisamos do chip agora.}
+{130}{Over_19a}{Por favor, diga que encontrou o chip.}
+{131}{}{Não, mas vi umas coisas incríveis!}
+{132}{}{Desculpe, ainda não consegui encontrá-lo.}
+{133}{}{Não.}
+{134}{}{Nuh-uh.}
+{135}{Over_20}{Bom, continue procurando. O tempo está ficando curto.}
+{136}{Over_21}{Não temos tempo para isto! Precisamos do chip. O tempo está acabando. [Suspiro]}
+{137}{Over_22}{Há algum problema, você precisa de mais
+ equipamento? Podemos fazer algo para ajudar?}
+{138}{}{Não, só vai levar algum tempo. É um mundo bem grande lá fora.}
+{139}{}{Umas coisas a mais seriam úteis.}
+{140}{}{É, vocês podiam levantar o traseiro e ajudar.}
+{141}{Over_23}{Faça o melhor que puder. Lembre-se: todos nós contamos com você.}
+{142}{Over_24}{Tome, leve o que resta da nossa munição e dos suprimentos
+ médicos portáteis. Estamos em apuros. Depressa!}
+{143}{Over_25}{Fazer o quê? Com quem? Qualquer outra pessoa seria menos
+ qualificada e teria menos suprimentos. Seria suicídio.}
+{144}{}{A escolha é sua. Vou fazer o melhor que puder, mas não sei se vai ser o bastante.}
+{145}{}{Eu entendo.}
+{146}{Over_26}{Tem que ser. Se você fracassar, a Vault fracassa também.}
+{147}{}{Entendido.}
+{148}{}{Que seja.}
+{149}{Over_27}{Ótimo, então vá em frente!}
+{150}{Over_28}{Você encontrou o chip?}
+{151}{}{Sim.}
+{152}{}{Sim, mas acho que devíamos falar mais sobre deixar as pessoas saírem da Vault.}
+{153}{}{Nã-hã!}
+{154}{Over_29}{Ótimo! Me dê aqui. Vamos ver se funciona.}
+{155}{Over_30}{Por favor, o chip!}
+{156}{Over_31}{Muito bem. Um momento, o chip está inicializando. Vai... vai...
+ vai... Lá vai ele... Autoteste no verde... reinício correto... Hah!
+ Está funcionando! E parece que temos um vencedor! Haha! [O Supervisor
+ suspira de alívio.] Você... você nos salvou. Você conseguiu!}
+{157}{}{Ahh, não foi nada.}
+{158}{}{De nada.}
+{159}{Over_32}{Nada? Não, ah, não! Foi muita coisa. Não diminua
+ o que você fez. Você salvou muitas vidas. Muito
+ bem, agora precisamos de um relatório sobre o que
+ há lá fora. Por favor, vá até a biblioteca.}
+{160}{}{Tá.}
+{161}{Over_33}{Você salvou a Vault. Devia sentir orgulho disso. Mas agora precisamos do
+ seu relatório. Vamos ouvi-lo na biblioteca. Por favor, vá para lá agora.}
+{162}{}{Tá.}
+{163}{Over_34}{Bom, você certamente conquistou esse direito. Mas
+ vamos cuidar primeiro da sobrevivência. Me dê o chip,
+ e falaremos disso quando você fizer o relatório.}
+{164}{}{É justo.}
+{165}{}{Não sei.}
+{166}{Over_37}{Ah, que ótimo! Pode me dar o chip, por favor?}
+{167}{Over_38}{Não, isso não. Quero o chip do com-pu-ta-dor.}
+{168}{Over_38a}{Não. O chip.}
+{169}{Over_39}{Me-dê-logo-o-chip!}
+{170}{Over_40}{Obrigado. Agora, vá até a biblioteca e descanse um pouco, tá?}
+{171}{}{Nã-hã, ahn-nã?}
+{172}{}{Ahn, nã? Nã-ahn-ahn-nã.}
+{173}{Over_41}{Sim, você pode mexer nas coisas.}
+{174}{Over_41a}{Ah, sim. Você foi bem, e com certeza tem muito para contar.}
+{175}{Over_42}{Eu, ahn, só queria avisar que o fornecimento de água se
+ estabilizou. Aliás, estamos refazendo as nossas reservas.
+ Você foi ótimo... Mas eu, ahn, estou um pouco preocupado.}
+{176}{}{Sobre o quê?}
+{177}{}{Hã?}
+{178}{Over_43}{Eu... eu não gosto dos seus relatórios. Do que havia nos relatórios,
+ quero dizer. Heh. Na verdade, eles me deixaram apavorado. São aqueles
+ mutantes. Fiz uns cálculos e, bom, cheguei a uma conclusão desagradável.}
+{179}{}{O que é isso?}
+{180}{Over_44}{[Suspiro] A população de mutantes é muito maior do que se
+ esperaria do crescimento natural ou das mutações. Isso me
+ leva a crer em... Eu não entendo direito. Mas parece que
+ alguém está gerando novos mutantes. E num ritmo assustador.}
+{181}{}{Como é? Sem a parte confusa?}
+{182}{}{Então deve haver um laboratório em algum lugar.}
+{183}{Over_45}{Alguém está fabricando mutantes!}
+{184}{}{O que eu preciso fazer?}
+{185}{Over_46}{Exatamente! E, como você já deve ter adivinhado, nenhuma dessas mutações
+ poderia ter ocorrido naturalmente, mesmo com a radiação da guerra.}
+{186}{}{O que você quer que eu faça a respeito?}
+{187}{Over_47}{Enquanto alguém criar mutantes hostis nesse ritmo, a segurança da Vault
+ estará em jogo! Encontre e destrua esse laboratório o mais rápido que puder.}
+{188}{}{Tá.}
+{189}{}{Mais uma vez para a batalha.}
+{190}{Over_48}{Você não faz ideia do quanto lamento mandar você lá para fora de novo.}
+{191}{Over_49}{Ah, é. Hmm... É... é... é assim. Existe um lugar
+ mau de onde vêm os mutantes maus. Ele é mau. A
+ Vault é boa. Por favor, vá destruir o lugar mau.}
+{192}{Over_50}{O laboratório dos mutantes já foi descoberto?
+ Melhor ainda, me diga que ele foi destruído.}
+{193}{}{Não.}
+{194}{}{Ainda não, mas tenho umas boas pistas.}
+{195}{}{Não, estou sem rumo.}
+{196}{}{Nungh.}
+{197}{Over_51}{Bom, continue procurando.}
+{198}{Over_52}{Ótimo. Mas depressa: quanto mais tempo tiverem
+ para produzi-los, mais difícil será detê-los.}
+{199}{Over_53}{Bom, com base nas informações que você deu sobre a densidade
+ populacional, acho que deve concentrar a sua busca no oeste.}
+{200}{Over_54}{Que notícias você tem dos mutantes?}
+{201}{}{Apaguei o filho da mãe que mandava em todos.}
+{202}{}{Matei o Mestre, o líder dos mutantes.}
+{203}{}{Nã, ungh. Ahn-nã, nã.}
+{204}{Over_55}{Excelente! E o laboratório? Você também o destruiu?}
+{205}{}{Não.}
+{206}{}{É, destruí, sim. Matei todos os mutantes e explodi os tanques de produção deles. A Vault não tem mais nada a temer.}
+{207}{Over_58}{Você devia sentir orgulho de tudo o que realizou. Dependíamos de
+ você, e você não nos decepcionou. Agora vamos falar do seu futuro...}
+{208}{Over_59}{Tem certeza? Deixar algo passar seria fatal para a Vault.
+ Acho que você devia voltar e verificar. Tente o oeste,
+ parece haver uma grande concentração de mutantes lá.}
+{209}{Over_60}{Volte lá fora e encontre-o. Ele precisa ser destruído para que a Vault
+ fique segura. Tente o oeste, a maioria dos mutantes parece estar lá.}
+{210}{Over_61}{O que foi? Você matou o líder dos mutantes?}
+{211}{}{Ahã, nã, hã. Nã-nã.}
+{212}{Over_61aS}{Ainda há mais mutantes aparecendo? Você precisa destruir os
+ tanques deles? Ótimo trabalho! Volte lá fora e cuide disso.}
+{213}{Over_62}{Que notícias há dos mutantes?}
+{214}{}{Explodi todos eles.}
+{215}{}{Os tanques dos mutantes foram destruídos.}
+{216}{}{Nuhh!}
+{217}{Over_63}{Todos eles?}
+{218}{}{Bom, todos os que estavam nos tanques.}
+{219}{}{Ahn, nã-nã.}
+{220}{Over_64}{E o líder dos mutantes? E esse tal de Mestre?}
+{221}{}{Até onde sei, ainda está vivo.}
+{222}{}{Ahn-nã-nã.}
+{223}{Over_66}{Ele precisa ser detido. Se não for, pode reconstruir o
+ seu império de mutantes e com certeza vai revidar contra
+ nós. A Vault não estará segura até que o Mestre morra.}
+{224}{Over_68}{O líder dos mutantes já foi... resolvido?}
+{225}{}{Não.}
+{226}{}{Vai ser... em breve.}
+{227}{}{Nã.}
+{228}{Over_69}{Sei que isto tem sido duro para você. Mas esse Mestre é
+ do tipo que reconstrói o exército de mutantes. Aí ele virá
+ atrás de nós. Por favor, vá lá e termine o serviço.}
+{229}{Over_70}{Bom, I-Iss... Isso é ótimo. Muito bom mesmo. Parece que
+ você está no controle lá fora. Por favor, termine isto
+ logo para que você e eu possamos... Quando estiver lá
+ fora, lembre-se: o povo da Vault sabe que você o salvou.}
+{230}{Over_71}{Não podemos aceitar isto. Agora não. Não com tudo o mais
+ que está acontecendo. As regras da Vault existem para a
+ nossa proteção e para a sobrevivência da nossa espécie.}
+{231}{Over_72}{O que há de errado com você?! Você se voltou
+ contra nós?! Não posso permitir isso.}
+{232}{Over_73}{As caravanas de água desse tal de Hub começaram a chegar.
+ Andei fazendo as contas, e tenho notícias perturbadoras.}
+{233}{}{O que é isso?}
+{234}{}{Hã?}
+{235}{Over_74}{Ah, deixa pra lá. Só tente encontrar o Chip de
+ Água. Pegue o chip. Ainda precisamos dele.}
+{236}{Over_75}{A água das caravanas vai manter o nosso estoque atual, mas não vai
+ aumentá-lo muito. E esses mercadores do Hub estão nos cobrando os
+ olhos da cara. Isso ajuda, e somos gratos, mas não é uma solução.}
+{237}{}{Tá.}
+{238}{}{Há mais alguma coisa, não há?}
+{239}{Over_76}{Continue procurando outro chip. É a única maneira de mantermos
+ a nossa independência e a segurança que o isolamento nos dá.}
+{240}{Over_77}{Estamos correndo um risco terrível ao mostrar a essas pessoas o
+ caminho da nossa Vault. Entendo a sua escolha, e talvez seja ela
+ que nos salve. Mas estou preocupado. Podemos confiar nessa gente?}
+{241}{}{Eu confio neles.}
+{242}{}{Eu entendo.}
+{243}{Over_78}{Com certeza, mas precisamos de outro chip para a nossa
+ sobrevivência a longo prazo e a nossa estabilidade econômica.
+ Não produzimos mercadorias suficientes para pagar por essa
+ água, e logo não teremos como pagar. Encontre o chip.}
+{244}{Over_79}{Com certeza. Mas também precisa entender a nossa
+ necessidade de outro chip. Por favor, continue procurando.}
+{245}{Over_80}{Por favor, continue procurando o Chip de Água. Essas
+ caravanas de água vão nos causar problemas com o tempo.}
+{246}{Over_81}{Você conseguiu! Isso é... maravilhoso. Incrível! Sinto tanto
+ orgulho do que você realizou, do que suportou. O povo da Vault
+ nunca vai poder agradecer o bastante pelo que fez. Salvou a
+ vida de todos nós. Quem sabe até a raça humana. [O Supervisor
+ suspira.] Isso torna o resto ainda mais difícil. Todos vão
+ querer falar com você. Todo jovem vai admirar você. E imitar
+ você. E depois? Vão querer ir embora. O que acontece com a Vault
+ se perdermos os melhores de uma geração? E se formos o único
+ lugar seguro do mundo? Você acabou de nos devolver todas estas
+ vidas... Não posso correr o risco de perdê-las. Tomei muitas
+ decisões difíceis desde que assumi este cargo. Mas nenhuma mais
+ difícil do que esta. Você nos salvou, mas vai nos matar. Sinto
+ muito. Você é um herói... e precisa ir embora.}
+{247}{Over_100}{Não sei nada sobre isso.}
+{248}{Over_200}{É uma peça essencial, que nos permite purificar
+ a água. Sem ela, vamos ficar sem água potável.}
+{249}{Over_201}{Este é o nosso lar. Sem ele, estaríamos todos mortos.
+ Se cuidarmos bem dele, deve durar muito tempo.}
+{250}{Over_202}{Foi terrível. Espero que tenhamos aprendido
+ a lição e que nunca mais façamos isso.}
+{251}{Over_203}{Como eu vou saber? Mal consigo acompanhar o que acontece
+ aqui dentro! Desconfio que é você quem vai descobrir.}
+{252}{}{Você ganha 7.500 pontos de experiência por devolver
+ o Chip de Água e salvar a Vault. Parabéns!}
+{253}{Over_0ab}{Aqui está uma foto para ajudar a identificá-lo.}
+{254}{Over_1a}{Você tem um mês para trazer o chip
+ antes que a água da Vault acabe.}
+{255}{Over_1b}{Você tem dois meses para trazer o chip
+ antes que a água da Vault acabe.}
+{256}{Over_1c}{Você tem quatro meses para trazer o
+ chip antes que a água da Vault acabe.}
+{257}{Over_1d}{Você tem cinco meses para trazer o
+ chip antes que a água da Vault acabe.}
+{258}{Over_1e}{Você tem seis meses para trazer o chip
+ antes que a água da Vault acabe.}
+{259}{}{É, bom, acho que você vai ter que achar outra pessoa para fazer o seu trabalho sujo.}
+{260}{}{Eu entendo. Vou me esforçar mais para encontrar o chip.}
+{261}{Over_81a}{Você conseguiu! Isso é... maravilhoso. Incrível! Sinto
+ tanto orgulho do que você realizou, do que suportou.}
+{262}{Over_81b}{O povo da Vault nunca vai poder agradecer o bastante
+ pelo que você fez. Você salvou a vida de todos nós.
+ Quem sabe até a raça humana. [O Supervisor suspira.]
+ Isso torna o resto ainda mais difícil.}
+{263}{Over_81c}{Todos vão querer falar com você. Todo jovem vai
+ admirar você e querer imitar você. E depois?}
+{264}{Over_81d}{Vão querer ir embora. O que acontece com a Vault se perdermos os melhores
+ de uma geração? E se formos o único lugar seguro do mundo? Você acabou de
+ nos devolver todas estas vidas... Não posso correr o risco de perdê-las.}
+{265}{Over_81e}{Tomei muitas decisões difíceis desde que assumi este cargo. Mas
+ nenhuma mais difícil do que esta. Você nos salvou, mas vai nos
+ matar. Sinto muito. Você é um herói... e precisa ir embora.}
+
+# Overseer Tell-Me-Abouts generic responses
+{980}{Over_100}{Não sei nada sobre isso.}
+
+#
+# Overseer Tell-Me-Abouts
+#
+
+
+{1000}{}{Agua}
+{1001}{}{Vault}
+{1002}{}{Guerra}
+{1003}{}{Fora}
+{1004}{}{Chip}
+{1005}{}{Biblioteca}
+{1006}{}{Cura}
+{1007}{}{Medico}
+{1008}{}{Vault13}
+{1009}{}{Vault-13}
+{1010}{}{Supervisor}
+{1011}{}{Chip de agua}
+
+{1100}{Over_200}{É uma peça essencial, que nos permite purificar
+ a água. Sem ela, vamos ficar sem água potável.}
+{1101}{Over_201}{Este é o nosso lar. Sem ele, estaríamos todos mortos.
+ Se cuidarmos bem dele, deve durar muito tempo.}
+{1102}{Over_202}{Foi terrível. Espero que tenhamos aprendido
+ a lição e que nunca mais façamos isso.}
+{1103}{Over_203}{Como eu vou saber? Mal consigo acompanhar o que acontece
+ aqui dentro! Desconfio que é você quem vai descobrir.}
+{1104}{Over_200}{É uma peça essencial, que nos permite purificar
+ a água. Sem ela, vamos ficar sem água potável.}
+{1105}{Over_21q}{Não temos tempo para isto!}
+{1106}{Over_21q}{Não temos tempo para isto!}
+{1107}{Over_21q}{Não temos tempo para isto!}
+{1108}{Over_201}{Este é o nosso lar. Sem ele, estaríamos todos mortos.
+ Se cuidarmos bem dele, deve durar muito tempo.}
+{1109}{Over_201}{Este é o nosso lar. Sem ele, estaríamos todos mortos.
+ Se cuidarmos bem dele, deve durar muito tempo.}
+{1110}{Over_21q}{Não temos tempo para isto!}
+{1111}{Over_200}{É uma peça essencial, que nos permite purificar
+ a água. Sem ela, vamos ficar sem água potável.}

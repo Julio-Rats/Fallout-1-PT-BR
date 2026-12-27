@@ -1,0 +1,66 @@
+{100}{}{Só porque você está de arma na mão, não
+ quer dizer que eu vá lhe dar o que quer...}
+{101}{}{Você me venceu! O que mais você quer, droga?!}
+{102}{}{Não tenho nada a dizer! Conversa é para os fracos!}
+{103}{}{Não sei quem você é, mas vou avisar de uma vez:
+ quem se mete com os Khans tem uma morte feia.}
+{104}{}{Sabe, se você se achasse mesmo mais forte, já teria me matado.}
+{105}{}{Que pena. Eu estou me metendo com você!}
+{106}{}{Tudo bem. Não nos metemos um com o outro, e ficamos felizes.}
+{107}{}{Eu me rendo. Por favor, não me mate!}
+{108}{}{Hngrrr!}
+{109}{}{Hã?}
+{110}{}{Salve, irmão Khan! Como vai a caçada? Muitos fracotes morreram hoje?}
+{111}{}{Salve, irmã Khan! Como vai a caçada? Muitos fracotes morreram hoje?}
+{112}{}{Vou guardar as minhas bravatas para a fogueira, mas tenho muitas histórias para contar!}
+{113}{}{Vi muito sangue e fiz muitos saques.}
+{114}{}{Nada mal. E você?}
+{115}{}{Já tive dias melhores...}
+{116}{}{Você é inimigo dos Khans! Ataca os nossos guerreiros e leva as nossas
+ mulheres! Me dê um motivo para eu não arrancar o seu coração!}
+{117}{}{Chega de bravata. Onde está a Tandi? Diga, ou morra!}
+{118}{}{Não consigo pensar em nenhum. Vamos lutar!}
+{119}{}{Porque nós dois sobrevivemos se você não tentar.}
+{120}{}{Não tenho condições de lutar. Eu me rendo.}
+{121}{}{Você é um deles? Um dos mutantes?}
+{122}{}{O que você sabe sobre os mutantes?}
+{123}{}{É, eu sou mutante!}
+{124}{}{Tenho cara de mutante?}
+{125}{}{Não.}
+{126}{}{Talvez. Se quiser lutar, eu luto. Se quiser ir em paz,
+ tem a minha palavra de Khan de que não vou atacar.}
+{127}{}{Vamos lutar.}
+{128}{}{Não vamos lutar.}
+{129}{}{Palavra de Khan? Que piada!}
+{130}{}{Você é forte demais para mim, e estou cansado de muitos dias no
+ deserto. Não quero morrer. Embora me envergonhe, eu me rendo.}
+{131}{}{Concordo. Dou a minha palavra de que você pode ir em paz,
+ desde que não me provoque. Não me incomode de novo.}
+{132}{}{Não quero nada que pertença a um covarde,
+ nem mesmo a sua vida! Suma da minha vista!}
+{133}{}{Seu animal estúpido. Vou gostar de matar você.}
+{134}{}{Ahn, sim...}
+{135}{}{Vou gostar de ouvi-las. Até mais ver, irmão!}
+{136}{}{Vou gostar de ouvi-las. Até mais ver, irmã!}
+{137}{}{É mesmo? Então tenho que tomar tudo para mim!}
+{138}{}{Sim, ouvi dizer que a sorte favorece muito você. É só por isso
+ que não desafio você pelos seus espólios. Até mais ver, meu irmão!
+ Que nos encontremos da próxima vez lado a lado na batalha.}
+{139}{}{Sim, ouvi dizer que a sorte favorece muito você. É só por isso
+ que não desafio você pelos seus espólios. Até mais ver, minha
+ irmã! Que nos encontremos da próxima vez lado a lado na batalha.}
+{140}{}{Estou cansado e abatido de uma viagem muitos dias mais longa do que eu
+ esperava. Radscorpions mataram os meus companheiros. Anseio pelo conforto
+ do acampamento e pelas carícias curativas das nossas mulheres.}
+{141}{}{Que a sorte volte a favorecer você. Até mais ver, meu irmão.}
+{142}{}{Que a sorte volte a favorecer você. Até mais ver, minha irmã.}
+{143}{}{Eles destruíram Shady Sands. Matam quem estiver no caminho. Nunca
+ sonhei que existisse tamanha ferocidade. Estamos todos condenados...}
+{144}{}{Cão assassino!}
+{145}{}{Não, mas é difícil dizer. Ouvi dizer que eles se cobrem
+ com a noite, que turvam a mente dos homens e assumem a
+ forma de belas mulheres! Estamos todos condenados!}
+{146}{}{Ótimo. Anseio por vingar os nossos mortos, e até os mortos de
+ Shady Sands. Qualquer mutante que cruzar o meu caminho vai morrer!
+ Vá em frente, amigo! Vá em frente e mate! Morte aos mutantes!}
+{147}{}{Você vai morrer por essas palavras!}

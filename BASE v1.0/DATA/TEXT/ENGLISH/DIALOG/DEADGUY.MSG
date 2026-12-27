@@ -1,0 +1,25 @@
+{100}{}{Você vê um morador do Hub.}
+{101}{}{Não acredito que estou vivo e NÃO ACREDITO que você acabou com todos eles! Espere, o que estou
+ dizendo? Estou vivo, não estou? Agora eu acredito em qualquer coisa que você me disser.}
+{102}{}{Agora vou matar você.}
+{103}{}{Passe todo o seu dinheiro!}
+{104}{}{Endireite a sua vida e saia daqui, ou acabo com você também!}
+{105}{}{Uk?}
+{106}{}{Ahn, mas... Você... (suspiro) Tá, seja rápido, por favor. Eu odeio dor.}
+{107}{}{Não me machuque!}
+{108}{}{Tá. (Ele lhe dá 20 em grana do Hub.) Posso ir agora?}
+{109}{}{Sim.}
+{110}{}{Não.}
+{111}{}{Ahn, por quê?}
+{112}{}{Porque eu mandei! Algum problema?}
+{113}{}{Tá, pode ir.}
+{114}{}{Não, desculpe, senhor! Por favor, não me machuque... Eu não gosto de dor!}
+{115}{}{Não, desculpe, senhora! Por favor, não me machuque... Eu não gosto de dor!}
+{118}{}{Você é burro? Quer dizer, muitíssimo obrigado por salvar a minha vida, bondoso senhor. Tenho que ir agora. Tchau.}
+{119}{}{Você é burra? Quer dizer, muitíssimo obrigado por salvar a minha vida, bondosa senhora. Tenho que ir agora. Tchau.}
+{122}{}{Sim... sim... sim, senhor. Nunca mais vou fazer nada de ruim! Eu... eu não vou trapacear. Não vou mentir, chantagear, roubar, matar nem sequestrar.}
+{123}{}{Sim... si... sim, senhora. Nunca mais vou fazer nada de ruim! Eu... eu não vou trapacear. Não vou mentir, chantagear, roubar, matar nem sequestrar.}
+{126}{}{Some daqui de uma vez!}
+{127}{}{Você é um mentiroso!}
+{128}{}{Sim, senhor!}
+{129}{}{Sim, senhora!}

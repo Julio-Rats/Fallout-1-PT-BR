@@ -1,0 +1,105 @@
+{100}{}{Você vê Cleo.}
+{101}{}{Sem recuar, sem se render, meu chapa.}
+{102}{}{Sem recuar, sem se render, moça.}
+{103}{}{Você já não estava de saída? Dá o fora daqui.}
+{104}{}{O que você quer?}
+{105}{}{Fale sobre o Loxley.}
+{106}{}{Fale sobre a Jasmine.}
+{107}{}{Fale sobre o Círculo.}
+{108}{}{Fale sobre o Decker.}
+{109}{}{Fale sobre as caravanas desaparecidas.}
+{110}{}{Oi.}
+{111}{}{Hum, ugh!}
+{112}{}{Ei! O que está rolando?}
+{113}{}{Fale sobre o Loxley.}
+{114}{}{Fale sobre a Jasmine.}
+{115}{}{Fale sobre o Círculo.}
+{116}{}{Fale sobre o Decker.}
+{117}{}{Fale sobre as caravanas desaparecidas.}
+{118}{}{Fale sobre as caravanas desaparecidas.}
+{119}{}{Oi.}
+{120}{}{Hum, ugh!}
+{121}{}{É o chefe. O que mais há para saber?}
+{122}{}{Fale sobre a Jasmine.}
+{123}{}{Fale sobre o Círculo.}
+{124}{}{Fale sobre o Decker.}
+{125}{}{Fale sobre as caravanas desaparecidas.}
+{126}{}{Oi.}
+{127}{}{Hum, ugh!}
+{128}{}{É a assistente do chefe. Gente boa.}
+{129}{}{Fale sobre o Loxley.}
+{130}{}{Fale sobre a Jasmine.}
+{131}{}{Fale sobre o Círculo.}
+{132}{}{Fale sobre o Decker.}
+{133}{}{Fale sobre as caravanas desaparecidas.}
+{134}{}{Oi.}
+{135}{}{Hum, ugh!}
+{136}{}{Se tiver sorte, até o fim do dia você vai se sentir
+ um de nós. Em casa, parte da mobília, sabe?}
+{137}{}{Fale sobre o Loxley.}
+{138}{}{Fale sobre a Jasmine.}
+{139}{}{Fale sobre o Decker.}
+{140}{}{Fale sobre as caravanas desaparecidas.}
+{141}{}{Oi.}
+{142}{}{Hum, ugh!}
+{143}{}{Não falamos do sr. Decker na frente de gente educada.}
+{144}{}{Fale sobre o Loxley.}
+{145}{}{Fale sobre a Jasmine.}
+{146}{}{Fale sobre o Círculo.}
+{147}{}{Fale sobre as caravanas desaparecidas.}
+{148}{}{Oi.}
+{149}{}{Hum, ugh!}
+{150}{}{A gente não teve nada a ver com isso!}
+{151}{}{Fale sobre o Loxley.}
+{152}{}{Fale sobre a Jasmine.}
+{153}{}{Fale sobre o Círculo.}
+{154}{}{Fale sobre o Decker.}
+{155}{}{Oi.}
+{156}{}{Hum, ugh!}
+{157}{}{Oi para você também.}
+{158}{}{Por que você ainda se dá ao trabalho de falar com as pessoas, sua anta?}
+{159}{}{Um grande líder. Ele faz de tudo para ferrar as pessoas
+ certas e manter o Hub unido... por uma pequena taxa, claro.}
+{160}{}{Fale sobre a Jasmine.}
+{161}{}{Fale sobre o Círculo.}
+{162}{}{Fale sobre o Decker.}
+{163}{}{Fale sobre as caravanas desaparecidas.}
+{164}{}{Fale sobre as caravanas desaparecidas.}
+{165}{}{Oi.}
+{166}{}{Hum, ugh!}
+{167}{}{É um trabalho e também uma aventura. Ajudar os pobres, arriscar a vida,
+ conhecer sujeitos novos e interessantes. Somos nós, os mocinhos!}
+{168}{}{Fale sobre o Loxley.}
+{169}{}{Fale sobre a Jasmine.}
+{170}{}{Fale sobre o Decker.}
+{171}{}{Fale sobre as caravanas desaparecidas.}
+{172}{}{Fale sobre as caravanas desaparecidas.}
+{173}{}{Oi.}
+{174}{}{Hum, ugh!}
+{175}{}{Uma vez tive um amigo que trabalhava para ele. Quando o serviço deu errado, ele correu
+ de volta ao Decker para pedir reforços. Decker chamou ele de idiota e mandou fazer uma
+ lobotomia nele, para servir de exemplo. A gente não gosta muito do Decker por aqui.}
+{176}{}{Quais boatos você quer ouvir? Os Mercadores de Água estão fazendo joguinhos. O Decker está espremendo
+ os comerciantes por mais dinheiro de proteção. Os Filhos da Catedral sacrificaram a caravana ao deus
+ deles. O Deathclaw comeu tudo. Boatos não valem nada. O mundo está cheio de boatos e suspeitas, e vazio
+ de verdade. Procure fatos, não ficção. Mas por que a pergunta? Você tinha amigos na caravana?}
+{177}{}{Não posso falar dos meus motivos.}
+{178}{}{Prometi a um amigo que investigaria.}
+{179}{}{Preciso de água para a minha cidade e não posso deixar que as caravanas desapareçam.}
+{180}{}{É, eu tinha um amigo.}
+{181}{}{Tudo bem. Eu também tenho segredos. Boa sorte, meu chapa.}
+{182}{}{Lamento não poder ser mais útil. Ah, e tem também o boato da nave que veio do
+ espaço. Acho que alguém anda brincando demais com os jogos idiotas do Rufus.}
+{183}{}{Sério? De onde você é?}
+{184}{}{Shady Sands.}
+{185}{}{De um lugar logo ao norte de Shady Sands.}
+{186}{}{Vault 13.}
+{187}{}{Daqui e dali. Faço bicos nos lugares que me deixam ficar.}
+{188}{}{Que pena. Já perdi alguns bons amigos na vida, e um deles eu
+ encontrei pior do que morto, mas prefiro não entrar em detalhes.}
+{189}{}{Já não falamos disso? Você só pensa numa coisa, meu chapa.}
+{190}{}{Não é um lugar ruim, se você gosta de areia. É seco e selvagem demais para o meu gosto. Pelo menos no Hub você
+ não precisa se preocupar com Radscorpions vagando por aí. Já temos os nossos próprios predadores, eu acho.}
+{191}{}{Você é de uma Vault? Ah, conta outra! Não venha me enrolar com essa conversa.}
+{192}{}{Não invejo você. Claro que, se fizer o seu nome, pode virar uma dessas lendas que enfrentam o
+ deserto, como Magnum Tom Goddard ou Joe "Escorpião" Cornelius. Cara, isso deve ser incrível!}

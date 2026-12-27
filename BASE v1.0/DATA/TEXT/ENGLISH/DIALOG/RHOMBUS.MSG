@@ -1,0 +1,161 @@
+{100}{}{Você vê Rhombus.}
+{101}{}{Fale sobre você.}
+{102}{}{Pode me contar um pouco da história da Irmandade?}
+{103}{}{Ouviu algum boato interessante?}
+{104}{}{O que você pode me contar sobre as redondezas?}
+{105}{Rhom1}{Posso ajudar?}
+{106}{}{Posso fazer umas perguntas?}
+{107}{}{Você não me parece um grande lutador.}
+{108}{}{Uhhh?}
+{109}{Rhom2}{Sim.}
+{110}{Rhom3}{Moleque insolente. Peça desculpas agora, e não vai se machucar.}
+{111}{}{Eu estava tentando fazer uma piada. Peço muitas desculpas.}
+{112}{}{O quê, por você?}
+{113}{Rhom4}{O que você quer?}
+{114}{}{Posso fazer umas perguntas?}
+{115}{}{Até que ponto vai a sua covardia?}
+{116}{Rhom5}{Você é uma vergonha para a Irmandade. Vou ensinar bons modos a você.}
+{117}{Rhom6}{Não vou perder mais tempo com você.}
+{118}{Rhom7}{Sou Rhombus, chefe dos Paladinos. Treino quem está disposto a aprender.}
+{119}{}{Tá, pode me ensinar umas coisas?}
+{120}{}{É só isso? Essa é a sua vida?}
+{121}{}{O que os Paladinos fazem?}
+{122}{Rhom8}{Umas coisas? Eu poderia ensinar você a lutar... se tivesse alguma aptidão. Mas o Ancião-Mor decretou que não haverá treinamento de novos recrutas até passar a ameaça de invasão.}
+{123}{}{Que ameaça?}
+{124}{}{Por que ele suspendeu o treinamento?}
+{125}{}{Eu derrotaria você facilmente em combate.}
+{126}{Rhom9}{Não cabe a mim responder. Procure o Ancião-Mor, se quiser.}
+{127}{}{Ah, vai, por favor?}
+{128}{}{Tudo bem, certo. Posso fazer mais algumas perguntas?}
+{129}{Rhom10}{Há boatos de que um exército estranho está se reunindo. Não direi mais nada.}
+{130}{}{Ah, vamos lá, por favorzinho?}
+{131}{}{Mas posso fazer mais algumas perguntas?}
+{132}{Rhom11}{ Não.}
+{133}{}{Ah, vamos lá, por favorzinho?}
+{134}{}{Tá. Mas posso fazer mais algumas perguntas?}
+{135}{Rhom12}{Sim. Não é preciso mais nada.}
+{136}{}{A sua vida parece bem vazia.}
+{137}{}{Sério?}
+{138}{Rhom13}{Você não entende o que é ser um Paladino. Uma pena.}
+{139}{}{Acha que eu poderia virar Paladino?}
+{140}{}{Ser cavaleiro parece uma idiotice.}
+{141}{}{É, acho que não. Posso fazer mais algumas perguntas?}
+{142}{Rhom14}{Possivelmente. Quando o exército invasor for derrotado, volte para ser treinado.}
+{143}{}{Acho que vou fazer isso, valeu.}
+{144}{}{Por você? Eu limparia o chão com você!}
+{145}{Rhom15}{Havia mais alguma coisa?}
+{146}{}{Sim. Posso fazer mais algumas perguntas?}
+{147}{}{Não, obrigado(a).}
+{148}{Rhom16}{Adeus, então.}
+{149}{Rhom17}{Leva tempo demais. Passo o meu tempo aperfeiçoando quem já foi treinado.}
+{150}{}{Parece muito chato.}
+{151}{}{É só isso? Essa é a sua vida?}
+{152}{}{Droga. Posso fazer mais algumas perguntas?}
+{153}{Rhom18}{Ha ha ha! Vamos ver.}
+{154}{Rhom19}{Os Escribas copiam os projetos das armas, e os Cavaleiros as fabricam. Os Paladinos protegem a Irmandade do perigo.}
+{155}{}{Que tipo de perigo pode haver?}
+{156}{}{Nossa, que coisa chata.}
+{157}{Rhom20}{Muitos cobiçam a nossa tecnologia. Sofremos pelo menos quatro ataques por semana, desde saqueadores até gente que só quer roubar o que temos.}
+{158}{}{Ah. Posso fazer mais algumas perguntas?}
+{159}{Rhom21}{Fale com a Vree na biblioteca principal.}
+{160}{Rhom22}{Não dou crédito a boatos.}
+{161}{}{Ah, vamos lá, só um? Por favor?}
+{162}{}{Tudo bem.}
+{163}{Rhom23}{O Hub e o Boneyard ficam ao sul, as montanhas a leste e um deserto desolado ao norte. Quem vai para lá nunca volta.}
+{164}{Rhom24}{Ponha isso de volta agora!}
+{165}{Rhom25}{É isto que fazemos com criminosos...}
+{166}{Rhom26}{Pare com isso!}
+{167}{Rhom27}{Então você é um ladrão? Vou mostrar o que fazemos com ladrões...}
+{168}{}{Não, espere! Eu posso explicar!}
+{169}{}{Vá em frente. Mostre do que é capaz.}
+{170}{Rhom28}{Tudo bem, explique-se, Iniciado.}
+{171}{}{Eu só estava dando uma olhada!}
+{172}{}{Desculpe. Eu não sabia que este era o seu quarto.}
+{173}{Rhom29}{Então saia, e vou esquecer este pequeno incidente.}
+{174}{}{Tá bom, valeu.}
+{175}{}{Vai mesmo, pode apostar.}
+{176}{Rhom30}{Você mente, Iniciado! É assim que lidamos com ladrões...}
+{177}{Rhom32}{Ou você é burro, ou está zombando de mim. Seja como for, não vou perder o meu tempo.}
+{178}{Rhom33}{Fale com o Talus, o meu segundo no comando. Ele pode contar mais sobre isso.}
+{179}{Rhom34}{Eu disse...}
+{180}{Rhom35}{Como acabei de dizer...}
+{181}{Rhom36}{Não vou repetir mais uma vez.}
+{182}{Rhom37}{Você não ouve? Não vou dizer de novo!}
+{183}{Rhom38}{Ela é a Escriba-Chefe. Você pode encontrá-la na biblioteca.}
+{184}{Rhom39b}{Sou eu.}
+{185}{}{O Talus é o meu segundo no comando.}
+{186}{Rhom40}{Ah, o General Maxson foi o melhor Paladino-Chefe que já houve. Quando ele assumiu como Ancião-Mor, eu me tornei Paladino-Chefe.}
+{187}{Rhom41}{Eles copiam os documentos das armas e criam novas ideias. O que eles pesquisam, os Cavaleiros fabricam.}
+{188}{Rhom42}{São os fabricantes das armas.}
+{189}{Rhom43}{O Hub fica ao sul. Negociamos com eles.}
+{190}{Rhom44}{Pergunte à Vree. Ela deve saber.}
+{191}{Rhom45}{Não tenho autorização para falar disso. Fale com o Ancião-Mor.}
+{192}{Rhom46}{O Boneyard fica bem ao sul. Lá você só vai encontrar violência.}
+{193}{Rhom47}{Não sei nada sobre isso.}
+{194}{Rhom48}{Nunca ouvi falar disso.}
+{195}{Rhom49}{Não tenho conhecimento de tal coisa.}
+{200}{}{Cheguei há pouco e ainda não conheço o lugar.}
+{201}{}{Não preciso explicar nada a você, sua aberração.}
+{202}{}{Obrigado(a). Tchau.}
+{203}{}{Vá para o inferno.}
+{204}{}{A porta range quando você tenta abri-la.}
+{205}{}{A sua habilidade permite roubar em silêncio.
+ Você não faz nenhum barulho ao abrir o armário.}
+{206}{}{Quem está aí?}
+{207}{}{Você se assustou e deixou cair o que ia roubar.}
+{208}{}{Este armário não está trancado.}
+{209}{}{Fique fora dos meus aposentos!}
+{210}{}{Sou inocente!}
+
+
+
+{980}{Rhom47}{Não sei nada sobre isso.}
+{981}{Rhom48}{Nunca ouvi falar disso.}
+{982}{Rhom49}{Não tenho conhecimento de tal coisa.}
+
+#
+# Rhombus Tell-Me-Abouts
+#
+
+
+{1000}{}{Vree}
+{1001}{}{Rhombus}
+{1002}{}{Talus}
+{1003}{}{Anciao}
+{1004}{}{Escribas}
+{1005}{}{Cavaleiros}
+{1006}{}{Hub}
+{1007}{}{Discos}
+{1008}{}{Exercito}
+{1009}{}{Boneyard}
+{1010}{}{Paladinos}
+{1011}{}{Mestre}
+{1012}{}{Guerra}
+{1013}{}{Exodo}
+{1014}{}{Exercito estranho}
+{1015}{}{Mercadores}
+{1016}{}{Caravanas desaparecidas}
+{1017}{}{Filhos da Catedral}
+{1018}{}{Iniciados}
+{1019}{}{Chip}
+
+{1100}{Rhom38}{Ela é a Escriba-Chefe. Você pode encontrá-la na biblioteca.}
+{1101}{Rhom39b}{Sou eu.}
+{1102}{Rhom39a}{O Talus é o meu segundo no comando.}
+{1103}{Rhom40}{Ah, o General Maxson foi o melhor Paladino-Chefe que já houve. Quando ele assumiu como Ancião-Mor, eu me tornei Paladino-Chefe.}
+{1104}{Rhom41}{Eles copiam os documentos das armas e criam novas ideias. O que eles pesquisam, os Cavaleiros fabricam.}
+{1105}{Rhom42}{São os fabricantes das armas.}
+{1106}{Rhom23}{O Hub e o Boneyard ficam ao sul, as montanhas a leste e um deserto desolado ao norte. Quem vai para lá nunca volta.}
+{1107}{Rhom44}{Pergunte à Vree. Ela deve saber.}
+{1108}{Rhom45}{Não tenho autorização para falar disso. Fale com o Ancião-Mor.}
+{1109}{Rhom46}{O Boneyard fica bem ao sul. Lá você só vai encontrar violência.}
+{1110}{Rhom13}{Você não entende o que é ser um Paladino. Uma pena.}
+{1111}{Rhom44}{Pergunte à Vree. Ela deve saber.}
+{1112}{Rhom21}{Fale com a Vree na biblioteca principal.}
+{1113}{Rhom21}{Fale com a Vree na biblioteca principal.}
+{1114}{Rhom10}{Há boatos de que um exército estranho está se reunindo. Não direi mais nada.}
+{1115}{Rhom21}{Fale com a Vree na biblioteca principal.}
+{1116}{Rhom47}{Não sei nada sobre isso.}
+{1117}{Rhom49}{Não tenho conhecimento de tal coisa.}
+{1118}{Rhom21}{Fale com a Vree na biblioteca principal.}
+{1119}{Rhom49}{Não tenho conhecimento de tal coisa.}

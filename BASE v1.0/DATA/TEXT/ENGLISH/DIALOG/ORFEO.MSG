@@ -1,0 +1,8 @@
+{100}{}{Você vê Orfeo, um Membro Veterano dos Filhos da Catedral.}
+{101}{}{Ah. Um novo convertido. Boas-vindas.}
+{102}{}{Mim matar!!!}
+{103}{}{Eu não me converti!}
+{104}{}{Obrigado(a), Irmão.}
+{105}{}{Então logo cuidaremos desse problema.}
+{106}{}{Primeiro precisamos purificar você das impurezas das terras devastadas. Venha.}
+{107}{}{Nós vamos purificar você!}

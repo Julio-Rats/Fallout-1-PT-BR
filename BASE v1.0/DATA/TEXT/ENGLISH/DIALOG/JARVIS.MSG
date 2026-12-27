@@ -1,0 +1,30 @@
+{100}{}{O homem se revira, agitado.}
+{101}{}{Oohhh...}
+{102}{}{Você vê um rapaz pálido e magro.}
+{103}{}{Você vê Jarvis, o irmão mais novo de Seth.}
+{104}{}{Olá. Desculpe, mas não estou me sentindo muito bem agora.
+ Por favor, se puder ajudar a encontrar um jeito de
+ combater os Radscorpions, fale com o meu irmão, Seth.}
+{105}{}{Muito obrigado por me ajudar. Meu nome é Jarvis,
+ e sou o irmão mais novo de Seth. Por favor, se
+ precisar saber de alguma coisa, é só perguntar.}
+{106}{}{Olá de novo. Posso ajudar com alguma coisa?}
+{107}{}{Pode me falar mais sobre o seu irmão?}
+{108}{}{Fale um pouco sobre a cidade.}
+{109}{}{Só estou batendo papo, valeu.}
+{110}{}{Seth é um guerreiro muito bom. É muito determinado. Um pouco demais,
+ às vezes. Mesmo assim, é dedicado ao bem-estar do nosso vilarejo.}
+{111}{}{Bom, Shady Sands foi fundada por um grande ancestral do
+ nosso líder atual, Aradesh. Ele pode contar mais dessa
+ história. Temos um poço e irrigação, então vivemos bem.}
+{112}{}{Este homem está sofrendo os efeitos de um veneno virulento.}
+{113}{}{Você não consegue descobrir o que está afetando este homem.}
+{114}{}{Este homem está sofrendo os efeitos do veneno de Radscorpion.}
+{115}{}{Você não consegue descobrir o que está afetando este homem.}
+{116}{}{Essa habilidade não vai ajudar aqui.}
+{117}{}{Nos minutos seguintes, o homem
+ apresenta uma clara melhora.}
+{118}{}{Sef é imão?}
+{119}{}{Esti lugá?}
+{120}{}{Dã.}
+{200}{}{Você ganha 400 pontos de experiência por curar Jarvis do envenenamento.}

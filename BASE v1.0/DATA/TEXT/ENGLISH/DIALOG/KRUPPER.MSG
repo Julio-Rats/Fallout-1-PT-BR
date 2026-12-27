@@ -1,0 +1,12 @@
+{100}{}{Você vê um mutante enorme.}
+{101}{}{Alto! Você não poder escapar!}
+{102}{}{Você não dever estar aqui. Esta área ser proibida para os Filhos.}
+{103}{}{Por quê? Que lugar é este?}
+{104}{}{Eu tenho o passe livre definitivo. Conheça a minha arma!}
+{105}{}{Hng.}
+{106}{}{Você burro demais para ser um Filho. Você dever ser intruso!}
+{107}{}{Isto ser bloco de celas de prisioneiros. Aqui nós guardar
+ humanos até vocês mergulhar eles. Coisa boa, hein?}
+{108}{}{O que é a imersão?}
+{109}{}{Tá, obrigado(a).}
+{110}{}{Você precisar sair.}

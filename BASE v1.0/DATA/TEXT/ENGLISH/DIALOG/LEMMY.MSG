@@ -1,0 +1,95 @@
+{100}{}{Você vê um sujeito com cara de trambiqueiro.}
+{101}{}{Psiu! Vem cá.}
+{102}{}{E aí, o que cê tá fazendo no Hub?}
+{103}{}{Não vejo como isso possa ser da sua conta.}
+{104}{}{Por quê?}
+{105}{}{Procurando uma coisa de que preciso.}
+{106}{}{Cadê mamãe?!?}
+{107}{}{Não sei bem, grandão. A gente se vê por aí.}
+{108}{}{Ahh.}
+{109}{}{Por mim, tudo bem. Só queria ver se dava pra ser um bom vizinho. [Lemmy vira as costas]}
+{110}{}{Bom, você tem cara de homem de negócios. E eu sou um homem de negócios, aí pensei que a gente podia, ah, tratar de, ah, negócios.}
+{111}{}{Bom, o que você faz por aqui?}
+{112}{}{Acho que o único negócio que vou fazer é acabar com você!}
+{113}{}{Acho que não quero nada com os seus "negócios".}
+{114}{}{Bom, todo mundo tem necessidades. Talvez eu possa ajudar com algumas. Então, que tipo de necessidade cê tem?}
+{115}{}{Bom, estou mesmo é procurando um Chip de Água. Preciso levar um para o meu povo.}
+{116}{}{Necessidades, é? Disso eu entendo, mas o que você sabe sobre como satisfazê-las?}
+{117}{}{Preciso de umas informações.}
+{118}{}{Com certeza não preciso de nada do que você possa estar falando.}
+{119}{}{Faço um pouco disto e um pouco daquilo. Consigo coisas e informações
+ para as pessoas, o que quer que elas precisem ou estejam procurando.}
+{120}{}{Bom, eu preciso de umas coisas, sim.}
+{121}{}{Tem algo específico que você possa me contar?}
+{122}{}{Estou procurando um Chip de Água. Você não teria um, por acaso?}
+{123}{}{Até mais.}
+{124}{}{Chip de Água, hmmmm. Acho que nunca ouvi falar numa coisa dessas. Se eu fosse
+ você, tentava os Mercadores de Água. Eles controlam toda a água por aqui.}
+{125}{}{Então, o que você faz por aqui?}
+{126}{}{E do que mais você entende?}
+{127}{}{Obrigado(a) pela informação.}
+{128}{}{Sem problema. Se tiver mais alguma coisa que você queira, venha falar primeiro com o Lemmy.}
+{129}{}{Então você está procurando informação, é? Sendo um respeitável homem de negócios, eu tenho despesas, então vou
+ precisar de umas tampinhas para contar o que você precisa saber. Agora que tá tudo claro, o que cê quer saber?}
+{130}{}{Então você acha que eu posso saber um pouco mais sobre esses tais Chips de Água,
+  é? Bom, talvez tenha razão. Mas vai custar caro. Acho que 500 tampinhas resolvem.}
+{131}{}{Tudo bem, qual é a informação?}
+{132}{}{Eu lhe dou 400.}
+{133}{}{Acho que você precisa me contar agora mesmo, e sem a droga das tampinhas!}
+{134}{}{Caro demais para o meu bolso.}
+{135}{}{Calma, calma. Eu não seria o homem que sou se entregasse informação
+ por menos do que ela vale. Volte quando tiver as tampinhas.}
+{136}{}{Tentando intimidar o pobre velho Lemmy, é? Bom, não
+ tenho medo de gente como você. A gente se vê por aí.}
+{137}{}{[Lemmy pega o seu dinheiro]}
+{138}{}{Bom, é justo. Aceito isso, então.}
+{139}{}{Tá, tá, tá, olha, eu só estava brincando sobre pagar pela informação. Boa piada, hein?}
+{140}{}{Bom, eis o que eu sei sobre os Chips de Água. O que ouvi dizer é que todos eles vinham
+ das Vaults. Então, se eu estivesse atrás de um, ia descobrir onde ficam as outras Vaults.
+ Não sei bem onde ficam todas, mas ouvi dizer que tem umas 4 aqui pela região.}
+{141}{}{Quero fazer mais algumas perguntas.}
+{142}{}{Obrigado(a).}
+{143}{}{Claro, o que mais você quer saber?}
+{144}{}{Você sabe alguma coisa sobre Chips de Água que possa me contar?}
+{145}{}{O que você sabe sobre o Decker?}
+{146}{}{Você sabe algo sobre as caravanas desaparecidas?}
+{147}{}{Bom, estou procurando uma certa mercadoria, se é que me entende.}
+{148}{}{Nada por enquanto.}
+{149}{}{Olha, normalmente não me importo de vender informação, mas do Lemmy cê não vai arrancar nada sobre o Sr. Decker.}
+{150}{}{Tá, mas posso perguntar sobre outras coisas?}
+{151}{}{Obrigado(a).}
+{152}{}{Caravanas desaparecidas, é? Bom, talvez eu saiba alguma coisinha sobre isso. Mas vai lhe custar 300 tampinhas.}
+{153}{}{Tudo bem, o que você sabe?}
+{154}{}{Eu lhe dou 240.}
+{155}{}{Acho que você precisa me contar agora mesmo, e sem a droga das tampinhas!}
+{156}{}{Caro demais para o meu bolso.}
+{157}{}{Bom, não tenho muita certeza, mas o que ouvi é que não é o que
+ todo mundo pensa. Tem um cara novo entrando na jogada com uns
+ mutantes ou coisa assim. Mas não diga que fui eu que falei.}
+{158}{}{Eu já imaginava. Tem alguma coisa que eu possa dizer que foi você que falou, Lemmy?}
+{159}{}{Posso fazer outra pergunta?}
+{160}{}{Obrigado(a).}
+{161}{}{Olha, parece que você está insinuando que o Lemmy não é um
+ cara de pé. Bom, tem razão. Mas o Lemmy é um cara VIVO.}
+{162}{}{Tá, esqueça. Posso fazer outra pergunta?}
+{163}{}{Bom, eu vou transformar você num cara deitado e que não respira!}
+{164}{}{Esqueça. A gente se vê.}
+{165}{}{Coisas para necessidades, é? Bom, conheço um cara lá na Cidade Velha
+ que deve conseguir umas coisas assim pra você. Mas quer saber? Ele
+ precisa saber quem você é antes que você apareça na porta dele.}
+{166}{}{Deixe-me adivinhar. Esse "convite" vai "custar" alguma coisa?}
+{167}{}{Já entendi aonde isso vai dar. Eu mesmo acho o cara.}
+{168}{}{Exatamente. Então, estou pensando... só porque é você, claro... 1000 tampinhas
+ pra cê falar com esse cara sem que ele estoure os seus miolos antes.}
+{169}{}{Tudo bem, eu pago o seu preço.}
+{170}{}{Que tal 800 tampinhas?}
+{171}{}{Já que você gosta tanto de mim, Lemmy, por que não faz isso de graça? [E você exibe os músculos]}
+{172}{}{Não posso pagar isso.}
+{173}{}{Bom, o que cê tem que fazer é ir até a Cidade Velha. Lá tem um cara chamado
+ Vance. É só falar com ele. Como eu disse, vou avisar que você está indo.}
+{174}{}{Você é um amor. Posso perguntar mais umas coisas?}
+{175}{}{Obrigado(a).}
+{176}{}{Desculpe, cara, tenho o que fazer. Mas foi bom conversar com você.}
+{177}{}{Ora, você voltou para falar com o seu velho
+ amigo Lemmy, é? Em que posso ajudar?}
+{178}{}{Bom, você tem cara de mulher de negócios. E eu trabalho com negócios, aí pensei que a gente podia, ah, tratar de, ah, negócios.}

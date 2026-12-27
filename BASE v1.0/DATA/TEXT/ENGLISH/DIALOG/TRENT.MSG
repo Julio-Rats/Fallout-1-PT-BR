@@ -1,0 +1,74 @@
+{100}{}{Fique longe de mim! Me deixe em paz!}
+{101}{}{Olá, estranho. Você não devia estar aqui fora. Só há morte aqui!}
+{102}{}{Por acaso você não sabe nada sobre caravanas desaparecidas?}
+{103}{}{Quem é você?}
+{104}{}{Que tipo de morte?}
+{105}{}{Preciso de uns suprimentos. Passe tudo para cá!}
+{106}{}{Estou procurando um Chip de Água. Você pode me ajudar?}
+{107}{}{Eu queria saber o que você sabe sobre o Deathclaw.}
+{108}{}{Rurr? Snif?}
+{109}{}{O que você quer! Me deixe em paz!}
+{110}{}{Rrr. Snrg.}
+{111}{}{Grande! Grande! Do tamanho de três homens! Garras do
+ comprimento do meu antebraço! Despedaçados! Despedaçados!}
+{112}{}{Sim. O que mais?}
+{113}{}{Calma, cara. Você está a salvo agora.}
+{114}{}{Cara, esse deve ser um filho da puta bem feio!}
+{115}{}{Você o matou?}
+{116}{}{Eu sou Trent. Sou guarda dos Mercadores de Água. A nossa caravana
+ foi atacada... por um monstro! Tão enorme, tão rápido. Ele devorou
+ o Joe, e levou tiros de rifle sem nem piscar! Tão enorme!}
+{117}{}{O que atacou vocês?}
+{118}{}{Parece algum tipo de mutante.}
+{119}{}{Isso parece o Deathclaw!}
+{120}{}{Bom, isso é para vocês aprenderem a não ficar subindo os preços!}
+{121}{}{Certo. Não é como se eu ainda precisasse disso.}
+{122}{}{Chip de Água! Eu sou guarda, não engenheiro! Pergunte
+ aos mercadores de água do Hub, eles devem saber!}
+{123}{}{Deathclaw!}
+{124}{}{O que você está fazendo? Me deixe em paz!}
+{125}{}{Eu... eu não sei. Não durmo há tanto tempo.
+ Fome. Sede. Cansaço. Preciso ir para casa.}
+{126}{}{}
+{127}{}{Chifres enormes, pele vermelha doentia, como algo saído de
+ uma história de demônios, e devorou o Joe em três bocadas...}
+{128}{}{Ninguém está a salvo! Ninguém está a salvo, ninguém
+ está mais a salvo, e o que eu vou fazer...}
+{129}{}{Você é louco! Acertei nele três tiros da
+ minha Desert Eagle, e ele nem piscou!}
+{130}{}{Não quero saber se é um mutante, um alienígena ou um demônio do
+ Inferno, nunca mais quero ver uma coisa daquelas enquanto eu viver!}
+{131}{}{Eu sou só um guarda, droga! Não me culpe! E eles
+ me pagam bem! Não tenho problema nenhum com eles!}
+{132}{}{Em que posso ajudar?}
+{133}{}{Os Deathclaws os pegaram. Eu achava que fossem só histórias, mas... você não acreditaria
+ no tamanho deles, nem na rapidez. Primeiro sentimos o cheiro, depois eles vieram por
+ cima da colina e nos estraçalharam. Todos nós corremos, e de algum jeito eu escapei.}
+{134}{}{Trent, Trent Barrister. Moro no Hub. Ultimamente o trabalho anda escasso,
+ e eu atiro muito bem, então me ofereci como guarda aos Mercadores de
+ Água. O pagamento é bom, o risco é baixo... ou era o que eu pensava.}
+{135}{}{Não faço ideia. Isso é tecnologia antiga, não é? Imagino que
+ os catadores achem um de vez em quando, mas eu nem saberia
+ por onde começar a procurar. Ninguém mais usa isso... usa?}
+{136}{}{São enormes. Como lagartos grandes, mas com couro. Garras enormes, e dentes,
+ chifres enormes, e adoram o gosto de humanos. E são rápidos, meu Deus, como
+ são rápidos. Ainda bem que decidiram não me perseguir, ou eu estaria morto.}
+{137}{}{Obrigado. Talvez o que aconteceu tenha sido só um
+ mal-entendido. Não tenho muito dinheiro, mas agora é seu.}
+{138}{}{Obrigado. Ai, meu Deus, que delícia... Não
+ tenho muito dinheiro, mas agora é seu.}
+{139}{}{Obrigado. Talvez o que aconteceu tenha sido só um mal-entendido. Não
+ tenho muito dinheiro, mas... droga! Devo ter deixado cair. Agora é seu.}
+{140}{}{Obrigado. Ai, meu Deus, que delícia... Não tenho muito
+ dinheiro, mas... droga! Devo ter deixado cair. Agora é seu.}
+{141}{}{Me ajude!}
+
+#
+# TRANSLATION NOTE: The following two lines are identical in English, but they
+# differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{142}{}{O cheiro da morte, meu amigo. O cheiro da morte...}
+{143}{}{O cheiro da morte, meu amigo. O cheiro da morte...}

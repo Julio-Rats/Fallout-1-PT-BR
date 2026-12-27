@@ -1,2 +1,2 @@
-{100}{}{Há um depósito de emergencias medicas na parede
- do leste. Pode se provar util.}
+{100}{}{Há um estojo médico de emergência na
+ parede leste. Ele pode ser útil.}

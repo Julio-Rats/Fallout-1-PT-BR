@@ -1,0 +1,71 @@
+{100}{}{Você vê uma criança pequena.}
+{101}{}{Oi!}
+{102}{}{Olá.}
+{103}{}{Onde estão os seus pais?}
+{104}{}{Erf.}
+{105}{}{Sei lá. Por aí em algum lugar.}
+{106}{}{Você é engraçado!}
+{107}{}{Ei, você vai matar alguém?}
+{108}{}{Sim.}
+{109}{}{Não!}
+{110}{}{Erf.}
+{111}{}{Vou contar para a minha mamãe!}
+{112}{}{Então você não devia andar por aí com uma arma dessas.}
+
+{980}{}{Hã?}
+{981}{}{Num sei. Pergunta para a mamãe.}
+{982}{}{Pergunta para o papai.}
+
+{1000}{}{Deathclaw}
+{1001}{}{Saqueadores}
+{1002}{}{Junktown}
+{1003}{}{Brahmin}
+{1004}{}{Chip}
+{1005}{}{Mercadores}
+{1006}{}{Khans}
+{1007}{}{Garl}
+{1008}{}{Shady Sands}
+{1009}{}{Hub}
+{1010}{}{Tandi}
+{1011}{}{Aradesh}
+{1012}{}{Seth}
+{1013}{}{Razlo}
+{1014}{}{Policia}
+{1015}{}{Caravanas}
+{1016}{}{Traders}
+{1017}{}{Filhos}
+{1018}{}{Necropolis}
+{1019}{}{Ponto}
+{1020}{}{Irmandade}
+{1021}{}{Boneyard}
+{1022}{}{Torres}
+{1023}{}{Cidade}
+{1024}{}{Centro}
+{1025}{}{Montes}
+
+{1100}{}{Buá! Monstro de pesadelo!}
+{1101}{}{São uns malvadões!}
+{1102}{}{Num sei.}
+{1103}{}{Uns fedidões.}
+{1104}{}{Pergunta para a mamãe.}
+{1105}{}{Musiquinhas engraçadas do mar.}
+{1106}{}{São uns malvadões!}
+{1107}{}{Homem mau.}
+{1108}{}{Não vou te contar.}
+{1109}{}{Cidade grande.}
+{1110}{}{Não vou contar.}
+{1111}{}{Não, não vou te contar.}
+{1112}{}{A mamãe não quer que eu fale dele.}
+{1113}{}{O papai acha ele engraçado.}
+{1114}{}{Gente grande.}
+{1115}{}{Eles têm aqueles fedidos que puxam eles.}
+{1116}{}{Gente boazinha. Eles me dão doce.}
+{1117}{}{Eles não gostam de brincar de esconde-esconde.}
+{1118}{}{Lugar que dá medo.}
+{1119}{}{Lugar nojento.}
+{1120}{}{Lugar que dá medo.}
+{1121}{}{Lugar que dá medo.}
+{1122}{}{A mamãe não deixa a gente brincar lá.}
+{1123}{}{O papai vive mandando a gente brincar lá.}
+{1124}{}{Lugar de gente grande.}
+{1125}{}{Lugar de gente grande.}

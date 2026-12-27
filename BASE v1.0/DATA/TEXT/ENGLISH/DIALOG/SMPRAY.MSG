@@ -1,0 +1,10 @@
+{100}{}{Você vê alguns mutantes e filhos ajoelhados diante de uma tela de vídeo.}
+{101}{}{Reze conosco pela paz, criança.}
+{102}{}{A Unidade prevalecerá se formos fortes.
+ Medite sobre a virtude da força.}
+{103}{}{A nossa missão de salvar a humanidade exige fé. Reze conosco.}
+{104}{}{Infiel! Blasfemo! Você será punido!}
+{105}{}{Precisamos rezar para ser fortes. A mudança está quase sobre nós.}
+{106}{}{A Unidade é o nosso futuro, irmão.}
+{107}{}{A Unidade é o nosso futuro, irmã.}
+{108}{}{Eu creio no Mestre. A vontade dele é a nossa salvação.}

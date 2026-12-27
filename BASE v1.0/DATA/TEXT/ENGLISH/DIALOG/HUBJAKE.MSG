@@ -1,0 +1,97 @@
+{100}{}{Você vê Jacob, o vendedor de armas.}
+{101}{}{Oi! Boas-vindas à loja do Jake. Tenho ótimas mercadorias em estoque. Fique à vontade para olhar.}
+{102}{}{Eu gostaria de fazer negócio com você.}
+{103}{}{O que você vende aqui?}
+{104}{}{O que você pode me dizer sobre um Chip de Água?}
+{105}{}{Fale sobre você.}
+{106}{}{Deixa pra lá. Tchau.}
+{107}{}{qeRo.}
+{108}{}{nUm qeRo.}
+{109}{}{Trabalho com armas de primeira. O melhor que se encontra deste lado da Irmandade e, como
+ a Irmandade não negocia com gente de fora, tenho que dizer que sou o melhor. Tenho um
+  Rifle de Precisão, e seria difícil achar combustível para Lança-chamas em qualquer outro
+ lugar da terra devastada. Ah, é... tenho um Contador Geiger também. Muito raro.}
+{110}{}{Mostre o que você tem.}
+{111}{}{Fale mais sobre o Rifle de Precisão.}
+{112}{}{Para que eu precisaria de um Contador Geiger?}
+{113}{}{Talvez eu passe aqui mais tarde. Tchau.}
+{114}{}{Cara, você gosta mesmo de raridades! Onde você estava quando eu vendia munição de urânio empobrecido,
+ uns anos atrás? Mas não trabalho com chips. Não tem mercado para isso. Mais alguma coisa?}
+{115}{}{Mostre o que você tem.}
+{116}{}{Então diga o que você TEM.}
+{117}{}{Fale sobre você.}
+{118}{}{Bom, tenho experiência. Eu era da União dos Trabalhadores Atômicos. Meio
+ parecida com a Irmandade, só que menos simpática. Eles queriam viver isolados,
+ e eu... bom, eu queria ver o mundo e ser o meu próprio chefe, então saí.}
+{119}{}{Vamos ver o que você tem.}
+{120}{}{Diga o que você tem.}
+{121}{}{O que você pode me dizer sobre um Chip de Água?}
+{122}{}{Foi bom conhecer você, amigo. Talvez eu passe aqui mais tarde. Tchau.}
+{123}{}{Ahh, o DKS é uma bela arma de longo alcance. Era .308 originalmente, mas trocamos a câmara para o cartucho
+ .223, que é mais comum. Também ajustamos o cano. E o mais importante: veja só este gatilho. Macio, hein?
+ Agora ele dispara com perfeição. No geral, é uma boa escolha para caçar qualquer tipo de animal...}
+{124}{}{Parece bom. Vamos ver se fechamos negócio.}
+{125}{}{Para que eu precisaria de um Contador Geiger?}
+{126}{}{Talvez eu passe aqui mais tarde. Tchau.}
+{127}{}{Para que você precisa de um Contador Geiger?! [Ri] Já faz uns 80 anos que as bombas caíram, mas
+ ainda tem radiação por aí, bobalhão. Não dá para ver, nunca deu, mas ela está lá. Ora, aposto
+ que você tem um pouco aí agora mesmo. Todo mundo que vive na terra devastada tem alguns RADs.}
+{128}{}{Mostre o que você tem para vender.}
+{129}{}{Fale mais sobre a radiação.}
+{130}{}{Como funciona um Contador Geiger?}
+{131}{}{Bobalhão!?! Você sempre insulta os seus clientes? Se acha que
+ vou comprar alguma coisa de você agora, está muito enganado.}
+{132}{}{Bom, tem quem chame de Morte Fantasma, porque é isso que ela é. Você não vê, não ouve, não sente
+ nem o cheiro. Ela vai se acumulando no organismo. Você só percebe quando já é tarde demais.
+ Quanto mais você passa por Pontos Quentes, mais ela se acumula, e ela nunca sai do organismo.
+ Nunca. Os Rads só vão se acumulando. Bom... a não ser que você consiga um pouco de RadAway.}
+{133}{}{Vamos ver se fechamos negócio.}
+{134}{}{Como funciona um Contador Geiger?}
+{135}{}{Onde encontro RadAway? Não vi à venda em muitos lugares.}
+{136}{}{Uau. Você sabe muita coisa. Dá para ver que tem experiência.}
+{137}{}{Obrigado(a) pela informação. Tchau.}
+{138}{}{É bem simples, na verdade. Você usa, e ele diz quantos Rads você tem. Enquanto a
+ contagem ficar abaixo de 100, tudo deve ir bem. Se passar de 100, a coisa complica.
+ O pior é que você só vai saber que anda absorvendo Rads alguns dias depois. Se passar
+ de 1000, você está frito... a menos que consiga um bom estoque de RadAway.}
+{139}{}{Vamos ver se fechamos negócio.}
+{140}{}{O que você pode me dizer sobre a radiação?}
+{141}{}{Não caio nessa conversa de vendedor. Até mais.}
+{142}{}{Deixa pra lá.}
+{143}{}{}
+{144}{}{pEgA.}
+{145}{}{Mim ir.}
+{146}{}{Sim.}
+{147}{}{Não. Só dando uma olhada.}
+{148}{}{Não quero confusão. Se quer fazer negócio, então vamos lá. Se não, saia.}
+{149}{}{pEgA.}
+{150}{}{Mim ir.}
+{151}{}{Vamos ver o que você tem.}
+{152}{}{Vá para o Inferno. Vou aonde eu quiser, quando eu quiser!}
+{153}{}{Vou embora.}
+{154}{}{Que diabos você está fazendo aqui dentro?!?!?}
+{155}{}{Eu não vendo isso. O que encontro, guardo para mim. Subindo a rua, tem um cara que talvez
+ possa ajudar. O nome dele é Vance. Não faça perguntas demais. Digamos apenas que essa é a
+ especialidade dele. É só dizer que foi o Jacob que mandou, e ele deve atender você direitinho.}
+{156}{}{Como funciona um Contador Geiger?}
+{157}{}{Obrigado(a) pela informação. Tchau.}
+{158}{}{Aqui está o que eu tenho.}
+{159}{}{Tchau.}
+{160}{}{Obrigado(a).}
+{161}{}{Uuk.}
+{162}{}{Os mutantes acabaram com eles há uns dez anos, então acho que tomei a decisão
+ certa. Acabei me instalando aqui. A polícia não gosta do meu ramo, e já me deram
+ umas duras, mas sou muito mais honesto do que a maioria dos mercadores daqui.}
+
+#
+# TRANSLATION NOTE: The following three sets of lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{163}{}{Ei, como vai, meu amigo? Quer comprar alguma coisa?}
+{164}{}{Ei, como vai, meu amigo? Quer comprar alguma coisa?}
+{165}{}{A sua variedade é boa, mas procuro algo com um pouco mais de potência. Faz ideia de aonde eu poderia ir?}
+{166}{}{Bom, você pode tentar os Gun Runners, lá no Boneyard. Eles devem ter algo que sirva para você. Também ouvi
+ dizer que o pessoal da Irmandade do Aço tem um equipamento bem poderoso, então vale a pena conferir.}

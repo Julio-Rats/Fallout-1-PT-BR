@@ -1,0 +1,5 @@
+{100}{}{Parece um pequeno troféu de ouro, com um fecho e uma placa de bronze.}
+{101}{}{Você consegue roubar a urna do balcão.}
+{102}{}{Você surrupia a urna e torce para que ninguém tenha visto a sua tentativa desajeitada.}
+{103}{}{Isso parece muito valioso. Se vai pegar
+ a urna, devia ser mais discreto.}

@@ -1,0 +1,24 @@
+{100}{}{Você vê um Cavaleiro.}
+{101}{}{Como será que eram de verdade os antigos motores a turbina?}
+{102}{}{Seria ótimo se tivéssemos um automóvel funcionando.}
+{103}{}{Sabia que o homem já esteve na Lua?
+ Ou acho que foi isso que disseram.}
+{104}{}{Não encontro o arquivo de que preciso.}
+{105}{}{Um dia serei Paladino.}
+{106}{}{Talus é um guerreiro habilidoso.
+ Eu nunca ia querer enfrentá-lo.}
+{107}{}{Thomas é o melhor lutador da Irmandade.
+ Aposto que venceria Rhombus.}
+{108}{}{Eu queria pôr as mãos naqueles saqueadores.
+ Mostrar a eles o que os ladrões merecem.}
+{109}{}{É isso... o quê? Ah, desculpe. Não posso falar agora.}
+{110}{}{Será que... hein? Ah, você me fez perder o fio da meada.}
+{111}{}{Adoro trabalhar em novos protótipos.}
+{112}{}{Quando os suprimentos são poucos, pode ser um
+ desafio e tanto achar um jeito de usar o que temos.}
+{113}{}{Não consigo descobrir por que o meu último protótipo não funcionou.}
+{114}{}{Desculpe, não posso falar agora.}
+{115}{}{Vree está ali.}
+{116}{}{Onde foi que eu pus aquele arquivo...}
+{117}{}{Cadê aquele esquema?}
+{118}{}{Bom, o computador diz que devia funcionar; o que foi que eu fiz de errado?}

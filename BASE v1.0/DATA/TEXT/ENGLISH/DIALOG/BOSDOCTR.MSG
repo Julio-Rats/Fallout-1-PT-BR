@@ -1,0 +1,9 @@
+{100}{}{Você vê a assistente da Doutora.}
+{179}{}{Você devia falar com a Doutora.}
+{180}{}{A Doutora é ela, não eu.}
+{181}{}{Ainda estou em treinamento.}
+{182}{}{Oficialmente, não posso ajudar.}
+{183}{}{A Doutora é a Lori.}
+{184}{}{Você tem que perguntar à Doutora.}
+{185}{}{Não se preocupe, ela é só uma brincalhona.}
+{186}{}{Ela só gosta de provocar, não se preocupe.}

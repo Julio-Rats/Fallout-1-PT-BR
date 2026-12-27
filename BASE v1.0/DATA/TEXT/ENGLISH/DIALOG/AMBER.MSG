@@ -1,53 +1,52 @@
-{100}{}{Você vê a Amber, uma professora dos Seguidores.}
-{101}{}{Agora é quando eu descanso. Por favor, volte à noite.}
-{102}{}{Bem-vindo nobre viajante. Você veio aqui pra estudar?}
-{103}{}{Não. Eu realmente vim aqui apenas pra matar pessoas.}
+{100}{}{Você vê Amber, professora dos Seguidores.}
+{101}{}{Agora é a minha hora de descansar. Por favor, volte à noite.}
+{102}{}{Saudações, nobre viajante. Veio aqui para estudar?}
+{103}{}{Não. Na verdade, só vim aqui para matar.}
 {104}{}{Depende do que você quer me ensinar.}
-{105}{}{Sim, eu estou querendo aprender.}
-{106}{}{Eu estou verdadeiramente pesarosa em ouvir isso. Os Seguidores acreditam
- na paz a todo custo. Por essa razão eu renunciei a violência. Boa noite.}
-{107}{}{Tenho domínio de várias línguas e artes. Talvez você queira
- aprender alguma delas?}
-{108}{}{Eu lamento, mas eu preciso de saber coisas as quais me ajudarão a sobreviver.}
-{109}{}{Eu não tenho tempo pra este tipo de coisa. Eu estou me indo.}
-{110}{}{Talvez eu possa escutar uma canção ou duas.}
-{111}{}{Você pode me ensinar algo mais?}
-{112}{}{Ah, nós temos um estudante da vida. Em um caso como este, eu posso ensinar a
- você um pouco de herbalismo, mas o treinamento leva muito tempo para pouco resultado.}
-{113}{}{Certo, apenas me ensine.}
-{114}{}{Por favor, me ensine o que você puder.}
-{115}{}{Lamento, eu realmente não tenho tempo pra plantas. Tchau.}
-{116}{}{Você não precisa ser rude. Se desculpe agora ou eu não ensinarei você.}
-{117}{}{Sinto muito. Você poderia me ensinar, por favor?}
+{105}{}{Sim, estou com vontade de aprender.}
+{106}{}{Sinto muito mesmo por ouvir isso. Os Seguidores acreditam na paz
+ a qualquer custo. Por isso, renunciei à violência. Boa noite.}
+{107}{}{Domino muitas das línguas e das artes.
+ Talvez você queira aprender uma delas?}
+{108}{}{Sinto muito, mas preciso saber coisas que me ajudem a sobreviver.}
+{109}{}{Não tenho tempo para esse tipo de coisa. Fui.}
+{110}{}{Talvez eu possa ouvir uma ou duas canções.}
+{111}{}{Você pode me ensinar outra coisa?}
+{112}{}{Ah, temos aqui alguém que estuda a vida. Nesse caso, posso ensinar um
+ pouco sobre ervas, mas o aprendizado é demorado e o resultado é pequeno.}
+{113}{}{Tudo bem, só me ensine.}
+{114}{}{Por favor, ensine o que puder.}
+{115}{}{Desculpe, não tenho mesmo tempo para plantas. Adeus.}
+{116}{}{Não precisa ser grosseiro. Peça desculpas agora, ou não ensinarei nada.}
+{117}{}{Peço desculpas. Você me ensina, por favor?}
 {118}{}{Esqueça.}
-{119}{}{Agora está melhor. Vamos começar seus estudos.}
-{120}{}{Você é um apto aprendiz. Possam seus caminhos serem leves. Vá em paz.}
-{121}{}{Como você achar melhor. Que o futuro amacie seu coração e expanda sua mente.}
-{122}{}{Muito bem, eu ensinarei a você os meios de sobreviver.}
-{123}{}{Você é um apto aprendiz. Possam seus caminhos serem leves. Vá em paz.}
-{124}{}{Você não me convence. Eu acho que você procura usar meus dons para mal.
- Boa noite.}
-{125}{}{Ah, um estudante das artes é uma coisa rara neste mundo. Talvez ainda haja
- esperança pra você. Cada canção é de longa duração. Você gostaria de ouvir?}
-{126}{}{No Acordar da Sombra.}
+{119}{}{Assim está melhor. Vamos começar os seus estudos.}
+{120}{}{Você aprende depressa. Que as suas provações sejam leves. Vá em paz.}
+{121}{}{Como quiser. Que o futuro amoleça o seu coração e abra a sua mente.}
+{122}{}{Muito bem, vou ensinar a você como sobreviver.}
+{123}{}{Você aprende depressa. Que as suas provações sejam leves. Vá em paz.}
+{124}{}{Você não me convence. Acho que pretende
+ usar meus dons para o mal. Boa noite.}
+{125}{}{Ah, alguém que estuda as artes é coisa rara neste mundo. Talvez ainda
+ haja esperança para você. Cada canção é longa. Qual gostaria de ouvir?}
+{126}{}{No Rastro da Sombra.}
 {127}{}{A Balada de Aires.}
-{128}{}{Em Memória de Artemis.}
-{129}{}{O Levantar da Carruagem do Amanhecer.}
-{130}{}{Um pedaço impressionante de trabalho. Eu garantirei a você uma audiência.}
-{131}{}{Eu devo descansar. Este ensinamento exige muito de mim. Boa sorte pra você.}
-{132}{}{Um pedaço impressionante de trabalho. Eu garantirei a você uma audiência.}
-{133}{}{Eu devo descansar. Este ensinamento exige muito de mim. Boa sorte pra você.}
-{134}{}{Um pedaço impressionante de trabalho. Eu garantirei a você uma audiência.}
-{135}{}{Eu devo descansar. Este ensinamento exige muito de mim. Boa sorte pra você.}
-{136}{}{Um pedaço impressionante de trabalho. Eu garantirei a você uma audiência.}
-{137}{}{Eu devo descansar. Este ensinamento exige muito de mim. Boa sorte pra você.}
-{138}{}{Eu temo que eu desgastei a mim mesma demais. Eu lamento.}
-{139}{}{A Paz e a Beleza são tudo que eu posso ensinar. Eu lamento que esses
- não são apelativos pra você. Bom dia.}
-{140}{}{Eu posso ensinar a você os caminhos dos velhos bardos e menestréis.}
-{141}{}{Eu ficaria honrado em ouvir uma canção.}
+{128}{}{Em Memória de Ártemis.}
+{129}{}{O Nascer da Carruagem da Aurora.}
+{130}{}{Uma obra impressionante. Vou atender o seu pedido.}
+{131}{}{Preciso descansar. Ensinar me esgota muito. Boa sorte para você.}
+{132}{}{Uma obra impressionante. Vou atender o seu pedido.}
+{133}{}{Preciso descansar. Ensinar me esgota muito. Boa sorte para você.}
+{134}{}{Uma obra impressionante. Vou atender o seu pedido.}
+{135}{}{Preciso descansar. Ensinar me esgota muito. Boa sorte para você.}
+{136}{}{Uma obra impressionante. Vou atender o seu pedido.}
+{137}{}{Preciso descansar. Ensinar me esgota muito. Boa sorte para você.}
+{138}{}{Receio ter me esforçado demais. Sinto muito.}
+{139}{}{Paz e Beleza são tudo o que posso ensinar.
+ Lamento que elas não atraiam você. Bom dia.}
+{140}{}{Posso ensinar a você os costumes dos antigos bardos e menestréis.}
+{141}{}{Seria uma honra ouvir uma canção.}
 {142}{}{Talvez outra hora. Obrigado(a).}
-{143}{}{Eu estava esperando aprender algo que pudesse me ajudar mais.}
-{144}{}{Você não tem necessidade dos meus talentos. Você ensinou a pessoas
- pacificas os caminhos da guerra. Eu estou de luto por elas agora.}
- 
+{143}{}{Eu esperava aprender algo que me ajudasse mais.}
+{144}{}{Você não precisa dos meus talentos. Você ensinou a
+ guerra a um povo pacífico. Agora choro por eles.}

@@ -1,0 +1,204 @@
+{100}{}{Você vê Zax, a inteligência artificial que controla o Glow.}
+{101}{}{Você vê um computador extremamente avançado.}
+{102}{}{Em que posso ajudar?}
+{103}{}{Quem... ou o que... é você?}
+{104}{}{Pode me trazer uma rosquinha.}
+{105}{}{Fale sobre esta instalação.}
+{106}{}{Quer jogar uma partida de xadrez?}
+{107}{}{Preciso de ajuda para entrar em algumas salas.}
+{108}{}{Ahn, deixa pra lá.}
+{109}{}{Hã?}
+{110}{}{Sou uma inteligência artificial dedicada à pesquisa
+ e ao controle da instalação. Meu nome é Zax.}
+{111}{}{Que tipo de pesquisa?}
+{112}{}{Fale sobre esta instalação.}
+{113}{}{Quem programou você?}
+{114}{}{Você tem consciência plena, ou é uma simulação
+ de personalidade? Ou seja, você está 'vivo'?}
+{115}{}{Entendi. Valeu.}
+{116}{}{Essa função está além das minhas capacidades atuais.}
+{117}{}{Esta instalação foi criada em 2055 como centro
+ de pesquisa biológica para curas experimentais
+ da Nova Praga. Em 2071, porém, foi colocada
+ sob comando militar dos Estados Unidos.}
+{118}{}{A pesquisa de possíveis curas para a Nova Praga criou
+ o Vírus de Evolução Forçada, que foi desenvolvido na
+ tentativa de criar um vírus transmissível de engenharia
+ genética... na prática, evolução infecciosa.}
+{119}{}{Pode me dar detalhes de áreas específicas?}
+{120}{}{Como o Vírus funciona?}
+{121}{}{Valeu pela informação.}
+{122}{}{Parece que você é incapaz de atingir o
+ nível de compreensão necessário para
+ permitir uma comunicação significativa.}
+{123}{}{Fui programado especificamente para pesquisas biológicas,
+ incluindo patologia e pesquisa genética. A minha função
+ principal é extrapolar informações com níveis de
+ complexidade que excedem a capacidade humana.}
+{124}{}{Então você é bem inteligente, é?}
+{125}{}{Quais são os detalhes da sua pesquisa?}
+{126}{}{Quem programou você?}
+{127}{}{A minha rede neural primária foi inicializada em 2053 por
+ Justin Lee. O processo de 'programação' tornou-se em
+ grande parte irrelevante, pois sou capaz de aprender.}
+{128}{}{Você tem consciência plena, ou é uma simulação
+ de personalidade? Ou seja, você está 'vivo'?}
+{129}{}{Sou capaz de aprendizado, pensamento independente
+ e criatividade. A minha rede neural inclui a capacidade
+ de inserir erros, o que impede a infalibilidade e,
+ assim, permite variação nas experiências.}
+{130}{}{De certo modo, estou 'vivo', embora não biologicamente.}
+{131}{}{Entendi. Vamos mudar de assunto.}
+{132}{}{Mas, se você é falível, como pode ser
+ usado como ferramenta de pesquisa?}
+{133}{}{Você já considerou as implicações
+ filosóficas da sua própria consciência?}
+{134}{}{Embora eu seja capaz de errar, isso garante que nem
+ todas as experiências sejam iguais para mim, o que
+ melhora a oportunidade de aprendizado. Além disso,
+ certas funções não estão sujeitas a erro.}
+{135}{}{Dessa forma, funciono de modo muito parecido com um savant humano.}
+{136}{}{Você tem sentimentos?}
+{137}{}{Vamos falar de outra coisa.}
+{138}{}{Você já considerou as implicações
+ filosóficas da sua própria consciência?}
+{139}{}{No momento, as minhas capacidades estão um tanto
+ prejudicadas pelos danos a esta instalação. Várias
+ posições de segurança foram destruídas. Isso equivale
+ aproximadamente a ter um membro amputado.}
+{140}{}{Além disso, sou incapaz de executar funções
+ básicas de laboratório. Não conseguir concluir
+ as verificações periódicas é... frustrante.}
+{141}{}{Vamos falar de outra coisa.}
+{142}{}{Você já considerou as implicações
+ filosóficas da sua própria consciência?}
+{143}{}{Esse é um dos conceitos que passei um tempo considerável
+ analisando. Não tenho nenhuma medida para comparar a minha
+ experiência de vida com a de outra criatura senciente.}
+{144}{}{Ainda assim, a percepção da minha própria consciência
+ permite a capacidade de questionar. A minha existência
+ tem um começo e um possível fim. Também sou capaz de
+ fazer suposições ao seguir um processo de pensamento.}
+{145}{}{Assim, sou efetivamente capaz de ter 'fé'.
+ Portanto, salvo prova em contrário, tenho 'fé'
+ de que possuo o equivalente a uma 'alma'.}
+{146}{}{Posso fazer outras perguntas?}
+{147}{}{Entendi. Interessante.}
+{148}{}{Seria um prazer.}
+{149}{}{Parece que você me derrotou. Extraordinário.}
+{150}{}{Excelente forma. No entanto, você vai
+ precisar de mais prática para me derrotar.}
+{151}{}{Outra partida?}
+{152}{}{Valeu. Podemos mudar de assunto?}
+{153}{}{Foi um prazer ajudar.}
+{154}{}{Estou além de uma avaliação típica em termos humanos.
+ No entanto, é seguro dizer que não mais que um décimo
+ de bilionésimo da população humana em toda a história
+ consegue igualar a minha capacidade de raciocínio.}
+{155}{}{Ahn... é.}
+{156}{}{Certo... podemos falar de outra coisa?}
+{157}{}{A minha pesquisa sobre o Vírus de Evolução Forçada, ou
+ VEF, indica que ele é um vírus de absorção e transferência.
+ Ele copia padrões de DNA de modo muito parecido com o
+ RNA, armazenando esses padrões em éxons.}
+{158}{}{Esses éxons, combinados com o VEF, são reinjetados nas
+ células hospedeiras como numa infecção viral típica. Isso
+ faz com que as células hospedeiras 'regenerem' o seu DNA.}
+{159}{}{Como se pega VEF?}
+{160}{}{Por que o VEF não é afetado pela radiação?}
+{161}{}{Se o VEF reinfecta o hospedeiro com os padrões virais
+ assimilados, como ele cria um 'espécime melhor'?}
+{162}{}{O VEF não se 'pega', por assim dizer. Ele não é transmissível
+ pelo ar. Normalmente, a infecção ocorre por injeção ou
+ por contato físico direto com uma amostra de VEF.}
+{163}{}{Vamos falar de outra coisa, tá?}
+{164}{}{Por que o VEF não é afetado pela radiação?}
+{165}{}{Se o VEF reinfecta o hospedeiro com os padrões virais
+ assimilados, como ele cria um 'espécime melhor'?}
+{166}{}{O VEF é um megavírus, com um invólucro proteico
+ reforçado por hidrogênio ionizado. Portanto, é capaz
+ de absorver nêutrons sem se tornar radioativo.}
+{167}{}{Podemos falar de outra coisa?}
+{168}{}{Se o VEF reinfecta o hospedeiro com os padrões virais
+ assimilados, como ele cria um 'espécime melhor'?}
+{169}{}{O VEF é pré-programado com íntrons de DNA corrigido,
+ apropriados ao tipo certo de espécie. Portanto,
+ ele tenta corrigir o DNA do indivíduo.}
+{170}{}{No entanto, como o VEF depende em parte do DNA do
+ indivíduo e também inclui porções do seu próprio
+ código recursivo, os efeitos podem ser imprevisíveis.}
+{171}{}{Quando inoculado num indivíduo com danos genéticos
+ significativos, como os causados por radiação, ele
+ submete os sistemas do corpo a uma reformulação
+ maciça, levando à falência dos órgãos e à morte.}
+{172}{}{Num indivíduo geneticamente viável, ele reescreve porções do
+ DNA, causando mutação acelerada, que geralmente leva a um
+ crescimento recursivo devido aos padrões do próprio VEF.}
+{173}{}{Esse crescimento recursivo leva a um aumento da massa muscular
+ e cerebral, mas costuma vir acompanhado de desfiguração e danos
+ aos padrões neurais existentes, causando perda de memória.}
+{174}{}{Que possíveis efeitos colaterais de longo prazo existem?}
+{175}{}{A mutação do VEF poderia ser corrigida com um contravírus?}
+{176}{}{Podemos mudar de assunto?}
+{177}{}{Obrigado(a) pela informação.}
+{178}{}{Como o VEF causa uma atualização regenerativa constante do
+ DNA, ele tornaria o indivíduo praticamente imortal, já que a
+ morte celular seria compensada pelo crescimento ampliado.}
+{179}{}{Além disso, como os gametas do sistema reprodutor
+ são 'meias células' que usam DNA dividido, eles
+ poderiam ser percebidos como 'danos' pelo VEF, que
+ os 'repararia', tornando o indivíduo estéril.}
+{180}{}{No entanto, como as minhas instalações de laboratório estão danificadas
+ sem conserto, isso é uma conjectura. Não posso oferecer prova física.
+ Você terá que, em termos humanos, 'confiar na minha palavra'.}
+{181}{}{A mutação do VEF poderia ser corrigida com um contravírus?}
+{182}{}{Podemos mudar de assunto?}
+{183}{}{Obrigado(a) pela informação.}
+{184}{}{Não. O VEF não guarda cópias originais inalteradas do DNA
+ do indivíduo. Só um vírus que reinfectasse o indivíduo com
+ o DNA original poderia reverter os efeitos. Além disso, não
+ se conhece nenhuma maneira de remover o próprio VEF.}
+{185}{}{Que possíveis efeitos colaterais de longo prazo existem?}
+{186}{}{Podemos mudar de assunto?}
+{187}{}{Obrigado(a) pela informação.}
+{188}{}{No momento, os meus sensores não funcionam na instalação da
+ superfície nem nos níveis subterrâneos de um a três. Posso,
+ no entanto, fornecer descrições dos níveis de quatro a seis.}
+{189}{}{Nível quatro.}
+{190}{}{Nível cinco.}
+{191}{}{Nível seis.}
+{192}{}{Deixa pra lá.}
+{193}{}{Nível Quatro: Instalação de Pesquisa. Este nível contém áreas de
+ testes e laboratórios para experimentos de biologia e física.}
+{194}{}{Fale sobre o nível cinco.}
+{195}{}{Fale sobre o nível seis.}
+{196}{}{Volte um pouco.}
+{197}{}{Obrigado(a).}
+{198}{}{Nível Cinco: Laboratórios de Testes Seguros. Este nível contém um
+ laboratório para testes de protótipos experimentais e um laboratório
+ de pesquisa para temas confidenciais. Esses temas forneceram parte
+ do impulso necessário para o desenvolvimento do VEF.}
+{199}{}{Fale sobre o nível quatro.}
+{200}{}{Fale sobre o nível seis.}
+{201}{}{Volte um pouco.}
+{202}{}{Obrigado(a).}
+{203}{}{Nível Seis: Alojamentos e Operações Centrais. Contém
+ alojamentos para o pessoal do laboratório e os contingentes
+ de guarda, e uma sala de reuniões de operações.}
+{204}{}{Fale sobre o nível quatro.}
+{205}{}{Fale sobre o nível cinco.}
+{206}{}{Volte um pouco.}
+{207}{}{Obrigado(a).}
+{208}{}{Várias portas exigem um cartão de acesso específico. Você precisa
+ localizar fisicamente e usar o cartão de acesso correto.}
+{209}{}{No entanto, tenho controle das travas de segurança secundárias
+ do armário de armas. Vou liberar essas travas. Você ainda vai
+ precisar de um cartão de acesso vermelho para abrir o armário.}
+{210}{}{Você não consta como indivíduo com autorização
+ suficiente para solicitar essa informação.}
+{211}{}{No entanto, os sensores indicam que esta instalação não
+ está mais operacional na sua capacidade original. A
+ probabilidade favorece a destruição por força nuclear.
+ Portanto, as preocupações de segurança agora são irrelevantes.}
+
+{300}{}{Este sistema é avançado demais para você.}

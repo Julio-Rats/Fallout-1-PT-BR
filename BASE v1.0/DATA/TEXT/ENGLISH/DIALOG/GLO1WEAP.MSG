@@ -1,0 +1,2 @@
+{100}{}{Estas portas foram atingidas pela explosão da ogiva nuclear.}
+{101}{}{A porta está soldada demais para que você consiga abri-la.}

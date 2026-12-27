@@ -1,0 +1,71 @@
+{100}{}{Você vê um homem de armadura de couro com
+ tachas e uma estranha variedade de bugigangas.}
+{101}{}{Você vê Patrick, o Celta.}
+{102}{}{Saudações, viajante. O que traz você tão longe?}
+{103}{}{Só vagando por aí.}
+{104}{}{Hum, por que você carrega toda essa tralha?}
+{105}{}{Preciso achar um chip de controle de purificação de água.}
+{106}{}{Estou matando todo mundo que chega ao alcance de um tiro. Prepare-se para morrer.}
+{107}{}{Lub!}
+{108}{}{Entendi. Bem como eu, então.}
+{109}{}{É? Você não é de nenhuma das comunidades daqui?}
+{110}{}{Pode me indicar um povoado próximo?}
+{111}{}{E qual é a sua história?}
+{112}{}{Bom, até mais.}
+{113}{}{Não é tralha! É mercadoria!}
+{114}{}{Ahn, certo. Tchau.}
+{115}{}{Ahã. E qual é a sua história?}
+{116}{}{Hum. Nunca vi um desses. Qual parece ser o problema?}
+{117}{}{Esse chip controla a purificação de água da minha Vault. Mas ele queimou.}
+{118}{}{Está quebrada.}
+{119}{}{Vou de lugar em lugar, ganhando a vida
+ com música e uns pequenos consertos.}
+{120}{}{Que tipo de trabalho você faz?}
+{121}{}{Que tipo de música você canta?}
+{122}{}{Bom, foi um prazer conhecer você. Tchau.}
+{123}{}{Usando o litoral como referência, Shady Sands fica a mais ou
+ menos uma semana para o interior, e Junktown, a alguns dias ao
+ sul de lá. O Hub fica a mais uns dois dias ao sul de Junktown.
+ Mas evite Necrópolis, a leste delas. Não vale o trabalho.}
+{124}{}{O que você sabe sobre Shady Sands?}
+{125}{}{O que você sabe sobre Junktown?}
+{126}{}{O que você sabe sobre o Hub?}
+{127}{}{O que você sabe sobre Necrópolis?}
+{128}{}{Acho que não posso ajudar com isso. Nunca tive muita chance
+ de estudar a tecnologia das Vaults de antes da guerra.}
+{129}{}{Principalmente uns pequenos consertos elétricos e mecânicos.
+ Ajudei Junktown com a iluminação e mostrei ao povo de
+ Shady Sands um projeto melhor para os fogões deles.}
+{130}{}{É mesmo? Acha que conseguiria consertar um Chip de Água?}
+{131}{}{Ah, principalmente velhas canções folclóricas e um pouco de música celta. É para variar.}
+{132}{}{Por acaso você conhece "Na Gheala Mbeadh", acho que é assim que se chama?}
+{133}{}{Entendi. O que mais você faz?}
+{134}{}{Shady Sands é uma comunidade pequena e autossuficiente, liderada por
+ Aradesh, um homem bondoso e um líder forte. O povo é pacífico e trabalhador.
+ São provavelmente a melhor chance de uma nova civilização por aqui.}
+{135}{}{Shady Sands é uma pequena comunidade agrícola. Era liderada
+ por um bom homem chamado Aradesh, mas ouvi dizer que ele se
+ foi. É uma pena. Sem ele, não sei se vão sobreviver.}
+{136}{}{Junktown? Uma pequena cidade de comércio. Lugar estranho até você se acostumar.
+ Quem manda lá é o prefeito Killian Darkwater, um homem duro, mas justo.}
+{137}{}{Junktown? Uma pequena cidade de comércio. Lugar estranho até você se
+ acostumar. Quem manda lá é o Gizmo, magnata do jogo e chefão do crime.}
+{138}{}{Junktown? Uma pequena cidade de comércio. Nada de muito notável.}
+{139}{}{O Hub é um grande centro de comércio. Dizem que dá para achar
+ qualquer coisa lá, e eu diria que não estão muito errados.}
+{140}{}{Necrópolis é a cidade dos mortos. É habitada por ghouls, os descendentes de
+ humanos que buscaram abrigo numa Vault de lá. Dizem que a Vault falhou de
+ algum modo, e agora os únicos habitantes são monstros comedores de carniça.}
+{141}{}{Foi tomada por um exército de mutantes, pelo que ouvi
+ por último. Se eu fosse você, ficaria longe de lá.}
+{142}{}{Será que aquela Vault teria peças que eu pudesse aproveitar?}
+{143}{}{É possível, mas eu é que não arriscaria encarar os ghouls. As
+ últimas notícias são de que eles têm um novo líder poderoso.}
+{144}{}{Ora, com certeza. Quer ouvir?}
+{145}{}{Claro.}
+{146}{}{Não.}
+{147}{}{[Patrick canta, e vocês dois relembram os velhos
+ tempos por várias horas. Você se sente revigorado.]}
+{148}{}{Olá de novo. Posso ajudar?}
+{149}{}{Sim, pode me dar umas indicações?}
+{150}{}{Não, deixa pra lá, valeu.}

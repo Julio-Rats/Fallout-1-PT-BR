@@ -1,0 +1,106 @@
+{100}{}{Você vê um pescador cansado.}
+{101}{}{Senhor, ouvi falar de você e agradeceria
+ se deixasse a mim e ao meu garoto em paz.}
+{102}{}{Senhora, ouvi falar de você e agradeceria
+ se deixasse a mim e ao meu garoto em paz.}
+{103}{}{Opa, senhor. Não é sempre que vejo estranhos
+ neste canto. Posso fazer algo por você?}
+{104}{}{Opa, senhora. Não é sempre que vejo estranhos
+ neste canto. Posso fazer algo por você?}
+{105}{}{Por acaso você não saberia onde posso encontrar um Chip de Água, saberia?}
+{106}{}{Você não saberia nada sobre exércitos mutantes, saberia?}
+{107}{}{De onde você vem?}
+{108}{}{Como vai a pesca?}
+{109}{}{Passe tudo o que você tem, ou eu te mato!}
+{110}{}{Runk!}
+{111}{}{Espere aí, você não é aquele camarada que anda pelo
+ deserto dando surra nos monstros? Posso ajudar?}
+{112}{}{Espere aí, você não é aquela moça que anda pelo
+ deserto dando surra nos monstros? Posso ajudar?}
+{113}{}{Meus suprimentos estão acabando...}
+{114}{}{Homem nenhum nunca me chamou de mal-educado, e não quero repetir do que
+ as mulheres me chamam, mas estou tentando pescar e preciso de silêncio
+ absoluto para pegar esses danados, então, por favor, tente ficar quieto.}
+{115}{}{Alguém já disse que você fala demais?}
+{116}{}{Certo.}
+{117}{}{Estou procurando informações.}
+{118}{}{Eu tenho cara de catador de sucata? Bom, talvez tenha, mas é porque passo
+ muito tempo no deserto tentando ensinar o meu garoto a pescar e a ser homem.}
+{119}{}{Faz seis anos que não cato sucata. Radscorpions demais. Um sujeito
+ pode acabar morto com todas essas pragas correndo por aí.}
+{120}{}{Uns oito anos atrás, vendi uns chips em Junktown. Não sei para que
+ serviam. Um deles podia ser um Chip de Água, mas eu não apostaria nisso.}
+{121}{}{De todo jeito, preciso de silêncio para pescar, então eu agradeceria se ficasse
+ quieto e me deixasse voltar ao trabalho antes que eu e meu garoto morramos de fome.}
+{122}{}{Exércitos mutantes? Não neste canto. Exércitos
+ normais já seriam ruins o bastante, heh heh.}
+{123}{}{Sabe, tem política demais neste mundo. Vivo dizendo ao meu garoto que
+ esses políticos não veem a hora de explodir o mundo de novo. É por isso
+ que vivo da terra, para evitar os políticos! É o único jeito de viver.}
+{124}{}{Olha, essa é uma informação bem pessoal. Já matei homens por
+ perguntarem menos, é só perguntar ao garoto. Mas acho que
+ você parece honesto, então desta vez vou deixar passar.}
+{125}{}{Bom, eu pesco neste lugar há cinco anos, e só vem
+ piorando. Acho que é o Gambá, o bagre gigante de
+ três olhos, que fica espantando tudo do meu canto.}
+{126}{}{Mas eu vou pegar aquele peixe, você vai ver. A coisa está ficando
+ pessoal entre nós, e só um dos dois vai sair vivo, pode acreditar.
+ Levo isso mais a sério do que a Irmandade do Aço.}
+{127}{}{Agora você provavelmente vai me matar, mas, se eu não enfrentar
+ você, vou dar mau exemplo ao garoto. Entende o meu dilema?
+ Por que não vai embora e facilita a vida de nós dois?!}
+{128}{}{Eu não vou embora, e você não vai a lugar
+ nenhum se não fizer o que eu digo.}
+{129}{}{Cale a boca e morra!}
+{130}{}{Tudo bem. Vou deixar você em paz.}
+{131}{}{Filho, acho que você anda vagando pelo deserto há tempo demais.}
+{132}{}{Moça, acho que você anda vagando pelo deserto há tempo demais.}
+{133}{}{Experimente um pouco disto.}
+{134}{}{Experimente um pouco... ah, droga, onde foi que eu pus...}
+{135}{}{Bom, ouvi falar de uma grande Vault bem a leste e de
+ uma Vault secreta em algum lugar ao sul. E pode haver
+ uns chips em Junktown e no Hub. Espero ter ajudado.}
+{136}{}{Detesto ser mal-educado, mas preciso de silêncio para pescar, então eu
+ agradeceria se ficasse quieto e me deixasse voltar ao trabalho antes que
+ eu e meu garoto morramos de fome. E boa sorte matando aquelas pragas.}
+{137}{}{Exércitos mutantes? Exércitos comuns já seriam ruins
+ o bastante. Ouvi dizer que alguém andava incomodando
+ os ghouls lá em Necrópolis, mas isso faz tempo.}
+{138}{}{Olha, essa é uma pergunta pessoal. Do ventre da minha mãe,
+ claro, mas isso é gracinha demais. Não tenho mais casa. Eu
+ e meu garoto só andamos por aí e tentamos sobreviver.}
+{139}{}{Eu sei onde ficam alguns esconderijos, mas isso é segredo meu.}
+{140}{}{Bom, aqui fora é matar ou morrer - a Lei do Deserto -, mas vamos fazer o
+ seguinte. Você continua matando monstros, e eu lhe dou uns suprimentos.}
+{141}{}{É, é você mesmo. Mas o que diabos quer dizer
+ 'runk'? Seja o que for, tomara que seja amigável.}
+{142}{}{Agora fiquei magoado. Eu aqui, me esforçando para ser bom vizinho, e
+ você me acusa de falar demais! Ora! Não me ofendo fácil, mas agora
+ você me deixou bravo a ponto de jogar uma bomba nuclear em alguém.}
+{143}{}{De todo jeito, por que não vai dando o fora daqui? Xô!}
+{144}{}{Muito agradecido.}
+{145}{}{Sobre o que você quer conversar?}
+{146}{}{Estou tentando encontrar um Chip de Água.}
+{147}{}{Estou tentando descobrir algo sobre uns exércitos mutantes.}
+{148}{}{O que você pode me dizer sobre a Irmandade?}
+{149}{}{O que você pode me dizer sobre o Boneyard?}
+{150}{}{Sinto muito, amigo, acho que não posso ajudar.}
+{151}{}{'Runk' não é a mesma coisa que ficar quieto. Agora feche a matraca e dê o fora daqui.}
+{152}{}{Tudo bem. Pegue o que quiser e suma.}
+{153}{}{Você não é nada simpático, sabia?}
+{154}{}{Me perdoe se não sou mais grato, mas acho
+ que você devia simplesmente ir embora.}
+{155}{}{Tento evitar esse pessoal quando posso. As patrulhas deles
+ podem ser bem desagradáveis se não forem com a sua cara.}
+{156}{}{Fica lá na costa. Ouço histórias de gangues à
+ solta e todo tipo de coisa que não quero que o
+ garoto veja, então fico longe daquele lugar!}
+{157}{}{Agora guarde essa coisa antes que machuque alguém. Não
+ dá para ter uma conversa civilizada com armas na mão.}
+{158}{}{Filho, não há nada como uma batalha entre um peixe e um homem.}
+{159}{}{Filho, já contei da vez em que peguei a enguia gigante...}
+{160}{}{Filho, não responda ao seu pai!}
+{161}{}{Talvez desta vez eu pegue aquele bagre de três olhos.}
+{162}{}{O jantar já vai sair!}
+{163}{}{Não há nada como o gosto de um peixe suculento na fogueira.}
+{164}{}{Quieto, filho, você está espantando os peixes.}

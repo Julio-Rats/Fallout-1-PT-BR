@@ -1,2 +1,2 @@
-{100}{}{Está quebrado.}
-{101}{}{Você encontra algumas tampas de garrafa antigas.}
+{100}{}{Está quebrada.}
+{101}{}{Você encontra algumas tampinhas velhas.}

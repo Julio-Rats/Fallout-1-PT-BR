@@ -1,0 +1,10 @@
+{100}{}{Você vê uma porta de elevador com marcas azuis.}
+{101}{}{Você leva um choque do sistema de segurança, mas não sofre dano.
+ Talvez deva tentar usar algo para contornar o sistema de segurança.}
+{102}{}{Você leva um choque do sistema de segurança e sofre um ponto de dano.
+ Talvez deva tentar usar algo para contornar o sistema de segurança.}
+{103}{}{Você leva um choque do sistema de segurança e sofre }
+{104}{}{ pontos de dano. Talvez deva tentar usar algo
+ para contornar o sistema de segurança.}
+{105}{}{Você desarma o sistema de segurança da porta.}
+{106}{}{Esse item não tem efeito na porta.}

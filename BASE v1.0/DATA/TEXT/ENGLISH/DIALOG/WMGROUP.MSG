@@ -1,0 +1,8 @@
+{100}{}{Você vê alguém que trabalha na Caravana de Água.}
+{101}{}{Fale com a Martha se quiser um trabalho.}
+{102}{}{Essas viagens de caravana estão ficando perigosas demais.}
+{103}{}{Ei, você tem cigarro?}
+{104}{}{Preciso de um banho.}
+{105}{}{Por favor, saia.}
+{106}{}{É melhor tomar cuidado. Não pagamos aqueles guardas pela beleza.}
+{107}{}{Vá a outro lugar se quiser um trabalho.}

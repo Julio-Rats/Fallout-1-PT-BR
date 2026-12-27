@@ -1,0 +1,91 @@
+{100}{}{Você vê um morador da Vault.}
+{101}{}{Não acredito que você nos traiu!}
+{102}{}{Traidor!}
+{103}{}{Odeio você. Por que foi que você voltou?!}
+{104}{}{Tomara que você se engasgue com a sua maldade!}
+{105}{}{}
+{106}{}{}
+{107}{}{}
+{108}{}{}
+{109}{}{Obrigado(a) por nos salvar.}
+{110}{}{Eu não tinha muita certeza de que você
+ conseguiria, mas agora confio em você.}
+{111}{}{Obrigado(a)! Obrigado(a)!}
+{112}{}{Você é um herói. Meu garotinho quer ser igual a
+ você quando crescer. Não sei se gosto disso.}
+{113}{}{Você é uma heroína. Minha garotinha quer ser igual
+ a você quando crescer. Não sei se gosto disso.}
+{114}{}{Você é um cara bacana!}
+{115}{}{Você é uma garota bacana!}
+{116}{}{Tem certeza de que precisa disso aqui dentro?}
+{117}{}{Isso é uma arma!}
+{118}{}{Você já usou isso contra alguém de verdade?}
+{119}{}{Por que você acha necessário
+ andar com uma arma aqui dentro?}
+{120}{}{É bom ver você de novo.}
+{121}{}{Que bom que você está bem.}
+{122}{}{Você parece bem para mim. Todos
+ aqueles boatos devem ser falsos.}
+{123}{}{Oi }
+{124}{}{. Continue com o
+ bom trabalho.}
+{125}{}{Espero que tudo esteja indo bem lá
+ fora. Essa água viria muito a calhar.}
+{126}{}{Nossa água está começando a
+ acabar. Isso é terrível!}
+{127}{}{Por favor, encontre logo aquele
+ chip. Precisamos de você.}
+{128}{}{Que bom que você está bem.
+ Continue com o bom trabalho.}
+{129}{}{Detesto dizer isso, mas, se você
+ não encontrar logo o Chip de
+ Água, todos nós vamos morrer.}
+{130}{}{Minha pequena vive chorando no meio
+ da noite, pedindo um copo de água,
+ e não tenho nada para dar a ela.}
+{131}{}{Não vamos escapar dessa, não é?}
+{132}{}{As rações de água estão chegando ao fim.}
+{133}{}{O setor de hidroponia já fechou. Isso quer
+ dizer que a nossa comida está acabando.}
+{134}{}{Hmm. Para mim, você ainda parece humano.
+ Não deve ser tão ruim assim lá fora.}
+{135}{}{Oi }
+{136}{}{.}
+{137}{}{Espero que esteja tudo bem com a sua missão.}
+{138}{}{A gente se vê.}
+{139}{}{Você falou com o Supervisor recentemente?}
+{140}{}{O Supervisor está muito preocupado
+ com o andamento da sua missão.}
+{141}{}{Você precisa se apressar. Não podemos
+ permitir nenhuma falha da sua parte.}
+{142}{}{Espero que você esteja fazendo o melhor que pode.}
+{143}{}{Não é hora de descansar, volte lá para fora.}
+{144}{}{Não é isto que você
+ devia estar fazendo, é?}
+{145}{}{Nós vamos morrer, e a culpa é sua.}
+{146}{}{Não fique aí sem fazer nada, volte lá para fora! Agora!}
+{147}{}{Se morrermos, a culpa será sua.}
+{148}{}{O mundo lá fora corrompeu você, não foi?}
+{149}{}{Só me deixe em paz.}
+{150}{}{Acho que você devia deixar a
+ mim e à minha família em paz, }
+{151}{}{. Seria melhor
+ assim.}
+{152}{}{Você devia ter vergonha.}
+{153}{}{E pensar que um dia eu gostei de você.}
+{154}{}{O morador da Vault se recusa a falar com você.}
+{155}{}{Um olhar vazio responde ao seu pedido de conversa.}
+{156}{}{Lamento que tenhamos escolhido você para ir lá fora.}
+{157}{}{A água está podre, mas a sua companhia é pior.}
+{158}{}{Vá embora. Só vá. Você pode se redimir
+ encontrando aquele Chip de Água.}
+{159}{}{Espero que esteja satisfeito.}
+{160}{}{O morador da Vault se recusa a falar com você.}
+{161}{}{Você causou isto! Aposto que também
+ foi você quem quebrou o Chip de Água!}
+{162}{}{Odeio você. Odeio você de verdade.}
+{163}{}{O morador da Vault apenas soluça e chora copiosamente.}
+{164}{}{Um olhar frio responde ao seu pedido de conversa.}
+{165}{}{Obrigado(a).}
+{166}{}{É tarde. Volte outra hora.}
+{167}{}{O morador da Vault está descansando.}

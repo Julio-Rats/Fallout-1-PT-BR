@@ -1,0 +1,6 @@
+{100}{}{Você acende o sinalizador.}
+{101}{}{Este sinalizador já foi usado.}
+{102}{}{O combustível do sinalizador acaba, e ele se apaga.}
+{103}{}{Você vê um sinalizador aceso.}
+{104}{}{Você vê um sinalizador gasto.}
+{105}{}{Você vê um sinalizador.}

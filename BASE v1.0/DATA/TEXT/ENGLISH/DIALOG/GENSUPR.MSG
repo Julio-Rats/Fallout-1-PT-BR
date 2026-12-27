@@ -1,0 +1,29 @@
+{100}{}{Comando, aqui é a Guarita. Tudo limpo. Câmbio, desligo.}
+{101}{}{Morte a você!}
+{102}{}{Intruso!}
+{103}{}{Hu-mano!}
+{104}{}{Alto. Esta área restrita. Você não estar aqui.}
+{105}{}{É melhor você se render.}
+{106}{}{Você parar. Mim levar pro Tenente. Vir em paz ou morrer.}
+{107}{}{Luggi!}
+{108}{}{Morra, cria do inferno!}
+{109}{}{Vim falar com o seu mestre.}
+{110}{}{Sou um mutante especial em missão para o seu mestre.
+ Deixe-me passar ou enfrente as consequências.}
+{111}{}{Sou da Catedral. Deixe-me passar.}
+{112}{}{Morra!}
+{113}{}{Como quiser.}
+{114}{}{Tudo bem. Então é até a morte.}
+{115}{}{Bom. Vir comigo, nada de coisa de rir.}
+{116}{}{Tá. Vamos.}
+{117}{}{Coisa de rir? Mas você vai ficar tão engraçado quando eu te encaixotar!}
+{118}{}{Mim não acredita em você.}
+{119}{}{Acho que não.}
+{120}{}{Não. Você humano. Você morre.}
+{121}{}{Se você mentir, mim mata você.}
+{122}{}{Ah, tá. Pode andar.}
+{123}{}{Ahn, tudo bem. Acho. Talvez melhor você ver Tenente.}
+{124}{}{Você matou meu irmão. Terei a minha vingança!}
+{125}{}{Morte a você!}
+{126}{}{Assassino!}
+{127}{}{Matador!}

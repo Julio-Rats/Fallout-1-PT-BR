@@ -1,0 +1,24 @@
+{100}{}{Você vê um Membro dos Filhos da Catedral.}
+{101}{}{Não falo com almas pagãs como você.}
+{102}{}{O seu relatório, VanHagan.}
+{103}{}{O Mestre está satisfeito com o seu progresso, mas a
+ necessidade dele é grande, e o tempo é limitado.}
+{104}{}{O Mestre devia saber que a matéria-prima é limitada.
+ Não podemos criar os nossos soldados sem mais estoque.}
+{105}{}{Ele está ciente dos seus problemas. Está
+ cuidando disso enquanto conversamos.}
+{106}{}{Conte-me os planos dele. Precisaremos coordenar
+ as atividades, se a Unidade quiser triunfar.}
+{107}{}{O Mestre tomou conhecimento de uma Vault desconhecida
+ e viva. Com tanta matéria-prima, podemos criar uma
+ grande força. Segundo o software de previsão, serão
+ os números de que precisamos para triunfar.}
+{108}{}{Excelente. Que grande sorte. Os
+ habitantes estão contaminados?}
+{109}{}{Ah, esta é a melhor parte. Se o representante deles
+ servir de exemplo, estão limpos. Linhagem pura.}
+{110}{}{Ah, que empolgante. Qual é
+ a Vault que vamos saquear?}
+{111}{}{A Vault-13. E logo eles serão nossos. Muito em breve.}
+{112}{}{Você ganha 1000 pontos de experiência por
+ ouvir a conversa inteira sobre a sua Vault.}

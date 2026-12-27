@@ -1,0 +1,144 @@
+{100}{}{Você vê Thorndyke.}
+{101}{}{Não uso as minhas habilidades para curar os meus inimigos. Saia daqui.}
+{102}{}{Ouvi falar de você. É um assassino impiedoso. Não
+ vou curar quem fez mal a tanta gente. Saia daqui.}
+{103}{}{Senhor, eu sou um curandeiro. O senhor não precisa dos meus serviços.}
+{104}{}{Senhora, eu sou um curandeiro. A senhora não precisa dos meus serviços.}
+{105}{}{Fale do seu trabalho.}
+{106}{}{Que lugar é este?}
+{107}{}{Quanto você cobra pelos seus serviços?}
+{108}{}{Talvez mais tarde...}
+{109}{}{Sabe, eu podia ajudar a arrumar uns clientes. Sou muito bom em machucar pessoas!}
+{110}{}{Hã?}
+{111}{}{Senhor, já lhe dei remédio. Não me atrevo a administrar uma segunda dose agora.}
+{112}{}{Senhora, já lhe dei remédio. Não me atrevo a administrar uma segunda dose agora.}
+{113}{}{Fale do seu trabalho.}
+{114}{}{Que lugar é este?}
+{115}{}{Esse remédio é bem fraquinho. Não seria melhor achar algo mais forte?}
+{116}{}{Desculpe incomodar, Doutor.}
+{117}{}{Sabe, eu podia ajudar a arrumar uns clientes. Sou muito bom em machucar pessoas!}
+{118}{}{Hã?}
+{119}{}{Senhor, vejo que está ferido. Posso tratá-lo, se quiser. Eu sou um curandeiro.}
+{120}{}{Senhora, vejo que está ferida. Posso tratá-la, se quiser. Eu sou um curandeiro.}
+{121}{}{Fale do seu trabalho.}
+{122}{}{Que lugar é este?}
+{123}{}{Quanto?}
+{124}{}{Pode perguntar.}
+{125}{}{Não, valeu.}
+{126}{}{Eu odeio médicos!}
+{127}{}{Oooo! Aiiiii!}
+{128}{}{Rarrrr!!!}
+{129}{}{Senhor, o seu ferimento é grave. Recomendo fortemente que me permita tratá-lo. Eu sou um curandeiro.}
+{130}{}{Senhora, o seu ferimento é grave. Recomendo fortemente que me permita tratá-la. Eu sou um curandeiro.}
+{131}{}{Fale do seu trabalho.}
+{132}{}{Que lugar é este?}
+{133}{}{Quanto?}
+{134}{}{Não, valeu.}
+{135}{}{Eu odeio médicos!}
+{136}{}{Oooo! Aiiiii!}
+{137}{}{Rarrrr!!!}
+{138}{}{A Chama Sagrada ordena que eu cure as pessoas. A sua sabedoria é incontestável,
+ então obedeço. Já aprendi muito sobre o mundo além da Catedral.}
+{139}{}{Fale-me sobre a Catedral.}
+{140}{}{O que você aprendeu?}
+{141}{}{Que lugar é este?}
+{142}{}{Desculpe incomodar, Doutor.}
+{143}{}{Deve ser uma chama e tanto!}
+{144}{}{Senhor, perdoe-me, mas não tenho paciência para conversas longas. Há
+ outros que podem instruí-lo melhor do que eu. Por favor, com licença.}
+{145}{}{Senhora, perdoe-me, mas não tenho paciência para conversas longas. Há
+ outros que podem instruí-la melhor do que eu. Por favor, com licença.}
+{146}{}{Para mim, senhor, é um lugar para praticar o dom da cura. Para outros, é um lugar onde almas
+ perdidas podem ser reunidas e postas num caminho produtivo. Perdoe-me, mas não tenho paciência
+ para conversas longas. Há outros que podem instruí-lo melhor do que eu. Por favor, com licença.}
+{147}{}{Para mim, senhora, é um lugar para praticar o dom da cura. Para outros, é um lugar onde almas
+ perdidas podem ser reunidas e postas num caminho produtivo. Perdoe-me, mas não tenho paciência
+ para conversas longas. Há outros que podem instruí-la melhor do que eu. Por favor, com licença.}
+{148}{}{Havia alguns sábios entre os antigos que acreditavam que a virtude é a sua própria
+ recompensa. Também é nisso que acredito. Talvez, se mais pessoas pensassem assim, não
+ tivesse havido necessidade da Chama Sagrada... Perdoe-me, mas não tenho paciência para
+ conversas longas. Há outros que podem instruir você melhor do que eu. Por favor, com licença.}
+{149}{}{Adeus. Se precisar de mim, estarei aqui. Espero sinceramente que nunca mais precise me encontrar.}
+{150}{}{Isto é um serviço, não um negócio. E o seu talento não é
+ algo de que eu me gabaria. Agora, por favor, com licença.}
+{151}{}{Infelizmente, os seus ferimentos talvez estejam além da minha capacidade de cura. Dizem que a
+ Chama Sagrada pode guiar os amaldiçoados pela idiotice e levá-los à redenção; rezarei por você.}
+{152}{}{Você está ferido. Deixe a conversa para depois... Por favor, deixe-me curá-lo...}
+{153}{}{Não é muito gentil com os pacientes, hein, Doutor?}
+{154}{}{Eu gostaria muito de saber sobre isso.}
+{155}{}{Quanto você cobra?}
+{156}{}{Pode perguntar.}
+{157}{}{Não, valeu.}
+{158}{}{Eu odeio médicos!}
+{159}{}{Sou um curandeiro, não um agiota. A Catedral cuida das minhas necessidades
+ para que eu possa cuidar das dos outros. Agora, vamos ver esse seu ferimento?}
+{160}{}{Pode perguntar.}
+{161}{}{Muito bem.}
+{162}{}{Esqueça. Você é tão charlatão que até o diploma deve ser falso.}
+{163}{}{Eu odeio médicos!}
+{164}{}{Recomendo alguns dias de repouso na cama, não que
+ alguém siga os meus conselhos. Agora, saia daqui.}
+{165}{}{A escolha é sua. Estarei aqui se mudar de ideia.}
+{166}{}{[Sorri.] Gente terrível. Entendo perfeitamente. [O sorriso
+ some] Estarei aqui se mudar de ideia. Pode se retirar.}
+{167}{}{Vou entender isso como um sim. Por favor, não me mate...}
+{168}{}{AIIIIIII!! [ROSNA!]}
+{169}{}{Pobre criatura. Uma fera com o seu baixo intelecto seria um desafio
+ até para os poderes de cura da Chama Sagrada. Saia daqui...}
+{170}{}{Vou entender isso como um "não". Pode se ret... ahn... Você vai agora. Vai!}
+{171}{}{É um lugar muito bonito, embora meio lotado hoje em dia. Fica bem ao sul
+ de nós. Nós, os fiéis, nos reunimos para louvar o nosso mestre, a Chama
+ Sagrada, e para rezar pela paz e pela Unidade. Agora, se é só isso...}
+{172}{}{Fale sobre a paz e a Unidade...}
+{173}{}{Onde fica exatamente esse lugar?}
+{174}{}{E por que está tão lotado?}
+{175}{}{Eu odeio médicos!}
+{176}{}{Aprendi que somos uma espécie rancorosa, violenta e burra, indigna da Chama Sagrada. Vi ganância e maldade
+ por toda parte. E, a menos que façamos algo drástico, seremos queimados pela Chama Sagrada outra vez...}
+{177}{}{Fale mais sobre a Chama Sagrada...}
+{178}{}{A sua religião é uma droga, amigo!}
+{179}{}{Quantas religiões já prometeram que as pessoas vão queimar?}
+{180}{}{Defina "drástico" para mim.}
+{181}{}{Eu odeio médicos!}
+{182}{}{É mesmo, mas há outros aqui que podem discorrer sobre as
+ suas glórias com muito mais eloquência do que eu. Adeus.}
+{183}{}{Você está atrapalhando a minha concentração! Quer ser curado ou não?}
+{184}{}{Por que você está tão irritado?}
+{185}{}{Você não parece ter muita concentração, para começo de conversa!}
+{186}{}{Pode perguntar.}
+{187}{}{Não, valeu.}
+{188}{}{Eu odeio médicos!}
+{189}{}{A paz, como sempre, é forjada pela guerra e pelo sofrimento, assim como a
+ unidade. Infelizmente, os meus dons serão necessários nos dias que virão.}
+{190}{}{Pode me falar da guerra?}
+{191}{}{A Unidade vale o preço?}
+{192}{}{Por que todo mundo acha que a guerra é a solução para a paz?}
+{193}{}{Deixe-me ver se entendi. Você serve a uma religião que planeja morte
+ e destruição, e não vê problema nenhum nisso? Você é um idiota!}
+{194}{}{O velho mundo era cheio de maldade e decadência. A Chama
+ Sagrada o destruiu. Podemos temer a Chama Sagrada, ou adorá-la
+ e tentar entendê-la. Os Filhos escolheram entender. Embora
+ não desejemos ver a Chama Sagrada solta novamente.}
+{195}{}{Como você sabe como era o velho mundo?}
+{196}{}{Adorar? A Bomba? O que há de tão bom numa bomba?}
+{197}{}{Se a Chama Sagrada é tão boa, por que você não quer vê-la o tempo todo?}
+{198}{}{Deixe-me ver se entendi. Para entender
+ uma coisa, você tem que adorá-la?}
+{199}{}{Vocês são malucos!}
+{200}{}{Quando peço que alguém faça algo, não espero ser ignorado. Se você prefere
+ ignorar os meus desejos, eu posso ignorar os seus ferimentos. Adeus.}
+{201}{}{Quem diabos você pensa que é? Suma da minha vista, seu marginalzinho!}
+{202}{}{Já arrancou informações demais de mim por um dia. Adeus, senhor.}
+{203}{}{Já arrancou informações demais de mim por um dia. Adeus, senhora.}
+{204}{}{A Chama Sagrada é uma metáfora da morte do velho mundo e do começo do novo.
+ É o poder da vida e da morte. O que é mais digno de adoração do que isso?}
+{205}{}{A minha arma tem o poder da vida e da morte, mas você não vê uma seita de malucos adorando ela!}
+{206}{}{Talvez você tenha razão. Vou ter que pensar nisso.}
+{207}{}{Ahn, bom, tem comida, e sexo, e uma arma bem grande... Consigo pensar em muitas coisas que prefiro adorar!}
+{208}{}{Você não sai muito, né?}
+{209}{}{Você não é muito convincente, Doutor.}
+{210}{}{Este debate ficou cansativo. Por favor, deixe-me.}
+{211}{}{Ainda me lembro dos seus insultos, senhor. Pode apodrecer no Glow antes que eu o trate.}
+{212}{}{Ainda me lembro dos seus insultos, senhora. Pode apodrecer no Glow antes que eu a trate.}
+{213}{}{A Madre Jain deseja que ninguém fale com você. Adeus.}
+{214}{}{Idiota. Não vê que ele precisa descansar?}

@@ -1,0 +1,11 @@
+{100}{}{Cavaleiro}
+{101}{}{Adoro trabalhar em novos protótipos.}
+{102}{}{Quando os suprimentos são limitados, pode ser um
+ verdadeiro desafio achar um uso para o que temos.}
+{103}{}{Não consigo descobrir por que o meu último protótipo não funcionou.}
+{104}{}{Desculpe, agora não posso falar.}
+{105}{}{Vree está ali.}
+{106}{}{Onde foi que eu pus aquele arquivo?}
+{107}{}{Cadê aquele esquema?}
+{108}{}{Bom, o computador diz que devia funcionar.
+ O que foi que eu fiz de errado?}

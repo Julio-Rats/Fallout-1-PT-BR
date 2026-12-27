@@ -1,0 +1,3 @@
+{100}{}{Você não encontra nada de importante.}
+{101}{}{Você encontra um bilhete de alguém chamado Tenente para o Set.
+ Nele, há a ordem de ficar atento a humanos de linhagem pura.}

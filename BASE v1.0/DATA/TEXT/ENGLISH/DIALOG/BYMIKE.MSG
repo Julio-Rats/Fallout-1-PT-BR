@@ -1,0 +1,17 @@
+{100}{}{Você vê um jovem de olhar intenso.}
+{101}{}{Você vê Michael.}
+{102}{}{Olá, acho que nunca vi você por aqui. Posso ajudar em alguma coisa?}
+{103}{}{Oi de novo, o que posso fazer por você?}
+{104}{}{Você pode me falar um pouco sobre o Boneyard?}
+{105}{}{Quem é você?}
+{106}{}{Por que vocês todos moram aqui?}
+{107}{}{Nada, obrigado(a).}
+{108}{}{Claro. Ao sul fica Adytum; a nordeste você encontra os Gun Runners, mas vai ter que passar pelos Deathclaws para chegar até eles. A oeste ficam os Seguidores do Apocalipse, e, bem ao sul, ouvi dizer que há algum tipo de igreja.}
+{109}{}{Eu sou o Michael. Minha esposa, Christine, e eu moramos aqui como Blades e ajudamos no que podemos.}
+{110}{}{Não é tão ruim quanto parece. Os Reguladores e os Deathclaws podem causar problemas, mas nossa líder, Razor, nos ajudou muito nos últimos meses. E, mais recentemente, MacRae tem nos ensinado a nos proteger melhor.}
+{111}{}{Obrigado por nos ajudar a tirar os Reguladores de Adytum. Aqui está o que podemos dar para ajudar você na sua viagem.}
+{112}{}{Não foi problema nenhum. Valeu pelos suprimentos.}
+{113}{}{De nada, e fiquem com os suprimentos para vocês.}
+{114}{}{Eu insisto.}
+{115}{}{[Michael entrega a você alguns Stimpaks e algumas tampinhas]}
+{116}{}{Olá de novo. Boa sorte nas suas viagens.}

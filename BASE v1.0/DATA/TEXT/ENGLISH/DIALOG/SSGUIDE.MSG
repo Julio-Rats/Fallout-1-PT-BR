@@ -1,0 +1,112 @@
+{100}{}{Você vê Katrina. Ela tem um sorriso muito bonito.}
+{101}{}{Estou desarmada, por favor, guarde a sua arma.}
+{102}{}{Hng!}
+{103}{}{Por que eu deveria? Este parece um mundo perigoso.}
+{104}{}{Por quê?}
+{105}{}{Talvez sim, talvez não.}
+{106}{}{Vou entender isso como um sim.}
+{107}{}{Normalmente, eu concordaria com você. É muito perigoso
+ viajar desarmado. Mas aqui é Shady Sands, e somos um
+ povo pacífico. Não há necessidade de armas aqui.}
+{108}{}{Tá. Valeu.}
+{109}{}{Se você não guardar a sua arma, não vou
+ falar com você. Há muitas pessoas como eu.
+ Só use a força se a situação exigir.}
+{110}{}{Hmm, tá bom.}
+{111}{}{Boas-vindas a Shady Sands, viajante. Meu nome é Katrina. O meu trabalho
+ é receber os estranhos e ajudá-los a entender a nossa aldeia. Percebemos
+ que há menos problemas quando se ouve o que tenho a dizer.}
+{112}{}{Wubba!}
+{113}{}{Conte mais sobre você.}
+{114}{}{Por favor, me ajude...}
+{115}{}{Estou procurando um Chip de Água. Viu algum?}
+{116}{}{Preciso de ajuda para encontrar Tandi.}
+{117}{}{Estou cuidando do seu problema com os radscorpions. Alguma pista?}
+{118}{}{Valeu, talvez mais tarde.}
+{119}{}{É uma pena que você tenha a mente tão limitada. Vamos ter dificuldade para
+ nos entender. Espero que os outros da sua Vault não sejam como você.}
+{120}{}{Wubba-val?}
+{121}{}{Sim, dá para ver que você é de uma Vault. Você tem esse jeito. Eu vim
+ da Vault-15, a leste. Mas tive que deixar o meu lar, e agora moro aqui.
+ Tomara que você encontre o que procura, mesmo que seja só outro lugar
+ para morar. Espero que a sua Vault não tenha expulsado você por causa
+ da sua inteligência. Espero mesmo que haja outro motivo.}
+{122}{}{Hng.}
+{123}{}{Você vai precisar achar outro jeito de conseguir as suas respostas, já que não
+ consegue se comunicar bem o bastante. Espero que não machuque muita gente na sua
+ jornada. Por favor, seja gentil com as pessoas daqui, não queremos o seu mal.}
+{124}{}{Ahhh.}
+{125}{}{Terei prazer em ajudar. Eu mesma já fui como
+ você. Tomara que o meu conhecimento seja útil.}
+{126}{}{O que devo fazer se me machucar?}
+{127}{}{Onde posso conseguir equipamento melhor?}
+{128}{}{Fale sobre este lugar.}
+{129}{}{Fale sobre o resto do mundo.}
+{130}{}{Fale sobre você.}
+{131}{}{Por enquanto é só, valeu.}
+{132}{}{Bom, se não conseguir chegar a um médico, você vai precisar se curar por conta própria.
+ Os Stimpaks são um item de cura comum. Use-os em si mesmo para curar ferimentos leves.
+ Primeiros Socorros é um método mais lento, mas está sempre disponível. Para ferimentos
+ graves, como uma perna quebrada, você vai precisar usar a habilidade Medicina.}
+{133}{}{Você vai ter que fazer como nós. Catar por aí ou trocar. E, se for atacado,
+ os seus inimigos talvez forneçam equipamento, se você viver o bastante
+ para saqueá-los. Somos uma comunidade pacífica, então na maioria das vezes
+ trocamos ou negociamos os itens que não conseguimos produzir.}
+{134}{}{Fale mais sobre as trocas.}
+{135}{}{Você está em Shady Sands. Somos só uma cidadezinha num mundo grande.
+ Só queremos que nos deixem em paz. Fora alguns animais mutantes e outras
+ criaturas do deserto, só os Saqueadores nos dão problemas. Aradesh é o
+ nosso líder. Ele está na casa grande, no centro; fale com ele.}
+{136}{}{Sei muito pouco do mundo lá fora. Escapei de uma Vault quando
+ ela foi atacada. Infelizmente, fiquei muito ferida e não me
+ lembro bem do que aconteceu. Mas Dharma estava olhando por
+ mim, e fui encontrada pelo povo de Shady Sands. Agora moro
+ aqui. Você já falou com o Ian? Ele é um guarda de mercadores
+ que se feriu. Está se recuperando na casa da guarda, ali. [Ela
+ aponta para o leste] Ele é mais viajado do que eu.}
+{137}{}{A minha vida era muito chata. Fui criada numa Vault. Morei
+ lá por muitos anos. Infelizmente, havia gente demais, e a
+ vida era muito ruim. Houve uma divisão, e muitas pessoas
+ foram embora, levando o melhor equipamento. Mesmo assim,
+ alguns de nós tentaram ficar na Vault. Mas aí fomos atacados.
+ Eu me feri e acabei aqui. Agora tento ajudar as pessoas...}
+{138}{}{Onde ficava essa sua Vault?}
+{139}{}{A troca é o intercâmbio de mercadorias. Você me dá alguns itens, e eu
+ lhe dou itens em troca. Como foi você que propôs a troca, deixo você
+ escolher o que quiser. Mas o negócio precisa me agradar, então
+ provavelmente você vai querer me dar mercadorias mais valiosas, de que
+ não precisa, em troca de coisas mais baratas que queira. E, se não
+ tiver itens suficientes para trocar, sempre há as tampinhas. Tampinhas
+ de garrafa são o único dinheiro comum por aqui. Elas são garantidas
+ pelos mercadores do Hub, então você pode usá-las em qualquer lugar.}
+{140}{}{Era a Vault-15. Fica bem a leste daqui. Tentamos fazer contato com
+ algumas outras Vaults, mas nunca conseguimos. Acho que foram os
+ saqueadores que atacaram os meus companheiros. Tome cuidado!}
+{141}{}{Espero que você a encontre. Ela é como uma irmãzinha para mim. Acho
+ que foi um dos grupos de saqueadores que a levou. Descubra o máximo
+ que puder sobre eles e se equipe antes de ir atrás deles. Mas não
+ tenha tanta pressa de lutar, até eles às vezes ouvem a razão...}
+{142}{}{Seth tem tentado seguir os radscorpions. Ele diz que até
+ sabe o caminho do covil deles, mas acho que está com um
+ pouco de medo de ir até lá. O irmão dele foi gravemente
+ ferido por um dos mutantes, e Seth não sabe bem o que fazer.}
+{143}{}{Na verdade, sim. O meu antigo lar, a Vault-15, tinha um.
+ Não volto lá desde que me feri, mas talvez você encontre
+ lá o que procura. Alguém disse que tentou ir à Vault para
+ dar uma olhada, mas estava escuro, e o elevador estava
+ quebrado. Espero que você esteja mais preparado.}
+{144}{}{Olá de novo. Espero que esteja tudo bem com você. Posso ajudar em alguma coisa?}
+{145}{}{Você não dorme nunca?}
+{146}{}{Bom, eu cochilo quando você não está por perto. Além disso, acho o
+ ar do deserto muito revigorante e saudável. E nunca me canso de olhar
+ as estrelas. Consegue imaginar nunca ver o céu noturno durante a vida
+ inteira? [Ela para e olha para você] Ah, acho que consegue.}
+{147}{}{Ah, é. Valeu.}
+{148}{}{Há um médico por aqui?}
+{149}{}{Lugares pequenos como Shady Sands não conseguiriam sobreviver sem
+ a ajuda de um curandeiro. O nosso médico, Razlo, mora na casa mais
+ ao sul. Se você estiver gravemente ferido, procure-o. Tente não
+ incomodá-lo à noite. Ele fica bem rabugento quando não dorme.}
+{150}{}{Você ganha 250 pontos de experiência pelo
+ conhecimento que obteve de Katrina.}
+{151}{}{Por aqui, costumam enforcar os ladrões. Comporte-se.}

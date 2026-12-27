@@ -1,0 +1,21 @@
+{100}{}{Você vê Sally.}
+{101}{}{Por que todo mundo fala esquisito comigo??}
+{102}{}{O mutante ignora você.}
+
+{1000}{}{Chip}
+{1001}{}{Necropolis}
+{1002}{}{Set}
+{1003}{}{Bacia}
+{1004}{}{Salao}
+{1005}{}{Tenente}
+{1006}{}{Ghouls}
+{1007}{}{Normais}
+
+{1100}{}{Sei lá.}
+{1101}{}{Cê tá nela.}
+{1102}{}{É um frouxo. A gente devia era acabar com ele e com os ghouls dele.}
+{1103}{}{É aqui.}
+{1104}{}{Sei lá.}
+{1105}{}{Ele chefe do Harry.}
+{1106}{}{Umas coisas frouxas.}
+{1107}{}{Mais frouxos que ghouls.}

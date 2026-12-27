@@ -1,0 +1,16 @@
+{100}{}{Você vê um guarda do Hub.}
+{101}{}{Posso ajudar?}
+{102}{}{Sim. Pode me dizer onde estou?}
+{103}{}{Adeus.}
+{104}{}{Uhhhhhhh. Rã, rã. Uhhhhh. Rã.}
+{105}{}{Cara, você é burro feito uma porta, hein? Saia daqui}
+{106}{}{Você está no lado sul do Hub. Se olhar em volta, vai encontrar os Mercadores de Água e um pequeno hospital.}
+{107}{}{Quem são os Mercadores de Água?}
+{108}{}{Um hospital?}
+{109}{}{Obrigado(a). Tchau.}
+{110}{}{Aqueles desgraçados. Acham que são donos da droga do Hub só porque controlam a Torre de Água.}
+{111}{}{Um hospital?}
+{112}{}{Obrigado(a). Tchau.}
+{113}{}{Os Filhos da Catedral têm um pequeno hospital aqui no Hub. Parecem ser gente decente.}
+{114}{}{Quem são os Mercadores de Água?}
+{115}{}{Obrigado(a). Tchau.}

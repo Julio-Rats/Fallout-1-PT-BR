@@ -1,0 +1,36 @@
+{100}{}{Você vê Garret.}
+{101}{}{Você não devia estar aqui durante o dia.
+ Isso deixa o Set infeliz. Volte à noite}
+{102}{}{Ah, tá.}
+{103}{}{Ele devia aprender a lidar com os problemas dele.}
+{104}{}{Isso não importa. O que importa é que eu fale com ele.}
+{105}{}{Você devia falar com o Set.}
+{106}{}{Você recebe: uma escopeta, 10 cartuchos de escopeta,
+ 4 sinalizadores, 4 garrafas de Coca e $200.}
+{107}{}{Você recebe: uma escopeta, 10 cartuchos de escopeta e $100.}
+{108}{}{Você recebe: 4 sinalizadores, 4 garrafas de Coca e $50.}
+{109}{}{É melhor você ir embora agora.}
+{110}{}{A gente se vê.}
+{111}{}{É só isso que eu recebo? Eu mereço mais, e é melhor você me dar!}
+{112}{}{Yerg.}
+{113}{}{Você precisa sair daqui... imediatamente.}
+{114}{}{Siga-me. Vou cuidar da sua recompensa.}
+{115}{}{Espero que não, para o seu próprio bem. O Set não gostou muito de ter
+ que usar você. Talvez seja uma boa ideia sair de Necrópolis... logo}
+{116}{}{Eu mandei você ir embora.}
+{117}{}{Que seja.}
+{118}{}{Talvez. Hmm. Aqui, leve isto também.}
+{119}{}{Você recebe $100.}
+{120}{}{Agora saia.}
+{121}{}{Hmm. Faltam algumas coisas na
+ geladeira. Parece que fomos roubados.}
+{200}{}{Garret ignora você.}
+{201}{}{Aqui está a sua recompensa.}
+{202}{}{Você recebe uma grande recompensa.}
+{203}{}{Você recebe: }
+{204}{}{uma escopeta}
+{205}{}{alguns cartuchos de escopeta}
+{206}{}{alguns sinalizadores}
+{207}{}{um sinalizador}
+{208}{}{algumas garrafas de Coca}
+{209}{}{uma garrafa de Coca}

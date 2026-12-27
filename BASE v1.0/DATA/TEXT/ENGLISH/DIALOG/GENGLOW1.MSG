@@ -1,4 +1,4 @@
-{100}{}{Você vê um ghoul brilhante.}
+{100}{}{Você vê um ghoul que brilha.}
 {101}{}{Arrrr!}
 {102}{}{Mmmm!}
 {103}{}{Uck!}

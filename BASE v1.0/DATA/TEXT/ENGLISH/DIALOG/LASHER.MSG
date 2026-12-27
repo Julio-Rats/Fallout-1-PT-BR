@@ -1,0 +1,169 @@
+{100}{}{Você vê Lasher, dos Filhos da Catedral.}
+{101}{}{Sei quem você é. Você é um homem perverso e mau, e deve ser punido.}
+{102}{}{Sei quem você é. Você é o diabo em forma de mulher, mas a sua aparência não vai salvá-la.}
+{103}{}{Sei quem você é. A sua perversidade o precede. Você manda as almas das crianças para o Hades antes que
+ possam ser purificadas da sua perfídia. É um mal sombrio o que você faz, e deve ser punido por isso.}
+{104}{}{Sei quem você é. Você é a morte que caminha, uma praga em forma humana. Onde você
+ pisa, o sangue corre como um rio. Mas uma alma justa pode pôr fim a tais iniquidades!}
+{105}{}{Como ousa me incomodar?! Não sabe como o meu cargo é importante? Saia!}
+{106}{}{É insensato sacar a arma contra mim. O escudo do Mestre
+ está sobre mim, e ninguém me toca sem sofrer o castigo!}
+{107}{}{Até que o escudo do Mestre me cairia bem.}
+{108}{}{Nunca me acusaram de ter sensatez!}
+{109}{}{Só quero falar com quem manda aqui.}
+{110}{}{Que bela vara você tem aí! É por isso que chamam você de "Lasher"?}
+{111}{}{É verdade que você gosta de maltratar crianças?}
+{112}{}{Quer ver insensatez? Insensatez é me responder assim, desgraçado!}
+{113}{}{Por que você falar tão engraçado?}
+{114}{}{Por que veio, iniciado? Você sabe que não gosto de ser incomodado.}
+{115}{}{Perdoe-me, Padre, mas algo me aflige.}
+{116}{}{Busco a orientação da Catedral.}
+{117}{}{Vim falar sobre o tratamento que você dá às Crianças.}
+{118}{}{Eu só queria conversar.}
+{119}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{120}{}{Que tal nunca mais ser incomodado? Posso dar um jeito nisso!}
+{121}{}{Sei lá. Por que mim vir? Você saber?}
+{122}{}{Como ousa entrar no meu santuário com uma arma na mão?! Imbecil! Saia!}
+{123}{}{Quem você pensa que é para entrar no meu santuário de arma em punho?! Saia!}
+{124}{}{Perdoe-me, senhor. Mas as forças das trevas estão por toda
+ parte, e nunca se sabe quando será preciso se defender.}
+{125}{}{Busco a orientação da Catedral.}
+{126}{}{Vim falar sobre o tratamento que você dá às Crianças.}
+{127}{}{Eu só queria conversar.}
+{128}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{129}{}{Você não gosta de armas em punho. Vai odiar o que vou fazer com esta agora!}
+{130}{}{Sair? Sair por onde?}
+{131}{}{Os meus aposentos não são abertos a quem não foi consagrado. Devo pedir que saia imediatamente.}
+{132}{}{Perdoe a minha intromissão, mas tenho perguntas importantes.}
+{133}{}{Vim falar sobre o tratamento que você dá às Crianças.}
+{134}{}{Eu queria perguntar sobre a consagração.}
+{135}{}{Que bela vara você tem aí! É por isso que chamam você de Lasher?}
+{136}{}{Este lugar não parece consagrado. Ainda não matei ninguém aqui.}
+{137}{}{Você burro! Mim ter muita con...sa...gra...ção...}
+{138}{}{Esse é um privilégio reservado apenas aos servos mais fiéis. Só o batismo é uma honra maior.}
+{139}{}{E como se faz por merecer o batismo?}
+{140}{}{Suponho que você ensine as crianças e as prepare para o batismo.}
+{141}{}{Pode me ajudar a receber o batismo?}
+{142}{}{Uau! Você deve ser especial!}
+{143}{}{Pena que privilégios não valem o traseiro de um radscorpion quando se está morto.}
+{144}{}{Não vejo motivo para conversar com um tolo. Fora daqui.}
+{145}{}{Você devia falar com o Padre Morpheus. Ele está na torre,
+ mas é improvável que os Nightkin deixem você passar.}
+{146}{}{Você poderia convencer os Nightkin a me deixar passar?}
+{147}{}{O que você pode me dizer sobre Morpheus?}
+{148}{}{O que você pode me dizer sobre os Nightkin?}
+{149}{}{Obrigado(a), senhor.}
+{150}{}{Tenho meus jeitos de contornar esse tipo de problema.}
+{151}{}{A vara é um instrumento sagrado, com o qual instruo os meus pupilos. A dor limpa a
+ mente dos maus pensamentos e permite que eles compreendam melhor a glória do Mestre.}
+{152}{}{Entendi. Então o Mestre é um castigo?}
+{153}{}{Que coisa horrível de se fazer com crianças!}
+{154}{}{Parece safadeza. Que tal experimentar um pouco em mim?}
+{155}{}{Eu instruo as crianças. É o meu dever. Todas as crianças são feras perversas. É meu dever
+ forçá-las a evoluir até que sejam seres humanos. Talvez você tenha ouvido dizer que não
+ tolero frivolidades. É verdade. Quero que os meus pupilos sofram o máximo possível.}
+{156}{}{E os mutantes são mais evoluídos do que os seres humanos?}
+{157}{}{Seu desgraçado sem coração!}
+{158}{}{Você nunca transou, não é?}
+{159}{}{Conte mais sobre os seus métodos de ensino.}
+{160}{}{Mas e o prazer de matar? Isso não pode?}
+{161}{}{Sua abominação imunda e sem cérebro! Como ousa profanar a minha presença?! Saia! Fora! Já!}
+{162}{}{Você é mulher e, portanto, está sempre aflita. É uma condição endêmica
+ da sua espécie. Diga-me o seu problema, senhora, e eu o resolverei.}
+{163}{}{Se o seu coração não estivesse tão cheio de perversidade, senhor, você estaria em
+ paz. Um coração justo não conhece aflições. Diga-me o seu problema, mas seja breve!}
+{164}{}{Diga-me como alcançar a retidão!}
+{165}{}{Quero saber mais sobre a Catedral.}
+{166}{}{Quero saber sobre o Mestre.}
+{167}{}{Você está vivo. Esse é o meu problema, seu filho da mãe!}
+{168}{}{Aprenda a abraçar a dor como a sua amiga mais íntima, pois a dor
+ é a força mais instrutiva do universo. Quebre a si mesmo até não
+ poder mais existir como indivíduo e então refaça-se como instrumento
+ do Mestre. Essa é a solução para todos os seus problemas.}
+{169}{}{E onde posso encontrar a maior dor?}
+{170}{}{É, quero ficar com danos cerebrais suficientes para
+ entrar numa seita de zumbis! Vai sonhando, parceiro!}
+{171}{}{Eu nunca teria pensado nisso!}
+{172}{}{É? Que droga, parceiro!}
+{173}{}{Eu já abraço a dor. Só gosto de dividir com os meus amigos.}
+{174}{}{As feras tagarelam sem sentido. Os seres humanos primeiro pensam e depois falam.
+ Você precisa evoluir até ser humano antes que eu queira lhe falar. Suma.}
+{175}{}{As suas palavras são verdadeiras. Muito bem, vou ajudar. Mas seja breve.}
+{176}{}{Preciso ver o Padre Morpheus com urgência.}
+{177}{}{Fale-me sobre a Catedral.}
+{178}{}{Eu queria saber onde posso encontrar o Mestre.}
+{179}{}{Eu queria saber sobre os Filhos.}
+{180}{}{A única coisa breve que conheço é a Morte.}
+{181}{}{Chega uma hora em que você precisa encontrar por conta própria as
+ respostas para as questões da vida, e essa hora é agora. Suma!}
+{182}{}{Esse não é o meu dever. Agora suma.}
+{183}{}{Suportando a dor, adquirindo sabedoria e prestando serviço. A Dor
+ é conhecimento, a Sabedoria é obediência, e o Serviço é coragem. }
+{184}{}{[Mais]}
+{185}{}{Você deve rejeitar a Luz que quase nos destruiu a todos e se entregar à Escuridão em que todos
+ são iguais. Agora que eu lhe disse isso, vá buscá-la. Busque o Mestre e a sua sabedoria.}
+{186}{}{Não o consultei, mas tenho certeza de que está satisfeito com as almas justas
+ que lhe trouxe. É um trabalho difícil, mas eu o faço bem. Infelizmente, também
+ toma muito tempo, e é por isso que devo ordenar que você saia agora mesmo.}
+{187}{}{A língua do bajulador está na boca de um demônio! Um demônio como você! Suma da minha vista!}
+{188}{}{Sua fera de boca suja! Suma! Aprenda bons modos antes de voltar.}
+{189}{}{Um pedido razoável. Leve este símbolo. Mostre-o aos Nightkin quando quiser passar.}
+{190}{}{Não posso ajudar com isso. Suma.}
+{191}{}{É o nosso líder. Ele está próximo dos conselhos do Mestre e conhece muitos dos seus propósitos. Isso é tudo?}
+{192}{}{Você poderia convencer os Nightkin a me deixar passar?}
+{193}{}{Pode falar mais sobre Morpheus?}
+{194}{}{O que você pode me dizer sobre os Nightkin?}
+{195}{}{Obrigado(a), senhor.}
+{196}{}{E por que você segue esse palhaço do Morpheus?}
+{197}{}{Eles servem ao Mestre. Trazem ao mundo a dor da cura. Anjos na Noite, que redimem o mundo
+ pelo derramamento de sangue. A curiosidade é uma emoção imprudente, ainda mais quando se
+ trata dos Nightkin. Esse é o seu único aviso. Tenho muito a fazer agora. Fora daqui.}
+{198}{}{A sua cortesia lhe faz jus. Talvez você seja digno de falar com Morpheus.
+ Se os Nightkin o detiverem, mostre-lhes este símbolo. Agora, fora daqui!}
+{199}{}{Você é um tolo se acha que um truque mesquinho vai derrotar os Nightkin. Saia daqui!}
+{200}{}{A decadência e o conforto impedem a evolução, a evolução necessária para sobreviver
+ num mundo cruel. Felizmente, sou um homem duro, que não liga para prazeres sedutores.
+ Vejo que você discorda de mim. Não me importo com a sua opinião. Saia daqui!}
+{201}{}{A mutação não é algo a temer. Todo nascimento é uma mutação do DNA dos nossos pais. Somos
+ todos mutantes. A única coisa que importa é que o mutante seja guiado por um caminho moral
+ e produtivo. Esse é o meu trabalho. E isso também encerra esta conversa. Deixe-me agora.}
+{202}{}{Eu distribuo a dor. Se o animal é digno e consegue aprender com ela, evolui até se tornar uma alma
+ justa. Se não consegue, não merece existir. Em raras ocasiões, o animal é removido do patrimônio genético,
+ embora não com a frequência que eu gostaria. Isso acontece mais com animais adultos fracassados.}
+{203}{}{E o Mestre aprova esses métodos de ensino?}
+{204}{}{Você é um monstro!}
+{205}{}{Acho que vou deixar você agora.}
+{206}{}{Você ensina adultos?}
+{207}{}{Animais adultos?}
+{208}{}{Ei, posso removê-los para você! Ninguém mais precisa saber!}
+{209}{}{Você é uma moça má. Faria bem em pisar com cuidado
+ aqui. Os Nightkin não gostam de rivais. Agora suma!}
+{210}{}{Você é um homem mau. Faria bem em pisar com cuidado
+ aqui. Os Nightkin não gostam de rivais. Agora suma!}
+{211}{}{A retidão é alcançada por meio da luta, do trauma e da recuperação. Somos animais que
+ precisam ser quebrados continuamente até aceitarmos a verdade do Mestre sem hesitar.
+ Agora que ouviu a verdade, busque-a com o corpo das suas experiências. Saia daqui.}
+{212}{}{A sua língua é uma coisa perversa, sem redenção possível. Suma da minha vista!}
+{213}{}{A Catedral ensina muitas coisas que uma mente indisciplinada é incapaz
+ de compreender. Agora tenho outros deveres a cumprir. Fora daqui!}
+{214}{}{Eu também. Parece que temos muito em comum, mas, infelizmente,
+ você me irrita além do que consigo tolerar. Saia daqui. Agora.}
+{215}{}{Não cabe a mim julgar. Você deve convencer os Nightkin. Boa sorte. Vai precisar.}
+{216}{}{A Catedral é um santuário para a raça humana. Quando o apocalipse caiu
+ sobre esta cidade infame, a Catedral foi poupada, o que permitiu o nascimento
+ do Mestre. Assim, uma escuridão que cura surgiu de uma luz terrível.}
+{217}{}{ Quando cheguei, vi que faltava um centro moral a este lugar, e por isso me empenhei em aplicar a dor
+ que ensina a um lugar antes consumido por prazeres ociosos. Isso é tudo o que você precisa saber.}
+{218}{}{Dizem que o Mestre espera lá embaixo, na Escuridão, pois a Luz lá de cima traiu a Humanidade
+ e quase nos destruiu. Mas muitos bendizem a Luz, pois dizem que ela deu à luz o Mestre.}
+{219}{}{ Não sei essas coisas com certeza e nunca tive o privilégio
+ de vê-lo. Agora, se me der licença, tenho trabalho a fazer.}
+{220}{}{Para começar, você nem era muito bem-vindo aqui. Já vai tarde.}
+{221}{}{Já ensinei, mas muitos dos métodos foram abandonados em favor do barulho que você ouve
+ no anfiteatro do Auditório. É uma fonte de amargura para mim. Felizmente, ainda posso
+ instruir as crianças. Agora, se me der licença, tenho que preparar as lições delas.}
+{222}{}{Ahn... é, claro, um evento raro, e o animal recebe todas as
+ chances de evoluir. Agora saia daqui! Saia daqui imediatamente!}
+{223}{}{[concluído]}
+{224}{}{Isto pode lhe ser útil. Leve este símbolo. Mostre-o aos Nightkin
+ quando quiser passar. Ele permitirá que você veja o Padre Morpheus.}

@@ -1,0 +1,5 @@
+{100}{}{Um cadáver congelado.}
+{101}{}{Isto definitivamente não é de origem terrestre.}
+{102}{}{Este corpo pode ser algum tipo de experimento genético.}
+{103}{}{O quê? É um cadáver.}
+{104}{}{Este corpo congelado parece esquisito.}

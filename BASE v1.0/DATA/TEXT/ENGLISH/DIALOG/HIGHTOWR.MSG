@@ -1,0 +1,29 @@
+{100}{}{Você vê Daren Hightower.}
+{101}{}{Quem é você?!? E quem deixou você entrar?}
+{102}{}{Tenho um recado de um amigo.}
+{103}{}{A sua vida está em perigo, e preciso falar com você.}
+{104}{}{Meu nome é }
+{105}{}{. Leon me deixou entrar.}
+{106}{}{Meu nome?... Morte!}
+{107}{}{Sou o seu pior pesadelo.}
+{108}{}{BoBo?}
+{109}{}{Não tenho amigos. Qual é o recado?}
+{110}{}{Decker manda lembranças.}
+{111}{}{Hum... O Bob me mandou... ah... ele disse que você pagou 100 tampinhas a mais e me mandou devolver.}
+{112}{}{Na verdade, não há recado nenhum, eu só estava tentando me livrar dessa na conversa.}
+{113}{}{Eu te amo.}
+{114}{}{Conte uma novidade, seu imbecil!}
+{115}{}{Imbecil? Eu estava tentando ajudar. Vá para o Inferno.}
+{116}{}{Decker quer você morto e me contratou para fazer isso.}
+{117}{}{É óbvio que você não sabe que está prestes a morrer!}
+{118}{}{Esqueça. Eu só estava tentando ajudar.}
+{119}{}{Foi um prazer conhecer você }
+{120}{}{. Agora o meu assistente Leon vai acompanhar você até a saída.}
+{121}{}{Não conheço nenhum Bob, mas aceito as 100 tampinhas, e você pode ir embora.}
+{122}{}{Vá para o inferno!}
+{123}{}{Tá, aqui está. Obrigado(a) pelo seu tempo.}
+{124}{}{Ahn... Aquele DESGRAÇADO do Bob não me deu tampinhas suficientes! Vou buscar para o senhor, Sr. Hightower, juro que vou!}
+{125}{}{Imagine. Sempre gosto que estranhos entrem na minha casa e me deem dinheiro. Leon,
+ mostre a porta a este idiota! Se voltar aqui, os meus guardas cortam a sua cabeça!}
+{126}{}{Leon, mostre a porta a este idiota! Se voltar aqui, os meus guardas cortam a sua cabeça!}
+{127}{}{Guardas! Assassino!}

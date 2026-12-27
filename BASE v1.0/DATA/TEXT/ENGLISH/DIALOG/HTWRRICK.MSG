@@ -1,0 +1,36 @@
+{100}{}{Você vê Rick, um guarda.}
+{101}{}{O que cê quer?}
+{102}{}{Dã... Hum...}
+{103}{}{Com licença. Posso fazer umas perguntas?}
+{104}{}{A sua cabeça num espeto!}
+{105}{}{Deixa pra lá.}
+{106}{}{Volte lá para a Zona Leste, seu drogado!}
+{107}{}{Ué?}
+{108}{}{Mim vai.}
+{109}{}{Seja breve. Eu não devia conversar em serviço.}
+{110}{}{Onde estou?}
+{111}{}{Qual é o seu trabalho?}
+{112}{}{Desculpe o incômodo. Tchau.}
+{113}{}{É melhor tomar cuidado com o que faz e com o que diz, marginal!}
+{114}{}{NÃO! Você é que devia tomar cuidado! Vou meter uma bala na sua cabeça!}
+{115}{}{Você não vale o meu tempo.}
+{116}{}{Se não sabe, provavelmente não devia estar aqui. Aqui são os
+ Montes. O Sr. Hightower mora aqui e só recebe com hora marcada.}
+{117}{}{Qual é o seu trabalho?}
+{118}{}{Posso marcar uma hora com o Sr. Hightower?}
+{119}{}{Obrigado(a) pelo seu tempo.}
+{120}{}{Estou aqui para garantir que ninguém mexa com o Sr. Hightower.}
+{121}{}{Bom, na verdade quero matar o Sr. Hightower. Está na hora de você fazer jus ao salário!}
+{122}{}{Onde estou?}
+{123}{}{Obrigado(a) pelo seu tempo. Tchau.}
+{124}{}{Não.}
+{125}{}{Não gosto da sua atitude. É melhor ir embora.}
+{126}{}{Tudo bem. Já vou.}
+{127}{}{Me obrigue, seu cabeludo maldito!}
+{128}{}{Depois que o sol se põe, ninguém pode ficar nesta área. Os outros guardas nem vão dar aviso. Se pegarem
+ você, vão atacar. É melhor voltar para o Centro enquanto a sua cabeça ainda está grudada no pescoço.}
+{129}{}{tÁ. mIm vAi.}
+{130}{}{nÃo. mIm fIcA.}
+{131}{}{Não vou a lugar nenhum.}
+{132}{}{Desculpe, já vou indo.}
+{133}{}{Cara, você é burro feito uma porta, hein? Vá passear!}

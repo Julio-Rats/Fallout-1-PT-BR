@@ -1,0 +1,10 @@
+{100}{}{Você fugiu da cadeia. Agora é, sem
+ dúvida, um fugitivo em Junktown!}
+{101}{}{A porta parece sólida e tem uma fechadura resistente. Mesmo assim,
+ fechaduras podem ser arrombadas, e portas podem ser destruídas.}
+{102}{}{A porta está trancada.}
+{103}{}{Você destranca a porta.}
+{104}{}{Você tranca a porta.}
+{105}{}{Você não consegue destrancar a porta.}
+{106}{}{Você não consegue trancar a porta.}
+{107}{}{Você ganha 250 pontos de experiência por fugir da cadeia!}

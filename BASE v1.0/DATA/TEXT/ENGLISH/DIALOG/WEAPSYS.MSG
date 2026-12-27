@@ -1,1 +1,1 @@
-{100}{}{Parece que o sistema de seguranca automatizado está armado.}
+{100}{}{Parece que o sistema de segurança automatizado está armado.}

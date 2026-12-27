@@ -1,0 +1,2 @@
+{100}{}{Você vê a ponta de uma chave em uma fresta da cadeira.}
+{101}{}{Algo chama a sua atenção quando você olha para a cadeira.}

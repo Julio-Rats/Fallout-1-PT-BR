@@ -1,0 +1,86 @@
+{100}{}{Você vê um cientista louco. Ele trabalha com afinco em alguma coisa.}
+{101}{}{Boa noite, irmão. O que traz você ao nosso cantinho do paraíso?}
+{102}{}{Boa noite, irmã. O que traz você ao nosso cantinho do paraíso?}
+{103}{}{Vim verificar o seu progresso.}
+{104}{}{O que você estaria fazendo aqui?}
+{105}{}{O quê?! Você ousa me questionar? Que tal eu fazer
+ experiências com o seu cérebro, seu vadio doentio?!}
+{106}{}{Gack.}
+{107}{}{Você de novo? E por que está atrapalhando
+ o glorioso futuro do Mestre desta vez?}
+{108}{}{O Mestre está perdendo a paciência com os
+ seus fracassos, e eu com a sua insolência!}
+{109}{}{Quero saber o que está acontecendo com as suas experiências.}
+{110}{}{Chega, vou acabar com o SEU futuro aqui e agora, otário!}
+{111}{}{Oofah!}
+{112}{}{Não vai bem. Tenho injetado o VEF diretamente na glândula
+ pineal, mas não estou obtendo os resultados que esperava.}
+{113}{}{Por que não tenta injetar diretamente na Amígdala?}
+{114}{}{Por que não tenta injetar no Bulbo?}
+{115}{}{Que resultados você está obtendo?}
+{116}{}{Hmmm. E?}
+{117}{}{Imploro o seu perdão, senhor. Em que posso servi-lo?}
+{118}{}{Imploro o seu perdão, senhora. Em que posso servi-la?}
+{119}{}{Da próxima vez, fale comigo com respeito,
+ ou nunca mais vai falar com ninguém!}
+{120}{}{A verdade do Mestre é revelada, o que resulta em maior
+ capacidade psíquica. [balança a cabeça] Mas as pobres
+ almas enlouquecem de vez e precisam ser isoladas e anuladas
+ para que não machuquem a si mesmas nem aos outros.}
+{121}{}{Ah, quanta consideração a sua...}
+{122}{}{Onde eles ficam presos?}
+{123}{}{Seu carniceiro sem coração! Acho que vou anular o seu cérebro
+ e isolá-lo do resto do seu corpo! Morra, desgraçado!}
+{124}{}{Numa sala a noroeste daqui. Posso ajudar em mais alguma coisa?}
+{125}{}{Obrigado(a) pela ajuda. Tchau.}
+{126}{}{É, ahn. O que é VEF?}
+{127}{}{Pode morrer!}
+{128}{}{Não tenho tempo para as suas palhaçadas!}
+{129}{}{Que ideia intrigante! Preciso testar isso agora mesmo!}
+{130}{}{Ahn, onde você guarda as experiências fracassadas?}
+{131}{}{Não há de quê.}
+{132}{}{É! Vamos testar em você!}
+{133}{}{Vincent! Prepare o nosso mais novo voluntário!}
+{134}{}{O quê? É a coisa mais ridícula que já ouvi! [olha
+ para você com desconfiança] Quem é você de verdade?}
+{135}{}{Ah, desculpe. Tenho que ir agora.}
+{136}{}{Eu sou novo... ahn... aqui... Me mandaram ver como você está indo.}
+{137}{}{Já lhe disse, o Mestre me mandou ver como você está indo.}
+{138}{}{Vim remover o seu baço... sem anestesia!}
+{139}{}{Tudo bem, então. E como está indo?}
+{140}{}{A sua atitude já me disse tudo o que eu precisava saber. Adeus.}
+{141}{}{Ah-ha! Um intruso! Bem que eu desconfiava. Vincent!}
+{142}{}{Quem é você? E por que está usando esse traje? [para
+ si mesmo] Faz muito tempo que não vejo um desses.}
+{143}{}{Estou sob disfarce. Intrusos se infiltraram no santuário do
+ Mestre, e me vesti como eles para ganhar a sua confiança.}
+{144}{}{Como ousa questionar um dos agentes especiais do Mestre?!}
+{145}{}{Quando foi que você viu um traje como este antes?}
+{146}{}{É de borracha moldada, então vai ser bem fácil
+ limpar o seu sangue depois que eu matar você!}
+{147}{}{Ah, você sabe, quando recebemos aquela última leva de humanos de
+ linhagem pura... Acho que ainda há um nas celas. Por que a pergunta?}
+{148}{}{Por nada. Como vão as experiências?}
+{149}{}{Tenho que me apresentar ao Mestre. Não tenho tempo para isso.}
+{150}{}{[balança a cabeça] Infelizmente, as pobres almas
+ enlouquecem de vez e precisam ser isoladas e anuladas
+ para que não machuquem a si mesmas nem aos outros.}
+{151}{}{Ah, quanta consideração a sua...}
+{152}{}{Seu desgraçado sem coração! Acho que vou anular o seu cérebro
+ e isolá-lo do resto do seu corpo! Morra, desgraçado!}
+{200}{}{Você vê Vincent, um guarda supermutante. Ele parece entediado.}
+{201}{}{Você vê um supermutante, obviamente guardando
+ os cientistas. Ele parece entediado}
+{202}{}{Intrusos!}
+{203}{}{Só estou vigiando os malucos. Não fale comigo.}
+{204}{}{Me deixe em paz.}
+{300}{}{Você vê um cientista louco dormindo.}
+{301}{}{Zzzzzz}
+{302}{}{Hã! O quê? [esfrega os olhos] Vincent, tire este pagão dos nossos aposentos!}
+{303}{}{Hã? [ronco] ...zzzzzzzzz}
+{400}{}{Você vê Vincent. Ele guarda os malucos adormecidos.}
+{401}{}{Você vê um guarda supermutante. Ele está quase em cima dos corpos deitados.}
+{402}{}{Deixe eles em paz e saia. Ninguém pode
+ ficar aqui enquanto eles dormem.}
+{403}{}{Você de novo! Eu mandei deixar os cientistas em paz!}
+{404}{}{Você já abusou da hospitalidade.}

@@ -1,0 +1,3 @@
+{100}{}{Esta é a sala de reuniões da Vault. É um bom ponto
+ de encontro para os moradores da Vault. Estranhamente,
+ ela não prende a sua atenção como no passado.}

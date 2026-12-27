@@ -1,0 +1,4 @@
+{100}{}{Fique fora do nosso caminho!}
+{101}{}{Matar ou morrer!}
+{102}{}{Aproveite a sua vitória e reze aos seus deuses para que nunca mais nos encontremos!}
+{103}{}{Não tenho tempo para conversa!}

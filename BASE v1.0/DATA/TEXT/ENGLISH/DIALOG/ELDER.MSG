@@ -1,0 +1,24 @@
+{100}{}{Você vê o Ancião.}
+{101}{}{É um prazer conhecer você. Espero que esteja
+ achando esta pequena vila agradável até agora.}
+{102}{}{Sim.}
+{103}{}{Não, falta ação por aqui.}
+{104}{}{Excelente. Tenho um favor a lhe pedir.
+ Prometo que você será bem recompensado
+ pelos seus serviços a esta comunidade.}
+{105}{}{Conte mais...}
+{106}{}{Isto é só uma demonstração, mas talvez
+ você goste do que vou dizer a seguir.}
+{107}{}{Sou todo ouvidos...}
+{108}{}{Faz algum tempo que somos atormentados por
+ Radscorpions. Todos os que foram enviados para
+ destruir esses monstros não voltaram. Eu lhe
+ darei armas e armaduras se você seguir o meu
+ guia até o covil deles e matar todos.}
+{109}{}{Parece bom.}
+{110}{}{Não, valeu.}
+{111}{}{Que pena. Vá embora, por favor.}
+{112}{}{Excelente. O Sammy aqui vai guiar você até o
+ covil. Leve estes itens... eles serão úteis. }
+{113}{}{Por favor, ajude-nos o quanto antes. Estamos perdendo tempo.}
+{114}{}{Não falo com gente da sua laia, estranho.}

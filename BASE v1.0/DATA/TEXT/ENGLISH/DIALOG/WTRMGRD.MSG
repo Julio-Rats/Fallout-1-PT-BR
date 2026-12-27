@@ -1,0 +1,22 @@
+{100}{}{Você vê um guarda dos Mercadores de Água.}
+{101}{}{Alto. Quem não é mercador não pode se
+ aproximar da torre de água nem das bombas.}
+{102}{}{Você não pode ficar aqui atrás, saia agora!}
+{103}{}{Esta área é proibida! Afaste-se das bombas.}
+{104}{}{Para trás, se dá valor à própria pele.}
+{105}{}{Último aviso! Saia.}
+{106}{}{É melhor sair enquanto ainda pode.}
+{107}{}{Você tem alguns segundos para sair ou levar tiro.}
+{108}{}{Você é surdo? Saia agora!}
+{109}{}{É isso.}
+{110}{}{Vai ter que aprender do jeito difícil.}
+{111}{}{Você não escuta mesmo.}
+{112}{}{Ensine uma lição a ele.}
+{113}{}{Ensine uma lição a ela.}
+{114}{}{Quem não é mercador não pode se aproximar da torre de água nem das bombas.}
+{115}{}{É melhor sair.}
+{116}{}{Não confiamos em ninguém, e não vamos começar com você.}
+{117}{}{É melhor ficar longe das bombas.}
+{118}{}{Se precisar de alguma coisa, vá à Câmara dos Mercadores.}
+{119}{}{Nós vamos atirar. Nem pense nisso.}
+{120}{}{Não vamos deixar ninguém pôr em risco o sangue vital do Hub.}

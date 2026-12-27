@@ -1,0 +1,3 @@
+{100}{}{Este computador tem a inscrição: Controles do Campo de Força.}
+{101}{}{Você mexe no computador e, um momento
+ depois, ele solta uma faísca e se desliga.}

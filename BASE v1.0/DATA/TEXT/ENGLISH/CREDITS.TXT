@@ -22,7 +22,7 @@ Jason Taylor
 @Programador para Mac
 Tim Hume
 
-@Programação Adicional De
+@Programação Adicional de
 Mark Harrison (Lizard Byte)
 John Price
 Chris DeSalvo
@@ -32,7 +32,7 @@ Guido Henkel
 Michael Bernstein
 Thomas French
 
-@Design de Cenas
+@Tecnologia de Vídeo
 Paul Edelstein
 
 @Instalador/Autoplay
@@ -57,7 +57,7 @@ Eddie Rainwater
 Scott Rodenhizer
 Sharon Shellman
 
-@Arte Adicional De
+@Arte Adicional de
 Peter Kroko
 Justin Sweet
 Joseph Cesario
@@ -70,7 +70,7 @@ Erik Jamison
 Helena Wickberg
 James Doyle (Apples Animation)
 
-@Modelador 3D
+@Modelador em Argila
 Scott Rodenhizer
 
 @Artista Conceitual
@@ -92,7 +92,7 @@ Scott Campbell
 @Designer Técnico
 Scott Everts
 
-@Design Adicional De
+@Design Adicional de
 Robert Hertenstein 2
 Jess Heinig
 Nick Kesting
@@ -105,10 +105,10 @@ Erick Lujan
 Dennis Presnell
 Feargus Urquhart
 
-@Design/Dialogo
+@Design/Diálogo
 Mark O'Green
 
-@Design Original do Jogo De
+@Design Original do Jogo de
 Tim Cain
 Leonard Boyarsky
 Jason Anderson
@@ -134,13 +134,13 @@ Jeremy Barnes
 @Produtor Original
 Tom Decker
 
-@Assistente De Produção
+@Assistente de Produção
 Jason G. Suinn
 
 @Garoto Macaco
 Mike "Paco" Greene
 
-@Assistência Com o Mac
+@Assistência com o Mac
 Chris Benson
 
 
@@ -150,7 +150,7 @@ Chris Benson
 @Diretor da Garantia de Qualidade
 Chad Allison
 
-@Diretor Assistente Da GQ
+@Diretor Assistente da GQ
 Colin Totman
 
 @Testadores Chefes da Versão PC
@@ -204,35 +204,35 @@ John Parker
 
 
 
-#AUDIO
+#ÁUDIO
 
-@Diretor de Audio
+@Diretor de Áudio
 Charles Deenen
 
-@Audio Mastering
+@Masterização de Áudio
 Craig Duman
 
-@Musica da TV em 2º Plano
+@Música de Fundo da TV
 Ronald Valdez
 
-@Mixer de Regravação dos Cinemáticos
+@Mixer de Regravação das Cinemáticas
 Dave West
 
-@Efeitos de Som Cinemáticos
+@Efeitos Sonoros das Cinemáticas
 West Productions
 
-@Artistas Foley
+@Artistas de Foley
 Doug Turner
 Gary Murello
 Larry Peacock
 
-@Editor Foley
+@Editor de Foley
 Caron Weidner
 
-@Foley Mixer
+@Mixer de Foley
 Debby Ruby
 
-@Mixer/Artista Foley
+@Mixer/Artista de Foley
 Cecilia Perna
 
 @Foley Gravado na
@@ -245,7 +245,7 @@ Larry Peacock
 @Editor de Efeitos
 Michael Dickeson
 
-@Musica De
+@Música de
 Mark Morgan
 @para
 Four Bars Entertainment
@@ -253,7 +253,7 @@ Four Bars Entertainment
 @Mixer da Regravação da Intro
 Charles Deenen
 
-@Supervisor da Musica
+@Supervisor de Música
 Brian Luzietti
 
 @Bibliotecários dos Efeitos de Som
@@ -285,7 +285,7 @@ Chris Borders
 @Coordenação dos Talentos das Vozes
 Julie Morgavi
 
-@Dialogo das Vozes Gravados Na
+@Diálogos das Vozes Gravados na
 Hollywood Recording Services
 Hollywood, CA
 
@@ -352,25 +352,25 @@ David Warner
 Frank Welker
 @Maxson
 
-@Trabalho de Voz adicional de
-Max o Cachorro
+@Trabalho de Voz Adicional de
+Max, o Cachorro
 
 
 
 "Maybe"
 @Executado por Ink Spots
 @Cortesia da MCA Records
-@Por Arranjo com os Mercados Especiais de Musica da Universal, Inc.
+@Por Acordo com a Universal Music Special Markets, Inc.
 
 "MAYBE"
 @Escrita por Allan Flynn e Frank Madden
-@Usada com permissão do Catalogo Robbins da EMI Inc. (ASCAP)
+@Usada com permissão da EMI Robbins Catalog Inc. (ASCAP)
 
 
-@AVISO: É uma violação da Lei de Copyright Federal
+@AVISO: É uma violação da Lei Federal de Direitos Autorais
 @copiar, duplicar ou reproduzir este Programa ou quaisquer
-@partes deste Programa sem a permissão escrita
-@expressa do dono do copyright.
+@partes deste Programa sem a permissão expressa
+@por escrito do dono dos direitos autorais.
 
 
 #MARKETING
@@ -389,39 +389,39 @@ Michael Courtney
 @Gerente de Marketing Associado
 Tod Mack
 
-@Gerente de Trafego
+@Gerente de Tráfego
 Thom Dohner
 
 
 
 
-@Agradecimentos para: Scott Everts por contribuir acima e além do
-@chamado do dever para o Arquivo de Citações, Bomberman, Quake,
-@Diablo, Warcraft II, varias trilhas de filmes, Brian Eno,
-@a geladeira de soda (obrigado Gus & Rusty!), o Espirito de Natal
-@(Vai Papai Noel!), Demo o gato, Nicol, Tracy, Mary & Adam, Lisa
-@(por suporte moral), Jamal, Mae do T-Ray, os dois Donalds,
-@Teresa Brooks, Zeb Cook, Chris Avellone, Dinheiro do Almoço, O Patio
-@do Almoço, Weez, Weaz, Irvine Spectrum, Wiz War, Dragon Dice, B5,
-@Arquivos-X, Xena, Buffy, Os Simpsons, Plantão Medico, Jeepin' e
-@ao Cao Falador do Ultimo Minuto por achar aquele maldito bug!
+@Agradecimentos a: Scott Everts, por contribuir muito além do
+@dever para o Arquivo de Citações, Bomberman, Quake,
+@Diablo, Warcraft II, várias trilhas de filmes, Brian Eno,
+@a geladeira de refrigerante (obrigado, Gus & Rusty!), Spirit of Christmas
+@(Vai, Papai Noel!), Demo, o gato, Nicol, Tracy, Mary & Adam, Lisa
+@(pelo apoio moral), Jamal, a mãe do T-Ray, os dois Donalds,
+@Teresa Brooks, Zeb Cook, Chris Avellone, Lunch Money, The Lunch
+@Court, Weez, Weaz, Irvine Spectrum, Wiz War, Dragon Dice, B5,
+@Arquivo X, Xena, Buffy, Os Simpsons, Plantão Médico, Jeepin' e
+@o Cão Falante de Última Hora por achar aquele maldito bug!
 
-@Agradecimentos especial aos membros do quadro de boletins da
-@página da web pelos comentários, sugestões e bug reports sobre o demo.
-@Seu feedback foi apreciado!
-
-
+@Agradecimentos especiais aos membros do fórum da página
+@de Fallout pelos comentários, sugestões e relatos de bugs da demo.
+@Agradecemos as suas opiniões!
 
 
 
 
 
 
-@É isso é tudo!
+
+
+@E isso é tudo!
 
 
 
-@Não há mais creditos
+@Não há mais créditos
 
 
 
@@ -435,10 +435,10 @@ Thom Dohner
 
 
 
-@Fallout foi trazido por JulioRats,
+@Fallout foi trazido a você por JulioRats,
 @github.com/Julio-Rats
 
 
 
 
-Tenha um dia bacana!
+Tenha um bom dia!

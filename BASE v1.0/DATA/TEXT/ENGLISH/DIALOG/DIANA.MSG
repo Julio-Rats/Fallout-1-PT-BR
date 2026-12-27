@@ -1,0 +1,29 @@
+{100}{}{Você vê Diana, uma saqueadora do deserto.}
+{101}{}{Eu sou Diana. Em que posso ajudar hoje?}
+{102}{}{Estou procurando uma mulher chamada Tandi. Você a viu?}
+{103}{}{Deixa pra lá, valeu.}
+{104}{}{Que tal um encontro?}
+{105}{}{O que você faz aqui?}
+{106}{}{O que você pode me dizer sobre este acampamento?}
+{107}{}{Eurrreh?}
+{108}{}{Se ela é uma daquelas mulheres de Shady Sands, talvez
+ você devesse procurar por lá. Eu só trabalho aqui.}
+{109}{}{Ah. Bem, obrigado(a) mesmo assim.}
+{110}{}{Você pode consertar o meu equipamento?}
+{111}{}{Como pode ver, estou ocupada demais no
+ momento para atender ao seu pedido.}
+{112}{}{Garl me pôs para consertar o equipamento do acampamento no momento. Não tenho tempo
+ para consertar as nossas coisas e também as de cada estranho que aparece. Sinto muito.}
+{113}{}{Sou a armeira deste acampamento. Sou a única com
+ a habilidade necessária para consertar e manter
+ as armas e o equipamento dos homens de Garl.}
+{114}{}{Você pode consertar o meu equipamento?}
+{115}{}{O que você pode me dizer sobre este acampamento?}
+{116}{}{Quem manda aqui é Garl Mão da Morte. É um líder
+ temível e sem remorso. Ele garante que todos nós
+ sobrevivamos à dura realidade do deserto.}
+{117}{}{Estou procurando uma mulher chamada Tandi. Você a viu?}
+{118}{}{Você pode consertar o meu equipamento?}
+{119}{}{Estou ocupada agora. Por favor, vá para outro lugar.}
+{120}{}{É você a nova amizade de Garl, não é? O que quer?}
+{121}{}{Hmm. O seu equipamento parece funcionar. Tenho tarefas mais importantes.}

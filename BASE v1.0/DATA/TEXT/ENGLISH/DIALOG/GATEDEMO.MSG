@@ -1,0 +1,31 @@
+{100}{}{O guarda se enfurece e começa a atacar.}
+{101}{}{O guarda se assusta com o seu poder.}
+{102}{}{Só Shadow Sword consegue intimidar este guarda com a simples presença. Você precisa fazer isso com palavras.}
+{103}{}{Você consegue furtar algo do guarda.}
+{104}{}{Você foi visto.}
+{105}{}{O guarda não tem mais nada consigo.}
+{106}{}{O guarda não se abala.}
+{107}{}{Um guarda do portão de Junktown.}
+{108}{}{O que você está fazendo em Junktown, estranho?}
+{109}{}{Procurando um pouco de diversão.}
+{110}{}{Passe tudo o que você tem!}
+{111}{}{Você poderia me ajudar a conseguir equipamento?}
+{112}{}{Nada. Obrigado(a). Adeus.}
+{113}{}{Há muita coisa para fazer aqui. Vejamos. Você pode treinar a pontaria nas vacas
+ ou só passear por Junktown e ver as atrações, desde que não arrume confusão.}
+{114}{}{Tem mais alguma coisa por aqui?}
+{115}{}{Tudo bem! Passe tudo o que você tem!}
+{116}{}{Obrigado(a). Adeus.}
+{117}{}{Bem, dizem que um dos antigos moradores tinha uma arma terrível
+ escondida em casa, no lado noroeste. Mas ninguém nunca a encontrou.}
+{118}{}{Certo. Obrigado(a) pelo seu tempo.}
+{119}{}{Mais alguma coisa?}
+{120}{}{Tá, tá, tá. Por favor, não me machuque.}
+{121}{}{Sem chance! Morra, escória!!}
+{122}{}{Bem, dizem que o sujeito que morava no prédio a noroeste
+ tinha uma arma bem terrível. Talvez você a encontre.}
+{123}{}{Desculpe, sou só um guarda. Tente falar com outros moradores.}
+{124}{}{Isto é só uma amostra do que você poderá fazer quando sair o jogo completo. Você
+ pode matar tudo o que ficar no seu caminho, furtar e passar despercebido pelas
+ situações, ou usar a conversa para sair de encrencas e cair nas graças dos outros.}
+{125}{}{Quando sair o jogo completo, você verá mais usos para as suas habilidades do que aqui.}

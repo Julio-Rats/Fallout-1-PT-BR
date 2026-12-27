@@ -1,0 +1,4 @@
+{100}{}{[Você está no seu quarto. Quer descansar aqui até amanhã de manhã?]}
+{101}{}{[Sim]}
+{102}{}{[Não]}
+{103}{}{Você acorda com as energias renovadas.}

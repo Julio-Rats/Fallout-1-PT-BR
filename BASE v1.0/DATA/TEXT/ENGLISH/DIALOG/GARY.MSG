@@ -1,0 +1,25 @@
+{100}{}{Você enfureceu Gary!}
+{101}{}{Você vê Gary.}
+{102}{}{Ei! Só ghouls recebem ração de água.}
+{103}{}{Cale a boca!}
+{104}{}{O mutante ignora você.}
+
+{1000}{}{Agua}
+{1001}{}{Necropolis}
+{1002}{}{Set}
+{1003}{}{Bacia}
+{1004}{}{Salao}
+{1005}{}{Tenente}
+{1006}{}{Ghouls}
+{1007}{}{Normais}
+{1008}{}{Chip}
+
+{1100}{}{Sei lá.}
+{1101}{}{Cê tá nela.}
+{1102}{}{É um frouxo. A gente devia era acabar com ele e com os ghouls dele.}
+{1103}{}{É aqui.}
+{1104}{}{Sei lá.}
+{1105}{}{Ele chefe do Harry.}
+{1106}{}{Umas coisas frouxas.}
+{1107}{}{Mais frouxos que ghouls.}
+{1108}{}{Sei lá.}

@@ -1,0 +1,13 @@
+{101}{}{Os mercadores da caravana não tiveram chance. Estão todos mortos.}
+{102}{}{Parece que os mutantes estavam fortemente armados. Os mercadores
+ da caravana não tiveram chance contra esse poder de fogo.}
+{103}{}{Estão mortos.}
+{104}{}{Você tem quase certeza de que é uma pessoa morta.}
+{105}{}{Em meio a toda a carne e os músculos deformados, um deles parece
+ familiar. É um dos batedores enviados pela Vault que nunca voltaram...}
+{106}{}{Em meio a toda a carne e os músculos deformados, você de algum
+ modo reconhece um dos mutantes: é Sean, um dos batedores
+ enviados pela sua Vault alguns meses antes da sua partida.}
+{107}{}{Todos os mutantes estão mortos, mas um deles parece
+ estranhamente familiar, embora você não reconheça o 'rosto'.}
+{108}{}{Mutantes mortos.} 

@@ -1,0 +1,10 @@
+{100}{}{Você vê Guido.}
+{101}{}{Eu digo pra usar só a força bruta. Não precisa de muito pra estourar um joelho.}
+{102}{}{Quem liga pra impacto? A gente não é artista, é profissional. Ahn, Leone, tem
+ alguém tentando falar com a gente. A gente não devia matar quem faz isso?}
+{103}{}{Eu digo pra usar só a força bruta. Não precisa de muito pra estourar um joelho.}
+{104}{}{Não me pagam pra falar.}
+{105}{}{Quem liga pra impacto? A gente não é artista, é profissional. Ahn, Leone, tem alguém tentando falar com a gente. A gente não devia matar quem faz isso?}
+{106}{}{Eu digo pra usar só a força bruta. Não precisa de muito pra estourar um joelho.}
+{107}{}{Quem liga pra impacto? A gente não é artista, é profissional. Ahn, Leone, tem
+ alguém tentando falar com a gente. A gente não devia matar quem faz isso?}

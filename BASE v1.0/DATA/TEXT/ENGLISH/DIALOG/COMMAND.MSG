@@ -1,0 +1,35 @@
+{100}{}{Este parece ser o computador de Controle de Campo.}
+{101}{}{Ele parece ter um transmissor de sinal de campo, um receptor de
+ comandos remotos e uma porta comum de comunicação de dados por rádio.}
+{102}{}{Ao ativar o computador de Controle de Campo,
+ você ouve um zumbido grave por todo o complexo.}
+{103}{}{Você não usa o computador corretamente.}
+{104}{}{Você não consegue desativar o computador de Controle de
+ Campo. Todos os controles estão bloqueados e criptografados.}
+{105}{}{Você não entende o sistema
+ operacional do computador.}
+{106}{}{Os subsistemas dos campos de força estão longe de
+ ter proteção suficiente contra os seus talentos.
+ Você desliga todos os campos de força deste nível.}
+{107}{}{Os subsistemas dos campos de força são bem protegidos, mas você
+ consegue desligar metade deles. É o melhor que dá para fazer.}
+{108}{}{Os subsistemas dos campos de força são protegidos
+ contra invasão eletrônica. Você passa algum tempo
+ tentando, mas ainda não conseguiu quebrar a proteção.}
+{109}{}{Você quebra a banca em uma partida de 21 e entra
+ no sistema principal pela tela de fim de jogo.}
+{110}{}{Você joga uma partida de 21, mas não é
+ bom o bastante para quebrar a banca.}
+{111}{}{A única pasta sem proteção é a de Jogos
+ Recreativos, que pode servir de porta dos fundos.}
+{112}{}{A única pasta sem proteção
+ é a de Jogos Recreativos.}
+{113}{}{Você olha para o computador com desgosto.}
+{114}{}{Você acha que todas as pastas estão
+ protegidas, mas ainda não terminou a busca.}
+{115}{}{Você invadiu o sistema principal e agora precisa
+ reprogramar os controles dos campos de força.}
+{116}{}{Você ganha 800 pontos de experiência pelo
+ seu método incomum de invasão. Blackjack!}
+{117}{}{Você liga o rádio ao computador de controle dos campos de força.}
+{118}{}{Sua tentativa de ligar o rádio ao computador falha.}

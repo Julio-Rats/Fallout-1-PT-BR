@@ -1,0 +1,9 @@
+{100}{}{Este é um caça-níqueis mal consertado. Custa $10 para jogar.}
+{101}{}{Você põe $10 no caça-níqueis e puxa a alavanca.}
+{102}{}{DING! DING! DING!}
+{103}{}{Saíram três granadas. Excelente! $}
+{104}{}{ caem na bandeja e você os agarra.}
+{105}{}{Ding! Ding! Ding!}
+{106}{}{Saíram três balas. Prêmio! $15 caem na bandeja e você os agarra.}
+{107}{}{Ah, que droga! Você perdeu.}
+{108}{}{Você não tem dinheiro suficiente para jogar.}

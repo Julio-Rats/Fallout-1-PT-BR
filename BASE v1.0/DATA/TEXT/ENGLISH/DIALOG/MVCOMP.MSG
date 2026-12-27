@@ -1,0 +1,16 @@
+{100}{}{Este computador tem a etiqueta Computador de Acesso Atômico.}
+{101}{}{Há cabos que vão do computador de
+ acesso até a ogiva atrás dele.}
+{102}{}{Você armou a ogiva. Um temporizador de quatro
+ minutos iniciou a contagem regressiva.}
+{103}{}{Você desarmou a ogiva nuclear.}
+{104}{}{BUUUUUUUUUM! [Você detonou a bomba nuclear!]}
+{105}{}{Isso não parece estar funcionando.}
+{106}{}{A contagem regressiva continua... talvez você deva cortar aquele fio vermelho.}
+{107}{}{Talvez você também precise usar a chave.}
+{108}{}{Este computador tem um dispositivo físico de travamento
+ que impede que a bomba seja armada sem a chave certa.}
+{109}{}{É impossível abrir com gazua esta fechadura tão segura.}
+{110}{}{Este computador não pode ser consertado.}
+{111}{}{Você não pode usar a habilidade Armadilhas neste computador.}
+{112}{}{Você não tem habilidade suficiente para vencer o mecanismo de segurança.}

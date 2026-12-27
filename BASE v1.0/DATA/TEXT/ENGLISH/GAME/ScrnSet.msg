@@ -34,7 +34,7 @@
 {110}{}{Escala X2}
 {111}{}{Freq. atualização}
 
-{130}{}{Tecla Window}
+{130}{}{Tecla Windows}
 {131}{}{Selecionar}
 {132}{}{Nome}
 
@@ -97,15 +97,15 @@
 {511}{}{Habilite ou desabilite a Neblina de Guerra. Para uma melhor experiência de jogo, esta opção deve ser habilitada antes de iniciar um jogo pela primeira vez.}
 {512}{}{Ajuste a intensidade da luz e a visibilidade de terrenos, paredes e cenários abaixo da neblina em conjunto com a opção "Olhar para" do mouse.}
 {513}{}{Terrenos, paredes e cenários sempre estarão visíveis e a opção do mouse "Olhar para" vai funcionar normalmente.}
-{514}{}{Terrenos, paredes e cenários serão escurecidos e não irão reagir a opção do mouse "Olhar para" até serem descobertos.}
-{515}{}{Quando habilitado, a opção de rolar longe do jogador é ilimitada. Isto funciona bem se a Neblina de Guerra estiver habilitada.}
-{516}{}{Incremente o número de busca de nós para estender a distância percorrida para encontrar o caminho. 20 leveis incrementa em 2000 nós.}
-{517}{}{2.000 nós de 'Encontrar o caminho'(valor original). OBS: Cada level requer um espaço adicional de 156,25 KB de memória.}
+{514}{}{Terrenos, paredes e cenários serão escurecidos e não irão reagir à opção do mouse "Olhar para" até serem descobertos.}
+{515}{}{Quando habilitada, a opção de rolar longe do jogador é ilimitada. Isto funciona bem se a Neblina de Guerra estiver habilitada.}
+{516}{}{Incremente o número de nós da busca para estender a distância percorrida para encontrar o caminho. 20 níveis incrementam 2000 nós.}
+{517}{}{2.000 nós de 'Encontrar o caminho' (valor original). OBS: Cada nível requer um espaço adicional de 156,25 KB de memória.}
 {518}{}{40.000 nós de 'Encontrar o caminho'. OBS: Requer 3.200.000 bytes (3MB) de memória.}
 {519}{}{Ajuste como algumas telas serão exibidas.}
 {520}{}{Tamanho original.}
 {521}{}{Esticar para caber no tamanho da tela mantendo o aspecto original da imagem.}
 {522}{}{Esticar para caber na tela. OBS: Um espaço será mantido na parte inferior da tela se as legendas estiverem habilitadas.}
-{523}{}{Clique abaixo para alternar as opções de barra lateral da interface de quando estiver em jogo.}
+{523}{}{Clique abaixo para alternar as opções de barra lateral da interface para quando estiver em jogo.}
 {524}{}{Aplicar as alterações e sair.}
 {525}{}{Sair sem salvar.}

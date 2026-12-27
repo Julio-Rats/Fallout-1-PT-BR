@@ -1,0 +1,39 @@
+{100}{}{Você vê diante de si Uthern, líder dos Supermutantes.}
+{101}{}{Normal! Como ousa entrar nos domínios dos seus superiores?}
+{102}{}{Hã?}
+{103}{}{Escória como você nunca poderia ser melhor do que os humanos!}
+{104}{}{Morra, Mutuna!!}
+{105}{}{É mesmo? Você se diz melhor, mas que prova tem disso?}
+{106}{}{Se você se considera melhor do que os outros, cai na falácia da generalização excessiva.}
+{107}{}{É espantoso que a sua raça tenha sobrevivido tanto tempo. Vou começar a purificação por você.}
+{108}{}{Você só prova o meu argumento ao fazer comentários tão vazios. Eu, pessoalmente, não
+ gostaria de ter você na minha vista, mas o meu mestre quer trocar umas palavras com você.}
+{109}{}{Mostre-me o seu mestre.}
+{110}{}{Experimente estas palavras... Caia morto!}
+{111}{}{Alguém com o seu intelecto certamente percebe que isso não vai resolver nada.}
+{112}{}{Com prazer.}
+{113}{}{Está afirmando que conversar não vai resolver nada? Você é mais tolo do que eu pensava.}
+{114}{}{Embora você seja um tolo, eu me referia à sua maneira de usar as palavras.}
+{115}{}{Ah, o tolo enfim percebe alguma coisa.}
+{116}{}{As palavras têm o seu limite. Isto vai resolver mais.}
+{117}{}{Começo a achar que ainda pode haver um pouco de sangue superior em você. Deixe-me descobrir com certeza.}
+{118}{}{Tem mesmo, pois a morte será a sua salvação.}
+{119}{}{A mais simples das provas para você. Sou mais esperto, mais forte e
+ mais rápido do que você. Gostaria de testar as minhas habilidades?}
+{120}{}{Não, obrigado(a). Eu acredito em você.}
+{121}{}{Você se esqueceu de arrogante, burro e feio.}
+{122}{}{Claro. Vamos ver do que você é capaz.}
+{123}{}{Ótimo. Gostaria de uma chance de obter poderes maiores?}
+{124}{}{Pode apostar!}
+{125}{}{De jeito nenhum!}
+{126}{}{Não tenho certeza disso.}
+{127}{}{Morra!}
+{128}{}{Então vou levar você ao meu mestre.}
+{129}{}{Quase chega a dar pena. Não importa, isto não vai demorar.}
+{130}{}{Oferecem-lhe todo o poder do mundo, e ainda assim tem medo. Vou ajudar você com a sua decisão.}
+{131}{}{Comentários como esses só provam o quanto sou mais inteligente do que você. Agora, vai pagar pela sua insolência!}
+{132}{}{Você aceita cartão de crédito ou só tampinhas?}
+{133}{}{Nunca!!}
+{134}{}{Desculpe, estou meio sem tampinhas agora. Dá para deixar para outro dia?}
+{135}{}{O quê? Acho que uma coisa eu posso generalizar... você vem comigo agora.}
+{136}{}{Que bom ver você de novo. Fui informado de que andava rondando por aqui. Tenho ordens de levar você.}

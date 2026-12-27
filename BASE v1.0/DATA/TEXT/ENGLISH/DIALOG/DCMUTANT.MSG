@@ -1,0 +1,14 @@
+{100}{}{Você vê um mutante agonizante.}
+{101}{}{O mutante está à beira da morte.}
+{102}{}{Você vê o corpo de um mutante.}
+{103}{}{O mutante está morto.}
+{104}{}{Foi tão rápido... Meus irmãos se foram... Não pude ajudar...}
+{105}{}{Quem é você?}
+{106}{}{Eu, eu sou... Não consigo lembrar... Era o líder da... Isso... Talvez o meu holodisco... [O mutante, sem forças, entrega a você um holodisco ensanguentado]}
+{107}{}{De onde você veio?}
+{108}{}{Nós... Nós estávamos procurando puros... Viemos do... Do noroeste.}
+{109}{}{Quem mandou vocês?}
+{110}{}{Pai... Onde está você, pai?... Sim, Mestre... [O mutante dá o último suspiro e desaba]}
+{111}{}{Uhhhh.... Arrgghh....}
+{112}{}{Mestre....}
+{113}{}{Irmãos... Onde...?}

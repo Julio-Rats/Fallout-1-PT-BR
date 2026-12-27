@@ -1,0 +1,37 @@
+{100}{}{Você vê Dragon.}
+{101}{}{}
+{102}{}{}
+{103}{}{Você vê um membro dos Blades.}
+{104}{}{Você vê um membro dos Blades.}
+{105}{}{Você acha que pode ser Books.}
+{106}{}{Você acha que pode ser Scars.}
+{107}{}{Você acha que pode ser Gunner.}
+{108}{}{Você acha que pode ser Twitch.}
+{109}{}{Você acha que pode ser Hammer.}
+{110}{}{Você acha que pode ser Razor.}
+{111}{}{Cai fora! Não está vendo que estou tentando descansar?!}
+{112}{}{O que cê está fazendo zanzando por aqui?}
+{113}{}{Só olhando as estrelas.}
+{114}{}{Procurando você.}
+{115}{}{Caçando.}
+{116}{}{Essa procura vai custar caro. Qual é a
+ história? Diga a verdade, e talvez você viva.}
+{117}{}{Na verdade, vim aqui para matar você.}
+{118}{}{Quero acabar com as guerras de gangues.}
+{119}{}{Só estou procurando a minha casa. É logo ali. A Lua.}
+{120}{}{Acho que eu lamentaria isso, mas
+ não dou atenção a gente morta.}
+{121}{}{Sem chance. Agora saia daqui antes que eu
+ mande a guarda da noite atrás de você.}
+{122}{}{Nossa, você não gosta muito da vida. Vou ajudar você a acabar com ela.}
+{123}{}{Você me encontrou. Agora, vá andando ou morra!}
+{124}{}{Acho que vou andando.}
+{125}{}{Prefiro viver.}
+{126}{}{O que se fala sobre os Rippers?}
+{127}{}{Eles vão te matar!}
+{128}{}{Estão mortos. Está vendo?}
+{129}{}{Nada ainda.}
+{130}{}{Ótimo. Leve isso à Razor.}
+{131}{}{Não minta para mim. Fora!}
+{132}{}{Então mexa esse traseiro e acabe com o desgraçado!}
+{133}{}{E aí, mano! Belo trabalho com os Rippers!}

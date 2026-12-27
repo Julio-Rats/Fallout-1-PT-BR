@@ -1,0 +1,18 @@
+{100}{}{Cavaleiro}
+{101}{}{Como será que eram de verdade os antigos motores a turbina?}
+{102}{}{Puxa, bem que podíamos ter um automóvel.}
+{103}{}{Você sabia que o homem já esteve na lua? Ou,
+ pelo menos, acho que foi isso que disseram.}
+{104}{}{Consegue imaginar como seria a vida sem tecnologia? Bom,
+ você já deve ter visto coisa bem parecida com isso.}
+{105}{}{Não encontro o arquivo de que preciso.}
+{106}{}{Um dia serei Paladino.}
+{107}{}{Talus é um guerreiro habilidoso.
+ Eu nunca ia querer enfrentá-lo.}
+{108}{}{O Thomas é o melhor lutador da Irmandade.
+ Aposto que ele daria uma surra no Rhombus.}
+{109}{}{Eu queria pôr as mãos naqueles saqueadores.
+ Mostrar a eles o que os ladrões merecem.}
+{110}{}{É isso... o quê? Ah, desculpe. Agora não posso falar.}
+{111}{}{O que será que aconteceria se eu... hã?
+ Ah, você me fez perder o fio da meada.}

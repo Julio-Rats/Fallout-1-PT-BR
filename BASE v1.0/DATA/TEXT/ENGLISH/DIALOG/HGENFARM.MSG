@@ -1,0 +1,21 @@
+# These are Male farmers who work and toil under the sun. Tone of voice is busy, yet friendly.
+# Accent, if any would be akin to Midwestern United States, a little slow and drawn out, but not
+# a Southern drawl.
+
+{100}{}{Você vê uma agricultora.}
+{101}{}{Preciso de um solo melhor.}
+{102}{}{Não estou contratando.}
+{103}{}{Não preciso de mais água, por favor, vá embora.}
+{104}{}{Esta terra é dura demais.}
+{105}{}{Estas plantas idiotas não vão sobreviver.}
+{106}{}{Por que fui virar fazendeiro?}
+{107}{}{É bom que aqueles vira-latas não estejam mijando na minha plantação.}
+# pissing == urinating
+
+{108}{}{Odeio cachorros!}
+{109}{}{Odeio cachorros! Ahn, menos o seu.}
+{110}{}{Esta casa não é sua.}
+{111}{}{O quê? Você anda por aí incomodando todo mundo?}
+{112}{}{Que dia. Estou exausto.}
+{113}{}{Vou chamar a polícia.}
+{114}{}{Estou cansado. Por favor, vá embora.}

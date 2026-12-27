@@ -1,0 +1,3 @@
+{100}{}{Você nota uma placa na porta dizendo que o elevador está com defeito.}
+{101}{}{Você vê uma placa na porta informando que está com defeito.}
+{102}{}{Uma placa diz: Atenção: Poço do Elevador em obras. Por favor, use o outro elevador.}

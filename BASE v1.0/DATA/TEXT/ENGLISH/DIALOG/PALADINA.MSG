@@ -1,0 +1,16 @@
+{100}{}{Paladino}
+{101}{}{Fique alerta, Iniciado!}
+{102}{}{Está se saindo bem. Continue assim.}
+{103}{}{Olá, Iniciado, está tudo seguro.}
+{104}{}{Oi, Irmão }
+{105}{}{.}
+{106}{}{Desculpe, eu não devia falar com ninguém. Você sabe como é.}
+{107}{}{Fale com Talus ou Maxson se tiver alguma pergunta.}
+{108}{}{Vree fica na biblioteca durante o dia,
+ caso você tenha perguntas técnicas.}
+{109}{}{Rhombus é meu ídolo.}
+{110}{}{Eu queria estar treinando agora. Este
+ serviço de guarda é uma perda de tempo.}
+{111}{}{Vree é a pessoa que mais admiro.}
+{112}{}{Marco!}
+{113}{}{Polo!}

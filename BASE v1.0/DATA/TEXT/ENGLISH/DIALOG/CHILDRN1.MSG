@@ -1,0 +1,9 @@
+{100}{}{Tempo restante:  }
+{101}{}{ segundos.}
+{102}{}{É aqui que você deixa a sua marca no mundo. (um montinho de cinzas.)}
+{104}{}{Tempo restante:  }
+{105}{}{ segundos.}
+{106}{}{É aqui que você deixa a sua marca no mundo. (um montinho de cinzas.)}
+{108}{}{Tempo restante:  }
+{109}{}{ segundos.}
+{110}{}{É aqui que você deixa a sua marca no mundo. (um montinho de cinzas.)}

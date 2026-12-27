@@ -1,0 +1,6 @@
+{100}{}{Você vê um Quadro de Avisos.}
+{101}{}{PRECISA DE TRABALHO? A Far Go Traders está preenchendo as seguintes vagas:}
+{102}{}{1. Guardas de Caravana. É preciso ter boa condição física e ser de confiança.}
+{103}{}{2. Vaga Especial. É preciso ser observador e ter disposição para viajar por território perigoso.}
+{104}{}{Todas as vagas exigem armas e munição próprias. Informe-se com Rutger no escritório da Far Go Traders.}
+{105}{}{[Mais]}

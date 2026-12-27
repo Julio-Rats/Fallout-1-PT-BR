@@ -1,0 +1,3 @@
+{100}{}{Este é o depósito. Parece mais vazio do que você
+ se lembra. Os suprimentos da Vault devem estar
+ acabando mais rápido do que você poderia imaginar.}

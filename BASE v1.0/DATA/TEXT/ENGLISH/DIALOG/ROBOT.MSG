@@ -1,0 +1,6 @@
+{100}{}{A paz esteja com você.}
+{101}{}{Exterminar!}
+{102}{}{Matar o humano!}
+{103}{}{Matar o intruso!}
+{104}{}{[Brrzk!] Morte à carne!}
+{105}{}{[Bip!] Sem paz. Sem paz.}

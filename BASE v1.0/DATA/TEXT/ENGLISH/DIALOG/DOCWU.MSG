@@ -1,0 +1,104 @@
+{100}{}{[Mais]}
+{101}{}{[Concluído]}
+{102}{}{Cabeça de merda! Você se machucar de novo, seu desgraçado burro!}
+{103}{}{Cabeça de merda! Você se machucar de novo, sua vadia burra!}
+{105}{}{? Babaca! Você não ouve as mensagens de paz!}
+{106}{}{Ei, eu só estava tentando ajudar a causa!}
+{107}{}{Quero fazer umas perguntas.}
+{108}{}{Só me conserte, tá, doutor?}
+{109}{}{O seu jeito com pacientes é um lixo.}
+{110}{}{Doutor, preciso muito beber alguma coisa! Tem álcool para curativo?}
+{111}{}{Continue assim, e quem vai precisar de médico é você.}
+{112}{}{Ai! Oooo! Hnnh!}
+{113}{}{O que você quer?! Vocês, babacas, não aprendem nunca? Cansei de gastar meu talento
+ com fracassados. Da próxima vez, atira direito! Não deixa eles acertarem você.}
+{114}{}{Eles estavam em maior número!}
+{115}{}{O que você é, médico de babacas?}
+{116}{}{Talvez eu use você como alvo de treino.}
+{117}{}{Filho da mãe incompetente! Você precisa de cura
+ DE NOVO! Tomara que matem você da próxima vez!}
+{118}{}{Valeu pelo apoio moral, doutor.}
+{119}{}{Tomara que peguem você também...}
+{120}{}{Se me matarem, você vai primeiro.}
+{121}{}{Qual é o seu problema, babaca? Talvez eu
+ ponha você para dormir, cabeça de merda!}
+{122}{}{Você põe muita gente para dormir, doutor?}
+{123}{}{É melhor nem tentar.}
+{124}{}{Se eu cochilar, quem dança é você, babaca!}
+{125}{}{A Causa não precisa de imbecis! Por que está me incomodando?
+ Sou um médico muito ocupado, babaca! Precisa de mim ou não?}
+{126}{}{O que mantém você ocupado?}
+{127}{}{Claro, doutor.}
+{128}{}{Agora não.}
+{129}{}{Qual é o diagnóstico, doutor?}
+{130}{}{Eu não sou biblioteca! Você vai lá fora buscar respostas! Fora daqui, agora!}
+{131}{}{Tá bom! É sempre remendar você! Consertar você! Babaca!}
+{132}{}{Ouvi dizer que falam coisas muito ruins de você...}
+{133}{}{Os inimigos do Mestre não param por nada para desacreditar os Fiéis.}
+{134}{}{Você fez um juramento, doutor. Faça o seu trabalho.}
+{135}{}{Esqueça. Não posso confiar em você.}
+{136}{}{Me cure ou morra, doutor!}
+{137}{}{Isto deve resolver...}
+{138}{}{Aiii!!}
+{139}{}{Ha ha ha!}
+{140}{}{Você gritou feito mulher! Ha ha ha!}
+{141}{}{Vadia não devia brincar em mundo de homem! Ha ha ha!}
+{142}{}{Vá para o inferno! Quer se consertar ou só quer ser babaca?}
+{143}{}{Seu fracassado! Por que não rasteja até o Glow e
+ lambe as poças? Seu babaca, bêbado e drogado!}
+{144}{}{E talvez um dia você precisa de médico, e o médico não
+ vai estar lá. Babaca psicopata! Quer se consertar? Talvez
+ eu dou um jeito também na merda do seu cérebro!}
+{145}{}{Tá... faça isso e cale a boca!}
+{146}{}{Vá para o inferno.}
+{147}{}{Cale a boca e me dê o diagnóstico.}
+{148}{}{Seu jumento burro! Você é burro demais para sentir
+ dor. Você me lembra uma forma de vida inferior!}
+{149}{}{Ouvi dizer que você é tão louco quanto burro!}
+{150}{}{Ha ha! Você é burro mesmo! Acabei de dar um veneno mortal a você! Ha ha ha!}
+{151}{}{Isto vai doer muito!}
+{152}{}{Aaaaaiii!}
+{153}{}{Você gritou feito porco castrado! Ha ha ha!}
+{154}{}{Você é um idiota! Qualidade, não quantidade! Acha que os
+ Nightkin ligam se estão em menor número? Vá chorar para a
+ sua mãe, seu bebezinho! Agora, quer melhorar ou não?}
+{155}{}{Fique quieto, ou eu arranco as suas cordas vocais! Tiro o latido
+ de você, feito cachorro! Ha ha ha! Agora, quer sarar ou não?}
+{156}{}{Sou médico, não animador de torcida! Precisa de cura ou não?}
+{157}{}{Estou tremendo, babaca! Agora, quer sarar ou não?}
+{158}{}{Faça. Só não brinque comigo!}
+{159}{}{Pode apostar que quero. Deve haver um médico de verdade por aqui.}
+{160}{}{Primeiro só dê uma olhada e veja o que está quebrado.}
+{161}{}{Os Nightkin preferem fazer isso. Às vezes eu dou drogas para eles. Ninguém
+ dá atenção ao Doutor Wu. São todos uns babacas! Agora, quer se consertar?}
+{162}{}{Remende isso, doutor!}
+{163}{}{Se os Nightkin não confiam em você, eu também não. Vou dar o fora daqui.}
+{164}{}{Idiota! Catedral muito ocupada! A Unidade deixa o
+ Doutor Wu muito ocupado! Agora, quer se consertar?}
+{165}{}{Agora vem a parte divertida!}
+{166}{}{Isto deve resolver...}
+{167}{}{Que bobalhão! Já ouvi gritos mais viris de crianças! Ha ha ha!}
+{168}{}{Fiz a vadia gritar! Ha ha ha!}
+{169}{}{Babaca! Cabeça de merda! Estou muito ocupado, e você tem que
+ me incomodar! Vá se ferrar! Fora daqui, seu verme! Agora!}
+{170}{}{Você está saudável como um brahmin, mas não tão
+ inteligente! Fora daqui, seu hipocondríaco babaca!}
+{171}{}{Você levou uns ferimentos. Posso consertar
+ isso, imbecil, se ficar bem quieto!}
+{172}{}{Você trata o seu corpo feito merda. Deve ser um idiota de verdade.
+ Eu podia acabar com o seu sofrimento ou podia consertar você.}
+{173}{}{Agora não.}
+{174}{}{Tá bom. Mas espero fazer uma autópsia em você até o fim do dia!}
+{175}{}{Ai! Seu pequeno...}
+{176}{}{Agora fora daqui, e não volte!}
+{177}{}{Tá bom, eu curo você!}
+{178}{}{Isso deve consertar você direitinho!}
+{179}{}{Então saia, babaca! Logo vou estar rindo do seu cadáver.}
+{180}{}{Seu babaquinha! Quem você pensa que é para
+ incomodar o Dr. Wu? Cabeça de merda burro!}
+{181}{}{Você levou uns ferimentos. Posso consertar
+ isso, imbecil, se ficar bem quieto!}
+{182}{}{Cinco ossos quebrados, no mínimo, e você perdeu muito
+ sangue. Ser idiota faz mal à saúde! Quer se consertar?}
+{183}{}{Depende do que você chama de "consertar". Pode me tratar, doutor.}
+{184}{}{Mim ir.}

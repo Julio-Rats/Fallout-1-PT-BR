@@ -1,0 +1,6 @@
+{100}{}{Esta é uma mesa bem gasta, com um computador empoeirado
+ e rachado equilibrado precariamente em cima.}
+{101}{}{O computador parece muito danificado e sem conserto.}
+{102}{}{Muitos circuitos foram queimados por um pulso eletromagnético.}
+{103}{}{Não funciona.}
+{104}{}{Você corta as mãos no gabinete.}

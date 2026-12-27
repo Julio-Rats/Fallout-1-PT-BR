@@ -1,0 +1,5 @@
+{100}{}{A porta está trancada.}
+{101}{}{Você arromba a fechadura.}
+{102}{}{Você tenta arrombar a fechadura, mas não consegue.}
+{103}{}{Ao tentar arrombar a fechadura, você entorta os pinos, e ela emperra.}
+{104}{}{A porta não está trancada.}

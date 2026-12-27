@@ -1,2 +1,2 @@
-{100}{}{Esta área já foi saqueada anteriormente.
- Há muitos danos aos equipamentos delicados.}
+{100}{}{Esta área já foi saqueada. Os equipamentos
+ delicados estão muito danificados.}

@@ -1,0 +1,99 @@
+{100}{}{Você vê Savil, da Guarda dos Seguidores.}
+{101}{}{Você vê Nancy, da Guarda dos Seguidores.}
+{102}{}{Você vê Jelissa, da Guarda dos Seguidores.}
+{103}{}{Você vê Lynda, da Guarda dos Seguidores.}
+{104}{}{Você vê Jessica, da Guarda dos Seguidores.}
+{105}{}{Você vê Shannon, da Guarda dos Seguidores.}
+{106}{}{Você vê Mohandki, da Guarda dos Seguidores.}
+{107}{}{Você vê Percy, da Guarda dos Seguidores.}
+{108}{}{Você vê Henry, da Guarda dos Seguidores.}
+{109}{}{Você vê Herion, da Guarda dos Seguidores.}
+{110}{}{Quem anda pelos salões dos Seguidores?}
+{111}{}{Hã?}
+{112}{}{Eu sou }
+{113}{}{. Venho em paz.}
+{114}{}{Eu sou }
+{115}{}{. Quem vai destruir você.}
+{116}{}{Quem são os Seguidores?}
+{117}{}{Certo. Vejo que você é um pouco lento. Quem você?}
+{118}{}{Mim }
+{119}{}{. Você morto.}
+{120}{}{Mim }
+{121}{}{. Mim djuda.}
+{122}{}{Mim mata!}
+{123}{}{Mim }
+{124}{}{. Mim vai.}
+{125}{}{Você quer ajudar? Acho que precisa falar com Nicole ou Jake se quiser
+ nos ajudar. Eles têm mais tempo para lidar com pessoas mais lentas.}
+{126}{}{Certo. Só fique longe de encrenca por aqui.}
+{127}{}{Você busca acabar com o mal dos Filhos?}
+{128}{}{Sim. Quero exterminar essa escória.}
+{129}{}{Não. Prefiro matar vocês, seus frouxos.}
+{130}{}{Quem são esses Filhos?}
+{131}{}{Por que eu ia querer matar os filhos de alguém?}
+{132}{}{Excelente! Vá falar com Nicole, e ela
+ vai dizer como você pode nos ajudar.}
+{133}{}{Os Filhos são um grupo oculto que adora algum deus sombrio.
+ Pessoalmente, acho que há algo neles que fede a maldade.}
+{134}{}{Vou matá-los.}
+{135}{}{Não sei. Eles parecem fortes demais para mim.}
+{136}{}{O que posso fazer para ajudar?}
+{137}{}{Esqueça! De jeito nenhum vou ajudar vocês.}
+{138}{}{São uma turma forte, mas acho que alguém com as suas
+ habilidades consegue entrar lá e nos ajudar a destruí-los.}
+{139}{}{Então eu faço isso.}
+{140}{}{Não. Acho que não vou ajudar.}
+{141}{}{Você é quem sabe. Se eles tomarem a terra
+ devastada, não diga que não avisamos.}
+{142}{}{Se falar com Nicole, ela poderá contar mais
+ sobre o que pode ser feito para detê-los. }
+{143}{}{Obrigado(a). Adeus.}
+{144}{}{Não os filhos de alguém. Nem pensaríamos em lhes fazer mal.
+ Não. São os Filhos da Catedral. Um grupo de gente ruim.}
+{145}{}{Nesse caso, claro... eu acabo com eles.}
+{146}{}{Ah. Achei que você estivesse falando de crianças.
+ Deixa pra lá. Acho que não vou ajudar.}
+{147}{}{O que você pode me dizer sobre esses Filhos?}
+{148}{}{Somos os Seguidores do Apocalipse. Estamos
+ tentando trazer a paz à terra devastada.}
+{149}{}{Parece uma boa ideia. Boa sorte com isso.}
+{150}{}{Como vocês pretendem fazer isso?}
+{151}{}{Isso parece bem improvável.}
+{152}{}{Trabalhamos para que os habitantes da terra devastada tenham tolerância com os poucos
+ desafortunados que sofreram mutação por causa da natureza destrutiva do homem.}
+{153}{}{Então boa sorte com isso.}
+{154}{}{Em toda a história, nunca conseguimos ter tolerância.
+ Por que você acha que a Guerra aconteceu?}
+{155}{}{Isso é um monte de besteira.}
+{156}{}{Você tem razão em dizer que nós, humanos, temos
+ a mente fechada. Mas sempre há esperança.}
+{157}{}{Então boa sorte para vocês.}
+{158}{}{Acho que você tem razão. Deixe-me abrir um pouco mais a sua mente com isto.}
+{159}{}{Seja como for, ninguém pediu a sua opinião. Adeus.}
+{160}{}{Um cínico entre nós. Tenho certeza de que você tem os seus motivos. Mesmo
+ assim, estou certo de que podemos chegar a algum tipo de entendimento.}
+{161}{}{Então boa sorte para vocês. Adeus.}
+{162}{}{Ouvi dizer que os Filhos conseguiram alguns dos nossos
+ segredos. Como será que isso está acontecendo?}
+{163}{}{Acredito que haja um espião em algum lugar por aqui.}
+{164}{}{Eu sei. Sou eu que vendo os segredos de vocês para eles.}
+{165}{}{Com certeza é só imaginação sua. Como eles poderiam saber de alguma coisa?}
+{166}{}{Verdade? Eu também achava isso, mas temia
+ nunca conseguir muito apoio para essa teoria.}
+{167}{}{Você tem alguma pista de quem pode ser?}
+{168}{}{Que bom saber disso. Obrigado(a) pelo seu tempo.}
+{169}{}{Quem faz jogo duplo é você!!!}
+{170}{}{Na verdade, não. Só consigo pensar que a pessoa teria que
+ ter acesso a algumas informações e também ao lado de fora.
+ Talvez seja bom investigar os iniciados ou os batedores.}
+{171}{}{Obrigado(a). Adeus.}
+{172}{}{Então Nicole vai gostar de saber que matei o agente.}
+{173}{}{Você deve ter razão. Obrigado(a) por me esclarecer isso.}
+{174}{}{Acho que quem faz jogo duplo é você. Tentando me
+ enganar, pelo que vejo. Pois agora você MORRE!}
+{175}{}{Ótimo trabalho acabando com aquele agente. Agora
+ talvez tenhamos uma chance contra aqueles Filhos.}
+{176}{}{Boa sorte para você.}
+{177}{}{Posso ajudar você a treinar para lutar com mais eficiência.}
+{178}{}{Você faria isso? Seria maravilhoso.}
+{179}{}{Pronto. Talvez isso ajude você a lutar melhor.}

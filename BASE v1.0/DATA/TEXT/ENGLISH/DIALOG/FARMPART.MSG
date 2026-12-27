@@ -1,0 +1,4 @@
+{100}{}{Bomba de hidropressurização, bobina de fio eletrofibroso,
+ vedação magnética a vácuo, filtro de linha, adaptadores de
+ três pinos para três pinos... uma coleção e tanto de peças.}
+{101}{}{Miles provavelmente poderia usar estas peças para consertar as fazendas hidropônicas.}

@@ -1,0 +1,47 @@
+
+#
+#	Mountain area random encounter text
+#
+
+{100}{}{Uma grande rocha quase esmaga você numa avalanche.}
+{101}{}{Você escapa sem nenhum dano.}
+{102}{}{A rocha deslocada traz consigo os restos de um viajante morto há muito tempo.}
+{103}{}{A sua perna sofre um dano crítico com a queda de pedras.}
+{104}{}{Algumas lascas de pedra cortam o seu rosto e as suas mãos, mas você escapa com danos mínimos.}
+{105}{}{Radscorpions!}
+{106}{}{Um radscorpion especialmente sorrateiro parece estar tentando armar uma emboscada para você.}
+{107}{}{Do nada, um radscorpion ataca de repente!}
+{108}{}{Você se depara com uma família de Ratos-toupeira.}
+{109}{}{Uma grande rocha quase esmaga você numa avalanche.}
+{110}{}{Você escapa sem nenhum dano.}
+{111}{}{Você escapa sem nenhum dano. A rocha
+ deslocada revela um depósito de ouro.}
+{112}{}{A sua perna sofre um dano crítico com a queda de pedras.}
+{113}{}{Algumas lascas de pedra cortam o seu rosto e as
+ suas mãos, mas você escapa com danos mínimos.}
+#
+{114}{}{Você está viajando por penhascos íngremes e terreno acidentado.}
+{115}{}{Felizmente, a sua habilidade de escalada dá conta do recado.}
+{116}{}{Você acha uma caverna com uma pequena nascente e consegue a sua primeira boa noite de sono em muito tempo.}
+#
+{117}{}{Você cai de uma saliência e aterrissa em várias pedras afiadas.}
+{118}{}{Você cai de um penhasco no chão rochoso lá embaixo.}
+{119}{}{Você se depara com um grande bando de radscorpions.}
+{120}{}{Você encontra vários ratos revirando restos por aqui.}
+{121}{}{Você vê um viajante solitário ao longe.}
+{122}{}{O chão à frente está coberto de destroços e corpos. Parece uma antiga zona de batalha.}
+{123}{}{Uma grande rocha quase esmaga você numa avalanche.}
+{124}{}{Você escapa sem nenhum dano.}
+{125}{}{Você escapa sem nenhum dano. A rocha deslocada revela um depósito de ouro.}
+{126}{}{A sua perna sofre um dano crítico com a queda de pedras.}
+{127}{}{Algumas lascas de pedra cortam o seu rosto e as suas mãos, mas você escapa com danos mínimos.}
+{128}{}{Você vê um radscorpion solitário correndo de um lado para o outro.}
+{129}{}{Enormes ratos-toupeira estão farejando por aqui.}
+{130}{}{Você encontra vários ratos revirando restos por aqui.}
+{131}{}{Você quase cai num terreno acidentado. Um pouco de gestão ambiental faria bem por aqui.}
+{132}{}{Você cai num terreno acidentado e torce o tornozelo, o que dói muito.}
+{133}{}{Você cai num terreno acidentado e se rala um pouco.}
+{134}{}{Você vê vários ratos correndo na sua direção.}
+{135}{}{Você encontra os ossos de algum viajante morto há muito tempo.}
+{136}{}{Você se depara com um bando de radscorpions hostis.}
+

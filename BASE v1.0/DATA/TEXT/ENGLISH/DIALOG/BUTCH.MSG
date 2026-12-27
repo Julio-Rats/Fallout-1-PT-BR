@@ -1,0 +1,488 @@
+{100}{}{Você vê Butch.}
+{101}{}{Fale sobre você.}
+{102}{}{Ouviu algum boato interessante?}
+{103}{}{O que mais há por aqui, além do Hub?}
+{104}{}{O que há no Hub?}
+{105}{}{Valeu, é só isso.}
+{106}{BUTCH01}{O que você quer?}
+{107}{}{Preciso fazer umas perguntas.}
+{108}{}{Nada, obrigado(a).}
+{109}{BUTCH02}{Tempo é dinheiro. Conversa fiada não é dinheiro. Veio pelo trabalho ou o quê?}
+{110}{}{Sim.}
+{111}{}{Que trabalho?}
+{112}{}{Vim pelo quê ou pelo dinheiro?}
+{113}{BUTCH03}{Caramba, alguém com coragem! Feito e fechado. Vá falar com o meu braço direito, Rutger, e pegue os detalhes.}
+{114}{}{Espere! Antes, tenho umas perguntas sobre esse trabalho!}
+{115}{}{Tá bom, valeu.}
+{116}{BUTCH04}{Ahh, não estrague tudo! Seja breve.}
+{117}{}{Quanto paga?}
+{118}{}{Ahn... qual é o trabalho?}
+{119}{}{Bom, se é assim, vou logo falar com o Rutger.}
+{120}{BUTCH05}{Ahn... o Rutger cuida disso. Ele faz todas as miudezas da Far Go Traders. Agora vá andando, porque tenho trabalho a fazer!}
+{121}{}{Mais uma pergunta, tá?}
+{122}{}{Tá bom, valeu.}
+{123}{butch06}{Só uma. }
+{124}{}{ [Você nota que ele parece tenso.]}
+{125}{}{Ahn... qual é o trabalho?}
+{126}{}{O trabalho tem prazo?}
+{127}{}{Ahn, quanto paga mesmo?}
+{128}{}{Até onde vai a sua burrice?}
+{129}{}{Você parece tenso. Quer falar sobre isso?}
+{130}{BUTCH07}{Qual é o... você aceitou um trabalho sem saber qual é? Caramba, você deve estar mesmo no desespero. Gostei!}
+{131}{}{Só me diga qual é, tá?}
+{132}{}{Bom, você também parece bem desesperado, então estamos quites.}
+{133}{BUTCH08}{Bom, algumas das nossas caravanas andam desaparecendo. E ninguém consegue descobrir que diabos aconteceu com elas.}
+{134}{}{Então, o que você quer que eu faça?}
+{135}{}{Aposto que vocês nem procuraram por elas.}
+{136}{BUTCH09}{É simples. Descubra quem está fazendo isso e me conte. Ou acabe com eles. Para mim dá no mesmo. Só faça o trabalho!}
+{137}{}{Alguma pista de quem está fazendo isso?}
+{138}{}{Vou acabar com eles.}
+{139}{}{Parece assustador... é melhor eu passar.}
+{140}{BUTCH10}{Não. Só o de sempre.}
+{141}{}{Ah, qual é. Tem que haver algo que eu possa usar.}
+{142}{butch11}{Olha, não tenho tempo para ficar trocando histórias com você.}
+{143}{butch12}{Bom, tem, ahn... uma coisa, mas eu nunca dou ouvidos a esses boatos.}
+{144}{}{Bom, eu dou. O que é?}
+{145}{}{Tá bom, valeu.}
+{146}{BUTCH13}{Você, ahn... quer mesmo ouvir, é? Bom, alguns dizem que é o Deathclaw, mas... mas eu não sei nada disso.}
+{147}{}{Você parece assustado.}
+{148}{}{Valeu. Posso fazer umas perguntas?}
+{149}{}{Como eu descubro mais sobre o Deathclaw?}
+{150}{butch13a}{Como é que... Vá falar com a Beth, ela sabe mais sobre essas porcarias.}
+{151}{}{É, você está com mais medo que cachorro surrado.}
+{152}{}{Vou lá investigar.}
+{153}{}{Preciso de mais informações.}
+{154}{BUTCH14}{Escuta aqui, eu não estou com medo. Estou... sendo cauteloso. Só um idiota não seria, com o Deathclaw. Vá falar com a Beth, ela conta mais.}
+{155}{}{Você parece ter mais medo que cachorro surrado.}
+{156}{}{Desculpaaa. Vou lá investigar.}
+{157}{}{Preciso de mais informações.}
+{158}{BUTCH15}{Já cansei dos seus insultos, seu... seu cabeça de alfinete! Não volte mais! Rutger, leve este inseto irritante embora!}
+{159}{BUTCH16}{Feito e fechado. Agora vá andando, mas volte para falar comigo quando descobrir alguma coisa.}
+{160}{BUTCH17}{Seja breve.}
+{161}{BUTCH18}{Então que diabos ainda estou fazendo olhando para a sua cara? Fora!}
+{162}{butch19}{Ahn... o que foi que você disse?}
+{163}{}{Eu estava insinuando que você teve medo demais para ir procurar por elas.}
+{164}{}{Nada. Então, o que você quer que eu faça?}
+{165}{BUTCH20}{Sabe, não gosto de você. Mas isso não importa. Quer o trabalho ou não?}
+{166}{}{Claro.}
+{167}{}{Não, valeu.}
+{168}{butch19}{Ahn... o que foi que você disse?}
+{169}{}{Você me ouviu.}
+{170}{}{Nada. Então, o que você quer que eu faça?}
+{171}{BUTCH22}{Tem, era para ontem! Vá andando!}
+{172}{BUTCH23}{Hmmm. O que cê quer saber?}
+{173}{}{Só curiosidade.}
+{174}{}{Por nada.}
+{175}{}{Deixa pra lá. Tenho mais algumas perguntas.}
+{176}{BUTCH24}{Bom, eu comando a Far Go Traders há uns cinco anos. Antes disso, eu estava em Adytum. Antes disso, perto do Glow.}
+{177}{}{Mais alguma coisa?}
+{178}{}{Bom, valeu.}
+{179}{BUTCH25}{Na verdade, não.}
+{180}{BUTCH26}{É, bom, eu não gosto de sair por aí falando da minha vida pessoal e tal.}
+{181}{}{Ah, vai, por favor?}
+{182}{}{Ah, tá bom.}
+{183}{BUTCH27}{Tenho cara de quê, um... um... desses guias de turismo? Nossa.}
+{184}{}{Não, você parece ser um homem brilhante.}
+{185}{}{Só quero conhecer os lugares de modo geral.}
+{186}{BUTCH28}{Valeu. Agora, tem mais alguma coisa?}
+{187}{BUTCH29}{Bom, tem a Cidade Velha e os Montes, mas são só casas. O Centro tem todas as lojas e coisas assim.}
+{188}{}{Quais lojas?}
+{189}{}{Obrigado(a).}
+{190}{BUTCH30}{Umas coisas aí. Quer ver a cidade? Vá dar uma volta por conta própria!}
+{191}{}{Ahn, valeu por nada.}
+{192}{}{Obrigado(a).}
+{193}{butch19}{Ahn... o que foi que você disse?}
+{194}{}{Você é surdo?}
+{195}{}{Nada. Mas preciso fazer mais algumas perguntas.}
+{196}{BUTCH32}{Bom, tem o Falcão Maltês, um ótimo lugar para comer,
+ pode acreditar. E aí... vejamos, a loja All-In-One, a
+ Loja de Armas... e, claro, o Iscas de Iguana do Bob.}
+{197}{}{Obrigado(a).}
+{198}{}{Mais alguma coisa?}
+{199}{BUTCH33}{Tem o hospital dos Filhos da Catedral, lá no lado
+ oeste do Centro. E aí, claro, tem os Mercadores
+ de Água ao sul e a Caravana Carmesim a oeste.}
+{200}{}{Obrigado(a).}
+{201}{BUTCH34}{Bom, tem Junktown ao norte e a
+ Irmandade do Aço a noroeste. E,
+ claro, o Boneyard ao sul.}
+{202}{}{Mais alguma coisa?}
+{203}{}{Obrigado(a).}
+{204}{butch35}{Bom, Necrópolis fica a leste. Mas, ahn... eu não cuspiria lá nem
+ se saísse ouro, se é que cê me entende. Aqueles ghouls comem a cara
+ de um homem mais rápido que uma velhinha em dia de liquidação.}
+{205}{}{Parece divertido.}
+{206}{butch35a}{Puff. Para você, talvez! Se gosta disso, então o
+ Glow fica lá para o sul. É um buraco radioativo.}
+{207}{}{Talvez eu pegue um bronzeado.}
+{208}{BUTCH36}{Só um monte de lugares diferentes. Vá descobrir por conta própria!}
+{209}{}{Bom, valeu por nada.}
+{210}{}{Obrigado(a).}
+{211}{BUTCH37}{Bom, o que você tem?}
+{212}{}{Bom, descobri quem está pegando as caravanas.}
+{213}{}{Bom, sei que não foi o Deathclaw que pegou as caravanas.}
+{214}{}{Nada por enquanto. Adeus.}
+{215}{BUTCH38}{Sério? Quem?}
+{216}{}{São uns mutantes enormes.}
+{217}{}{Ratos! Ratos ENORMES com dentes ENORMES...}
+{218}{BUTCH39}{Mas... o que os mutantes iam querer com as nossas caravanas?}
+{219}{}{Não sei, mas parece que estão fazendo os humanos prisioneiros.}
+{220}{}{Não sei ao certo. Mas são mutantes, não o Deathclaw.}
+{221}{BUTCH40}{O quê, eu tenho cara de quem tem um parafuso
+ a menos? Você pelo menos viu o Deathclaw?}
+{222}{}{Fui lá, vi o bicho e matei.}
+{223}{}{Estou dizendo que não foi o Deathclaw.}
+{224}{BUTCH41}{Você... você matou o bicho? Bom... eu, ahn...
+ hum... ahn, de onde vieram esses mutantes?}
+{225}{}{Ainda não sei. Mas eles têm um posto avançado nas montanhas.}
+{226}{}{Eles trabalham para o Mestre. E também não são mutantes comuns.}
+{227}{BUTCH42}{Um posto avançado? Bom... hum... bom, ahn. Vou ter que
+ falar com o Comitê. É... é, eles vão saber o que fazer.
+ Feito e fechado. Fora, porque tenho coisas a fazer... tá?}
+{228}{BUTCH43}{O Mestre? E-ele é mais lenda do que o Deathclaw.
+ Você... você não acha que ele existe, acha?}
+{229}{}{Não sei ao certo. Mas pretendo descobrir.}
+{230}{}{É, eu já o vi! E ele está vindo pegar você!}
+{231}{BUTCH44}{É, feito e... é, faça isso! Ahn, preciso falar
+ com o Comitê. Eles vão saber o que fazer.
+ A-a-agora fora! Tenho muito o que fazer... tá?}
+{232}{BUTCH45}{O quê! Bom... bom... eu não tenho
+ medo! Rutger! Eu tenho armas! Rutger!}
+{233}{BUTCH46}{Tá certo, então não foi o Deathclaw. Mas o que os
+ mutantes da Cidade Velha iam querer com as nossas
+ caravanas? A não ser que seja algum tipo de conspiração.}
+{234}{}{Não, não, não, seu cabeça de alfinete. Esses mutantes são
+ grandes e verdes e têm um exército nas montanhas ao norte.}
+{235}{}{Você é burro mesmo, hein? Não está prestando atenção!}
+{236}{BUTCH47}{O quê? Fora! Preciso contar
+ isso ao Comitê. Vai, fora!}
+{237}{BUTCH48}{Qual é. Você consegue inventar coisa melhor.}
+{238}{}{Não, é sério. São uns mutantes grandes e verdes.}
+{239}{}{Você tem razão.}
+{240}{}{Ah, qual é. Acha que uma mulher como eu mentiria?}
+{241}{BUTCH49}{Não tenho tempo para isso. Fora, e só
+ volte quando descobrir algo útil!}
+{242}{BUTCH50}{Bom, então o que é?}
+{243}{}{Na verdade, SÃO mesmo uns mutantes enormes... }
+{244}{}{Ratos, estou dizendo! Grandes, peludos... }
+{245}{BUTCH51}{Ratos? Você só pode estar de brincadeira.}
+{246}{}{Não, é sério. Ratos ENORMES!}
+{247}{}{Você tem razão. Era brincadeira.}
+{248}{BUTCH52}{Bom... tá. Vou contar ao Comitê, mas acho que eles não vão
+ acreditar. Se bem que já vi uns ratos bem grandes por aí...}
+{249}{BUTCH53}{Como você sabe? Você viu o Deathclaw?}
+{250}{}{Fui lá, vi o bicho e matei.}
+{251}{}{Confie em mim. Eu sei.}
+{252}{butch54}{Você... você matou o bicho?}
+{253}{}{É, matei mesmo.}
+{254}{butch54a}{Bom, então quem está roubando as minhas caravanas?}
+{255}{}{Ainda não sei, mas vou descobrir.}
+{256}{}{Foi o Ralph.}
+{257}{BUTCH55}{Ahh, faça isso. E volte para me contar... tá?}
+{500}{butch55a}{Ahh, faça isso. E volte para me contar... tá?}
+{258}{BUTCH56}{Quem diabos é Ralph?}
+{259}{}{Deixa pra lá. Vou buscar mais informações sobre o problema das caravanas.}
+{260}{}{Ele está vindo buscar a sua alma!}
+{261}{BUTCH57}{Ei! Você está zombando de mim, não está? Rutger, mostre a
+ rua a este idiota! E não volte sem informações de verdade!}
+{262}{BUTCH58}{Ah, claro. Como se eu fosse acreditar
+ nisso. Fora, até achar algo útil para mim.}
+{263}{BUTCH59}{Bom, o que cê tem para mim?}
+{264}{}{Foram mutantes.}
+{265}{}{Bom, sei que não foi o Deathclaw que pegou as caravanas.}
+{266}{BUTCH60}{Me deixe em paz! Você já teve a sua recompensa, agora fora!}
+{267}{BUTCH61}{Ei, largue isso!}
+{268}{BUTCH62}{Agora chega. O Rutger vai arrancar o seu couro!}
+{269}{BUTCH63}{Pare com isso agora mesmo!}
+{501}{butch63a}{Ei! Pare com isso!}
+{270}{BUTCH64}{Ei, o que você está fazendo aqui? Fora!}
+{272}{butch65}{Ah... bom, não é, então fora!}
+{273}{BUTCH66}{O Rutger vai transformar você em um pretzel humano. Divirta-se. RUTGER!}
+{274}{BUTCH67}{Bom, você é um gênio, né? O trabalho é este: descubra
+ quem está roubando as minhas caravanas. Dinheiro, muito.
+ Falhou, dor, muita. Entendeu? Agora dá o fora daqui!}
+{275}{butch67a}{Nossa, como você é burro. Não tenho tempo para isso. Vá falar com o Rutger.}
+{276}{BUTCH68}{Vá falar com o Rutger. Ele pode contar mais sobre essas porcarias.}
+{277}{butch69}{Como eu já disse...}
+{502}{butch69a}{Como eu já disse...}
+{278}{butch70a}{Como eu disse...}
+{503}{butch70b}{Como eu disse...}
+{279}{BUTCH71}{Não vou me repetir de novo!}
+{280}{BUTCH72}{Escuta, não vou dizer de novo!}
+{281}{BUTCH73}{Ele é o dono do Falcão Maltês, lá no lado oeste.
+ Eu ficaria longe dele; ele não é honesto como eu.}
+{282}{BUTCH74}{Ahn, não. Ahn, não, a gente não fala disso.}
+{283}{BUTCH75}{O Falcão Maltês é uma casa noturna no
+ lado oeste. A Hope canta lá. Que boneca.}
+{284}{BUTCH76}{Eles são um pé no saco. Achamos que o esconderijo
+ fica na Cidade Velha, mas não conseguimos provar.}
+{285}{BUTCH77}{Ah, ele é o xerife. Mas, se vir um crime, conte
+ para mim. O Justin não canta de galo por aqui.}
+{286}{BUTCH78}{O velho Harold? O que você quer com aquele velho mutante?
+ Ele está na Cidade Velha. É só perguntar por lá.}
+{287}{BUTCH79}{Aqueles desgraçados. Daren Hightower acha que é dono
+ da droga do Hub, só por causa da Torre de Água.}
+{288}{BUTCH80}{Ele comanda os Mercadores de Água. É um desgraçado nojento e ganancioso, isso sim.}
+{289}{BUTCH81}{Eles ficam na ponta noroeste do Centro. Controlavam
+ o hospital antes de os Filhos se mudarem para lá.
+ Isso é que é trocar o estranho pelo esquisito.}
+{290}{BUTCH82}{Ele é o chefe da Caravana Carmesim. Na minha opinião, é maluco.}
+{291}{BUTCH83}{Você não sabe onde ficam os seus próprios pés?}
+{292}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{293}{BUTCH85}{Ahn, a Beth é a gerente da Loja de Armas. Ela ouve um
+ monte de boatos, se você curte esse tipo de coisa.}
+{294}{BUTCH86}{O Rutger é o meu assistente.}
+{295}{BUTCH87}{Fica ao sul do Mercado dos Comerciantes. É a única fonte de água daqui
+ e de boa parte da região. A droga toda é dos Mercadores de Água.}
+{296}{BUTCH88}{Três das minhas caravanas desapareceram no último mês. No
+ começo, achei que fossem os Mercadores de Água ou a Caravana
+ Carmesim, mas eles também tiveram desaparecimentos.}
+{297}{BUTCH89}{É onde todo mundo negocia. Bem no meio da cidade.}
+{298}{BUTCH90}{Ahn, não, e-eu não... Vá falar com a Beth,
+ ela sabe mais sobre essas porcarias.}
+{299}{BUTCH91}{O Glow é um buraco radioativo bem, bem ao sul.
+ Tem radiação demais para alguém viver lá.}
+{300}{BUTCH92}{A Cidade Velha fica no lado leste. É onde a ralé se junta.}
+{301}{butch93}{Fica lá no lado oeste.}
+{302}{BUTCH94}{Junktown? É, já subi até aquele lugar
+ algumas vezes. Tem uma birita ótima.}
+{303}{BUTCH95}{Junktown? Fica ao norte. Soube que estão com problemas,
+ já que mataram o prefeito Killian e tudo mais.}
+{304}{BUTCH96}{Ele é o prefeito de Junktown, é tudo o que sei.}
+{305}{BUTCH97}{Soube que ele morreu. O que mais você precisa saber?}
+{306}{BUTCH98}{Ah, são um bando de malucos por armas, lá para o noroeste.
+ Muito esquisitos. Mas fazem umas armas boas pra diabo.}
+{307}{BUTCH99}{Ele lidera a Irmandade. É mais ou menos tudo o que sei.}
+{308}{butch100}{Bom, é uma grande cidade em ruínas ao sul. Os Filhos, os
+ Seguidores e Adytum ficam lá, junto com todas as gangues e tal.}
+{309}{butch101}{Por quê? O que você ouviu? Soube que foi saqueada, mas ninguém sabe quem
+ fez isso. Mas, ahn, não estou preocupado. Ninguém consegue tomar o Hub.}
+{310}{butch102}{Bom, é o lugar aonde todos vão para negociar no
+ Boneyard. É o único civilizado o bastante para isso.}
+{311}{butch103}{Pelo que soube, ele é o prefeito de Adytum.}
+{312}{butch104}{Bom, eles têm um baita hospital no lado sudoeste do Centro.
+ Um bando de fanáticos religiosos, na minha opinião.}
+{313}{butch105}{Ele comanda os Filhos da Catedral, lá no Boneyard.}
+{314}{buth105a}{A Jain é a Suma Sacerdotisa dos Filhos da
+ Catedral e cuida do hospital daqui do Hub.}
+{504}{buth105b}{Não faço ideia do que você está falando.}
+{315}{butch106}{Eu, ahn... ouvi histórias, só isso. Nada de verdade nelas.}
+{316}{butch107}{Os melhores preços nas melhores armas da cidade. Todo
+ mundo diz isso, não é só porque eu sou o dono! É só
+ sair por esta porta e virar à direita. Não tem erro.}
+{317}{butch108}{Aí, sim, é que se come bem. O Bob tem a melhor
+ iguana na brasa deste lado do deserto.}
+{318}{butch109}{Bom, você... ahn... você não vai querer ir lá.
+ Os preços são bem altos e a qualidade é ruim.}
+{319}{butch110}{O que você quer com aqueles malucos? Nossa, toda aquela
+ pregação de paz e aqueles abraços em árvores. Me dá náusea.}
+{320}{butch111}{Não sei nada disso.}
+{321}{butch112}{Eu... ahn... acho que não quero contar a você. É, é isso.}
+{322}{butch113}{Nunca ouvi falar. Você deve ter inventado isso.}
+{323}{butch114}{Bom, pelo que soube, alguém destruiu tudo. Mas não sei quem.}
+{324}{}{Estou ocupado agora. Fale com o Rutger. Ele me avisa se vale a pena receber você.}
+{325}{}{Não tenho nada a dizer a você.}
+{326}{}{Onde eu pego a minha recompensa?}
+{327}{}{O que era mesmo que eu tinha que fazer?}
+{328}{}{Dá o fora daqui!}
+{329}{}{Nada ainda.}
+{330}{}{Snargle!!!}
+{331}{}{Sai daqui, sua anta.}
+
+# Tell-Me-Abouts generic responses
+{980}{butch111}{Não sei nada disso.}
+{981}{butch112}{Eu... ahn... acho que não quero contar a você. É, é isso.}
+{982}{butch113}{Nunca ouvi falar. Você deve ter inventado isso.}
+
+#
+# Tell-Me-Abouts
+#
+
+
+{1000}{}{Decker}
+{1001}{}{Submundo}
+{1002}{}{Maltes}
+{1003}{}{Ladroes}
+{1004}{}{Justin}
+{1005}{}{Harold}
+{1006}{}{Mercadores}
+{1007}{}{Daren}
+{1008}{}{Carmesim}
+{1009}{}{Demetre}
+{1010}{}{Comerciante}
+{1011}{}{Butch}
+{1012}{}{Beth}
+{1013}{}{Rutger}
+{1014}{}{Agua}
+{1015}{}{Desaparecidas}
+{1016}{}{Mercado}
+{1017}{}{Garra}
+{1018}{}{Glow}
+{1019}{}{Cidade}
+{1020}{}{Montes}
+{1021}{}{Junktown}
+{1022}{}{Killian}
+{1023}{}{Irmandade}
+{1024}{}{Anciao}
+{1025}{}{Anjos}
+{1026}{}{Adytum}
+{1027}{}{Jon}
+{1028}{}{Catedral}
+{1029}{}{Morpheus}
+{1030}{}{Jain}
+{1031}{}{Mestre}
+{1032}{}{Arma}
+{1033}{}{Bob}
+{1034}{}{All-In-One}
+{1035}{}{Seguidores}
+{1036}{}{Harris}
+{1037}{}{Falcao}
+{1038}{}{Casa Noturna}
+{1039}{}{Mercador}
+{1040}{}{Hightower}
+{1041}{}{Greene}
+{1042}{}{Caravana}
+{1043}{}{Romara}
+{1044}{}{Traders}
+{1045}{}{Torre}
+{1046}{}{Caravanas}
+{1047}{}{Darkwater}
+{1048}{}{Aco}
+{1049}{}{Anjos}
+{1050}{}{Boneyard}
+{1051}{}{Zimmerman}
+{1052}{}{Armas}
+{1053}{}{Loja}
+{1054}{}{armas}
+{1055}{}{Bob}
+{1056}{}{Iguana}
+{1057}{}{Apocalipse}
+{1058}{}{Morte}
+{1059}{}{Deathclaw}
+{1060}{}{Quente}
+{1061}{}{Cidade Velha}
+{1062}{}{Velha}
+{1063}{}{Maxson}
+{1064}{}{All}
+{1065}{}{Junk}
+
+{1100}{BUTCH73}{Ele é o dono do Falcão Maltês, lá no lado oeste.
+ Eu ficaria longe dele; ele não é honesto como eu.}
+{1101}{BUTCH74}{Ahn, não. Ahn, não, a gente não fala disso.}
+{1102}{BUTCH75}{O Falcão Maltês é uma casa noturna no
+ lado oeste. A Hope canta lá. Que boneca.}
+{1103}{BUTCH76}{Eles são um pé no saco. Achamos que o esconderijo
+ fica na Cidade Velha, mas não conseguimos provar.}
+{1104}{BUTCH77}{Ah, ele é o xerife. Mas, se vir um crime, conte
+ para mim. O Justin não canta de galo por aqui.}
+{1105}{BUTCH78}{O velho Harold? O que você quer com aquele velho mutante?
+ Ele está na Cidade Velha. É só perguntar por lá.}
+{1106}{BUTCH79}{Aqueles desgraçados. Daren Hightower acha que é dono
+ da droga do Hub, só por causa da Torre de Água.}
+{1107}{BUTCH80}{Ele comanda os Mercadores de Água. É um desgraçado nojento e ganancioso, isso sim.}
+{1108}{BUTCH81}{Eles ficam na ponta noroeste do Centro. Controlavam
+ o hospital antes de os Filhos se mudarem para lá.
+ Isso é que é trocar o estranho pelo esquisito.}
+{1109}{BUTCH82}{Ele é o chefe da Caravana Carmesim. Na minha opinião, é maluco.}
+{1110}{BUTCH83}{Você não sabe onde ficam os seus próprios pés?}
+{1111}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{1112}{BUTCH85}{Ahn, a Beth é a gerente da Loja de Armas. Ela ouve um
+ monte de boatos, se você curte esse tipo de coisa.}
+{1113}{BUTCH86}{O Rutger é o meu assistente.}
+{1114}{BUTCH87}{Fica ao sul do Mercado dos Comerciantes. É a única fonte de água daqui
+ e de boa parte da região. A droga toda é dos Mercadores de Água.}
+{1115}{BUTCH88}{Três das minhas caravanas desapareceram no último mês. No
+ começo, achei que fossem os Mercadores de Água ou a Caravana
+ Carmesim, mas eles também tiveram desaparecimentos.}
+{1116}{BUTCH89}{É onde todo mundo negocia. Bem no meio da cidade.}
+{1117}{BUTCH90}{Ahn, não, e-eu não... Vá falar com a Beth,
+ ela sabe mais sobre essas porcarias.}
+{1118}{BUTCH91}{O Glow é um buraco radioativo bem, bem ao sul.
+ Tem radiação demais para alguém viver lá.}
+{1119}{BUTCH92}{A Cidade Velha fica no lado leste. É onde a ralé se junta.}
+{1120}{butch93}{Fica lá no lado oeste.}
+{1121}{BUTCH94}{Junktown? É, já subi até aquele lugar
+ algumas vezes. Tem uma birita ótima.}
+#{1122}{BUTCH95}{Junktown? Fica ao norte. Soube que estão com problemas,
+ já que mataram o prefeito Killian e tudo mais.}
+{1122}{BUTCH96}{Ele é o prefeito de Junktown, é tudo o que sei.}
+#{1123}{BUTCH97}{Soube que ele morreu. O que mais você precisa saber?}
+{1123}{BUTCH98}{Ah, são um bando de malucos por armas, lá para o noroeste. Muito esquisitos. Mas fazem umas armas boas pra diabo.}
+{1124}{BUTCH99}{Ele lidera a Irmandade. É mais ou menos tudo o que sei.}
+{1125}{butch100}{Bom, é uma grande cidade em ruínas ao sul. Os Filhos, os
+ Seguidores e Adytum ficam lá, junto com todas as gangues e tal.}
+#{1126}{butch101}{Por quê? O que você ouviu? Soube que foi saqueada, mas ninguém sabe quem
+ fez isso. Mas, ahn, não estou preocupado. Ninguém consegue tomar o Hub.}
+{1126}{butch102}{Bom, é o lugar aonde todos vão para negociar no
+ Boneyard. É o único civilizado o bastante para isso.}
+{1127}{butch103}{Pelo que soube, ele é o prefeito de Adytum.}
+{1128}{butch104}{Bom, eles têm um baita hospital no lado sudoeste do Centro.
+ Um bando de fanáticos religiosos, na minha opinião.}
+{1129}{butch105}{Ele comanda os Filhos da Catedral, lá no Boneyard.}
+{1130}{buth105a}{A Jain é a Suma Sacerdotisa dos Filhos da
+ Catedral e cuida do hospital daqui do Hub.}
+{1131}{butch106}{Eu, ahn... ouvi histórias, só isso. Nada de verdade nelas.}
+{1132}{butch107}{Os melhores preços nas melhores armas da cidade. Todo
+ mundo diz isso, não é só porque eu sou o dono! É só
+ sair por esta porta e virar à direita. Não tem erro.}
+{1133}{butch108}{Aí, sim, é que se come bem. O Bob tem a melhor
+ iguana na brasa deste lado do deserto.}
+{1134}{butch109}{Bom, você... ahn... você não vai querer ir lá.
+ Os preços são bem altos e a qualidade é ruim.}
+{1135}{butch110}{O que você quer com aqueles malucos? Nossa, toda aquela
+ pregação de paz e aqueles abraços em árvores. Me dá náusea.}
+{1136}{BUTCH84}{Sou eu. Você é cego ou o quê?}
+{1137}{BUTCH75}{O Falcão Maltês é uma casa noturna no
+ lado oeste. A Hope canta lá. Que boneca.}
+{1138}{BUTCH75}{O Falcão Maltês é uma casa noturna no
+ lado oeste. A Hope canta lá. Que boneca.}
+{1139}{BUTCH79}{Aqueles desgraçados. Daren Hightower acha que é dono
+ da droga do Hub, só por causa da Torre de Água.}
+{1140}{BUTCH80}{Ele comanda os Mercadores de Água. É um desgraçado nojento e ganancioso, isso sim.}
+{1141}{BUTCH77}{Ah, ele é o xerife. Mas, se vir um crime, conte
+ para mim. O Justin não canta de galo por aqui.}
+{1142}{BUTCH81}{Eles ficam na ponta noroeste do Centro. Controlavam
+ o hospital antes de os Filhos se mudarem para lá.
+ Isso é que é trocar o estranho pelo esquisito.}
+{1143}{BUTCH82}{Ele é o chefe da Caravana Carmesim. Na minha opinião, é maluco.}
+{1144}{BUTCH83}{Você não sabe onde ficam os seus próprios pés?}
+{1145}{BUTCH87}{Fica ao sul do Mercado dos Comerciantes. É a única fonte de água daqui
+ e de boa parte da região. A droga toda é dos Mercadores de Água.}
+{1146}{BUTCH88}{Três das minhas caravanas desapareceram no último mês. No
+ começo, achei que fossem os Mercadores de Água ou a Caravana
+ Carmesim, mas eles também tiveram desaparecimentos.}
+{1147}{BUTCH96}{Ele é o prefeito de Junktown, é tudo o que sei.}
+{1148}{BUTCH98}{Ah, são um bando de malucos por armas, lá para o noroeste. Muito esquisitos. Mas fazem umas armas boas pra diabo.}
+{1149}{butch100}{Bom, é uma grande cidade em ruínas ao sul. Os Filhos, os
+ Seguidores e Adytum ficam lá, junto com todas as gangues e tal.}
+{1150}{butch100}{Bom, é uma grande cidade em ruínas ao sul. Os Filhos, os
+ Seguidores e Adytum ficam lá, junto com todas as gangues e tal.}
+{1151}{butch103}{Pelo que soube, ele é o prefeito de Adytum.}
+{1152}{butch107}{Os melhores preços nas melhores armas da cidade. Todo
+ mundo diz isso, não é só porque eu sou o dono! É só
+ sair por esta porta e virar à direita. Não tem erro.}
+{1153}{butch107}{Os melhores preços nas melhores armas da cidade. Todo
+ mundo diz isso, não é só porque eu sou o dono! É só
+ sair por esta porta e virar à direita. Não tem erro.}
+{1154}{butch107}{Os melhores preços nas melhores armas da cidade. Todo
+ mundo diz isso, não é só porque eu sou o dono! É só
+ sair por esta porta e virar à direita. Não tem erro.}
+{1155}{butch108}{Aí, sim, é que se come bem. O Bob tem a melhor
+ iguana na brasa deste lado do deserto.}
+{1156}{butch108}{Aí, sim, é que se come bem. O Bob tem a melhor
+ iguana na brasa deste lado do deserto.}
+{1157}{butch110}{O que você quer com aqueles malucos? Nossa, toda aquela
+ pregação de paz e aqueles abraços em árvores. Me dá náusea.}
+{1158}{BUTCH90}{Ahn, não, e-eu não... Vá falar com a Beth,
+ ela sabe mais sobre essas porcarias.}
+{1159}{BUTCH90}{Ahn, não, e-eu não... Vá falar com a Beth,
+ ela sabe mais sobre essas porcarias.}
+{1160}{BUTCH91}{O Glow é um buraco radioativo bem, bem ao sul.
+ Tem radiação demais para alguém viver lá.}
+{1161}{BUTCH92}{A Cidade Velha fica no lado leste. É onde a ralé se junta.}
+{1162}{BUTCH92}{A Cidade Velha fica no lado leste. É onde a ralé se junta.}
+{1163}{BUTCH99}{Ele lidera a Irmandade. É mais ou menos tudo o que sei.}
+{1164}{butch109}{Bom, você... ahn... você não vai querer ir lá.
+ Os preços são bem altos e a qualidade é ruim.}
+{1165}{BUTCH94}{Junktown? É, já subi até aquele lugar
+ algumas vezes. Tem uma birita ótima.}

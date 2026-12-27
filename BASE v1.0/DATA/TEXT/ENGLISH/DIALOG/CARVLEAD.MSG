@@ -1,0 +1,63 @@
+{100}{}{Você vê o líder da caravana.}
+{101}{}{Bom, chegamos. Aqui está o seu pagamento de }
+{102}{}{ tampinhas. [Ele puxa uma bolsa de dinheiro velha e surrada e entrega o dinheiro.] Você recebe mais }
+{103}{}{ tampinhas se voltar com a gente para o Hub. Vamos descansar aqui um pouco, mas não vá muito longe, ou a caravana parte sem você.}
+{104}{}{Aaa... Tá.}
+{105}{}{Quanto tempo até a caravana partir?}
+{106}{}{O que você pode me dizer sobre Junktown?}
+{107}{}{O que você pode me dizer sobre o Boneyard?}
+{108}{}{O que você pode me dizer sobre a Irmandade do Aço?}
+{109}{}{Não sei se você vai entender isto, mas partimos em duas horas ou quando você quiser.}
+{110}{}{Hum...}
+{111}{}{Hunh?}
+{112}{}{ir. Bom.}
+{113}{}{Cara, ultimamente a gente tem contratado cada idiota.}
+{114}{}{Costumamos partir duas horas depois de chegar. Mas não tem nada aqui que já não
+ tenhamos visto, então, se quiser sair mais cedo, estamos prontos quando você quiser.}
+{115}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
+{116}{}{Certo. Vamos voltar para o Hub. Também não quero ver nada por aqui.}
+{117}{}{O que você pode me dizer sobre Junktown?}
+{118}{}{O que você pode me dizer sobre o Boneyard?}
+{119}{}{O que você pode me dizer sobre a Irmandade do Aço?}
+{120}{}{Bom, é bem parecida com o Hub, na verdade. Tem os seus problemas: gangues,
+ capangas, ladrões, sabe... o de sempre. No geral, é o meu tipo de cidade. [Risos]}
+{121}{}{Quanto tempo até a caravana partir?}
+{122}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
+{123}{}{Esta parte do Boneyard se chama Adytum. O Boneyard é basicamente controlado por gangues. É uma área meio barra-pesada, então tome cuidado aqui. Quem manda em Adytum são os Reguladores. Eles tentam manter este lugar de pé no meio de todas as guerras de gangues. É compreensível que desconfiem de estranhos, então, se ainda não falou com eles, sugiro que faça isso antes de sair andando por aí.}
+{124}{}{Vazio}
+{125}{}{Quanto tempo até a caravana partir?}
+{126}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
+{127}{}{Não tenho muito a contar sobre eles. A Irmandade quase não se mistura com os outros. Muita gente fala mal, mas, pelo que vejo, são boas pessoas. Um pouco fanáticos, talvez, mas gente boa.}
+{128}{}{Quanto tempo até a caravana partir?}
+{129}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
+{130}{}{Pronto para partir?}
+{131}{}{ir!}
+{132}{}{Não. Ainda estou olhando por aí.}
+{133}{}{Sim. Podemos ir.}
+{134}{}{Esta parte do Boneyard se chama Adytum. O Boneyard é basicamente controlado por gangues. É uma área meio barra-pesada, então tome cuidado aqui.}
+{135}{}{Quanto tempo até a caravana partir?}
+{136}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
+{137}{}{Certo. Você conseguiu. Aqui estão as suas }
+{138}{}{ tampinhas. Se quiser mais trabalho, é só falar com o chefe de novo. Eu adoraria trabalhar com você outra vez. Vou falar bem de você para o chefe. Vá com calma.}
+{139}{}{tChau tChau.}
+{140}{}{Até mais.}
+{141}{}{E aí, como vai?}
+{142}{}{Se quiser mais trabalho, vá falar com o chefe.}
+{143}{}{Cê tem algum problema?}
+{144}{}{Você é psicopata pra caramba!}
+{145}{}{Eu não trabalho com você!}
+{146}{}{200}
+{147}{}{400}
+{148}{}{600}
+{149}{}{O que você pode me dizer sobre Necrópolis?}
+{150}{}{Lugarzinho nojento, cara!}
+{151}{}{A caravana partiu.}
+
+
+{200}{}{Hmmmpf...}
+{201}{}{Hmm... Eu queria saber ler.}
+
+
+{300}{}{Cuide da sua vida, tá?}
+
+{400}{}{Não me pagam para falar.}

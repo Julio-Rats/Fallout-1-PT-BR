@@ -1,0 +1,5 @@
+{100}{}{Você vê um robô quebrado.}
+{101}{}{Você vê um robô funcionando.}
+{102}{}{Você conserta o robô quebrado. Ele
+ liga imediatamente e ganha vida.}
+{103}{}{O conserto está além das suas habilidades.}

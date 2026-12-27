@@ -1,0 +1,44 @@
+{100}{}{Você vê Mathia.}
+{101}{}{Olá, Iniciado. Então é você que
+ saiu com vida da Ordem Antiga.}
+{102}{}{Ué?}
+{103}{}{E quem é você?}
+{104}{}{Desculpe, achei que você fosse outra pessoa. Tchau.}
+{105}{}{Meu nome é Mathia. Oficialmente, sou assistente do Maxson, mas
+ também estou aqui para garantir que ninguém mexa com o velho.}
+{106}{}{Velho? Isso me parece meio desrespeitoso.}
+{107}{}{O que você faz como assistente do Maxson?}
+{108}{}{Foi um prazer. Tchau.}
+{109}{}{Não, não, de jeito nenhum. Ele é um cara legal. (Brincando)
+ Além disso, eu não falaria mal dele estando bem do lado.}
+{110}{}{Então, o que você faz para o Maxson como assistente?}
+{111}{}{Adeus.}
+{112}{}{Cuido de toda a papelada. Ele não saberia preencher um papel
+ nem para salvar a própria vida. E, quando ele libera uma
+ Melhoria de Armas para algum dos Irmãos, eu processo o pedido.}
+{113}{}{Tá, valeu pela informação.}
+{114}{}{Não acredito que um idiota como você conseguiu
+ voltar da Ordem Antiga. Vai entender.}
+{115}{}{Olá de novo, Iniciado. Em que posso ajudar?}
+{116}{}{Ué?}
+{117}{}{Desculpe, esqueci o seu nome.}
+{118}{}{Desculpe, achei que você fosse outra pessoa. Passe bem.}
+{119}{}{Muito bem, vamos. (Puxa você pelo braço)}
+{120}{}{Ahã.}
+{121}{}{Nã-não.}
+{122}{}{Tá bom, tá bom. Já vou.}
+{123}{}{Me solte. Não vou a lugar nenhum.}
+{124}{}{Tá. O Maxson liberou uma melhoria de
+ armas para você. O que vai querer?}
+{125}{}{Ué?}
+{126}{}{Rifle de Precisão.}
+{127}{}{Lançador de Foguetes.}
+{128}{}{Pistola Laser.}
+{129}{}{Punho de Força.}
+{130}{}{Ripper.}
+{131}{}{Aqui está. Que bom que você está do nosso lado, Iniciado.}
+{132}{}{Os Anciões convocaram uma reunião. Querem
+ ver você na sala do conselho imediatamente.}
+{133}{}{Onde fica a sala do conselho?}
+{134}{}{Tá, obrigado(a).}
+{135}{}{Fica neste andar. No canto nordeste, logo atrás do salão de assembleias.}

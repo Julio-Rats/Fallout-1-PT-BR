@@ -1,0 +1,46 @@
+{100}{}{Você vê um lojista.}
+{101}{}{A Chama Sagrada não aprecia ladrões e canalhas
+ em sua casa de adoração. Você será punido!}
+{102}{}{Hng!}
+{103}{}{Eu não estava roubando, juro!}
+{104}{}{Por que não conta isso à Chama Sagrada quando a encontrar, depois da sua 'punição'?}
+{105}{}{Suas mentiras não me interessam, nem interessarão ao Mestre.}
+{106}{}{Sinto muito, a loja está fechada.}
+{107}{}{Nugga.}
+{108}{}{Obrigado(a) por nada.}
+{109}{}{Por quê?}
+{110}{}{Não há de quê.}
+{111}{}{Os Filhos não têm que lidar com gente da sua laia. E
+ você tem nos causado um problema sério. Gostaria que
+ fosse embora antes que eu precise chamar reforços.}
+{112}{}{Você não precisa fazer isso. Eu sou da paz.}
+{113}{}{Que seja.}
+{114}{}{Recuso-me a lidar com quem usa armas para fazer exigências.
+ Nós, os Filhos, já superamos o simples uso de armas.}
+{115}{}{Seu fascista maluco do desarmamento!}
+{116}{}{Deixe-me guardar isto e podemos negociar em paz.}
+{117}{}{Ótimo, eu gostaria disso. Terei prazer em fazer negócio com você.}
+{118}{}{Saudações, também Filho da Catedral. Como posso ajudar?}
+{119}{}{Lugga!?}
+{120}{}{O que você tem para negociar?}
+{121}{}{Obrigado(a). Até logo, jacaré.}
+{122}{}{Desculpe. Talvez possamos simplesmente fazer um acordo.}
+{123}{}{Tchauê!}
+{124}{}{Até já, crocodilo. Não acredito que eu disse isso.}
+{125}{}{Saudações! Como posso ajudar? Espero mesmo que
+ reserve um momento para perceber a importância
+ de cada decisão futura em relação à sua alma...}
+{126}{}{Baarta!}
+{127}{}{O que você tem para negociar?}
+{128}{}{Onde consigo um desses seus mantos elegantes?}
+{129}{}{Somente membros de confiança da Catedral podem usar o púrpura sagrado.}
+{130}{}{Acho que isso responde à minha pergunta, obrigado(a)!}
+{131}{}{Seu metido idiota. Acho que vou ter que tomar o seu!}
+{132}{}{Ah, bem. O que você tem para negociar?}
+{133}{}{Ah, coisas para agradar os caipiras que entram pela porta.
+ Nada muito especial. Fique à vontade, dê uma olhada.}
+{134}{}{Obrigado(a), até mais.}
+{135}{}{Temos todo tipo de item especial para recordar a sua visita à
+ Catedral. Essas lembranças não saem barato, você compreende.}
+{136}{}{Obrigado(a)...}
+{137}{}{De nada. Tenha dias agradáveis pelo resto da vida.}

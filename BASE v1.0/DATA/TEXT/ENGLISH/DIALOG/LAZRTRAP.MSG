@@ -1,0 +1,6 @@
+{100}{}{Essa não.}
+{101}{}{Você tropeçou num fio de laser e ativou algum tipo de
+ mecanismo de defesa. Você sofre um ponto de dano.}
+{102}{}{Você tropeçou num fio de laser e ativou algum
+ tipo de mecanismo de defesa. Você sofre }
+{103}{}{ pontos de dano.}

@@ -1,0 +1,6 @@
+{100}{}{O computador diz: CONTROLE DE RÁDIO.}
+{101}{}{ Parece que os canais de rádio foram desligados.}
+{102}{}{ O controle dos canais de rádio parece estar ligado.}
+{103}{}{Você liga os canais de rádio.}
+{104}{}{Você desliga os canais de rádio.}
+{105}{}{Você mexe em alguns interruptores, mas não consegue mudar os seletores de canal de rádio.}

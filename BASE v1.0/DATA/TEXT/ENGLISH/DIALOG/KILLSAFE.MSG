@@ -1,0 +1,7 @@
+{100}{}{Você vê: Cofre.}
+{101}{}{O cofre não está trancado.}
+{103}{}{Consegui!}
+{104}{}{Droga! Foi por pouco.}
+{105}{}{O cofre está trancado.}
+{106}{}{Você ganha 500 pontos de experiência por abrir o cofre pessoal de Killian.}
+{107}{}{Você força os pinos e acaba emperrando a fechadura com uma gazua. Que beleza.}

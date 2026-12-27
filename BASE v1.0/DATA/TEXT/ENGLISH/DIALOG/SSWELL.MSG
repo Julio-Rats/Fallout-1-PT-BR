@@ -1,0 +1,6 @@
+{100}{}{Você vê o reservatório de água de Shady Sands.
+ É água de menos para abastecer a sua Vault.}
+{101}{}{Você não tem motivo para descer no poço, mas
+ talvez a corda seja útil para descer em buracos.}
+{102}{}{Você não descobre mais nada sobre o poço.}
+{103}{}{Você faz um pedido enquanto ouve a tampinha cair na água.}

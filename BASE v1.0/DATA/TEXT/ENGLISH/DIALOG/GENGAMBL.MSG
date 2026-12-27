@@ -1,0 +1,23 @@
+{100}{}{Você vê um jogador.}
+{101}{}{Ack! É um assalto!}
+{102}{}{Não quero confusão com você.}
+{103}{}{Ele tem uma arma!}
+{104}{}{Ela tem uma arma!}
+{105}{}{Ah, é você.}
+{106}{}{Ouvi um monte de coisas ruins sobre você. Que legal.}
+{107}{}{Você começou com o pé esquerdo, hein?}
+{108}{}{Que pessoa horrível. Matar aquelas crianças. Não acredito.}
+{109}{}{Ouvi dizer que tem uns caçadores de
+ recompensas atrás de você. Matou eles também?}
+{110}{}{Não fale comigo.}
+{111}{}{Nossa, você apagou o Prefeito, não foi?}
+{112}{}{Ah, quando o Killian estava vivo, eu não
+ gostava deste lugar. Agora dá para vir aqui.}
+{113}{}{Vá embora.}
+{114}{}{Ei, como vai o seu dia? O meu vai bem.}
+{115}{}{Ei, como vai a sua noite? A minha vai bem.}
+{116}{}{Me deixe em paz. Estou numa maré de sorte.}
+{117}{}{Meu bem, esses caça-níqueis são meus.}
+{118}{}{Me dá alguma coisa pra beber, chapa?}
+{119}{}{Grrr! Este lugar é uma droga!}
+{120}{}{Agora estou ganhando uma bolada.}

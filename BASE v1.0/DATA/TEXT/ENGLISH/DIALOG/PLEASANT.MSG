@@ -1,0 +1,8 @@
+{100}{}{Você vê um camponês.}
+{101}{}{Não tenho nada a dizer a você, estranho.}
+{102}{}{Os brahmins fedem mesmo nesta época do ano.}
+{103}{}{Ainda precisamos ampliar a irrigação.}
+{104}{}{Não me incomode.}
+{105}{}{Ouvi dizer que os radscorpions mataram de novo ontem à noite.}
+{106}{}{Tem hambúrguer de brahmin?}
+{107}{}{Os saqueadores não nos atacam faz tempo. Sorte, eu acho.}

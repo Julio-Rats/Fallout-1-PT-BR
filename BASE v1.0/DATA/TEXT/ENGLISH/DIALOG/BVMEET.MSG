@@ -1,0 +1,2 @@
+{100}{}{No canto da sala há um túnel do tamanho de um rato. Eles
+ devem estar cavando para entrar na Vault por aqui.}

@@ -1,0 +1,44 @@
+{100}{}{Você vê Cindy chorando.}
+{101}{}{Você vê Lisa chorando.}
+{102}{}{Você vê Sandy chorando.}
+{103}{}{Você vê Mary chorando.}
+{104}{}{Você vê Stacy chorando.}
+{105}{}{Você vê Susan chorando.}
+{106}{}{Você vê Cindy.}
+{107}{}{Você vê Lisa.}
+{108}{}{Você vê Sandy.}
+{109}{}{Você vê Mary.}
+{110}{}{Você vê Stacy.}
+{111}{}{Você vê Susan.}
+{112}{}{Olá, }
+{113}{}{. Já encontrou o
+ Chip de Água?}
+{114}{}{Não, ainda não.}
+{115}{}{Vou, sim. Como você está?}
+{116}{}{Urug!}
+{117}{}{Ah... você não me entende. Acho que não temos
+ mesmo muita esperança. Com licença, vou chorar.}
+{118}{}{Ugg!}
+{119}{}{Por favor, encontre logo, antes que o meu bebê morra de sede.}
+{120}{}{[Concluído]}
+{121}{}{Você tem que encontrar! Não deixe a gente morrer desse jeito!}
+{122}{}{[Concluído]}
+{123}{}{Continue tentando. Eu acredito em você. Sei que
+ vai fazer tudo o que puder para nos salvar.}
+{124}{}{[Concluído]}
+{125}{}{Tenho medo do que está acontecendo. Alguém anda roubando
+ água, e agora todos estão com os nervos à flor da pele.}
+{126}{}{Quem faria uma coisa dessas?}
+{127}{}{O que aconteceu?}
+{128}{}{Algumas pessoas foram acusadas, e houve brigas
+ por causa disso, mas ninguém sabe de verdade.}
+{129}{}{Tá. Valeu.}
+{130}{}{Algumas pessoas contaram que a água delas tinha
+ sido roubada. Não receberam mais água, mas alguns
+ amigos dividiram a deles. Depois disso, todos
+ ficaram muito paranoicos e começaram a vigiar a
+ própria água. Uns dias depois, alguém apagou o
+ guarda na área de rações e roubou água.}
+{131}{}{Que horror! O que eu posso fazer?}
+{132}{}{Talvez você possa deter quem está fazendo isso.}
+{133}{}{Vou dar uma olhada por aí.}

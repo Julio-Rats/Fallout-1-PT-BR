@@ -1,0 +1,25 @@
+{100}{}{Você vê um cidadão da Vault 13.}
+{101}{}{Não achávamos que você fosse voltar. O seu
+ quarto é tão bom, e estávamos meio apertados
+ com os pais dela. Espero que não se importe.}
+{102}{}{Eu me importo, sim. Fora do meu quarto!}
+{103}{}{Nah, não ligo. Aproveitem o quarto.}
+{104}{}{Seria reconfortante ter os meus próprios aposentos
+ de volta. Por favor, achem outro lugar para morar.}
+{105}{}{Hng.}
+{106}{}{Olha, não quero discutir com você, mas é óbvio que
+ você não merece mais este quarto. Por favor, saia.}
+{107}{}{Olha, esse espaço nos faria muito bem. Espero que você reconsidere.}
+{108}{}{Bom, deixe-me pensar por um
+ momento. Hmmm. Não. Fora!}
+{109}{}{Bom, tá. Vocês precisam mais do que eu.}
+{110}{}{Obrigado! Ficamos muito agradecidos. Pusemos as suas coisas no baú.}
+{111}{}{Bom, não sei. Você não parece usá-lo
+ muito, e esse espaço nos faria bem.}
+{112}{}{Certo. Fiquem com ele.}
+{113}{}{Preciso deste lugar para me lembrar das minhas
+ raízes. Além disso, é um bom lugar para descansar.}
+{114}{}{Puxa, pelo que ouvi, não achei que você ainda ligasse para este
+ lugar. Tenha um bom dia. Vamos voltar para a casa da mãe dela.}
+{115}{}{Gostamos muito daqui.}
+{116}{}{Você devia ir embora. Este não é mais o seu lugar.}

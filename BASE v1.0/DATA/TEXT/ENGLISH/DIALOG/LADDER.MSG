@@ -1,0 +1,7 @@
+{100}{}{Você abre a tampa do bueiro
+ e sai do esgoto úmido.}
+{101}{}{Você força os ombros contra a tampa do
+ bueiro e então escorrega da escada.}
+{102}{}{Você não consegue mover a tampa do bueiro.}
+{103}{}{Você quase escorrega da escada.}
+{104}{}{Você cai no chão.}

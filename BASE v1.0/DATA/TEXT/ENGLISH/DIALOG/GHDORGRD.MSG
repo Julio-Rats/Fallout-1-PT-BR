@@ -1,0 +1,19 @@
+{100}{}{Você vê um guarda ghoul.}
+{101}{}{Vá embora! Ninguém quer você aqui.}
+{102}{}{Tá. Também foi um prazer conhecer você.}
+{103}{}{Hã?}
+{104}{}{Estou de serviço. Se quiser ver o Set, vai ter que ser lá dentro.}
+{105}{}{A porta está trancada. Você vai ter que voltar mais tarde, quando escurecer.}
+{106}{}{Obrigado(a).}
+{107}{}{Hã?}
+{108}{}{Eu mandei você ir embora. Ninguém quer gente da sua laia aqui.}
+{109}{}{Certo.}
+{110}{}{Myuh!}
+{111}{}{As portas só abrem depois que escurece.}
+{112}{}{Preciso entrar aí. Tem algum jeito de você me ajudar?}
+{113}{}{Hmm, tá bom.}
+{114}{}{Ugh!}
+{115}{}{Bom, acho que mal não faz.}
+{116}{}{Eu queria poder ajudar, mas o Set arrancaria o meu couro. Você
+ sabe como é... sempre tem que fazer o que o chefão manda.}
+{117}{}{É, eu entendo. Valeu.}

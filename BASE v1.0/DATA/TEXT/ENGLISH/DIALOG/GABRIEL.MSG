@@ -1,0 +1,100 @@
+{100}{}{Você vê um homem grande e bem armado.}
+{101}{}{Você vê Gabriel, líder dos Gun Runners.}
+{102}{}{Não é sempre que recebemos visitas, em que posso ajudar?}
+{103}{}{Por que vocês não recebem muitas visitas?}
+{104}{}{O que vocês fazem aqui?}
+{105}{}{Este lugar não é de fácil acesso, com um ninho daqueles malditos Deathclaws bem do lado de fora da fábrica.}
+{106}{}{Vocês parecem bem armados, por que não vão lá exterminá-los?}
+{107}{}{Já fomos lá e matamos alguns, mas eles sempre parecem voltar. Além disso, somos mecânicos, não guerreiros.}
+{108}{}{O que vocês me dariam se eu fosse lá e desse um jeito neles?}
+{109}{}{Fabricamos armas e munição. Fazemos isso há 30 anos. Mas os últimos 10 têm sido um inferno.}
+{110}{}{Por quê?}
+{111}{}{Já tiramos toda a sucata que sobrou da guerra em volta da fábrica. Agora dependemos de Adytum para conseguir matéria-prima.}
+{112}{}{Qual é o problema de Adytum fornecer os materiais?}
+{113}{}{No começo, tudo bem. Eles forneciam a matéria-prima, e nós fabricávamos e vendíamos as armas. Aí, 3 anos atrás, Zimmerman contratou uns mercenários para ajudar a proteger Adytum dos Deathclaws e de um ou outro ataque de saqueadores. Aqueles Reguladores são uns desgraçados sem coração e estão nos espremendo até a última gota. Nós fazemos as armas, e eles enriquecem com elas.}
+{114}{}{Por que vocês não vão embora e se instalam em outro lugar?}
+{115}{}{Que dureza. O que me dariam para cuidar dos Deathclaws?}
+{116}{}{Nós iríamos, se pudéssemos. Mas mudar é um trabalho enorme, com todos os tornos e fresadoras. Não são coisas que se pegam e se levam fácil. Até poderíamos nos mudar, mas os Deathclaws tornam isso impossível.}
+{117}{}{Vocês parecem bem armados, por que não vão lá exterminá-los?}
+{118}{}{Se você conseguisse se livrar dos Deathclaws de uma vez por todas, poderia dizer o seu preço.}
+{119}{}{Quero armas e munição, e muita.}
+{120}{}{}
+{121}{}{Se você limpar aquela área, nós vamos embora, mas deixaremos para trás mais armas e munição do que você conseguiria usar.}
+{122}{}{Certo. Negócio fechado.}
+{123}{}{Preciso pensar nisso.}
+{124}{}{Pessoas que resolveriam todos os seus problemas com Adytum.}
+{125}{}{Acabe com os Deathclaws, todos eles, e negócio fechado.}
+{126}{}{Certo. Eu faço.}
+{127}{}{Preciso pensar nisso.}
+{128}{}{Olá de novo.}
+{129}{}{O que vocês fazem aqui?}
+{130}{}{Tchau.}
+{131}{}{}
+{132}{}{Está indo bem.}
+{133}{}{Acho que matei todos os Deathclaws.}
+{134}{}{Precisamos ter certeza. Matamos mais de 20 nos últimos 2 anos, e eles sempre parecem voltar. E nunca descobrimos como. Vamos esperar alguns dias e, se eles não voltarem, vemos o que podemos fazer por você.}
+{135}{}{Certo. Obrigado(a)}
+{136}{}{Avise quando tiver cuidado dos Deathclaws.}
+{137}{}{É. A gente se vê, talvez.}
+{138}{}{Eu sei, nem me fale.}
+{139}{}{A gente se vê, talvez.}
+{140}{}{Não é sempre que recebemos visitas, posso ajudar?}
+{141}{}{Por que vocês não recebem muitas visitas?}
+{142}{}{O que vocês fazem aqui?}
+{143}{}{Este lugar não é de fácil acesso, com um ninho daqueles malditos Deathclaws bem do lado de fora da fábrica.}
+{144}{}{Matei todos os Deathclaws. Até a droga dos ovos.}
+{145}{}{Nós iríamos, se pudéssemos. Mas mudar é um trabalho enorme, com todos os tornos e fresadoras. Não são coisas que se pegam e se levam fácil. Até poderíamos nos mudar, mas os Deathclaws tornam isso impossível.}
+{146}{}{Matei todos os Deathclaws. Até a droga dos ovos.}
+{147}{}{}
+{148}{}{Quero armas e munição, e muita.}
+{149}{}{}
+{150}{}{Não precisa me pagar. O seu agradecimento já basta.}
+{151}{}{Combinado... pegue o que quiser. Vamos embora daqui a um ou dois dias, mas deixaremos mais armas e munição do que você consegue carregar agora. É só voltar aqui sempre que precisar.}
+{152}{}{}
+{153}{}{}
+{154}{}{Obrigado(a).}
+{155}{}{}
+{156}{}{Problema nenhum.}
+{157}{}{}
+{158}{}{}
+{159}{}{Vocês não estavam de partida?}
+{160}{}{Só vim buscar umas coisas. O que vocês têm hoje?}
+{161}{}{Nada. Obrigado(a) mesmo assim.}
+{162}{}{}
+{163}{}{Ótimo. O que vocês têm hoje?}
+{164}{}{Bom, vejo vocês mais tarde.}
+{165}{}{}
+{166}{}{Só vim buscar umas coisas. O que vocês têm hoje?}
+{167}{}{Nada. Obrigado(a) mesmo assim.}
+{168}{}{Desculpe, não posso falar com você agora, estou muito ocupado.}
+{169}{}{Armas, gosto de armas!}
+
+#
+# TRANSLATION NOTE: The following three sets of lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+{170}{}{Tenho uns amigos a quem algumas das suas armas seriam muito úteis.}
+{171}{}{Tenho uns amigos a quem algumas das suas armas seriam muito úteis.}
+{172}{}{Como vão as coisas, meu amigo?}
+{173}{}{Como vão as coisas, meu amigo?}
+{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
+{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
+{176}{}{É justo. Foi um prazer fazer negócio com você, amigo.}
+{177}{}{É justo. Foi um prazer fazer negócio com você, amigo.}
+{178}{}{Combinado. Avise aos seus amigos que as armas são deles.}
+{179}{}{Combinado. Avise aos seus amigos que as armas são deles.}
+{180}{}{Obrigado, meu amigo.}
+{181}{}{Obrigado, meu amigo.}
+{182}{}{Desculpe, amigo, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
+{183}{}{Desculpe, amigo, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
+{184}{}{Não há motivo para ir embora, agora que os seus amigos se livraram daqueles malditos Reguladores.}
+{185}{}{Não há motivo para ir embora, agora que os seus amigos se livraram daqueles malditos Reguladores.}
+{186}{}{Boas-vindas, amigo. Em que posso ajudar?}
+{187}{}{Boas-vindas, amigo. Em que posso ajudar?}
+
+#
+# Following Line is just to be translated normally.
+#
+{188}{}{Você precisa falar com o Zack se quiser comprar algo.}

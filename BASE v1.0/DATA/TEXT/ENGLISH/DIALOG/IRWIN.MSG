@@ -1,0 +1,28 @@
+{100}{}{Você vê Irwin.}
+{101}{}{Ai, ai, dá para me deixar em paz? Já tenho problemas demais.}
+{102}{}{Problemas? Talvez eu possa ajudar.}
+{103}{}{Como se só você tivesse problemas.}
+{104}{}{Tá, tá. Não precisa gritar comigo.}
+{105}{}{Hmm... Não sei. É preciso um herói de outro calibre. Olhe, por que você não volta quando tiver um pouco mais de experiência?}
+{106}{}{É uma tragédia, acredite. Nada mais é como antes. Tenho uma fazendinha fora da cidade e, há alguns dias, um bando de Saqueadores surgiu do nada e agora usa a minha casa como acampamento. Eles mataram Pugsley, o meu burro, e ameaçaram me matar se eu ousar voltar.}
+{107}{}{É só dizer onde fica, e eu cuido do resto.}
+{108}{}{Desculpe, Irwin, mas tenho coisas mais importantes para fazer.}
+{109}{}{Sério, você faria isso? Sabe, não tenho mais coragem de ir lá. Por que você não volta e me avisa quando for seguro ir para casa de novo?}
+{110}{}{Olha aqui, aberração, eu já tinha dito para me deixar em paz. Agora cai fora!}
+{111}{}{Eu sabia que você ia amarelar. Todo mundo amarela quando se trata dos Saqueadores.}
+{112}{}{E então, conseguiu dar uma lição naqueles Saqueadores? A minha casa está segura de novo?}
+{113}{}{Está, sim, camarada.}
+{114}{}{Ainda não tive tempo de cuidar disso.}
+{115}{}{Ah, muito obrigado. Lamento não ter riquezas para lhe dar, mas tome, fique com este rifle por salvar a minha casa.}
+{116}{}{Você está tentando me enganar, não é? Por favor, não brinque comigo. Volte e me avise quando for mesmo seguro ir para casa, tá?}
+{117}{}{Muito obrigado por me ajudar.}
+{118}{}{Grunk?}
+{119}{}{Olhe, não tenho tempo para idiotas. Volte quando tiver um pouco de juízo.}
+{120}{}{Uh-hum, uh-hum, uh-hum. Mim fez.}
+{121}{}{Mim não consertou ainda.}
+
+
+{300}{}{Vá encontrar o seu criador!}
+{301}{}{Peguem... morto!}
+{302}{}{Você acabou de comer o seu último pão de queijo!}
+{303}{}{Vou furar você feito queijo suíço!}

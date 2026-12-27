@@ -1,0 +1,13 @@
+{100}{}{Não viemos aqui para conversar.}
+{101}{}{Vou seguir você até a morte.}
+{102}{}{Este é um trabalho bem importante, né?}
+{103}{}{Nicole disse para causarmos o maior estrago possível.}
+{104}{}{Quem eu mato agora?}
+{105}{}{O que estamos fazendo aqui de conversa?}
+{106}{}{Não gosto desses cabeças de merda de manto marrom, muito obrigado.}
+{107}{}{Isto pode ser perigoso.}
+{108}{}{Hora de ir embora.}
+{109}{}{Este lugar parece merda na parede.}
+{110}{}{Acho que vou passar mal.}
+{111}{}{Nicole disse para voltarmos assim que você saísse da Catedral.}
+{112}{}{Prazer em conhecer. Vamos nessa.}

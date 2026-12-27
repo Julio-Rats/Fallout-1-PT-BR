@@ -1,0 +1,6 @@
+{100}{}{Você vê um Ancião da Irmandade.}
+{101}{}{Saudações, Iniciado.}
+{102}{}{Maxson parece um pouco estressado ultimamente.}
+{103}{}{Vree tem feito descobertas muito perturbadoras.}
+{104}{}{Será que Maxson tem razão sobre aquele exército no norte?}
+{105}{}{Bom dia, Iniciado}

@@ -1,0 +1,16 @@
+{100}{}{Você vê um dos Filhos, com cara de poucos amigos.}
+{101}{}{Sai da minha frente, seu filho da mãe!}
+{102}{}{Sai de perto de mim!}
+{103}{}{Que diabos você quer?}
+{104}{}{Onde posso encontrar esse Mestre?}
+{105}{}{Descobrir o que está acontecendo por aqui.}
+{106}{}{Quem manda aqui?}
+{107}{}{Ei, relaxa! Vamos beber alguma coisa!}
+{108}{}{Acrescentar as suas orelhas à minha coleção.}
+{109}{}{Mim não quer diabo! Homem burro!}
+{110}{}{No inferno, fracassado.}
+{111}{}{Você sempre faz perguntas idiotas, fracassado?}
+{112}{}{Com certeza não é você, seu marginal.}
+{113}{}{O que faz você pensar que eu quero beber com você, seu verme?!}
+{114}{}{Sai daqui antes que eu mate você!}
+{115}{}{[concluído]}

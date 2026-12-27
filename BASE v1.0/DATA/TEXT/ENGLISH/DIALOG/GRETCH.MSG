@@ -1,0 +1,43 @@
+{100}{}{Você vê uma pessoa anã e rechonchuda.}
+{101}{}{Você vê Gretch, que trabalha como assistente do Doc Morbid.}
+{102}{}{O que você faz aqui embaixo?}
+{103}{}{Urgh?}
+{104}{}{O seu chefe me mandou descer.}
+{105}{}{Não fale comigo desse jeito, cretino.}
+{106}{}{Vim ver como você está se saindo.}
+{107}{}{Nada. Adeus.}
+{108}{}{Eu conhece você... certo?}
+{109}{}{Não.}
+{110}{}{Sim.}
+{111}{}{Deixa pra lá.}
+{112}{}{Hum... tá.}
+{113}{}{O que você está fazendo?}
+{114}{}{Tá? Quer dizer que você está quase terminando?}
+{115}{}{Você é meio lerdo, não é?}
+{116}{}{Sim, sim, quase pronto.}
+{117}{}{Com o quê?}
+{118}{}{Já não era sem tempo.}
+{119}{}{Ótimo. Vejo você mais tarde.}
+{120}{}{Partes de corpo quase prontas para ir pro Hub.}
+{121}{}{Para quê?}
+{122}{}{Claro. É por isso que estou aqui.}
+{123}{}{Acho que não quero ouvir isso.}
+{124}{}{Bob, homem das iguanas, mandou você... ele feliz, muita carne boa...}
+{125}{}{Ele está vendendo partes de corpos humanos para as pessoas comerem?}
+{126}{}{Seu verme doente, vou cortar você em pedaços e vender como carne!}
+{127}{}{Claro... Volto num minuto.}
+{128}{}{Pro Bob vender... pra comer... por que você pergunta pra que a gente usa?}
+{129}{}{Por nada. Adeus.}
+{130}{}{Eu não tinha certeza de que era daqui que o Bob tirava a carne humana dele.}
+{131}{}{Às vezes tenho um pouco de dificuldade para pensar.}
+{132}{}{Mim também tem dificuldade pra pensar... de que a gente falava?}
+{133}{}{Não lembro. Adeus.}
+{134}{}{Você estava me contando o que está fazendo.}
+{135}{}{A gente falava de como você é burro.}
+{136}{}{Num sei.}
+{137}{}{Eu não fala mais com você.}
+{138}{}{Sim... Doc Morbid tem os melhores corpos humanos daqui. Nenhum melhor.}
+{139}{}{Ahn... Volto para buscar os...
+ corpos... daqui a pouco. Adeus.}
+{140}{}{Eu volta pro trabalho agora.}
+{141}{}{Não mexe nas coisas do Doutor!}

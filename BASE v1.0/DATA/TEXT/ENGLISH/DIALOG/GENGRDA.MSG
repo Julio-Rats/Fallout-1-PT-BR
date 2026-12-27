@@ -1,0 +1,6 @@
+{100}{}{Puxa, que calor.}
+{101}{}{Uma bebida cairia bem.}
+{102}{}{Essas viagens são longas mesmo.}
+{103}{}{Tomara que a gente não encontre saqueadores.}
+{104}{}{Preciso muito do dinheiro deste trabalho.}
+{105}{}{Odeio este trabalho.}

@@ -1,0 +1,89 @@
+{100}{}{Você vê o Condutor da Caravana.}
+{101}{}{Quer voltar para o Hub? Pago mais 400 tampinhas.}
+{102}{}{O Rutger deve ficar contente; chegamos sem nenhuma
+ baixa. Quer voltar com a gente? Estamos quase prontos
+ para partir. O pagamento é de mais 400 tampinhas.}
+{103}{}{Foi mais fácil do que eu esperava. Você volta com a
+ gente? Com certeza mais 400 tampinhas viriam a calhar.}
+{104}{}{Não foi tão ruim. Se quiser voltar com a gente para
+ o Hub, será bem-vindo. Pagamos mais 400 tampinhas.}
+{105}{}{É sempre uma pena perder alguém. O Rutger não vai gostar
+ nada disso, mas a sua ajuda na volta viria a calhar. Tem
+ interesse? O pagamento ainda é de 400 tampinhas.}
+{106}{}{Droga! Odeio perder bons guardas. Temos que tomar mais cuidado
+ na volta. Precisamos dar cobertura uns aos outros. Isso não
+ pode acontecer de novo. Pago mais 400 tampinhas. Topa?}
+{107}{}{Você pode voltar para o Hub com a gente? Não posso correr o risco de
+ perder outro guarda. O pagamento é de 400 tampinhas. O que me diz?}
+{108}{}{A sua ajuda na volta viria mesmo a calhar. O Rutger vai me
+ matar, e não sei se consigo sozinho. Se tiver interesse, o
+ pagamento ainda é de 400 tampinhas. Então, o que me diz?}
+{109}{}{Vai ser uma viagem de volta difícil para quem vai sozinho.
+ Você voltaria comigo para o Hub por mais 400 tampinhas?}
+{110}{}{Não acredito que perdemos os outros dois
+ guardas. Rutger e Butch vão comer o meu fígado.}
+{111}{}{Sim.}
+{112}{}{Não.}
+{113}{}{Ug.}
+{114}{}{Ótimo. Vamos.}
+{115}{}{O quê, está com medo?}
+{116}{}{Ah, você vai perder a ação.}
+{117}{}{Tudo bem. Com certeza conseguimos voltar sem problemas.
+ Obrigado por ajudar todos nós a chegar aqui inteiros.}
+{118}{}{Tudo bem. Eu entendo. Vai ser duro com
+ um guarda só, mas a gente consegue.}
+{119}{}{Ahn, tá. Com certeza consigo sozinho.}
+{120}{}{Tudo bem com você? A viagem deve ter sido mais dura para você do que pensei.}
+{121}{}{Você se drogou?}
+{122}{}{Talvez eu não queira você na minha caravana.}
+{123}{}{Então, mudou de ideia? Quer o trabalho?}
+{124}{}{Sim.}
+{125}{}{Não.}
+{126}{}{Ru?}
+{127}{}{Dinheiro fácil. Então, quer voltar com a gente para o Hub? O
+ pagamento é igual nos dois sentidos; mas o perigo também.}
+{128}{}{Então, topa mais 600 tampinhas? Tenho que voltar
+ para o Hub. Tomara que seja outra viagem fácil.}
+{129}{}{Eu sabia que você voltaria com a gente.
+ São 600 tampinhas de novo. Tem interesse?}
+{130}{}{Odeio perder alguém assim; é por isso que pagamos tão bem.
+ Esta rota é perigosa. Bom, o Demetre espera a gente de volta
+ logo. O pagamento é o mesmo. Quer voltar com a gente?}
+{131}{}{Quer mais ação? Desta vez não vamos levar nem um arranhão!
+ Pago 600 tampinhas pela viagem de volta ao Hub.}
+{132}{}{Eu sei. É uma pena perder alguém, mas pelo
+ menos foi em combate. Topa mais uma? Vamos
+ voltar para o Hub. Pago 600 tampinhas de novo.}
+{133}{}{Droga, não acredito que perdemos os dois guardas. O Demetre
+ vai ficar furioso. O pagamento é o mesmo, mas vou voltar
+ logo. Então, o que me diz? Você e eu quebrando umas caras?}
+{134}{}{Isso, sim, foi uma luta, pena pelos outros dois. O Demetre não vai
+ gostar dessas perdas, mas pelo menos chegamos. Você vai me acompanhar
+ de volta ao Hub? O pagamento, claro, é de 600 tampinhas.}
+{135}{}{Adoro o gosto da batalha, mas odeio perder meus soldados. Acha que
+ você e eu damos conta deles de novo? Vou partir logo... o único
+ porém é que o pagamento é o mesmo. Desculpe, sem compensação.}
+{136}{}{Mug.}
+{137}{}{Tá. Com certeza voltamos numa boa.}
+{138}{}{Só preciso mesmo de um guarda.}
+{139}{}{Ah, dou conta de todos sozinho.}
+{140}{}{Ah, você voltou! Então quer o trabalho, certo?}
+{141}{}{Arg.}
+{142}{}{Ora, olá. Procurando trabalho? Precisamos de alguém para ajudar a proteger
+ as nossas caravanas na volta para o Hub. O pagamento é de 400 tampinhas.}
+{143}{}{Certo.}
+{144}{}{Não, valeu.}
+{145}{}{Zuk.}
+{146}{}{Ora, olá. Procurando trabalho? Precisamos de alguém para ajudar a
+ proteger as nossas caravanas na volta para o Hub. O pagamento é de 600
+ tampinhas, mas fique sabendo que a viagem costuma ser bem perigosa.}
+{147}{}{Claro.}
+{148}{}{Yek.}
+{149}{}{Avise se mudar de ideia. Partimos às 14 horas.}
+{150}{}{Desculpe, você não parece em condições de trabalhar na caravana.}
+{151}{}{Se você não consegue falar direito, não posso contratar você.}
+{152}{}{Se quer um trabalho, largue as drogas.}
+{153}{}{Mudou de ideia sobre o trabalho?}
+{154}{}{Sim. Aceito o trabalho.}
+{155}{}{Lum?}
+{156}{}{Aqui está o seu pagamento. Avise se for voltar com a gente.}

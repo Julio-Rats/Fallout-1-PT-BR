@@ -1,0 +1,25 @@
+{100}{}{Você vê um guarda Paladino.}
+{101}{}{Psiu, viu algum bom negócio?}
+{102}{}{Desculpe, estou de serviço. Agora não posso falar.}
+{103}{}{Que belo dia. Espero que não haja nenhum ataque hoje.}
+{104}{}{Alguns desses mercadores das Caravanas são meio estranhos.}
+{105}{}{Bom dia.}
+{106}{}{Oi, que beleza, hein?}
+{107}{}{Saudações, iniciado.}
+{108}{}{Se tiver perguntas sobre a nossa ordem,
+ fale com o Cabbot, ali perto da porta.}
+{109}{}{É com o Cabbot que você quer falar;
+ é o rapaz jovem perto da porta.}
+{110}{}{Psiu, viu algum bom negócio?}
+{111}{}{Se veio negociar, está falando com a pessoa errada.}
+{112}{}{O quê?}
+{113}{}{Não me incomode, verme.}
+{114}{}{Tenho cara de quem se interessa
+ por algo que você possa oferecer?}
+{115}{}{Hmph. Que audácia.}
+{116}{}{Iniciado, você devia saber que não
+ se incomoda quem está de guarda.}
+{117}{}{Se tiver perguntas sobre a Ordem,
+ fale com o Cabbot, perto da porta.}
+{118}{}{Iniciado, você não devia estar fazendo algo útil?}
+{119}{}{Acho que você não devia estar aqui, estranho.}

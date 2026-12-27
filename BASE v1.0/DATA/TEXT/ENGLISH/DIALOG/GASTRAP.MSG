@@ -1,0 +1,4 @@
+{100}{}{Ih, ferrou.}
+{101}{}{Você dispara uma armadilha de gás e sofre um ponto de dano.}
+{102}{}{Você dispara uma armadilha de gás e sofre }
+{103}{}{ pontos de dano.}

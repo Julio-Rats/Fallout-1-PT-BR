@@ -1,0 +1,12 @@
+{100}{}{Você vê à sua frente a mesa de Dados de apostas baixas. Custa $20 para jogar.}
+{101}{}{Você tirou 7. Você ganhou!!}
+{102}{}{Você tirou dois uns. Você perdeu.}
+{103}{}{Você tirou }
+{104}{}{! Você ganhou!!}
+{105}{}{Você tirou }
+{106}{}{. Você perdeu.}
+{107}{}{Você tirou }
+{108}{}{ antes de repetir o seu ponto. Você perdeu.}
+{109}{}{Você repetiu o seu ponto. Você ganhou.}
+{110}{}{Você tirou }
+{111}{}{. Este é o seu ponto. Jogando de novo.}

@@ -1,0 +1,115 @@
+{100}{}{Você vê Sinthia, a sedutora garota de programa.}
+{101}{}{Você vê uma mulher curvilínea, fazendo beicinho.}
+{102}{}{Oi, querido, como vai você?}
+{103}{}{Certo. Tchau.}
+{104}{}{Muito bem, mas podia estar melhor.}
+{105}{}{Uhh.}
+{106}{}{Oh, meu bem, eu entendo. Você tem que correr pra casa da
+ mamãe. Bom, volte aqui quando precisar de um carinho!}
+{107}{}{É, docinho, pra você também.}
+{108}{}{Você vai encontrar o que, ou quem, está procurando,
+ querido, e aí vai ficar tudo bem, tenho certeza.}
+{109}{}{Talvez eu possa ajudar com isso.}
+{110}{}{Talvez possa. Quanto você cobra?}
+{111}{}{Eu não deixaria nem o meu cachorro encostar em você.}
+{112}{}{Oh, meu bem, se precisa perguntar... é mais do que você pode
+ pagar. Quem sabe da próxima vez, docinho. A gente se vê por aí.}
+{113}{}{Oh, docinho, isso é simplesmente nojento.}
+{114}{}{Ai, meu Deus, por favor, me ajude.}
+{115}{}{Por favor, não deixe ele me matar.}
+{116}{}{Sou jovem demais pra morrer.}
+{117}{}{Ai, meu Deus, sou bonita demais pra morrer.}
+{118}{}{Obrigada pelo que você fez. Ninguém
+ nunca cuidou de mim assim.}
+{119}{}{Eu posso cuidar muito bem de você mais tarde.}
+{120}{}{De nada.}
+{121}{}{Unh.}
+{122}{}{Obrigado(a) mais uma vez.}
+{123}{}{Você só pensa nisso? Nossa. Tem cada um.}
+{124}{}{Quer dizer, o meu chefe nem mandou uns capangas pra ajudar.
+ Com toda a grana que eu ganho praquele traste, era de se
+ esperar que ele ao menos cumprisse a parte dele no trato.}
+{125}{}{Quem é o seu chefe?}
+{126}{}{Que trato?}
+{127}{}{O Gizmo, claro. Ele controla todo o pecado desta cidade.
+ O Killian com certeza não ia tolerar a mim nem gente
+ como eu. Se eu não ganhasse uma montanha de dinheiro
+ pro Giz, teria que fazer outras coisas com ele.}
+{128}{}{E, querido, só de pensar nisso
+ o meu estômago embrulha.}
+{129}{}{O que mais o Gizmo controla?}
+{130}{}{Você devia largar isso e seguir com a sua vida.}
+{131}{}{Nem me fale. Mas o que mais eu posso fazer? Parece
+ que a minha vida foi planejada por outra pessoa.
+ Paciência. Uma garota tem que ganhar a vida.}
+{132}{}{Mas, docinho, desta vez é de graça.}
+{133}{}{Obrigada de novo, querida. Nós, mulheres, temos que nos apoiar.}
+{134}{}{Quase tudo de ruim que uma pessoa pode fazer
+ nesta cidade. Ele é dono do Cassino. Manda em
+ mim, em outras garotas e até em umas criancinhas.
+ Ouvi dizer que está tentando tomar o bar.}
+{135}{}{Fique longe dele, tá? Vá por mim, ele
+ não é o tipo de protetor que quer que
+ você pense que é. Fique longe.}
+{136}{}{O Giz quer dar um jeito no Killian, se é que você me entende.}
+{137}{}{Ora, querido, eu cuido dos homens, e eles cuidam de mim
+ em troca. O Gizmo fica com 25%, e eu, em tese, fico com a
+ proteção dele. Você viu como isso funcionou bem, né?"}
+{138}{}{O que mais o Gizmo controla?}
+{139}{}{Você sente vontade de fazer outra visita à Sinthia.}
+{140}{}{Talvez a Sinthia queira companhia...}
+{141}{}{Seu merda! Você matou ele! Por que teve que matar ele? Seu desgraçado!
+ Não acredito que você matou ele. Tudo o que ele queria era alguém
+ pra conversar. Você não dá a mínima pra vida humana, né?}
+{142}{}{Sua merda! Você matou ele! Por que teve que matar ele? Sua desgraçada!
+ Não acredito que você matou ele. Tudo o que ele queria era alguém
+ pra conversar. Você não dá a mínima pra vida humana, né?}
+{143}{}{Suma já do meu quarto!}
+{144}{}{Você matou ele! Não acredito que você matou ele.
+ Tudo o que ele queria era alguém pra conversar...}
+{145}{}{Ele não tá morto. Só vai acordar
+ com uma baita dor de cabeça.}
+{146}{}{Hnnn.}
+{147}{}{É, tanto faz. Suma já do meu quarto!}
+{148}{}{Ah, desculpe. Achei que ele estivesse morto. Achei que você tivesse matado
+ ele. Ele não é um cara tão ruim, no fim das contas. Só um pouco solitário.}
+{149}{}{Problema nenhum.}
+{150}{}{Você de novo. Em que posso ajudar desta vez?}
+{151}{}{Só passei para ver como você está.}
+{152}{}{Tenho $40, se você tiver dez minutos.}
+{153}{}{Preciso de mais informações sobre o seu chefe.}
+{154}{}{Ah, querido, acho que não. Imagine
+ como sairiam as crianças.}
+{155}{}{Estou bem, graças a você, docinho.}
+{156}{}{O que você quer saber? Mas seja breve,
+ querido, tô em horário de trabalho.}
+{157}{}{Quantos guardas ele tem?}
+{158}{}{Onde ele esconde o dinheiro?}
+{159}{}{Ele tem algum ponto fraco?}
+{160}{}{Valeu, boneca, mas não preciso saber de mais nada.}
+{161}{}{Hmm. Conheço uns oito, pessoalmente, se é que
+ você me entende. Acho que ele tem mais uns dez.}
+{162}{}{Dinheiro? Como eu vou saber? Ele só pega o meu dinheiro,
+ não me mostra o dele. Eu diria que fica no quarto dele,
+ mas, pelo que sei, ele pode guardar onde o sol não bate.
+ E, no caso do Giz, esse lugar é bem grande.}
+{163}{}{Só que ele acha que não tem nenhum. Bom, isso e o fato
+ de ser um gordo relaxado que mal consegue se mexer. Os
+ guardas têm que ajudar ele a andar por aí. E, mesmo
+ assim, precisam usar um triciclozinho. Heh heh.}
+{164}{}{Docinho, você tem um encontro.}
+{165}{}{Claro, querido, pra você.}
+{166}{}{Vou fazer você se divertir.}
+{167}{}{Querido, você precisa de mais dinheiro. Eu gosto de
+ você e tal, mas uma garota tem que ganhar a vida.}
+{168}{}{Eu me reservo o direito de recusar a entrada,
+ e, querido, você não chega nem perto de mim!}
+{169}{}{Sinthia está dormindo.}
+{170}{}{Sinthia está ocupada.}
+{171}{}{Sinthia se recusa a falar com você.}
+{172}{}{Desculpe, querido, não atendo aberrações.}
+{173}{}{Leve o seu dinheiro, a sua marra e o seu pinto pequeno pra outro lugar!}
+{174}{}{Ai, meu Deus, alguém me ajude!}
+{175}{}{Você ganha }
+{176}{}{ de experiência por conseguir resgatar Sinthia.}
+{177}{}{Os guardas retiram o saqueador enquanto ele está inconsciente.}

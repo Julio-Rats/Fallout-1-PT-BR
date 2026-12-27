@@ -1,0 +1,37 @@
+# Guards are all Male. They are akin to mercenaries. brief of words and very aburpt.
+# they have a general attitude of don't bother me.
+
+{100}{}{Você vê um dos guardas de Hightower.}
+{101}{}{É melhor ir embora. Daren Hightower não recebe visitas.}
+{102}{}{A sua companhia não é desejada.}
+{103}{}{Saia!}
+{104}{}{Você não pode ficar aqui.}
+{105}{}{Vá embora, ou vai se arrepender.}
+{106}{}{Esta casa não é para gente da sua laia.}
+# "You are not permitted to enter the house."
+
+{107}{}{Mas o que... Peguem!}
+{108}{}{Você cometeu um grande erro ao entrar aqui!}
+{109}{}{O que você está fazendo aqui? Você já era.}
+# "You're dead meat" == "i'm going to kill you"
+
+{110}{}{Mmmm, parece bom.}
+# refering to food
+
+{111}{}{Isso é cheiro de brahmin?}
+# Brahmin is an animal akin to a 2 headed cow. consider Male
+
+{112}{}{Injeta isso na minha veia!}
+# referring to getting more alcohol
+
+{113}{}{Tem alguma coisa na geladeira?}
+# fridge == refridgerator
+
+{114}{}{Vai demorar muito?}
+# referring to dinner
+
+{115}{}{Estou com fome.}
+{116}{}{Já está quase pronto?}
+# referring to dinner.
+
+{117}{}{Vou desmaiar!}

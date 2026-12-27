@@ -1,0 +1,7 @@
+{100}{}{Você começa a subir a escada.}
+{101}{}{Você escorrega da escada e despenca na escuridão
+ abaixo. Cai com um estrondo, mas não sofre dano.}
+{102}{}{Você escorrega da escada e despenca na
+ escuridão abaixo. Cai com um estrondo e sofre }
+{103}{}{ de dano.}
+{104}{}{Você cai da escada perto do chão.}

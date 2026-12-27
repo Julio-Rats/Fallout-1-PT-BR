@@ -1,0 +1,76 @@
+{100}{}{Você vê um garoto magro e desleixado.}
+{101}{}{Acho que eu não devia falar com você. Vai embora.}
+{102}{}{Por que você está com uma arma na mão? A gente não tem nada, nem peixe!}
+{103}{}{Oi. O que cê quer?}
+{104}{}{Como vai a pesca?}
+{105}{}{Meus suprimentos estão acabando...}
+{106}{}{Viu algo estranho ultimamente?}
+{107}{}{Quer ouvir as minhas aventuras nas cavernas dos Radscorpions?}
+{108}{}{Runk!}
+{109}{}{Oi. Não é você que anda por aí ajudando as pessoas? Deve
+ ter um monte de histórias interessantes para contar!}
+{110}{}{De onde você vem?}
+{111}{}{Oi. Pelo visto, você não é burro a ponto de pescar aqui. E aí?}
+{112}{}{Não sei direito. Meu pai e eu andamos pelo deserto há tanto
+ tempo. A gente tinha um amigo, um caçador de escorpiões, mas
+ ele ficou doido e tivemos que matar ele, e aí a gente...}
+{113}{}{Hmmm, talvez eu não devesse falar disso.}
+{114}{}{Fale sobre o seu pai.}
+{115}{}{E os escorpiões?}
+{116}{}{É uma droga. Desculpe, eu não devia usar a palavra 'droga'. Meu pai acha que
+ quem fala 'droga' o tempo todo ou é um simplório sem cérebro, ou um fracassado
+ que não sabe se expressar. Ele vive tentando parecer inteligente.}
+{117}{}{Eu concordo com o seu pai.}
+{118}{}{Desculpe. Não é comigo que você tem que falar sobre suprimentos.}
+{119}{}{Eu vi uma coisa enorme, tipo uma aranha gigante com duas cabeças, e
+ uma delas parecia humana. Meu pai acha que eu peguei radiação demais.
+ Sei lá. Água contaminada faz coisas esquisitas com o cérebro.}
+{120}{}{É? Tipo o quê?}
+{121}{}{O que é um runk?}
+{122}{}{Claro!}
+{123}{}{O pior de caçar Radscorpions é esperar que
+ eles cheguem a um bom lugar para a emboscada.}
+{124}{}{O pior de caçar Radscorpions é correr
+ atrás deles depois que fogem!}
+{125}{}{O pior de caçar Radscorpions é
+ levar uma ferroada na cara.}
+{126}{}{É. Você já ouviu a dos saqueadores que caíram no ninho de
+ Radscorpions e foram picados e picados e comidos vivos,
+ menos aquele que fugiu com metade da cara mastigada?!}
+{127}{}{Cara, essa foi boa!}
+{128}{}{Bom, ele é meio barulhento e chato, e não sei se é meu pai
+ de verdade. Acho que ele me roubou quando eu era bebê. Mas
+ ele me dá comida quase sempre, então acho que gosto dele.}
+{129}{}{São grandes e nojentos, e estão ficando fora de controle.
+ Meu pai disse que antes havia heróis que andavam pelo deserto
+ acabando com eles, mas acho que a maioria já morreu.}
+{130}{}{Que tipo de heróis?}
+{131}{}{É, os adultos sempre concordam uns com os outros. É muito idiota.}
+{132}{}{O Big Henry vinha com a gente, e ele era melhor que meu pai e eu, até
+ ficar louco e tentar me estrangular. Meu pai teve que atirar nele!}
+{133}{}{O seu pai atira bem?}
+{134}{}{Quem é Big Henry?}
+{135}{}{Nossa, parece ótimo! Mas é melhor eu voltar a pescar, ou a
+ gente vai ficar com tanta fome que vai ter que comer você!}
+{136}{}{Um monte de heróis. O cara que fundou a Irmandade do Aço, Roger
+ Maxim, era um ótimo matador de escorpiões. Quando eu crescer,
+ vou descobrir onde eles ficam e entrar para a Irmandade!}
+{137}{}{Parece bom.}
+{138}{}{É muito difícil entrar para a Irmandade. E a viagem é longa e perigosa.}
+{139}{}{Acho que ele é bom. Na verdade, já vi ele acertar um Radscorpion
+ bem no meio dos olhos a sessenta metros, mas foi pura sorte.}
+{140}{}{Era um cara lá do sul. Um tipo de saqueador que tentava viver
+ da terra, não das pessoas. Era muito gente boa, mas às vezes
+ ficava doido, e uma vez ele... ahn... não importa.}
+{141}{}{É. Vou ser um he-rói, igualzinho a ele. Pode apostar!}
+{142}{}{Você acha que viver assim é fácil? Não tenho medo de
+ dureza, e nada aqui fora é seguro, então não vou desistir.
+ Só preciso ter idade para me virar por conta própria.}
+{143}{}{E a batalha entre um Radscorpion e um homem?}
+{144}{}{Só umas doze vezes...}
+{145}{}{Ahn, sim, senhor.}
+{146}{}{Acho que desta vez vou pegar um resfriado...}
+{147}{}{Anda logo! Estou morrendo de fome!}
+{148}{}{Faz tanto tempo que você não pega
+ nada que até esqueci o gosto.}
+{149}{}{Pai, você ouviu alguma coisa?...}

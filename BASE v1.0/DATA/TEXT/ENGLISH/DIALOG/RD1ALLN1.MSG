@@ -1,0 +1,32 @@
+{100}{}{Você vê Mitch, o gerente da Loja All-In-One.}
+{101}{}{Procurando alguma coisa?}
+{102}{}{O que você procura hoje?}
+{103}{}{Em que posso ajudar?}
+{104}{}{Tenho de tudo, do que você precisa?}
+{105}{}{Precisa de suprimentos?}
+{106}{}{Quer comprar?}
+{107}{}{O que vai ser?}
+{108}{}{Tem algo bom para trocar?}
+{109}{}{O que cê tem aí?}
+{110}{}{Me faça uma oferta.}
+{111}{}{Faço um bom preço para você.}
+{112}{}{Volte sempre.}
+{113}{}{Obrigado, até breve.}
+{114}{}{Tchau.}
+{115}{}{Cuidado com a carteira.}
+{116}{}{Se precisar de alguma coisa, é só me avisar.}
+{117}{}{Cuidado onde pisa.}
+{118}{}{Se achar algo bom, traga para cá.}
+{119}{}{Apareça mais vezes.}
+{120}{}{Eu tenho tudo do bom.}
+{121}{}{O quê?}
+{122}{}{Quem manda aqui é o Mitch, não eu.}
+{123}{}{Vou para o Falcão quando sair daqui!}
+{124}{}{Fique longe de encrenca.}
+{125}{}{Cuidado.}
+{126}{}{Tá olhando pra mim?}
+{127}{}{É melhor eu não pegar você roubando.}
+{128}{}{Boas-vindas à Loja All-In-One.}
+{129}{}{Compre alguma coisa logo!}
+{130}{}{Está tentando arrumar encrenca?}
+{131}{}{Estamos fechados.}

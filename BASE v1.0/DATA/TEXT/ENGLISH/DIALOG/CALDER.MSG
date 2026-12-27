@@ -1,0 +1,118 @@
+{100}{}{Você vê um adolescente.}
+{101}{}{Você! Foi você! Quando eu crescer, vou te pegar!
+ Vou te caçar e te matar! Você matou todos eles!
+ Tooooodos! [Soluços incontroláveis].}
+{102}{}{Era o único jeito. O único jeito de detê-los.}
+{103}{}{Como diabos você sobreviveu à bomba nuclear?}
+{104}{}{É mentira, garoto. Não fui eu!}
+{105}{}{É melhor procurar um médico, garoto. Você está doente por causa da radiação.}
+{106}{}{Sabe, garoto, não preciso de um valentão tentando me apagar daqui a vinte anos. Diga boa-noite, pirralho.}
+{107}{}{Eu ouvi falar de você. Você anda pelo deserto matando crianças! Socorro! Nightkin!}
+{108}{}{Você está enganado, criança. Eu sou do bem.}
+{109}{}{É, e, se não calar a boca, você não vai viver o bastante para ter pesadelos.}
+{110}{}{Não vim aqui incomodar você, garoto, então fique quieto.}
+{111}{}{Mim faz o quê? Eles não só homem pequeno?}
+{112}{}{Tá. Vou ficar quieto. Mas espero que os Nightkin te peguem!}
+{113}{}{Nightkin! Nightkin!}
+{114}{}{Talvez tenha sido outra pessoa. Mas, se foi você, um dia, quando eu crescer, vou te achar e você vai pagar!}
+{115}{}{Olá, senhor. Precisa de uma flor de meditação?}
+{116}{}{Olá, senhora. Precisa de uma flor de meditação?}
+{117}{}{Criança, aconteceu algo interessante aqui ultimamente?}
+{118}{}{Claro, criança.}
+{119}{}{Agora não.}
+{120}{}{Flor bonita?}
+{121}{}{Tire esse mato da minha cara, seu pirralho!}
+{122}{}{Ouvi dizer que o Padre Morpheus recebeu a visita do Mestre em pessoa. Ele está bem feliz agora.}
+{123}{}{Mais alguma coisa?}
+{124}{}{Aposto que sim.}
+{125}{}{Agora não.}
+{126}{}{Flor bonita?}
+{127}{}{Tire esse mato da minha cara, seu pirralho!}
+{128}{}{O Padre Lasher diz que tenho que manter minha boca grande fechada. Ele não é nada divertido!}
+{129}{}{Vamos, garoto. Com certeza você viu alguma coisa!}
+{130}{}{Padre Lasher?}
+{131}{}{Diversão bom.}
+{132}{}{Parece que ele e eu temos muito em comum.}
+{133}{}{Que ótimo! Que o Mestre abençoe você. [Ele lhe entrega uma flor.]}
+{134}{}{Ah! Você não tem graça. Talvez eu devesse contar aos Nightkin sobre você!}
+{135}{}{Os Nightkin são meus amigos.}
+{136}{}{Você é novo demais para entender o quanto eu posso ser divertido.}
+{137}{}{Vá em frente. E eu conto a eles sobre você.}
+{138}{}{Se começar a falar de mim para alguém, garoto, você morre!}
+{139}{}{É, sim. Eu mesmo colhi em um bosque do outro lado da cidade. Bom, foi um prazer conhecer você. Que o Mestre abençoe você.}
+{140}{}{O que foi que eu fiz? O que foi que eu fiz?!}
+{141}{}{Tem certeza de que não quer uma flor?}
+{142}{}{Eu aceito se você me contar o que está acontecendo por aqui.}
+{143}{}{Tudo bem. Eu aceito.}
+{144}{}{Desculpe, garoto. Não sou do tipo que gosta de flores.}
+{145}{}{Desculpe, garoto. Você é novo demais para me dar flores.}
+{146}{}{Sei lá. Por que a pergunta?}
+{147}{}{Isso eu não posso contar! Os Nightkin me comeriam!}
+{148}{}{Ele é meu professor. Diz que cada chibatada que levamos nos deixa mais perto do Mestre!}
+{149}{}{Que homem encantador. Precisamos mesmo conversar.}
+{150}{}{Não acredite nele, garoto.}
+{151}{}{Cadê esse desgraçado? Vou matá-lo.}
+{152}{}{Professor? Para que professor?}
+{153}{}{E você ainda não aprendeu a hora de calar a boca? Você deve ter estrume na cabeça, garoto.}
+{154}{}{Ahn, tchau!}
+{155}{}{É. É mesmo. Bom, adeus... ahn... que o Mestre abençoe você!}
+{156}{}{Mas os Nightkin gostam de mim! Eles me disseram que, se alguém me incomodasse, eles matavam a pessoa. Toma essa!}
+{157}{}{Ouvi dizer que tem uma passagem secreta por aqui,
+ mas ainda não achei. Dizem que é muito perigosa.
+ Só Morpheus e os Nightkin podem entrar lá. Bom,
+ é melhor eu ir. Louvado seja o Mestre!}
+{158}{}{Que pena. Que o Mestre abençoe você mesmo assim.}
+{159}{}{Por favor, não conte a ele que eu disse alguma coisa! Por favor!}
+{160}{}{Não se preocupe. Quando eu acabar com ele, ele não vai se lembrar de nada.}
+{161}{}{Não vou contar. Prometo.}
+{162}{}{Cuide da sua vida, garoto.}
+{163}{}{Rar! O que você falar?}
+{164}{}{A vida é dura. Aprenda a aguentar, garoto, e pare de choramingar.}
+{165}{}{Mas eu preciso! Preciso! Descrença é dor!}
+{166}{}{Por favor, não! Ele me ama! É o único que me ama.}
+{167}{}{Tudo bem, acho. Que o Mestre abençoe você. Tchau.}
+{168}{}{Obrigado! Ah, obrigado! Que o Mestre abençoe você. Tchau.}
+{169}{}{Tá, eu vou... (snif) Talvez o Padre Lasher seja mais bonzinho comigo depois que o Mestre dominar o mundo.}
+{171}{}{E quando o Mestre vai dominar o mundo?}
+{172}{}{Conte mais sobre isso, garoto.}
+{173}{}{Não vai, não. Vai piorar. Mas, se você for esperto, vire o preferido dele, e ele vai deixar você torturar as crianças novas que chegarem.}
+{174}{}{Ugh! Mim gostar de bondade.}
+{175}{}{Em breve, ou é o que me dizem. Vamos ter paz e unidade, e a Chama Sagrada será acesa. E talvez o Padre Morpheus também não seja mais tão barulhento.}
+{176}{}{Mais alguma coisa?}
+{177}{}{Padre Morpheus?}
+{178}{}{Barulho ruim!}
+{179}{}{Ahn, eu não sei muita coisa, de verdade. Juro. Bendito seja o Mestre! Tchau!}
+{180}{}{Oi. Como vai?}
+{181}{}{Bem, garoto. Quais são as boas novas?}
+{182}{}{Bem. E aí, tem alguma fofoca para o seu velho amigo?}
+{183}{}{Muito bem. E você?}
+{184}{}{Sei lá. Tédio.}
+{185}{}{Estou péssimo. Sabe há quanto tempo eu não mato nada?}
+{186}{}{Ahn, olá.}
+{187}{}{Olá, garoto. Pode me dizer que lugar é este?}
+{188}{}{Oi, garoto. O que você está fazendo neste lugar?}
+{189}{}{Oi, garoto. Como vai?}
+{190}{}{Sai da minha frente, pirralho, ou eu transformo você em um cinto!}
+{191}{}{Olá? Rima com panela! Engraçado!}
+{192}{}{Esta é a Catedral dos Filhos da Catedral. Não
+ sei por que dizem Catedral duas vezes. A gente
+ adora o Mestre e grita um monte sobre Paz e
+ Unidade. Parece meio bobo, mas o Mestre é muito
+ esperto, então acho que deve estar certo.}
+{193}{}{Fale mais sobre o Mestre.}
+{194}{}{Também acho bobo. O que você está fazendo aqui?}
+{195}{}{Não fale assim dos mais velhos, tá?}
+{196}{}{Que tipo de idiota com lavagem cerebral é você? Vai crescer e virar um desses zumbis! Eu devia matar você agora!}
+{197}{}{Eu distribuo flores. Cada pétala é paz, e o caule é unidade. Ou as pétalas são a unidade e o caule, a paz? Ah, não, não me lembro! Você quer uma?}
+{198}{}{Aceito uma se você me contar o que está acontecendo por aqui.}
+{199}{}{Claro.}
+{200}{}{Não, obrigado(a).}
+{201}{}{Que se dane a paz. Que se dane a unidade. E tire essa flor da minha cara!}
+{202}{}{O Padre Lasher diz que eu não devo falar com estranhos... até termos a Unidade, claro; aí ninguém mais vai ser estranho. Tchau!}
+{203}{}{Estou bem. Pelo menos até a próxima lição do Padre Lasher.}
+{204}{}{Talvez, se você estudasse mais, as lições não fossem tão ruins.}
+{205}{}{Fale mais sobre o Padre Lasher.}
+{206}{}{Que tipo de lição?}
+{207}{}{Pare de choramingar, seu pirralho, e agradeça por alguém se dar ao trabalho de ensinar você!}
+{208}{}{Eu nunca faço nada direito! Nunca!}
+{209}{}{[concluído]}

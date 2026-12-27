@@ -1,0 +1,11 @@
+{100}{}{Você vê um computador muito avançado da Irmandade.}
+{101}{}{O seu acesso a este terminal foi negado.}
+{102}{}{A aula termina em seis horas. Você sente um grande cansaço.}
+{103}{}{Você já absorveu tudo o que podia.}
+{200}{}{Você vê um computador. Vê uns pedaços que podem ser carne humana.}
+{201}{}{Você mexe no computador por um momento, mas não
+ consegue passar pelo sistema de segurança.}
+{202}{}{Este computador está funcionando perfeitamente.}
+{203}{}{Você encontra um arquivo de dados interessante sobre uma base secreta a noroeste.}
+{204}{}{Você ganha }
+{205}{}{ pontos de experiência por invadir este computador.}

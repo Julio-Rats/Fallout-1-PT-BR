@@ -1,0 +1,8 @@
+{100}{}{Este computador purifica a água da Vault.}
+{101}{}{O computador de água é inútil sem o chip
+ de controle de purificação, que não tem
+ conserto. Você vai precisar de outro.}
+{102}{}{Você mexe no computador, mas não
+ descobre mais nada sobre ele.}
+{103}{}{Este troço tem um monte de luzes piscando.}
+{104}{}{Com o chip novo, o computador parece estar funcionando bem.}

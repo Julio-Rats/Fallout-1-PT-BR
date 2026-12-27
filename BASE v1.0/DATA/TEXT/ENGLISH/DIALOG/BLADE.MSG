@@ -1,0 +1,16 @@
+{100}{}{Você vê um membro dos Blades.}
+{101}{}{Oi.}
+{102}{}{Olá.}
+{103}{}{Tenha um bom dia.}
+{104}{}{Que tempo bom está fazendo hoje.}
+{105}{}{Será que vai chover?}
+{106}{}{Você já viu a chuva brilhar?}
+{107}{}{Tenho que voltar ao trabalho.}
+{108}{}{Não recebemos muita gente de fora por aqui.}
+{109}{}{Tenho que ir.}
+{110}{}{Até mais.}
+{111}{}{Bom dia.}
+{112}{}{Valeu pela ajuda.}
+{113}{}{Não vamos esquecer você.}
+{114}{}{É bom ter você do nosso lado.}
+{115}{}{As coisas vão melhorar agora.}

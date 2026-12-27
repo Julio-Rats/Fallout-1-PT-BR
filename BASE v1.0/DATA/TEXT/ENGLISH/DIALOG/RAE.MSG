@@ -1,0 +1,94 @@
+{100}{}{Você vê Rae.}
+{101}{}{Você vê um supermutante.}
+{102}{}{Aqui não é o seu lugar.}
+{103}{}{(parece confusa e triste) Acredito que é, mas... por que você está aqui?}
+{104}{}{Nem o seu.}
+{105}{}{Ahn... é, sim. O Mestre mandou que eu andasse
+ disfarçado por aí para verificar a nossa segurança.}
+{106}{}{É, sim, vim aqui para matar você.}
+{107}{}{Tá, estou indo embora.}
+{108}{}{Hã.}
+{109}{}{(suspiro) O que você quer agora?}
+{110}{}{Eu me perdi... pode me mostrar como
+ chegar ao Mestre? Preciso matá-lo.}
+{111}{}{Nada. Adeus.}
+{112}{}{Ver como você fica com toda a pele
+ arrancada do corpo, sua escória mutante.}
+{113}{}{O que há de errado com você?}
+{114}{}{minha nossa mãezinha.}
+{115}{}{Estou aqui para... contemplar a unidade do Mestre.}
+{116}{}{É claro. A Unidade traz a paz. Posso perguntar de onde você é?}
+{117}{}{Eu também. Fiz a peregrinação de muito longe
+ para ver o Mestre com os meus próprios olhos.}
+{118}{}{Tenho muito a aprender. Como se consegue uma audiência com o Mestre?}
+{119}{}{Isso eu fiz ontem. Hoje estou contemplando como
+ o Mestre ficaria se eu tocasse fogo nele e assasse
+ marshmallows em cima daquela carcaça podre.}
+{120}{}{Acho que o Mestre é louco.}
+{121}{}{Sou de... outro ...lugar.}
+{122}{}{Que coincidência! Eu também.}
+{123}{}{Onde?}
+{124}{}{Sou de uma Vault... sou humano de linhagem pura.}
+{125}{}{O que foi, você é imbecil?}
+{126}{}{De onde você é?}
+{127}{}{(sussurrando) Sou de uma Vault... sou humano de linhagem pura.}
+{128}{}{Prefiro não dizer. Adeus.}
+{129}{}{De uma pequena aldeia ao norte daqui.}
+{130}{}{Por que eu contaria a você? Você não passa de um lacaio do 'Chefão'.}
+{131}{}{Por que você me contaria isso? Eu devia levar você até o Mestre...}
+{132}{}{Mas não vai}
+{133}{}{Pode tentar.}
+{134}{}{Bom, eu devia enfiar a arma na sua garganta e puxar o gatilho!}
+{135}{}{Por favor, não.}
+{136}{}{Eu sei por que você sente tanta dor.}
+{137}{}{Já vou indo.}
+{138}{}{Você tem razão... se eu ao menos conseguisse clarear as ideias. Há alguma coisa...}
+{139}{}{Eu sei por que você não consegue clarear as ideias.}
+{140}{}{O Mestre impede você de pensar com
+ clareza. Pensar perturba a Unidade.}
+{141}{}{O Mestre é o motivo de você sentir tanta dor.}
+{142}{}{Ei, tive uma ideia... vamos abrir o
+ Mestre ao meio e ver o que tem dentro!!!}
+{143}{}{Me conte! Por favor!!}
+{144}{}{Você também já foi um ser humano. O Mestre mergulhou
+ você no vírus VEF e causou a sua mutação.}
+{145}{}{Desculpe, não posso.}
+{146}{}{Só o Mestre pode contar tudo a você.}
+{147}{}{Só o Mestre pode contar tudo a você. Mas é melhor
+ falar com ele logo, porque estou indo matá-lo.}
+{148}{}{Desculpe, tenho que ir.}
+{149}{}{Eu devia matar você por zombar de mim!}
+{150}{}{Tenho uma ideia melhor... me ajude a destruir
+ o Mestre por ter feito isso com você.}
+{151}{}{Não, você devia matar o Mestre por ter feito isso com você.
+ Estou indo fazer exatamente isso... quer vir comigo?}
+{152}{}{Por quê? Não fui eu que transformei você em mutante!}
+{153}{}{Pode tentar.}
+{154}{}{Não, valeu. Tchau!}
+{155}{}{Vamos torcer a cabeça dele até os olhos saltarem.}
+{156}{}{Você nunca vai matar o Mestre. Ele não pode morrer.}
+{157}{}{Você tem razão. É melhor eu sair daqui.}
+{158}{}{É o que vamos ver.}
+{159}{}{Hmmm. Como será que ele vai continuar vivo quando a Unidade dele for destruída...}
+{160}{}{Não pode ser... o Mestre... protege... unifica...}
+{161}{}{Bom, você é um exemplo vivo de 'unificação'.
+ Eu sei, já vi o processo. Vim impedir o
+ Mestre de 'unificar' mais alguém.}
+{162}{}{Como é a sensação de ter proteção e unificação?}
+{163}{}{É, ele se protege controlando todos os outros.}
+{164}{}{Já chega disso. Adeus.}
+{165}{}{Saia agora, ou serei forçada a cuidar de você.}
+{166}{}{AAAUGH!!! (Segura a cabeça, com dor e confusão) Eu... não consigo...}
+{167}{}{Isso mesmo, o seu amigo Mestre tirou tudo o que você
+ tinha neste mundo, inclusive a sua humanidade.}
+{168}{}{Você sabe que é verdade... é por isso que sente tanta confusão. Você está
+ lutando contra a mutação. Me ajude a vingar você, destruindo o Mestre!}
+{169}{}{Claro que consegue. Vamos lá, vamos matar o Mestre, vai ser divertido.}  
+{170}{}{É melhor eu ir embora.}
+{171}{}{Lamento que você sinta tanta dor, mas a culpa é do Mestre.}
+{172}{}{Vou arrancar o olho dele!! Vou arrancar aquela cabecinha gosmenta
+ dos cabos!!!! Você, ...saia daqui... Eu cuido do Mestre.}
+{173}{}{Ótimo!!}
+{174}{}{Obrigado(a) pela oferta, mas eu mesmo
+ gostaria de fazer o serviço. Quer ajudar?}
+{175}{}{Vou ficar aqui. Tenho uns assuntos pendentes.}

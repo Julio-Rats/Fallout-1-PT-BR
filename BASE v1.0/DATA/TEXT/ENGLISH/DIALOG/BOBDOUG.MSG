@@ -1,0 +1,5 @@
+{100}{}{Você vê um Cavaleiro.}
+{101}{}{A sala de estudos fica logo ali,
+ se é isso que você procura.}
+{102}{}{Você se perdeu? A sala de estudos fica logo ali.}
+{103}{}{O laboratório médico fica logo depois da esquina.}

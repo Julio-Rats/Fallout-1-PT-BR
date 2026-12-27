@@ -1,0 +1,38 @@
+{100}{}{Ei!}
+{101}{}{Nada de armas aqui dentro!}
+{102}{}{Cuidado!}
+{103}{}{Peguem!}
+{104}{}{Pare de andar de fininho por aí!}
+{105}{}{Nada de andar de fininho aqui dentro!}
+{106}{}{Ei, você! Pare de tentar se esconder ou caia fora!}
+{107}{}{O quê?}
+{108}{}{Ei, posso fazer umas perguntas?}
+{109}{}{Você tem umas tampinhas sobrando?}
+{110}{}{Deixa pra lá, desculpe.}
+{111}{}{Uuuh?}
+{112}{}{Estou de serviço. Seja breve.}
+{113}{}{Não. Vá embora.}
+{114}{}{Você pode me falar do seu chefe?}
+{115}{}{O que mais tem nesta cidade?}
+{116}{}{Qual é, você é burro? Vá embora.}
+{117}{}{Não. Vá mendigar em outro lugar.}
+{118}{}{Cai fora.}
+{119}{}{Não precisamos de pobretões aqui.}
+{120}{}{Gizmo é um homem justo. O pagamento é bom, o trabalho
+ é fácil. Não arrume confusão e todo mundo fica feliz.}
+{121}{}{Vá tomar umas no Skum Pitt. A bebida é boa.
+ Abre às quatro. Agora me deixe em paz.}
+{122}{}{Por que não vai fazer compras no Killian? A loja
+ dele fica a sudeste daqui. Agora dê o fora.}
+{123}{}{Fale com os crupiês.}
+{124}{}{Ei, se quiser se divertir um pouco, passe na Crash
+ House e pergunte pela Sinthia. Ela vale a pena.}
+{125}{}{Nada de trapaça.}
+{126}{}{Devedores serão fuzilados.}
+{127}{}{Puxa, que dor no pescoço.}
+{128}{}{Este trabalho é um osso duro de roer.}
+{129}{}{Adoro este lugar.}
+{130}{}{Acho que vou visitar a Sinthia hoje à noite.}
+{131}{}{Dá o fora daqui, seu imbecil.}
+{132}{}{Nada de armas aqui dentro!}
+{133}{}{Ei! Você! Guarde essa arma!}

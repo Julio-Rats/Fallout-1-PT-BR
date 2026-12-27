@@ -1,4 +1,4 @@
-+{100}{}{Você vê uma pia.}
-{101}{}{Você lava suas mãos.}
-{102}{}{Você lava suas }
-{103}{}{. Está um pouco mais limpo.}
+{100}{}{Você vê uma pia.}
+{101}{}{Você lava as mãos.}
+{102}{}{Você lava: }
+{103}{}{. A sujeira diminuiu um pouco.}

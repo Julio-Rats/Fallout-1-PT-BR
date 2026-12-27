@@ -1,0 +1,25 @@
+{100}{}{Você vê um homem alegre, de cabelo bem curto.}
+{101}{}{Você vê o comerciante da cidade, Tine.}
+{102}{}{Não aparecem muitos estranhos por aqui. O que você quer?}
+{103}{}{Olá, estranho! O que posso fazer por você hoje?}
+{104}{}{Meu nome é }
+{105}{}{.}
+{106}{}{Posso perguntar sobre os mercadores do Hub?}
+{107}{}{Eu gostaria de fazer uns negócios.}
+{108}{}{O que você acha de Adytum?}
+{109}{}{Nadinha.}
+{110}{}{É, eu negocio com eles.}
+{111}{}{Negocio com eles de vez em quando. Na maioria
+ das vezes, vendo balas em troca de comida.}
+{112}{}{Eu sou o Tine. Tem algum negócio a tratar?}
+{113}{}{Prazer em conhecer você. Eu sou o Tine.}
+{114}{}{Foi ótimo negociar com você. Volte sempre.}
+{115}{}{Que seja.}
+{116}{}{Dê notícias!}
+{117}{}{O quê?}
+{118}{}{Olá de novo! Em que posso ajudar?}
+{119}{}{É uma boa cidade. Talvez fosse um pouco mais feliz se os Reguladores
+ não apertassem tanto o cerco. Mas, ei, esse é o jeito deles.}
+{120}{}{Não é uma cidadezinha ruim. O Zimmerman é um homem justo, talvez
+ não o mais esperto. E, claro, temos o Miles, provavelmente o único
+ homem em cem milhas que entende alguma coisa de ciência.}

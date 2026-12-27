@@ -1,0 +1,34 @@
+{100}{}{Um guarda de Junktown.}
+{101}{}{Aqui é Junktown. Um bom lugar para
+ morar, desde que você não nos irrite}
+{102}{}{Cuidado com Gizmo e os capangas dele.}
+{103}{}{Eu gosto do meu chefe.}
+{104}{}{É melhor guardar isso. Junktown é um lugar amigável,
+ meu amigo, e queremos que continue assim.}
+{105}{}{Guardar o quê?}
+{106}{}{Não me diga o que fazer, seu fracassado.}
+{107}{}{Parece justo. Aliás, qual é a lei local sobre armas?}
+{108}{}{Ih, ferrou.}
+{109}{}{A sua arma, idiota. Killian não vai tomar suas armas,
+ mas é melhor mesmo que elas fiquem no coldre.}
+{110}{}{Ah, desculpe.}
+{111}{}{Nem pensar! Não largo meus berros por ninguém!}
+{112}{}{É melhor se comportar, porque essa é a lei, e eu faço
+ cumprir a lei. Guarde a arma, não a saque a não ser em
+ legítima defesa, e você não terá problemas com os guardas.}
+{113}{}{[MAIS]}
+{114}{}{Desobedeça à lei, e devolveremos você à
+ terra devastada sem lei... vivo ou morto.}
+{115}{}{Claro, já que você pediu com jeitinho.}
+{116}{}{Enfie essas leis!}
+{117}{}{Bom, ahn, por mim tudo bem. Mas é melhor tomar cuidado.}
+{118}{}{Então tá. Heh.}
+{119}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, a não
+ ser em legítima defesa. Se você começar uma briga, a culpa
+ é sua. Fora isso, é seu direito andar armado. Só não puxe
+ uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
+{120}{}{Valeu... você também.}
+{121}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
+ você cair de cabeça quando era pequeno. Nada de armas.}
+{122}{}{Dorf!}
+{123}{}{Você ganha 150 pontos de experiência por matar o guarda.}

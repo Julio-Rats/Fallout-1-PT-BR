@@ -1,0 +1,3 @@
+{100}{}{Este interruptor tem um pequeno emissor de rádio e uma célula de energia minúscula. Provavelmente
+ está ligado a um computador de controle em algum lugar, como chave de liga/desliga.}
+{101}{}{O interruptor parece ser algum tipo de transmissor de liga/desliga.}

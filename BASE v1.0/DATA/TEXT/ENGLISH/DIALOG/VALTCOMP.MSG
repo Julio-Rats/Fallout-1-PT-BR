@@ -1,0 +1,6 @@
+{100}{}{Você conseguiria obter mais informações deste
+ terminal com uma abordagem mais científica.}
+{101}{}{Este terminal regula os suprimentos e as funções da
+ Vault e executa tarefas administrativas de rotina.}
+{102}{}{Os terminais deste nível fazem o controle da atmosfera e da
+ temperatura e a manutenção de reserva do laboratório médico.}

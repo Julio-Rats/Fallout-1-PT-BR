@@ -1,0 +1,53 @@
+{100}{}{Você vê Vance.}
+{101}{}{O que posso fazer por você?}
+{102}{}{Eu comprA coisaS.}
+{103}{}{Quem é você?}
+{104}{}{O que acontece neste prédio?}
+{105}{}{Ouvi dizer que você tem o que eu preciso. Dá para arrumar um pouco?}
+{106}{}{Deixa pra lá. Tchau.}
+{107}{}{O meu nome é Vance, e é só o que você precisa saber. Quer alguma coisa?}
+{108}{}{Como eu vou saber, se você não me diz o que está vendendo?}
+{109}{}{Prazer em conhecer você, Vance. O que você tem para vender?}
+{110}{}{Vazio}
+{111}{}{Deixa pra lá. Tchau.}
+{112}{}{Se você ainda não sabe, não devia estar aqui. Agora, saia.}
+{113}{}{EU VOU AONDE EU BEM QUISER! VÁ PRO INFERNO!}
+{114}{}{Tá. Eu saio.}
+{115}{}{Deixa pra lá mesmo! Agora suma daqui!}
+{116}{}{Me obrigue... se conseguir, aberração!}
+{117}{}{Tá, tá... Estou indo.}
+{118}{}{Você parece legal. É isto que eu tenho.}
+{119}{}{<Troca>}
+{120}{}{O que posso fazer por você?}
+{121}{}{quer maiS.}
+{122}{}{Eu gostaria de comprar mais umas coisas.}
+{123}{}{Não gosto de gente da sua laia.}
+{124}{}{Quem são os seus amigos ali?}
+{125}{}{Quem são os seus amigos na sala dos fundos?}
+{126}{}{Só estou passando o tempo.}
+{127}{}{Lamento ouvir isso. Agora, saia.}
+{128}{}{Não!}
+{129}{}{Vou embora.}
+{130}{}{Aqueles são o Justin e o Chad. Estão aqui para garantir que ninguém cause problemas.}
+{131}{}{Parecem dois frouxos.}
+{132}{}{Prazer em conhecer vocês.}
+{133}{}{Só vou ficar um pouco por aqui, se não for problema para vocês.}
+{134}{}{São só uns amigos meus. É só o que você precisa saber. Não faça perguntas demais.}
+{135}{}{Muito bem. O que você tem para vender?}
+{136}{}{Sei o que você faz aqui, e não gosto disso.}
+{137}{}{Só vou ficar um pouco por aqui, se não for problema para vocês.}
+{138}{}{Vamos aos negócios.}
+{139}{}{Tá, o que cê tem aí?}
+{140}{}{Acho que só vou ficar um pouco por aqui.}
+{141}{}{Você não é bem-vindo aqui. Agora suma daqui!}
+{142}{}{Vou mandar você para o Inferno, que é o lugar da sua laia.}
+{143}{}{Desculpe. Com licença.}
+{144}{}{Ei, calma. Foi só um mal-entendido. Vamos conversar.}
+{145}{}{Não quero encrenca, então acho melhor você sair antes que eu faça algo de que você vai se arrepender.}
+{146}{}{nãããããããão!}
+{147}{}{Tááá beeem. Eu vai.}
+{148}{}{Não me importa o que você pensa.}
+{149}{}{Deixa pra lá. Tchau.}
+{150}{}{Não use tudo num lugar só.}
+{151}{}{Obrigado(a).}
+{152}{}{Ug.}

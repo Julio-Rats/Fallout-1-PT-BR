@@ -1,0 +1,27 @@
+{100}{}{Você vê o Gerente Ghoul.}
+{101}{}{O que cê tá fazeno aqui?}
+{102}{}{Buscando os restos do passado futuro.}
+{103}{}{Eu exploro o deserto.}
+{104}{}{O que você tem com isso, cara de verme?}
+{105}{}{Dug-duh.}
+{106}{}{O que cê falô?}
+{107}{}{Nada.}
+{108}{}{Estou procurando tecnologia perdida.}
+{109}{}{Foi o que eu achei que cê falô. Sai da minha casa.}
+{110}{}{Ah, num tem nada disso por aqui. Quem sabe lá
+ no templo ou lá no lugar da água. Vai andano.}
+{111}{}{Ack! Cê num vai explorá nada das
+ minha coisa. Sai! Tô falano sério.}
+{112}{}{Num vem me encará desse jeito. Quem manda aqui sô eu.}
+{113}{}{Ah, é?}
+{114}{}{Vou pegar essa sua cara e enfiar bem no meio do seu...}
+{115}{}{Ack! Tá, eu me rendo. Já vou.}
+{116}{}{Cê num é ninguém pra mandá em mim assim. Toma um pouco disso e enfia!}
+{117}{}{Num quero falá com você.}
+{118}{}{O que você é?}
+{119}{}{Sô um ghoul. Cê nunca viu um ghoul antes?}
+{120}{}{Sim.}
+{121}{}{Não.}
+{122}{}{Deve sê um maricas do subterrâneo. Eles te deixaro 
+ vivo só pra cê vim me enchê. Agora sai da minha casa.}
+{123}{}{Bom, agora já viu. Sai daqui!}

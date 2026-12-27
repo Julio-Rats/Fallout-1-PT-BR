@@ -1,0 +1,79 @@
+{100}{}{Você vê um bêbado.}
+{101}{}{Você vê um cliente.}
+{102}{}{Você vê uma moça muito bonita.}
+{103}{}{Você vê um homem de aparência estranha.}
+{104}{}{Você vê um jogador.}
+{105}{}{Você vê uma mulher, ela parece estar ocupada.}
+{106}{}{Você vê uma mulher.}
+{107}{}{Você vê um homem.}
+{108}{}{Você vê um jogador muito irritado.}
+{109}{}{Você vê um mercenário.}
+{110}{}{Me deixe com as minhas mágoas.}
+{111}{}{Cê é o meu melhor amigo.}
+{112}{}{Ora, você está... (hic) onde eu estou?}
+{113}{}{Quem é você?}
+{114}{}{Eu conheço você?}
+{115}{}{Estou meio enjoado.}
+{116}{}{As bebidas são por minha conta, quer dizer, pela sua.}
+{117}{}{Por que tem dois de você?}
+{118}{}{Fica parado, rapaz!}
+{119}{}{Fica parada, menina!}
+{120}{}{Cai fora, vadio!}
+{121}{}{Você está acabando com a classe deste lugar.}
+{122}{}{Saia daqui, você vai me dar azar!}
+{123}{}{Não quebre a minha concentração.}
+{124}{}{Ainda vou ganhar desta droga de jogo!}
+{125}{}{Você é bom nisto?}
+{126}{}{Você viu isso? Era impossível!}
+{127}{}{Acho que eles estão trapaceando.}
+{128}{}{Agora sim, as chances são boas.}
+{129}{}{É coisa certa.}
+{130}{}{O quê? Como eu posso ter perdido?}
+{131}{}{Esta mesa dá azar!}
+{132}{}{Estou ocupado.}
+{133}{}{Não vê que estou no meio de um jogo?}
+{134}{}{Aposte ou caia fora.}
+{135}{}{Nos deixe em paz, ou eu chamo os guardas.}
+{136}{}{Cuidado, sou amiga íntima do Delegado Fry.}
+{137}{}{Com licença?}
+{138}{}{Nada de espiar!}
+{139}{}{Não faço em grupo.}
+{140}{}{Tô cansado demais pra mais uma.}
+{141}{}{Está sonhando, parceiro, cai fora!}
+{142}{}{Fora daqui, droga!}
+{143}{}{Que diabos você pensa que está fazendo?}
+{144}{}{Olha os modos!}
+{145}{}{Vou chamar a polícia!}
+{146}{}{Nem pense nisso!}
+{147}{}{Saia!}
+{148}{}{Cai fora!}
+{149}{}{Está olhando o quê?}
+{150}{}{Com licença?}
+{151}{}{Dá o fora do nosso quarto!}
+{152}{}{Saia!}
+{153}{}{Você faz parte do pacote?}
+{154}{}{Cai fora, tarado!}
+{155}{}{Qual é o seu problema?}
+{156}{}{Cai fora antes que eu me zangue.}
+{157}{}{Arrume a sua.}
+{158}{}{Ela é minha.}
+{159}{}{Droga!}
+{160}{}{Você está trapaceando?}
+{161}{}{Essa devia ter sido minha.}
+{162}{}{Quase!}
+{163}{}{Errei por pouco.}
+{164}{}{Quais são mesmo as regras?}
+{165}{}{Eu era bom nisto.}
+{166}{}{Obrigado(a) por nada.}
+{167}{}{Não acredito!}
+{168}{}{Foi de propósito.}
+{169}{}{Façam as suas apostas.}
+{170}{}{Tire as mãos daí, senhor.}
+{171}{}{Ganhou!}
+{172}{}{Que pena, pessoal, quem sabe na próxima.}
+{173}{}{Mais um vencedor!}
+{174}{}{Tire as mãos!}
+{175}{}{É a sua vez, senhor.}
+{176}{}{Desculpe, essa aposta não vale.}
+{177}{}{É isso.}
+{178}{}{Mais alguém?}

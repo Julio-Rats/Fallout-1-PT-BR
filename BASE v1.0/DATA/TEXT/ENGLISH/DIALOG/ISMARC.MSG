@@ -1,0 +1,46 @@
+{100}{}{Você vê um homem magro com cara de bravo.}
+{101}{}{Você vê Ismarc.}
+{102}{}{O quê?}
+{103}{}{É, o que você quer?}
+{104}{}{Ei, você canta bem.}
+{105}{}{Os meus ouvidos sangram quando você canta.}
+{106}{}{Deixa pra lá.}
+{107}{}{Huu!}
+{108}{}{Ah, ótimo. Você não sabe o quanto isso me alegra. Vá embora.}
+{109}{}{Valeu. O que posso fazer por você?}
+{110}{}{Você toca em mais algum lugar?}
+{111}{}{Só me deu vontade de jogar um dinheiro no chapéu, por assim dizer.}
+{112}{}{Onde você aprendeu a cantar?}
+{113}{}{Obrigado(a) pelo seu tempo.}
+{114}{}{O quê?!? Não tenho tempo para isso.}
+{115}{}{É, às vezes canto no Hub, e já visitei a Irmandade do
+ Aço e Adytum com as caravanas. Por que a pergunta?}
+{116}{}{Pode me dizer como chegar ao Hub?}
+{117}{}{Preciso saber como chegar à Irmandade.}
+{118}{}{Como chego a Adytum?}
+{119}{}{Hum, deixa pra lá, valeu.}
+{120}{}{O Hub? Ah, fica pertinho, ao sul de Junktown. O que mais?}
+{121}{}{A Irmandade fica a uns dois dias a oeste e um pouco ao norte
+ daqui. Mas não vá para lá. Não vão deixar você entrar, a menos
+ que esteja com uma caravana. Precisa de mais alguma coisa?}
+{122}{}{Hmm. Siga para sudoeste do Hub. Adytum faz parte do Boneyard. É uma cidade
+ pequena, meio industrial. Não gostei muito de lá. O que mais você quer?}
+{123}{}{Ei, valeu. É duro ser um artista faminto. Se
+ precisar saber de alguma coisa, é só perguntar.}
+{124}{}{Agradeço a intenção e tal, mas você está mais duro do que eu.}
+{125}{}{Ah, fui aprendendo aqui e ali. Aprendi um pouco com um velho
+ cantor do Hub e peguei umas músicas dos Scavs em Adytum, no
+ Boneyard. Sabe como é. Só precisa de um pouco de prática.}
+{126}{}{Há um homem cantando aos berros no canto.}
+{127}{}{Sua cabeça é uma bacia!}
+{128}{}{Redonda feito uma cotia!}
+{129}{}{Prefiro a frigideira!}
+{130}{}{A pagar a sua quantia!}
+{131}{}{Conheço a sua mente}
+{132}{}{É uma jaula de aço}
+{133}{}{Rugindo lá dentro está...}
+{134}{}{O Deathclaw}
+{135}{}{Preciso de você}
+{136}{}{Como de uma dose de veneno}
+{137}{}{Preciso de você}
+{138}{}{Como da picada de um Radscorpion}

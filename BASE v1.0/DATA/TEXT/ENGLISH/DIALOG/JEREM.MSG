@@ -1,0 +1,116 @@
+{100}{}{Você vê Jeremiah, um mensageiro dos Filhos.}
+{101}{}{Você vê um Filho da Catedral. Ele parece pensativo.}
+{102}{}{Com licença, irmão. Você me assustou. Como posso servir ao Mestre?}
+{103}{}{Quip!}
+{104}{}{O que você está fazendo?}
+{105}{}{Ah, sim, um supermutante em treinamento. Vou voltar às minhas tarefas.}
+{106}{}{Se você não sabe, não é da sua conta. Se está perguntando
+ sobre algo que não devia saber, terei que denunciar você
+ aos nossos supervisores. Você devia saber disso.}
+{107}{}{Sou uma pessoa de grande importância.}
+{108}{}{Desculpe o incômodo.}
+{109}{}{Sou novo aqui.}
+{110}{}{Quem diabos é você para me fazer perguntas?! A sua
+ sorte é que não denuncio você à chama sagrada!!}
+{111}{}{Transferindo os relatórios, é claro.}
+{112}{}{Relatórios do quê? Se me permite perguntar.}
+{113}{}{E está fazendo um belo trabalho.}
+{114}{}{É só isso. Obrigado(a).}
+{115}{}{Muito bem, então. A paz esteja com você.}
+{116}{}{Peço desculpas. Como posso ser útil?}
+{117}{}{O que você está fazendo?}
+{118}{}{Pode começar respondendo à minha pergunta.}
+{119}{}{Pode morrer!}
+{120}{}{Guardas!!!}
+{121}{}{É óbvio que o seu lugar não é aqui. Quem é você?}
+{122}{}{Na verdade, venho de uma Vault e gostaria de falar com o Mestre.}
+{123}{}{Hum... Dorpheus... hmm... Morpheus me mandou.}
+{124}{}{Eu sou Loki. Um iniciado do sul.}
+{125}{}{Não, o meu lugar não é aqui. Mas sei qual
+ é o lugar desta bala... na sua cabeça.}
+{126}{}{Transfiro os relatórios de pureza humana das áreas vizinhas.
+ Mas você devia saber disso. [desconfiado] Quem é você?}
+{127}{}{Morpheus me mandou aqui com uma mensagem para o Mestre.}
+{128}{}{Não é da sua conta quem eu sou... só responda às minhas perguntas!}
+{129}{}{Você não deve saber quem eu sou, é a vontade do Mestre.}
+{130}{}{Você ousa questionar quem eu sou?
+ Tolo, eu devia abater você aí mesmo.}
+{131}{}{Que estranho... Nunca ouvi falar de você.}
+{132}{}{Morpheus me mandou aqui com uma mensagem para o Mestre.}
+{133}{}{Faço parte da Alta Ordem. Só o Mestre e Morpheus
+ sabem de mim, para garantir a minha segurança lá
+ fora. Mas fui chamado de volta por ordem do Mestre.}
+{134}{}{Por favor, perdoe-me. Peço desculpas por questionar você. Por favor,
+ siga com os seus afazeres e, se eu puder ser útil, avise-me.}
+{135}{}{Não sei quem é você, e o seu lugar não é aqui. Guardas!!!}
+{136}{}{Quem é você e o que está fazendo aqui embaixo?}
+{137}{}{Sou um devoto e me perdi.}
+{138}{}{Morpheus me mandou com uma mensagem para o Mestre.}
+{139}{}{Procuro uma alma solitária para mandar para o céu.}
+{140}{}{Urk!}
+{141}{}{Você não pode ficar nesta área. Só Servidores e
+ superiores podem descer aqui. Volte para a Catedral.}
+{142}{}{Peço desculpas por qualquer problema que eu tenha causado.}
+{143}{}{Posso fazer umas perguntas antes de ir?}
+{144}{}{Tá, mas não antes de rachar a sua cabeça.}
+{145}{}{Morpheus não mandaria uma escória como você numa missão dessas. Guardas!!}
+{146}{}{Seu idiota! Você não pode ficar nesta
+ área. Volte já para a Catedral!}
+{147}{}{Tábom.}
+{148}{}{Hunh.}
+{149}{}{Não.}
+{150}{}{Transfiro registros para o Mestre. É tudo o que você
+ precisa saber, meu filho. Agora, precisa ir embora.}
+{151}{}{Já vou embora.}
+{152}{}{Só quero fazer mais algumas perguntas.}
+{153}{}{Eu vou, eu vou. Mas não antes de estourar os seus miolos.}
+{154}{}{Como você entrou aqui?! Por que está se esgueirando por aí?}
+{155}{}{Só quero fazer umas perguntas.}
+{156}{}{Não, você não pode me fazer pergunta nenhuma. Agora saia.}
+{157}{}{Pare! Você não tem nada que fazer aqui!}
+{158}{}{Dã?}
+{159}{}{Desculpe. Eu me perdi. Já vou embora.}
+{160}{}{Mas eu tenho o que fazer aqui, sim. Morpheus
+ me mandou numa missão para o Mestre.}
+{161}{}{Segui um sujeito suspeito
+ até aqui. Você o viu?}
+{162}{}{Não. O meu negócio é matar, e os negócios vão bem.}
+{163}{}{Não, não vi ninguém. Como ele era?}
+{164}{}{Não importa. Acho que ele fugiu.}
+{165}{}{Era um homenzinho verde e baixinho.}
+{166}{}{Ele tinha mais ou menos a sua altura, mas usava uma
+ jaqueta de couro... O que você tem por baixo desse manto?}
+{167}{}{Ele era igualzinho a você, seu cabeça de merda!}
+{168}{}{Hum... eu... eu... Você não acha mesmo que
+ seja e... eu? Que ridículo. Eu nunca!}
+{169}{}{Tá. Então vou embora, mas me avise se vir alguma coisa...}
+{170}{}{Sim! Acho que era você, sim! Deite no chão e abra as pernas!}
+{171}{}{Não, não acredito que fosse você, mas posso fazer umas perguntas?}
+{172}{}{Sim, meu irmão. Como posso ser útil?}
+{173}{}{Sim, minha irmã. Como posso ser útil?}
+{174}{}{O que é que você faz aqui, irmão?}
+{175}{}{Apenas sirva ao Mestre. É só o que peço. Irmão.}
+{176}{}{Desculpe, me enganei de pessoa. Vocês todos parecem iguais nesses mantos.}
+{177}{}{Você pode me ser útil morrendo, seu maluco desgraçado!}
+{178}{}{Transfiro os relatórios de pureza humana das áreas vizinhas.}
+{179}{}{É só isso. Obrigado(a).}
+{180}{}{Eu gostaria de fazer mais algumas perguntas, irmão.}
+{181}{}{Sim, e é um trabalho muito importante. E você entende a
+ importância dos seus deveres para com o Mestre e todos nós?}
+{182}{}{Ora, sim. Sou eu que levo ao Mestre as notícias de novos
+ humanos, imaculados, intocados pela radiação. Fui eu que
+ levei ao Mestre a notícia final de uma possível Vault
+ Perdida. Talvez ainda haja humanos de linhagem pura nela.}
+{183}{}{Sim, meu irmão. Você entende mesmo. Obrigado(a). É só isso.}
+{184}{}{Eu gostaria de fazer mais algumas outras perguntas.}
+{185}{}{Você não reconheceria um humano de linhagem pura
+ nem que ele estivesse bem na sua frente. Idiota.}
+{186}{}{Você não reconheceria um humano de linhagem pura
+ nem que ela estivesse bem na sua frente. Idiota.}
+{187}{}{Você age de um jeito muito estranho. Não
+ acredito que seja quem diz ser. Guardas!}
+{188}{}{Você faz perguntas demais. Não acredito
+ que seja quem diz ser. Guardas!}
+{189}{}{Ei! Eu disse que você não podia descer aqui! Guardas!}
+{190}{}{Você faz perguntas demais. Quem é você?}
+{192}{}{Com licença, irmã. Você me assustou. Como posso servir ao Mestre?}

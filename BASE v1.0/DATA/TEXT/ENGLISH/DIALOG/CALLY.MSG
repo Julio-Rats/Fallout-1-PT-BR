@@ -1,2 +1,2 @@
-{100}{}{Você vê a Cally.}
-{101}{}{Você é esperto o suficiente para entrar aqui sem ser visto, mas burro o suficiente para se mostrar? Que pena!}
+{100}{}{Você vê Cally.}
+{101}{}{Bom o bastante para entrar aqui de fininho, mas burro o bastante para se mostrar? Azar o seu!}

@@ -1,0 +1,23 @@
+{100}{}{Você vê o Delegado Fry.}
+{101}{}{Olá, amigo. Delegado Tony Fry, às suas ordens.}
+{102}{}{Que lugar é este?}
+{103}{}{Saia da minha frente, ou vão ter que plantar você a sete palmos.}
+{104}{}{Não fui eu.}
+{105}{}{Foi um prazer. Tchau.}
+{106}{}{Wug.}
+{107}{}{Ack!}
+{108}{}{Ah, gente nova! Boas-vindas ao Hub! Achei que você fosse das caravanas. Veio com elas?}
+{109}{}{Sim.}
+{110}{}{Não.}
+{111}{}{Não me surpreende. A maioria dos novos moradores da nossa cidade chega com as caravanas, mesmo com as que têm desaparecido. É uma bela cidade, mas cuidado com quem você anda. Gente como o Decker e os capangas dele pode meter você em muita encrenca.}
+{112}{}{Quem é Decker?}
+{113}{}{Caravanas desaparecidas?}
+{114}{}{Tá bom, valeu.}
+{115}{}{Que surpresa. As coisas andam bem difíceis lá fora, principalmente com as caravanas desaparecidas. Mas agora você está em segurança, é só ficar longe do Falcão Maltês. São um bando de encrenqueiros, o Decker e a turma dele.}
+{116}{}{Quem é Decker?}
+{117}{}{Caravanas desaparecidas?}
+{118}{}{É, bom, eu também sou da pesada.}
+{119}{}{Acho que sim. Então, tem mais alguma pergunta?}
+{120}{}{Quem é Decker?}
+{121}{}{O que era aquilo sobre caravanas desaparecidas?}
+{122}{}{É só isso, valeu.}

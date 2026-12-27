@@ -1,0 +1,19 @@
+{100}{}{Você vê uma parede sólida.}
+{101}{}{Algo parece estranho neste pedaço de parede.}
+{102}{}{Você vê uma porta de correr.}
+{103}{}{A porta está trancada.}
+{104}{}{Você disparou a armadilha da porta.}
+{105}{}{ detecta uma armadilha nesta porta.}
+{106}{}{Você detecta uma armadilha nesta porta.}
+{107}{}{Isso não faz nada.}
+{108}{}{A porta já está destrancada.}
+{109}{}{Você quebra as gazuas nesta fechadura difícil.}
+{110}{}{Você não consegue arrombar esta fechadura.}
+{111}{}{Você arromba a fechadura da porta.}
+{112}{}{Esta fechadura é difícil demais para você abrir com gazua neste momento.}
+{113}{}{Você nota uma armadilha altamente explosiva nesta porta trancada.}
+{114}{}{Você nota uma armadilha altamente explosiva nesta porta.}
+{115}{}{Você nota uma armadilha nesta porta trancada.}
+{116}{}{Você nota uma armadilha nesta porta.}
+{117}{}{Você não vê nada de especial nesta porta trancada.}
+{118}{}{Você não vê nada de especial nesta porta.}

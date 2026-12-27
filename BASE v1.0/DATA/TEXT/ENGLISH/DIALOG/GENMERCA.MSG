@@ -1,0 +1,18 @@
+{100}{}{Olá! O que posso fazer por você?}
+{101}{}{Quem é você?}
+{102}{}{O que você está fazendo?}
+{103}{}{É, passe tudo o que você tem.}
+{104}{}{Lub!}
+{105}{}{Sou Lox. Sou mercador.}
+{106}{}{Sou Terrance. Sou comerciante.}
+{107}{}{Sou Julian. Sou funileiro.}
+{108}{}{Sou Dale. Compro e vendo miudezas.}
+{109}{}{Estou viajando para Adytum para vender umas mercadorias.}
+{110}{}{Estou viajando para Junktown para fazer negócios.}
+{111}{}{Estou viajando para o Hub para trocar minhas mercadorias.}
+{112}{}{Estou viajando para Necrópolis para explorar um pouco.}
+{113}{}{Aack!}
+{114}{}{Você se importa se eu for junto?}
+{115}{}{Claro, venha junto. Será bom ter companhia.}
+{116}{}{Desculpe, este grupo já está cheio.}
+{117}{}{Desculpe, mas acho que não posso confiar em você.}

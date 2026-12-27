@@ -1,0 +1,16 @@
+{100}{}{O que você quer?}
+{101}{}{Ei, você vai comer esse rato morto?}
+{102}{}{O quê?}
+{103}{}{Você viu o meu cachorro, o Elvis? Ele está por aqui em algum lugar.}
+{104}{}{Oi.}
+{105}{}{Arrrr!}
+{106}{}{Grrrrr!}
+{107}{}{Vou roer os seus ossos!}
+{108}{}{Morte! Morte! Morte!}
+{109}{}{Ei, você soube que apagaram o Set?}
+{110}{}{O Set morreu. O Set morreu. O Set morreu...}
+{111}{}{Tem água suficiente para todo
+ mundo. O Set garante isso.}
+{112}{}{Ouvi dizer que os mutantes foram expulsos da cidade.}
+{113}{}{Desde que os mutantes foram embora, está melhor.}
+{114}{}{Olá.}

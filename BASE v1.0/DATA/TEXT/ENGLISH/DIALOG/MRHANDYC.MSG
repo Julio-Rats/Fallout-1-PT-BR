@@ -1,0 +1,24 @@
+{100}{}{O robô não funciona. A camada de poeira sobre
+ ele sugere que não é ativado há algum tempo.}
+{101}{}{O robô foi consertado, mas ainda não funciona.}
+{102}{}{O problema não é o hardware, deve ser o software.}
+{103}{}{Você não consegue acessar as funções do robô, pois ele está desativado.}
+{104}{}{Você mexe nos componentes defeituosos, mas
+ precisa de mais tempo para fazer o conserto.}
+{105}{}{Você reinicia o computador de bordo e consegue religar
+ o robô. Você nota que o rádio dele está quebrado.}
+{106}{}{Você passa um tempo trabalhando no computador
+ do robô, mas não consegue reiniciá-lo.}
+{107}{}{Unidade #462 ativada. Autoteste. Ajustando dados de localização da unidade.
+ Corrigido. Reconstruindo arquivo de memória. Corrigido. Erro: tarefa incompleta.}
+{108}{}{Rogga.}
+{109}{}{Qual é a sua tarefa incompleta?}
+{110}{}{Bom, faça logo isso e saia da minha frente!}
+{111}{}{[Clique] Tudo certinho! Retomando tarefa.}
+{112}{}{A Unidade #462 é um modelo de limpeza. Deve
+ terminar a limpeza e a manutenção deste nível.}
+{113}{}{Mãos à obra!}
+{114}{}{O que falta você limpar?}
+{115}{}{Sala de Controle dos Tanques. [Clique] Fim da lista.}
+{116}{}{Heh. Termine a sua tarefa.}
+{117}{}{Você ganha 1000 pontos de experiência por fazer uma pequena faxina.}

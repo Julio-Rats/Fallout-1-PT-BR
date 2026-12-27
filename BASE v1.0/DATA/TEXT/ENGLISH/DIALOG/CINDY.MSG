@@ -1,0 +1,39 @@
+{100}{}{Você vê Cindy.}
+{101}{}{Ela está chorando.}
+{102}{}{Olá, }
+{103}{}{. Já encontrou o Chip de Água?}
+{104}{}{Ainda não. Não tenho tido muita sorte.}
+{105}{}{Ainda sem sorte, mas sei que vou encontrar. Aliás, como você está?}
+{106}{}{Urug!}
+{107}{}{Ah... você não me entende. Acho que não temos
+ mesmo muita esperança. Com licença, vou chorar.}
+{108}{}{Ugg!}
+{109}{}{Por favor, encontre o chip antes que a gente morra de sede.}
+{110}{}{Você tem que encontrar! Não deixe a gente morrer desse jeito!}
+{111}{}{Continue tentando. Eu acredito em você. Sei que
+ vai fazer tudo o que puder para nos salvar.}
+{112}{}{Quem você acha que pode estar envolvido?}
+{113}{}{Tenho medo do que está acontecendo. Alguém anda roubando
+ água, e agora todos estão com os nervos à flor da pele.}
+{114}{}{Quem faria uma coisa dessas?}
+{115}{}{O que aconteceu?}
+{116}{}{Algumas pessoas foram acusadas, e houve brigas
+ por causa disso, mas ninguém sabe de verdade.}
+{117}{}{Certo. Obrigado(a).}
+{118}{}{Algumas pessoas contaram que a água delas tinha sido roubada. Não
+ receberam mais água, mas alguns amigos dividiram a deles. Depois disso,
+ todos ficaram muito paranoicos e começaram a vigiar a própria água. Uns
+ dias depois, alguém apagou o guarda na área de rações e roubou água.}
+{119}{}{Isso é terrível! O que posso fazer?}
+{120}{}{Talvez você possa deter quem está fazendo isso.}
+{121}{}{Vou dar uma olhada por aí.}
+{122}{}{É você quem rouba a água?! Como pôde?}
+{123}{}{Muito obrigada por salvar todos nós.}
+{124}{}{Você fez um bom trabalho pegando o ladrão. Por
+ favor, apresse-se e encontre o Chip de Água.}
+{125}{}{Como você pôde nos trair? Agora todos aqui
+ vão morrer! Mas você não se importa, não é?}
+{126}{}{Estou com medo. Não sei o que vai acontecer
+ com a gente. Por favor, não nos decepcione.}
+{127}{}{Não se preocupe, farei o meu melhor. Vocês vão ficar bem.}
+{128}{}{É, tanto faz.}

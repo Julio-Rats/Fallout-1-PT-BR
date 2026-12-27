@@ -1,0 +1,40 @@
+{100}{}{Você vê Petrox, um bandido do deserto.}
+{101}{}{Saudações! Eu sou Petrox. Sou um dos principais saqueadores do Garl. Quem é você?}
+{102}{}{Eu sou }
+{103}{}{. O que você faz como saqueador?}
+{104}{}{O meu nome não importa no momento. Pode me contar algo sobre o seu acampamento?}
+{105}{}{Hroo?}
+{106}{}{Como saqueador, viajo por muitas partes das terras devastadas.
+ Nas minhas viagens, consigo suprimentos para o acampamento.}
+{107}{}{Em outras palavras, você rouba as pessoas que encontra.}
+{108}{}{Ei, isso é muito legal da sua parte. Com certeza o Garl está satisfeito com você.}
+{109}{}{Em que lugares você já esteve?}
+{110}{}{Bom, que bonito você se achar tão importante que nem precisa de nome
+ para andar por aqui. Mas vou ao menos contar um pouco sobre nós. Somos
+ o povo mais durão das terras devastadas. Ninguém consegue nos enfrentar.
+ Nem mesmo aqueles fracotes de Shady Sands ou de Junktown.}
+{111}{}{O que há em Shady Sands?}
+{112}{}{O que é Junktown?}
+{113}{}{Desculpe, mas não tenho tempo a perder com quem é lento. Adeus.}
+{114}{}{Nós nunca roubamos. Só pegamos o que sobra dos
+ outros e redistribuímos entre o nosso povo faminto.}
+{115}{}{Então, no fundo, vocês roubam.}
+{116}{}{Parece uma ótima ideia.}
+{117}{}{Já estive em muitos lugares das terras devastadas. Os mais próximos
+ em que estive são Shady Sands e Junktown. Não acontece muita coisa
+ nesses lugares, mas estão sempre cheios de informações e suprimentos.}
+{118}{}{Fale de Shady Sands.}
+{119}{}{Me fale de Junktown.}
+{120}{}{Você está começando a me irritar. Acho
+ que vou acabar com esse probleminha.}
+{121}{}{Shady Sands é uma comunidade fértil. Eles ficam
+ felizes em, hum, dividir a fartura conosco.}
+{122}{}{O que você pode me dizer sobre Junktown?}
+{123}{}{Junktown fica um pouco ao sul daqui. Eles têm muitas mulheres boas.}
+{124}{}{Junktown fica um pouco ao sul daqui. Eles têm muitas
+ mulheres boas. Escuta... posso mostrar o lugar a você um
+ dia desses, talvez a gente se conheça melhor... que tal?}
+{125}{}{Não, valeu, quem sabe outra hora.}
+{126}{}{Claro, talvez mais tarde.}
+{127}{}{Bom, talvez mais tarde.}
+{128}{}{Já contei tudo o que me é permitido. Por favor, vá embora.}

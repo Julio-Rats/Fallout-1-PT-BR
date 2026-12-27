@@ -1,0 +1,6 @@
+{100}{}{Você vê um camponês de Junktown.}
+{101}{}{Saia daqui!}
+{102}{}{Ouvi coisas ruins sobre você. São verdade?}
+{103}{}{Oi.}
+{104}{}{Este é o nosso canto. Quer ficar um pouco com a gente?}
+{105}{}{Hmmm, você parece suculento...}

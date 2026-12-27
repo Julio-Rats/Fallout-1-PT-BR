@@ -1,0 +1,9 @@
+{100}{}{Você vê um ghoul do subterrâneo.}
+{101}{}{Só queremos que nos deixem em paz.}
+{102}{}{O Set é um idiota incompetente que vai acabar nos matando.}
+{103}{}{Os supermutantes ainda vão nos
+ matar um dia, e o Set não ajuda.}
+{104}{}{Estamos escondidos aqui; por favor, não conte a ninguém onde estamos.}
+{105}{}{Não vou com a sua cara.}
+{106}{}{Vá embora e nos deixe em paz.}
+{107}{}{Ouvi coisas ruins sobre você. É tudo verdade?}

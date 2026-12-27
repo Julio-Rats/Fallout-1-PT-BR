@@ -1,0 +1,6 @@
+{100}{}{Você vê a esposa do Dan.}
+{101}{}{Não devo falar com ninguém. Por favor, fale com o meu marido.}
+{102}{}{Sinto muito, você precisa falar com o meu marido.}
+{103}{}{Seu homem horrível, por que fez isso? Você matou o meu Danny!}
+{104}{}{Sua mulher horrível, por que fez isso? Você matou o meu Danny!}
+{105}{}{Você vê a esposa do Dan chorando.}

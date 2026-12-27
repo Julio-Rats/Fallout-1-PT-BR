@@ -1,0 +1,53 @@
+{100}{}{Você vê um refugiado ghoul.}
+{101}{}{Por favor, não me mate.}
+{102}{}{Cale a boca, e talvez eu deixe você viver.}
+{103}{}{Não se preocupe, você não vale o esforço.}
+{104}{}{O que aconteceu aqui?}
+{105}{}{Gah.}
+{106}{}{Você... você vai me matar de qualquer jeito!}
+{107}{}{Ah, oh. Tá.}
+{108}{}{Ótimo, continue assim.}
+{109}{}{Agora me conte o que aconteceu aqui.}
+{110}{}{Você vai me matar!}
+{111}{}{Ah, você não acabou de me mandar calar a boca?}
+{112}{}{Você morre agora.}
+{113}{}{Sim, e agora quero saber o que aconteceu aqui.}
+{114}{}{Os supermutantes atacaram. Fomos massacrados. Eles tinham armas e bombas,
+ até uns caminhões a vapor. Mataram os meus amigos. Os mutantes simplesmente
+ nos trucidaram, como você provavelmente vai fazer comigo.}
+{115}{}{Os supermutantes atacaram. Fomos massacrados. Eles tinham
+ armas e bombas, até uns caminhões a vapor. Mataram os
+ meus amigos. Os mutantes simplesmente nos trucidaram.}
+{116}{}{O que é um caminhão a vapor?}
+{117}{}{Como você sobreviveu?}
+{118}{}{Você sabe por quê?}
+{119}{}{Não sei.}
+{120}{}{Obrigado(a).}
+{121}{}{Você não serve para nada.}
+{122}{}{Ouvi dizer que eles ficaram furiosos porque algum humano matou os homens deles aqui.}
+{123}{}{Ah, ahn, mais alguma coisa?}
+{124}{}{Hmmm. Tá. Saia daqui.}
+{125}{}{Não.}
+{126}{}{Obrigado(a).}
+{127}{}{Você não serve para nada.}
+{128}{}{Ouvi dizer que alguns dos ghouls do esgoto talvez
+ tenham sobrevivido, mas não gosto lá de baixo.}
+{129}{}{Tá, obrigado(a).}
+{130}{}{É só isso?}
+{131}{}{É, é só isso.}
+{132}{}{Tá, obrigado(a).}
+{133}{}{Eu me escondi até a maioria dos mutantes ir embora.}
+{134}{}{Mais alguma coisa?}
+{135}{}{Uma coisa grande que andava sobre rodas, mas sem nenhum brahmin.}
+{136}{}{Hmm, tá. Mais alguma coisa?}
+{137}{}{Que idiotice.}
+{138}{}{Ei, então por que você perguntou?}
+{139}{}{Chega! Basta de insolência!}
+{140}{}{Só queria saber. Só isso.}
+{141}{}{Você de novo? O que quer agora?}
+{142}{}{Mais alguma novidade?}
+{143}{}{Só jogando conversa fora.}
+{144}{}{Não. Bom, ouvi dizer que vêm mais
+ supermutantes por aí. Não sei quando.}
+{145}{}{Hmm. Tá.}
+{146}{}{Então jogue em outro lugar. Preciso ficar na moita.}

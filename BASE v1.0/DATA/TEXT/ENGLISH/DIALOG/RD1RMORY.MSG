@@ -1,0 +1,20 @@
+{100}{}{Você vê Kathy, dona desta loja.}
+{101}{}{Desculpe, não tenho muita coisa hoje.}
+{102}{}{O que você procura hoje?}
+{103}{}{Sim? Posso ajudar?}
+{104}{}{Desculpe, ainda não chegou mercadoria nova.}
+{105}{}{Você tem alguma armadura para vender?}
+{106}{}{Saudações.}
+{107}{}{Bom dia.}
+{108}{}{Viu algo de que gostou?}
+{109}{}{Obrigada pela visita.}
+{110}{}{Que bom ver você.}
+{111}{}{Volte sempre.}
+{112}{}{Até breve.}
+{113}{}{Tchau.}
+{114}{}{Desculpe, vou tentar conseguir mais mercadoria em breve.}
+{115}{}{Acho que talvez eu precise diversificar.}
+{116}{}{Obrigado(a).}
+{117}{}{Obrigada pela visita.}
+{118}{}{Desculpe se eu não tinha o que você precisava.}
+{119}{}{Tenha um bom dia.}

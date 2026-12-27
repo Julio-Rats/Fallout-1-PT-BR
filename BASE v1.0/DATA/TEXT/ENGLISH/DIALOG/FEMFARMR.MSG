@@ -1,0 +1,17 @@
+{100}{}{Você vê uma agricultora.}
+{101}{}{Oi, estranho. Gostou da minha plantação?}
+{102}{}{Bom dia para você!}
+{103}{}{Boa tarde!}
+{104}{}{Boa noite, amigo!}
+{105}{}{Belo dia, não é?}
+{106}{}{Este solo é muito mais saudável do que parece.}
+{107}{}{Estou tentando salvar estas árvores e acho que está dando certo.}
+{108}{}{Devia existir uma caravana de fertilizante. Isso, sim, daria dinheiro.}
+{109}{}{Pode entrar, tem bastante espaço.}
+{110}{}{Está meio frio lá fora; sente-se.}
+{111}{}{A vida no campo combina comigo.}
+{112}{}{Sabia que as plantas crescem melhor quando você é gentil com elas?}
+{113}{}{Eu queria ter um pouco mais de terra.}
+{114}{}{Sabia que antigamente havia grandes extensões de água potável?}
+{115}{}{Já li sobre rios. Como eu queria ter um ao lado da minha plantação.}
+{116}{}{Eu queria que os dias fossem mais longos; há tanto a fazer.}

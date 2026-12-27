@@ -1,0 +1,58 @@
+{100}{}{Você vê Sammael, um dos Scavs de Adytum.}
+{101}{}{Você vê um homem encardido, de roupa azul-escura.}
+{102}{}{Ei, acho que ainda não nos conhecemos. Você é?}
+{103}{}{Eu sou }
+{104}{}{.}
+{105}{}{Quem quer saber?}
+{106}{}{Eruh?}
+{107}{}{O prazer é meu. Eu me chamo Sammael.}
+{108}{}{O que você faz aqui?}
+{109}{}{Foi bom conversar com você.}
+{110}{}{Ninguém especial. Deixa pra lá.}
+{111}{}{Sou um Scav... um catador. O meu trabalho é vasculhar todo o Boneyard
+ atrás de itens e informações úteis. É um trabalho perigoso.}
+{112}{}{Por que é perigoso?}
+{113}{}{Como você evita os Deathclaws?}
+{114}{}{Você já explorou alguma das outras áreas?}
+{115}{}{Obrigado(a), tchau.}
+{116}{}{A gente se vê por aí. Se você me vir. Heh.}
+{117}{}{Bom, tem os Deathclaws lá fora, e tem os Reguladores
+ aqui em Adytum. Nenhum dos dois é do tipo que perdoa.}
+{118}{}{Como você evita os Deathclaws?}
+{119}{}{Você já explorou alguma das outras áreas?}
+{120}{}{Obrigado(a), tchau.}
+{121}{}{Só trabalhamos à noite, e somos bons no que fazemos. Mas
+ admito que nem sempre todo mundo volta. Na semana passada,
+ mandei um cara procurar umas peças para o Miles, e não
+ tivemos mais notícias dele. A última transmissão que recebi
+ dele dizia que tinha achado as peças e estava voltando.}
+{122}{}{Já explorei um pouco. Sobre quem você quer saber?}
+{123}{}{Os Blades.}
+{124}{}{Os Deathclaws.}
+{125}{}{Os Gun Runners.}
+{126}{}{Os Seguidores do Apocalipse.}
+{127}{}{Os Filhos da Catedral.}
+{128}{}{Ninguém, valeu.}
+{129}{}{Os Blades são um grupo de dar pena. Mas vão se virando,
+ e alguns deles acabam aqui em Adytum, se aceitam o
+ que os Reguladores lhes oferecem para fazer.}
+{130}{}{Bom, se você nunca viu um deles... São maus como o diabo, e nada
+ lhes dá mais prazer do que arrancar o coração de um pobre Scav.}
+{131}{}{Ouvi dizer que há um ninho deles em algum lugar
+ a leste dos Blades, mas eu mesmo nunca vi.}
+{132}{}{Os Gun Runners se mudaram para uma grande fábrica lá no
+ nordeste não faz muito tempo. Não posso contar muito,
+ porque eles têm um fosso cheio de lodo radioativo, e
+ você tem que passar pelos Deathclaws para chegar lá.}
+{133}{}{Os Seguidores pregam a paz e a tolerância. Bela ideia, mas
+ pouco prática. Vivem numa grande biblioteca a noroeste de nós.}
+{134}{}{Os Filhos da Catedral ficam numa igreja grande,
+ bem ao sul daqui. Há umas coisas estranhas
+ acontecendo lá. Já vi criaturas que não podem
+ ser humanas entrando e saindo de lá.}
+{135}{}{E, se as histórias forem verdadeiras, a igreja foi construída em cima
+ de uma velha Vault, onde viveram os antepassados do povo de Adytum.}
+{136}{}{E aí. Nos vemos mais uma vez. O que há?}
+{137}{}{Qual era mesmo o seu trabalho?}
+{138}{}{Nada, obrigado(a).}
+{139}{}{Ah, entendi. Certo. Tchau!}

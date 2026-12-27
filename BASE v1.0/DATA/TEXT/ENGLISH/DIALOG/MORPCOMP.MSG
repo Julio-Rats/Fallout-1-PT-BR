@@ -1,0 +1,11 @@
+{100}{}{À sua frente está um Computador Mach IV.}
+{101}{}{Parece que o sistema está reiniciando.}
+{102}{}{O sistema parece ter travado.}
+{103}{}{O monitor pisca.}
+{104}{}{A tela mostra padrões de cores estranhos.}
+{105}{}{A tela do computador mostra pequenas bombas
+ verdes caindo sem parar em direção ao chão.}
+{106}{}{Você não consegue burlar a senha da tela.}
+{107}{}{Você acessa algumas notas eletrônicas. A mais interessante
+ é um pedido do Tenente: "...mais cobaias humanas para a
+ imersão. Envie-as imediatamente à Base Militar."}

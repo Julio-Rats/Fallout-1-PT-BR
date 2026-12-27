@@ -1,0 +1,31 @@
+{100}{}{Você vê Therax, um Nightkin Pensador.}
+{101}{}{Você vê Justin, um Nightkin Pensador.}
+{102}{}{Você vê Sereine, uma Nightkin Pensadora.}
+{103}{}{Você vê Dolkarn, um Nightkin Pensador.}
+{104}{}{Você vê Hort, um Nightkin Pensador.}
+{105}{}{Você vê Chris, um Nightkin Pensador.}
+{106}{}{Você vê Jaunita, uma Nightkin Pensadora.}
+{107}{}{Você vê Lesley, uma Nightkin Pensadora.}
+{108}{}{Você vê Renfield, um Nightkin Pensador.}
+{109}{}{Você vê Timothy, um Nightkin Pensador.}
+{110}{}{Boas-vindas, Ó Pequenino. Você chegou bem a tempo de nos ajudar.}
+{111}{}{Hã?}
+{112}{}{Claro. Sem problema}
+{113}{}{Desculpe. Estou sem tempo nenhum.}
+{114}{}{Por que eu desejaria ajudar vocês?}
+{115}{}{Não importa, ser simplório. Venha comigo, e eu o levarei ao serviço.}
+{116}{}{Isso não foi um pedido. A sua presença será garantida.}
+{117}{}{Não é você quem busca trazer a paz às terras devastadas?}
+{118}{}{Sim, mas não vejo como ajudar vocês faria isso acontecer.}
+{119}{}{Não. Prefiro a destruição em massa.}
+{120}{}{Acreditamos que, se todos, mutantes e humanos, pudessem aprender
+ a trabalhar juntos, muitos problemas poderiam ser resolvidos.}
+{121}{}{Parece promissor. Conte comigo.}
+{122}{}{Esqueça.}
+{123}{}{Alguma coisa não me cheira bem nisso.}
+{124}{}{Está tudo perfeitamente bem. Talvez seja o alcance limitado
+ do seu crânio que impeça o avanço do seu raciocínio.}
+{125}{}{Você provavelmente está certo. Conte comigo.}
+{126}{}{Quiçá. Deixe-me inspecionar o seu crânio.}
+{127}{}{Se esse é o seu desejo, então ele será plenamente atendido.}
+{128}{}{Boas-vindas de volta. Agora você vai nos ajudar.}

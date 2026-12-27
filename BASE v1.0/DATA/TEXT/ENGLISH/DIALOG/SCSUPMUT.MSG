@@ -1,0 +1,12 @@
+{100}{}{Você vê um batedor dos Nightkin.}
+{101}{}{O que temos aqui? Um normal. Acho que você vem comigo.}
+{102}{}{Nu.}
+{103}{}{Certo.}
+{104}{}{Por que eu daria?}
+{105}{}{Pense melhor!}
+{106}{}{É muito simples. Se vier comigo, eu posso ajudar.}
+{107}{}{Tá. Eu vou com você.}
+{108}{}{Em vez disso, só me mostre onde está o líder.}
+{109}{}{De jeito nenhum!}
+{110}{}{O mais depressa possível. Procure Uthern. Ele vai pôr você no caminho certo.}
+{111}{}{Uthern quer ver você. Parece que já ouviu falar de você.}

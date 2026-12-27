@@ -1,0 +1,13 @@
+# Captor is Male. He is angry and tired. He wants nothing to do with the player and
+# will kill the player given half a chance.
+
+{100}{}{Você vê uma pessoa de aparência suspeita.}
+{101}{}{O que você quer?}
+{102}{}{Saia daqui!}
+{103}{}{Quer uma bala nesse seu crânio duro?}
+{104}{}{Agora chega!}
+{105}{}{Engula isto!}
+{106}{}{Você já dançou com o diabo sob a pálida luz do luar?}
+{107}{}{Pode chegar mais perto, estranho!}
+{108}{}{Tome esta bala, filho...}
+{109}{}{Tome esta bala, vadia...}

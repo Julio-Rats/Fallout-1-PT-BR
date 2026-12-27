@@ -1,0 +1,120 @@
+{100}{}{O que você quer?}
+{101}{}{Os seus guardas disseram que você tinha um trabalho para mim.}
+{102}{}{Não gosto da sua atitude, velho.}
+{103}{}{Nada.}
+{104}{}{Fluup.}
+{105}{}{Talvez... Você já lidou com um
+ bando cruel de ladrões assassinos?}
+{106}{}{Já sei. Vocês têm um problema com gangues.}
+{107}{}{O que há com este lugar? Existe algum canto da terra
+ devastada que não tenha problema com gangues?}
+{108}{}{Já lidei com alguns.}
+{109}{}{Ahn... Você já lidou com gangues antes?}
+{110}{}{Pode-se dizer que sim.}
+{111}{}{Qual é o seu problema, velho? Acabei de dizer que já, não foi?}
+{112}{}{Não, nunca, e não pretendo começar agora. Passe bem, senhor.}
+{113}{}{Ótimo, então você sabe como eles podem ser impiedosos e
+ sanguinários. Receio que os Blades sejam os piores de todos.
+ Somos uma cidade humilde e temente a Deus que só está tentando
+ sobreviver, e esses... esses... monstros... nos atacam...
+ [Ele sussurra baixinho] e atacam as nossas crianças...}
+{114}{}{Tá, tá, que ótimo. Qual é o serviço e quanto você paga?}
+{115}{}{O que você quer dizer com "nos atacam"?}
+{116}{}{Por que você não manda os seus guardas fazerem algo a respeito?}
+{117}{}{Bom, os Reguladores impedem que eles nos ataquem abertamente,
+ mas manter a nossa pequena comunidade segura é o máximo que
+ conseguem fazer. Eles tentam entrar à noite para matar os
+ nossos cidadãos, ou para, para sequestrar as nossas crianças...
+ e... [Ele para um momento para se recompor antes de continuar]
+ Na semana passada mesmo, um deles irrompeu pelo portão norte
+ no meio da noite, com dinamite amarrada ao corpo, para explodir
+ o alojamento dos Reguladores... sem dúvida para nos enfraquecer
+ e lançar um ataque em grande escala.}
+{118}{}{O que aconteceu com ele?}
+{119}{}{Isso parece meio extremo, não?}
+{120}{}{Por sorte, os Reguladores o mataram antes que
+ ele completasse o plano. Eu mesmo vi o corpo.}
+{121}{}{Entendo. O que você quer que eu faça a respeito?}
+{122}{}{Então você não viu de fato o cara entrar correndo
+ na cidade com dinamite amarrada ao corpo?}
+{123}{}{Eu lhe dou 2000 tampinhas para matar a líder deles! Quero a cabeça daquela vadia!}
+{124}{}{Parece que você tem algo pessoal contra ela.}
+{125}{}{Por que só a líder?}
+{126}{}{Parece bom para mim.}
+{127}{}{Eles vão se desfazer sem a... a... influência vil dela.}
+{128}{}{Parece uma garota divertida.}
+{129}{}{Já ouvi o bastante. Eu faço.}
+{130}{}{Ahn, certo. Não quero participar dessa doença.}
+{131}{}{Ela mandou sequestrar, torturar e matar o meu filho. Deixaram
+ ele empalado num poste bem do lado de fora dos portões.}
+{132}{}{Aqueles desgraçados doentes... Aceito o trabalho.}
+{133}{}{Acho que não quero o trabalho, no fim das contas.}
+{134}{}{Graças aos deuses. Finalmente o meu filho será vingado. O acampamento
+ dos Blades fica ao norte daqui. Volte quando tiver feito o serviço.}
+{135}{}{Era o meio da noite, como eu disse. Eu estava dormindo.
+ Por sorte, os Reguladores costumam pegar esses bárbaros
+ antes que eles sequer entrem na nossa cidade.}
+{136}{}{É, que sorte mesmo. E bem conveniente também.}
+{137}{}{Não gosto de como isso tudo soa. Estou fora.}
+{138}{}{Então saia daqui! Se não vai ajudar Adytum, Adytum não precisa de você!}
+{139}{}{Não tenho tempo para idiotas. Saia daqui.}
+{140}{}{Talvez eu ignore esse comentário se
+ você veio resolver o meu problema.}
+{141}{}{Que problema?}
+{142}{}{Qual, o de você ser velho e burro?}
+{143}{}{Você já lidou com um bando cruel de ladrões assassinos?}
+{144}{}{Já sei. Vocês têm um problema com gangues.}
+{145}{}{O que há com este lugar? Existe algum canto da terra
+ devastada que não tenha problema com gangues?}
+{146}{}{Já lidei com alguns.}
+{147}{}{Mais um fim de mundo com problema de gangues, não! Que ridículo!}
+{148}{}{Conveniente seria acabar com a
+ podridão deles de uma vez por todas!}
+{149}{}{Deixe-me adivinhar... você quer que eles morram.}
+{150}{}{Como posso ajudar?}
+{151}{}{Tem muito mais coisa acontecendo aqui
+ do que eu quero saber. Agora vou indo.}
+{152}{}{O quê?! Você de novo? O que quer agora?}
+{153}{}{Pensei melhor. Aceito o trabalho, velho.}
+{154}{}{Não gosto da sua atitude, velho.}
+{155}{}{Nada.}
+{156}{}{[Ele olha para você com desconfiança.] ... O acampamento dos Blades fica ao
+ norte daqui. Volte quando tiver feito o serviço, e eu lhe pago 2000 tampinhas.}
+{157}{}{Por que você ainda não resolveu isso?}
+{158}{}{Mudei de ideia.}
+{159}{}{Estou cuidando disso.}
+{160}{}{Ei, sai do meu pé, velho.}
+{161}{}{Bom, trabalhe mais rápido. Não me incomode de
+ novo até ter acabado com a vida miserável dela!}
+{162}{}{Já fez?! Ela morreu? Ela morreu?}
+{163}{}{Você precisa se tratar, velho. É, ela morreu.}
+{164}{}{Claro. Eu a fiz sofrer como um favor pessoal a você.}
+{165}{}{Sim.}
+{166}{}{Graças aos deuses!!! Aqui está o seu dinheiro.
+ Você sempre será bem-vindo em Adytum, meu filho.}
+{167}{}{Finalmente ela conhece o gosto do fogo do inferno! Deus o abençoe,
+ meu filho. [Ele enxuga uma lágrima]. Aqui estão mais 500 tampinhas
+ pelo esforço a mais. Você sempre será bem-vindo aqui.}
+{168}{}{Já fez?!? Ela morreu? Ela morreu?}
+{169}{}{Limpe a baba da boca e sente-se, velho.
+ Precisamos conversar sobre uma coisa.}
+{170}{}{Tenho uma coisa que você precisa ouvir.}
+{171}{}{Já estou farto da sua insolência! Ela morreu ou não?!}
+{172}{}{Aqui, ouça isto.}
+{173}{}{[Enquanto ouve o holodisco, ele começa a tremer e a ficar
+ vermelho. Você acha que ele pode cair morto ali mesmo, de
+ puro ódio.] Vou matar todos vocês, seus filhos da puta!}
+{174}{}{Seu desgraçado! Você trouxe os demônios para dentro do nosso lar!}
+{175}{}{Você vê um homem de meia-idade em trajes civis.}
+{176}{}{Você vê Jon Zimmerman, prefeito de Adytum.}
+{177}{}{É, o que você quer?}
+{178}{}{Tenho uma coisa que você devia ouvir sobre o seu filho.}
+{179}{}{Deixa pra lá.}
+{180}{}{Blorb.}
+{181}{}{Quem é você?}
+{182}{}{Sou Jon Zimmerman, prefeito de Adytum. Por que quer saber?}
+{183}{}{Olá.}
+{184}{}{Bom ver você.}
+{185}{}{Obrigado por toda a sua ajuda.}
+{186}{}{Agora o meu filho pode descansar em paz.}
+{187}{}{O meu filho está vingado.}

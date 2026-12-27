@@ -1,0 +1,13 @@
+{100}{}{Cougar, assistente do Doc Morbid.}
+{101}{}{Como vai?}
+{102}{}{Bem, e você?}
+{103}{}{Preciso ver o Doc.}
+{104}{}{Ung.}
+{105}{}{O Cougar está sempre bem.}
+{106}{}{Ei, preciso saber...}
+{107}{}{Você tem que falar com o meu camarada Flash, aqui. Ele pode te ajudar.}
+{108}{}{Eita! Não fale tão rápido, cara. Você dá
+ dor de cabeça no Cougar. Fale com o Flash.}
+{109}{}{Você de novo. O Cougar não tem mais nada a dizer.}
+{110}{}{O Cougar está de olho em você, cara!}
+{111}{}{Belo visual, foi você mesmo que catou do lixo?}

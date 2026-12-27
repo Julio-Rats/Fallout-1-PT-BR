@@ -1,0 +1,119 @@
+{100}{}{Você vê Jain}
+{101}{JAIN00}{Por que incomoda uma anciã da Catedral?}
+{102}{}{Vim em busca de uma bênção.}
+{103}{}{A sua igreja me interessa, e quero informações. Vocês têm algum folheto?}
+{104}{}{Só estou dando uma olhada.}
+{105}{}{Mãe?}
+{106}{JAIN01}{Eu dificilmente seria a sua mãe.}
+{107}{}{Num é?}
+{108}{}{Cocô!}
+{109}{JAIN02}{Como ousa falar comigo desse jeito?! Você será punido pela sua insolência! Guardas!}
+{110}{JAIN03}{Talvez um dos nossos sacerdotes trate da educação que lhe falta. Saia agora.}
+{111}{JAIN04}{Você estudou os sacramentos, criança?}
+{112}{}{Sim.}
+{113}{}{Não.}
+{114}{JAIN05}{Então saberia que os altos anciões da Catedral não saem 'distribuindo' bênçãos. Você vai sair agora.}
+{115}{JAIN07}{Continue a zombar de mim, e mandarei expulsarem você.}
+{116}{}{Mas não estou zombando, juro.}
+{117}{}{Zombar? Ora, por que eu faria uma coisa dessas?!}
+{118}{}{É óbvio que gentileza e bom humor não fazem parte desta religião.}
+{119}{}{Desculpe, acho que já vou embora.}
+{120}{JAIN08}{Você pagará por essas palavras heréticas.}
+{121}{JAIN09}{As suas palavras não condizem com a sua convicção. Elas ardem com a heresia que há aí dentro. Você será purificado e depois esquecido.}
+{122}{JAIN10}{Então por que está aqui? O que traz você aos Filhos da Catedral?}
+{123}{}{Busco o conhecimento. Gostaria de aprender mais.}
+{124}{}{Preciso saber como incendiar este lugar, então estava procurando pontos fracos na estrutura.}
+{125}{}{Só estou olhando.}
+{126}{JAIN11}{Você é um Filho?}
+{127}{}{Moça, eu pareço ter idade para ser seu filho?}
+{128}{}{Se faço parte dos Filhos da Catedral? Não.}
+{129}{}{Tenho fé e devoção.}
+{130}{JAIN12}{Então devia saber que não pode estar aqui. Recomendo que cuide dos seus modos. Saia.}
+{131}{}{Tá.}
+{132}{}{Vá se catar.}
+{133}{JAIN13}{Tem interesse em se converter à nossa fé? Podemos oferecer o que ninguém mais pode...}
+{134}{}{E qual é?}
+{135}{}{Não, não tenho interesse. Acho que vocês são um bando de malucos.}
+{136}{JAIN14}{Uma vida inteira de contentamento. A realização de saber que você trabalha para reconstruir o planeta e fazer um lugar melhor para os que virão.}
+{137}{}{Parece muito interessante, pode me contar mais? Busco a realização.}
+{138}{}{Ah, claro, aposto que tem muita reconstrução acontecendo e que os seus cálices transbordam de realização.}
+{139}{}{Acho que não. Isso me cheira mal.}
+{140}{JAIN15}{Acredite no que quiser. Só faça isso em outro lugar. Pode ir.}
+{141}{JAIN17}{Zombar da nossa causa sagrada não é bem-visto. Você será punido se continuar.}
+{142}{}{E quem vai me punir? Uuh, eu gostaria de pedir o chicote mais duro, se não se importar.}
+{143}{}{Desculpe.}
+{144}{JAIN18}{Quando os Filhos caminharem pela terra renascida, a sua laia desaparecerá, herege. Saia agora.}
+{145}{JAIN19}{Não sou totalmente desprovida de humor, mas liderar os Filhos é algo que levo a sério. Por favor, lembre-se disso.}
+{146}{}{Desculpe, não conheço os Filhos muito bem.}
+{147}{}{Tá. Tchau.}
+{148}{JAIN20}{Você está no lugar certo para a realização espiritual. Os Filhos da Catedral buscam uma solução pacífica para os problemas do nosso mundo, e a sua ajuda seria bem-vinda.}
+{149}{}{Quais são os planos dos Filhos para os mutantes?}
+{150}{}{Como os Filhos podem encontrar a paz nesta terra devastada?}
+{151}{JAIN21}{Os que puderem ser trazidos para o rebanho, serão. Os que resistirem, sofrerão.}
+{152}{}{Parece um trabalho difícil.}
+{153}{}{Agora é a sua vez de sofrer um pouco.}
+{154}{}{Como deve ser. Que vocês triunfem na sua cruzada!}
+{155}{}{Ahn, tenho que ir.}
+{156}{JAIN22}{Com perseverança, os Filhos podem realizar qualquer coisa. Nós não falharemos.}
+{157}{}{Ótimo. Espero que não.}
+{158}{}{É, sei. Tanto faz.}
+{159}{}{Certo. Tchau.}
+{160}{JAIN26}{Blasfemo! Esta é uma Casa Sagrada! Como pôde pensar uma coisa dessas?}
+{161}{}{Calma, não falei sério!}
+{162}{}{Fácil. Deixe-me mostrar.}
+{163}{JAIN27}{Que a Chama Sagrada o abençoe, meu Filho.}
+{164}{}{Quem é a Chama Sagrada?}
+{165}{}{Este lugar é uma farsa.}
+{166}{}{E a senhora também, Sacerdotisa Jain. Adeus.}
+{167}{}{Ug luk to ruk?}
+{168}{}{Uuuk!}
+{169}{JAIN28}{Você já teve potencial. Não é mais bem-vindo aqui.}
+{170}{JAIN29}{Você não é bem-vindo aqui. Por favor, saia.}
+{171}{JAIN30}{O que traz você aqui?}
+{172}{}{Matei o Mestre, e acredito que ele se fazia passar pela Chama Sagrada.}
+{173}{}{Vocês foram libertados da opressão do Mestre.}
+{174}{}{Mu tuk doh tub?}
+{175}{}{Pezinhos.}
+{176}{JAIN31}{Você fez o quê? Pagará pelo seu pecado contra a própria Chama Sagrada.}
+{177}{JAIN32}{Contra quem?}
+{178}{}{O Mestre. Ele ia unir os mutantes e dominar o mundo.}
+{179}{}{Não se preocupe com isso.}
+{180}{JAIN33}{Você parece estar delirando. Sugiro que procure um conselheiro para resolver os seus problemas.}
+{181}{JAIN204}{Eu mandei você sair. Você é surdo ou débil?}
+{182}{JAIN200}{Saia desta sala imediatamente, ou mandarei purificarem você com a chama sagrada.}
+{183}{JAIN202}{Não há ninguém maior do que a Chama Sagrada, e nós somos Seus servos.}
+{184}{}{É mesmo? Uau. E qual seria o motivo para alguém entrar na sua ordem?}
+{185}{}{Ahn, tá. Tchau.}
+{186}{JAIN27}{Que a Chama Sagrada o abençoe, meu Filho.}
+{187}{JAIN22}{Com perseverança, os Filhos podem realizar qualquer coisa. Nós não falharemos.}
+{188}{JAIN201}{Essa não é uma pergunta apropriada.}
+
+#Tell Me Abouts
+
+{1000}{}{Guerra}
+{1001}{}{Mestre}
+{1002}{}{Catedral}
+{1003}{}{Mutantes}
+{1004}{}{Hub}
+{1005}{}{Aco}
+{1006}{}{Tanques}
+{1007}{}{Sagrada}
+{1008}{}{Unidade}
+{1009}{}{Irmandade}
+{1010}{}{Chama}
+{1011}{}{Filhos}
+
+
+{1100}{JAIN300}{Foi a purificação do planeta. A desatenção dos que vieram antes causou o fogo sagrado. Foi justiça.}
+{1101}{JAIN301}{Não há Mestre além da Chama Sagrada. Ela é a nossa mestra, é a Mestra de tudo.}
+{1102}{JAIN302}{A vontade do Sagrado traz o renascimento ao planeta. Nós somos Seus Filhos e realizamos o Seu plano.}
+{1103}{JAIN303}{Eles são sagrados, pois trazem as marcas dos pecados do passado para as testemunhas do presente.}
+{1104}{JAIN304}{Como muitas outras cidades, eles abraçarão a liderança moral da Catedral.}
+{1105}{JAIN305}{Eles alegam ter uma base religiosa, mas falta-lhes o que os tornaria verdadeiramente justos. O zelo deles, porém, é revigorante.}
+{1106}{JAIN306}{Nunca ouvi falar de tais coisas.}
+{1107}{JAIN308}{O mais Sagrado dos Sagrados. Ele é a luz que nos guia. Ele purificará os infiéis quando o Nexo do Renascimento for alcançado.}
+{1108}{JAIN309}{É a união, pela Chama Sagrada, de todos os povos, de todas as raças, e a purificação dos infiéis deste mundo.}
+{1109}{JAIN305}{Eles alegam ter uma base religiosa, mas falta-lhes o que os tornaria verdadeiramente justos. O zelo deles, porém, é revigorante.}
+{1110}{JAIN308}{O mais Sagrado dos Sagrados. Ele é a luz que nos guia. Ele purificará os infiéis quando o Nexo do Renascimento for alcançado.}
+{1111}{JAIN302}{A vontade do Sagrado traz o renascimento ao planeta. Nós somos Seus Filhos e realizamos o Seu plano.}
+

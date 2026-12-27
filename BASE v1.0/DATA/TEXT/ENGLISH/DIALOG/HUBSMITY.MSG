@@ -1,0 +1,5 @@
+{100}{}{Você vê Smitty.}
+{101}{}{Quer conversar depois do que aprontou? Vá se ferrar!}
+{102}{}{O chefe mandou sumir, então suma!}
+{103}{}{A gente não fala com forasteiro nenhum!}
+{104}{}{Oi pra você também. Vá jogar conversa fora em outro lugar.}

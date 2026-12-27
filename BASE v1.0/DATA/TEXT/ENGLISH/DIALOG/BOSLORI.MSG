@@ -1,0 +1,111 @@
+{100}{}{Você vê a Doutora da Irmandade.}
+{102}{}{Olá, como posso ajudar?}
+{103}{}{Estou com ferimentos.}
+{104}{}{Estou com radiação.}
+{105}{}{Você faz operações?}
+{106}{}{Fale de novo sobre as operações.}
+{107}{}{Ug!}
+{108}{}{Você se feriu? Vamos ver...}
+{109}{}{O problema era esse. Pronto. Tome mais cuidado lá fora.}
+{110}{}{Desculpe, não posso ajudar se você não me disser qual é o problema.}
+{111}{}{ Você parece bem.}
+{112}{}{Prontinho. Espero que melhore.}
+{113}{}{Pronto, mas pare de se meter em brigas.}
+{114}{}{Isso deve ter resolvido.}
+{115}{}{Novinho em folha.}
+{116}{}{Tudo curado.}
+{117}{}{Radiação é muito perigosa; você devia tomar mais cuidado.}
+{118}{}{Não tenho tempo para brincadeiras.}
+{119}{}{Mas é claro, só que custa muito caro e leva bastante tempo.}
+{120}{}{Detalhes?}
+{121}{}{Tá, deixa pra lá.}
+{122}{}{Bem, posso ajudar a deixar você mais forte, mais perceptivo,
+ aumentar a sua resistência, melhorar o seu aprendizado e
+ aumentar a sua destreza. Sobre qual deles você quer mais
+ informações? Só posso fazer cada operação uma vez.}
+{126}{}{Certo, sobre qual operação você quer conversar?}
+{127}{}{Força.}
+{128}{}{Percepção.}
+{129}{}{Resistência.}
+{130}{}{Inteligência.}
+{131}{}{Agilidade.}
+{132}{}{Deixa pra lá.}
+{133}{}{Essa é fácil de fazer, mas a recuperação é longa. Custa
+ só 2000 tampinhas, mas leva 3 semanas para sarar.}
+{135}{}{Vou fazer!}
+{136}{}{Fica para a próxima.}
+{137}{}{Ah, essa é uma operação difícil. Custa 4000
+ tampinhas, mas a recuperação é de apenas uma semana.}
+{139}{}{Esta não é tão difícil. Leva cerca de
+ uma semana e custa 3000 tampinhas.}
+{141}{}{Esta é a mais complexa e perigosa! Leva
+ 3 semanas e custa 6000 tampinhas.}
+{143}{}{Esta operação não é tão complicada,
+ mas é muito cara e demorada. Leva 3
+ semanas e custa 5000 tampinhas.}
+{146}{}{Certo, prontinho. Espero que a espuma não tenha irritado a sua pele.}
+{147}{}{Sinto muito, não posso ajudar se você não tem o dinheiro.}
+{148}{}{Sinto muito, mas você é de fora. Depois de uns dez
+ anos na Irmandade, vou poder fazer a operação de
+ graça, mas temos despesas, e você ainda não é um
+ membro regular que trabalha para a Irmandade.}
+{149}{}{Avise quando tiver o dinheiro.}
+{153}{}{Quer perguntar sobre outra?}
+{154}{}{Certo, seja o que Deus quiser... Brincadeirinha. Podemos começar
+ agora mesmo. (Ela aplica o gás, e você apaga aos poucos.)}
+{156}{}{E então, como estamos nos sentindo? (Você
+ já percebe a diferença.) Você fala bastante
+ enquanto dorme. Está liberado! Bom dia.}
+{159}{}{Sai o velho, entra o novo... (Você
+ cai como uma pedra em um abismo.)}
+{161}{}{Você parece igualzinho, mas como se sente? (Todos
+ os seus sentidos estão bem mais aguçados.) Bem,
+ você está ocupando um leito valioso. Vá andando!}
+{164}{}{Espero que você tenha um coração... (Ela
+ dá uma piscadela enquanto você apaga.)}
+{166}{}{Bem, você parece um pouco mais robusto. (Você se
+ sente ótimo!) Bem, avise se houver algum problema.}
+{168}{}{Onde fica mesmo o cérebro? O que esta coisa aqui faz? (Você
+ tenta lutar contra as drogas, mas é uma batalha perdida.)}
+{170}{}{Bem, parece que coloquei tudo de volta e está tudo funcionando
+ às mil maravilhas. (É como se os caminhos dos seus pensamentos
+ tivessem ligação direta com cada canto da sua cabeça, e suas
+ lembranças estão bem mais nítidas.) Vá com calma.}
+{174}{}{Muito bem, vamos testar isso. (As drogas são
+ tão... amigáveis. O sono vem depressa.)}
+{176}{}{Certo, você está pronto para o serviço. (Você flexiona os
+ músculos e sente que ganhou velocidade e controle.) Só
+ peço que, por favor, não estrague a minha obra-prima.}
+{200}{}{Você vê a assistente da Doutora.}
+{279}{}{Você devia falar com a Doutora.}
+{280}{}{A Doutora é ela, não eu.}
+{281}{}{Ainda estou em treinamento.}
+{282}{}{Oficialmente, não posso ajudar.}
+{283}{}{A Doutora é a Lori.}
+{284}{}{Você tem que perguntar à Doutora.}
+{285}{}{Não se preocupe, ela é só uma brincalhona.}
+{286}{}{Ela só gosta de provocar, não se preocupe.}
+{300}{}{Sinto muito, mas esta operação não vai ajudar você.}
+
+{400}{}{Hmmm. Se alguém aqui precisa de uma Melhoria de
+ Inteligência, é você. Aliás, faço por 3000 tampinhas em
+ vez das 6000 que você normalmente pagaria pela operação.
+ Não garanto que vá ajudar, mas acho que vale a tentativa.
+ Também vai levar 3 semanas de recuperação. Mas você
+ provavelmente não está entendendo nada disso, né?}
+{401}{}{Mim quer ser esperto.}
+{402}{}{Não quer.}
+{403}{}{Está com radiação ou com ferimentos? Vou ajudar se eu puder.}
+{404}{}{mIm doDói.}
+{405}{}{cabElo caIu.}
+{406}{}{Não.}
+{407}{}{Certo. Você acordou. Vamos ver. Está se sentindo mais inteligente?}
+{408}{}{Hunh?}
+{409}{}{Sim!}
+{410}{}{Droga! Foi um fracasso. Bem, eu não tinha muito com que trabalhar.
+ Desculpe, você é simplesmente um idiota e muito provavelmente vai
+ continuar sendo. Infelizmente, só podemos fazer a operação uma vez.}
+{411}{}{Foi um sucesso! Consegui aumentar o seu QI para um nível
+ aceitável. Como é a sensação de ter meio cérebro?}
+{412}{}{É ótima. Valeu, doutora. Tchau.}
+{413}{}{Prontinho. Tudo melhor}

@@ -1,0 +1,85 @@
+{100}{}{Você vê um guarda dos Filhos da Catedral.}
+{101}{}{Phillips! Vamos acabar com esse cara!}
+{102}{}{Some da minha frente!}
+{103}{}{O que você quer?}
+{104}{}{Fale do seu trabalho.}
+{105}{}{Que lugar é este?}
+{106}{}{Você saberia onde posso encontrar um Chip de Água?}
+{107}{}{O que você pode me dizer sobre um homem chamado Decker?}
+{108}{}{Bela arma a sua...}
+{109}{}{Ahn... leite.}
+{110}{}{Sou contratado. Se alguém incomodar esses lunáticos, eu mato. Algum problema com isso?}
+{111}{}{Então você é guarda-costas...}
+{112}{}{Quem contratou você?}
+{113}{}{Alguma coisa interessante acontecendo no Hub?}
+{114}{}{O que vocês estão fazendo?}
+{115}{}{É. Um problemão.}
+{116}{}{Problema nenhum, amigo.}
+{117}{}{Uma tal de Chama Sagrada. Não dê ouvidos a essa baboseira, vai apodrecer o seu cérebro!}
+{118}{}{O que você acha dessa Chama Sagrada?}
+{119}{}{Cara, como essa gente é burra!}
+{120}{}{Alguma coisa interessante acontecendo no Hub?}
+{121}{}{De onde vieram esses caras?}
+{122}{}{Chip de água? Tipo lasca de gelo? Lá nas montanhas, talvez.}
+{123}{}{Não, falo do chip de computador que controla um sistema de purificação de água.}
+{124}{}{Não esse tipo de chip, seu imbecil!}
+{125}{}{Ahn, valeu. Eu acho.}
+{126}{}{Você já foi às montanhas?}
+{127}{}{É, já ouvi falar. É um desgraçado de marca maior, mas paga
+ as contas. O Phillips trabalhou para ele algumas vezes.}
+{128}{}{Então você acha que ele é um canalha?}
+{129}{}{Phillips?}
+{130}{}{Você aceitaria um trabalho dele?}
+{131}{}{Valeu!}
+{132}{}{É, é a única que eu ia querer num tiroteio. O que posso fazer por você?}
+{133}{}{Onde dá para conseguir umas armas de qualidade por aqui?}
+{134}{}{Qual é a desses caras da Catedral?}
+{135}{}{Onde dá para encontrar um pouco de ação por aqui?}
+{136}{}{Você saberia onde posso encontrar um Chip de Água?}
+{137}{}{O que você pode me dizer sobre um homem chamado Decker?}
+{138}{}{Desculpe, parceiro, mas estou de serviço. Nada de conversa fiada.}
+{139}{}{Suma da minha frente antes que eu mate você.}
+{140}{}{Muito bem, gênio! Quem mais eu seria, o Doc Morbid? Credo!}
+{141}{}{A vaca da sacerdotisa. Quem mais seria? Credo!}
+{142}{}{Detesto admitir, parceiro, mas estou por fora há semanas. É melhor perguntar a outra pessoa.}
+{143}{}{Casa, comida e quase mais nada. Esses religiosos são uns pães-duros!}
+{144}{}{Então vamos resolver!}
+{145}{}{Tudo bem. Porque ninguém gosta de problema por aqui.}
+{146}{}{Só pode ser golpe. Ninguém é tão burro a ponto de acreditar em toda essa merda religiosa. Ou é?}
+{147}{}{É. Ainda bem que não me pagam para concordar com eles. Chama sagrada uma ova!}
+{148}{}{Sei lá. Uma coisa eu garanto: digam o que quiserem da religião, amadores eles não são. Chegaram
+ e organizaram este lugar feito um relógio. Não é só mais um bando de zumbis sem cérebro.}
+{149}{}{Nossa, achei que só as Vaults usavam esse tipo de porcaria!}
+{150}{}{Olha essa boca, babaca. Essa gente pode acreditar em paz e amor, mas eu não!}
+{151}{}{Problema nenhum.}
+{152}{}{Não. Quanto mais alto se sobe, pior fica a radiação.}
+{153}{}{Ahn, se você gosta de desgraçados psicóticos, frios e impiedosos, então ele é o cara.}
+{154}{}{Meu parceiro. O cara que está protegendo a Jain.}
+{155}{}{Depende de quanto risco você gosta. Minha vida anda meio agitada, então vim para cá para ficar na
+ moita. Mas, se você gosta de ação, claro. É só não fazer besteira, senão você morre, só isso.}
+{156}{}{Ouvi dizer que os Mercadores de Água sempre têm o que há de melhor. Mas falam qualquer
+ coisa sobre os Mercadores de Água. Uma coisa é certa: aqui, com essa turma, não tem.}
+{157}{}{Faz semanas que tento entender esses caras. No começo eu achava que eram uns
+ tolos, mas agora... já não sei. São organizados e têm um plano. Sinto o cheiro!}
+{158}{}{Ouvi dizer que o Decker tem serviço, mas, cara, é um trabalho de merda e, se você fizer besteira, já pode se considerar morto.}
+{159}{}{Chip de purificação de água? Vocês não usam água de poço? Meu Deus! Ouvi falar de uma Vault perto de
+ Shady Sands onde talvez haja um, mas aquele lugar desabou por completo. Acho que não posso ajudar.}
+{160}{}{Não posso falar. O chefe não gosta. Desculpe.}
+{161}{}{Ei, você!}
+{162}{}{Ei! O que você pensa que está fazendo?!}
+{163}{}{Por que a tranca?}
+{164}{}{Ei, já estou me afastando!}
+{165}{}{Pode me dar uma mão com esta porta? Está emperrada!}
+{166}{}{Você me viu! Azar o seu...}
+{167}{}{Não é da sua conta! Fora daqui!}
+{168}{}{Ótimo! Agora fora daqui!}
+{169}{}{Suma! Se aprontar uma merda dessas de novo, eu mesmo mato você!}
+{170}{}{A gente não devia falar com você. Vá andando, parceiro.}
+{171}{}{Ei! O que você pensa que está fazendo?!}
+{172}{}{Por que a tranca?}
+{173}{}{Ei, já estou me afastando!}
+{174}{}{Pode me dar uma mão com esta porta? Está emperrada!}
+{175}{}{Você me viu! Azar o seu...}
+{176}{}{Não é da sua conta! Fora daqui!}
+{177}{}{Ótimo! Agora fora daqui!}
+{178}{}{Suma! Se aprontar uma merda dessas de novo, eu mesmo mato você!}

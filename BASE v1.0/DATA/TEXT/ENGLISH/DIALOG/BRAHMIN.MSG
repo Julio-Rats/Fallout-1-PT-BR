@@ -1,0 +1,5 @@
+{100}{}{É um animal domesticado.}
+{101}{}{Não há nada de natural nestas vacas. A segunda cabeça
+ só pode ser resultado de alguma mutação estranha.}
+{102}{}{Parece normal para você.}
+{103}{}{Muu.}

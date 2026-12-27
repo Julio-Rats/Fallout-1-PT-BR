@@ -1,0 +1,221 @@
+{100}{}{Você vê Rutger.}
+{101}{}{Olá e boas-vindas à Far Go Traders. Em que podemos ajudar?}
+{102}{}{Vocês podem transportar água?}
+{103}{}{Vim por causa do trabalho que foi anunciado.}
+{104}{}{Estou procurando trabalho.}
+{105}{}{O que vocês fazem aqui?}
+{106}{}{Não podem. Tchau.}
+{107}{}{Gak!}
+{108}{}{Não contratamos vadios! Fora.}
+{109}{}{Hmmmm. Pena que você não tenha cérebro para acompanhar
+ esses músculos. Alguém como você nos seria útil.}
+{110}{}{Bom, 'poder' transportar água nós podemos, mas vai custar caro. De quanto você precisa e para onde ela vai?}
+{111}{}{Preciso do suficiente para abastecer uma Vault. Fica lá no norte, depois de Junktown, nas montanhas.}
+{112}{}{Preciso do suficiente para abastecer uma Vault. Fica lá no norte, nas montanhas.}
+{113}{}{Preciso dela toda! Um dia, vou transformar a face do planeta. Você vai ver!}
+{114}{}{Uma Vault inteira? Ficou maluco? Não temos acesso a tanta água assim. Além disso, eu
+ não ia querer entrar naquelas montanhas. Já temos caravanas desaparecidas demais.}
+{115}{}{Não têm? Há mais alguém que tenha?}
+{116}{}{Bom, e o trabalho anunciado?}
+{117}{}{Bom, você tem algum trabalho?}
+{118}{}{Bom, valeu por nada.}
+{119}{}{Ah, desculpe, você não é daqui. Os Mercadores de Água cuidam de toda a maldita água desta
+ cidade. Eu nem me daria ao trabalho de tentar negociar com eles. São um bando de abutres.}
+{120}{}{Onde eu os encontro?}
+{121}{}{Tá, obrigado(a).}
+{122}{}{Não tem erro. Ficam ao sul daqui, todos entrincheirados junto daquela maldita torre de água.}
+{123}{}{Então, o que vocês fazem por aqui?}
+{124}{}{Tá, obrigado(a).}
+{125}{}{Eu sou o responsável pelos... Quer dizer, eu ajudo a administrar a Far Go Traders. Se alguém
+ mexer conosco, é a mim que vai prestar contas. Negociamos mercadorias entre todos os povoados.}
+{126}{}{Já falei. Butch e eu administramos a Far Go Traders. Agora, o que você queria?}
+{127}{}{Que tipo de coisa vocês negociam?}
+{128}{}{Interessante. Tchau.}
+{129}{}{Ótimo. E aquele trabalho que foi anunciado?}
+{130}{}{Parece bom. Precisa de ajuda?}
+{131}{}{Ora, negociamos quase tudo que você puder imaginar: drogas, pneus, armas, balas, comida, brahmins, terra e até sucata de metal.}
+{132}{}{Terra? Sucata de metal?}
+{133}{}{Ahn... que fascinante, mas tenho que ir.}
+{134}{}{Você se surpreenderia com o que tem procura por aí. Algo que não vale nada num lugar pode ser uma mercadoria muito cobiçada num povoado a 10 milhas de distância.}
+{135}{}{Tá, chega dessa conversa chata de mercador. Onde fica a porta?}
+{136}{}{Obrigado(a), tchau.}
+{137}{}{Pode me falar do trabalho que foi anunciado?}
+{138}{}{Você tem algum trabalho?}
+{139}{}{Ouvi dizer que você é meio louco, mas talvez seja disso que precisamos agora. Você vai ter que falar com o Butch. Ele gosta de conhecer todos os novos recrutas. Está na sala bem atrás de mim. Pode entrar.}
+{140}{}{Acho que não quero um assassino de crianças numa das minhas caravanas.}
+{141}{}{Assassino de crianças? Mas foi um acidente.}
+{142}{}{Ei, eu não discrimino. Se entrar no meu caminho, não importa a idade, vai virar uma mancha úmida na parede.}
+{143}{}{Acho que acidentes acontecem mesmo. O mundo lá fora é bem complicado. Ainda não sei se confio em você. Vá falar com o Butch. Ele está naquela sala ali.}
+{144}{}{Acidente uma ova. Conheço o seu tipo. Acha que pode fazer o que quiser. Bom, por aqui não, amigo. Vá falar com o Butch, mas vou ficar de olho em você. Ele está logo depois da porta bem atrás de mim.}
+{145}{}{Acidente uma ova. Conheço o seu tipo. Acha que pode fazer o que quiser. Bom, por aqui não, moça. Vá falar com o Butch, mas vou ficar de olho em você. Ele está logo depois da porta bem atrás de mim.}
+{146}{}{Você não tem um pingo de piedade. Talvez a gente precise disso, mas não quer dizer que eu concorde com o seu jeito. Só não encoste numa criança perto de mim, ou a mancha úmida na parede vai ser você. Vá falar com o Butch. Ele está no escritório bem atrás de mim.}
+{147}{}{Está procurando trabalho? Ouvi falar bem de você. Alguém com a sua reputação sempre nos é útil. Pode entrar e falar com o Butch. Ele está depois da porta atrás de mim.}
+{148}{}{Está procurando trabalho, é? Você parece servir. Bom, acho melhor falar com o Butch. Ele está depois da porta atrás de mim.}
+{149}{}{Achei que você não quisesse o trabalho. O que você quer?}
+{150}{}{Não quero. Só precisava dar mais uma olhada nessa sua cara feia.}
+{151}{}{Desculpe. Eu queria muito esse trabalho. Posso ficar com ele, por favor?}
+{152}{}{Nada.}
+{153}{}{Grudda!}
+{154}{}{Saia daqui, seu maldito vadio!}
+{155}{}{Certo. Vê se decide logo, sou um homem ocupado... Vou passar os detalhes.}
+{156}{}{Você só fala merda. Dá o fora.}
+{157}{}{Por que está falando comigo? Eu disse para falar com o Butch sobre o trabalho. Se ele gostar de você, eu passo os detalhes.}
+{158}{}{O quê? Você ainda não partiu?}
+{159}{}{Como vai a busca?}
+{160}{}{Parece que não consigo achar nada.}
+{161}{}{Pode repetir os detalhes do trabalho, por favor?}
+{162}{}{Vocês têm algum trabalho de caravana?}
+{163}{}{Desculpe, tenho que ir.}
+{164}{}{Rhoo?}
+{165}{}{Bom, eu não disse que ia ser fácil. Se fosse, teríamos resolvido o problema há muito tempo. Pergunte por aí. Seja duro, se precisar, mas não derrame sangue. Pelo menos, não em público.}
+{166}{}{Estou dizendo, largue as drogas. Elas acabam com você.}
+{167}{}{O trabalho paga 500 em grana do Hub quando você puder contar ao Butch exatamente o que vem acontecendo com todas as caravanas que desapareceram
+ nos últimos tempos. Então, recolha qualquer prova que encontrar. Eu, pessoalmente, acho que são aqueles malditos Mercadores de Água ou aqueles
+ malucos por armas da Irmandade do Aço. O Butch acha que é uma tal de Garra da Morte ou coisa assim. Fale com a Beth, ela sabe mais sobre isso.}
+{168}{}{Tá, mas não sei o que você perdeu. Não há muito o que explicar.}
+{169}{}{Eu tinha certeza de que você era de lá. Só estava testando. Se não é de lá, como diabos conseguiu essa roupa de aço que todos eles usam para desfilar por aí?}
+{170}{}{Ah, isto? Eu 'achei', se é que você me entende.}
+{171}{}{Não tenho permissão para dizer.}
+{172}{}{Caramba, você deve ser bom. Ainda bem que está do nosso lado. Não sei como você pode não saber, mas a Irmandade é um grupo esquisito que adora a tecnologia, ou coisa parecida. Ficam logo a noroeste daqui.}
+{173}{}{O que é a Irmandade do Aço?}
+{174}{}{Posso garantir que não foi a Irmandade.}
+{175}{}{O que você sabe sobre o Deathclaw?}
+{176}{}{Onde está a Beth?}
+{177}{}{Obrigado(a), tchau.}
+{178}{}{Bom, tanto faz. Com certeza você já os encontrou antes. São um grupo esquisito que adora a tecnologia ou coisa parecida. Ficam a noroeste daqui.}
+{179}{}{Eles são muito esquisitos. Adoram a tecnologia ou coisa parecida. Têm um poder de fogo danado. Poderiam facilmente acabar com uma caravana. Ficam a noroeste.}
+{180}{}{Eu sabia que você tinha que ser um deles. Só podia ser, com essa roupa de aço. Espero que tenha razão, e espero que contratar você não seja um erro, mas você não é o único que contratamos, então tudo bem.}
+{181}{}{Por que você diz isso?}
+{182}{}{Porque acabei de entrar para a ordem deles, e investiguei todos a fundo. São só muito calados e reservados, mas não há nada a temer ali.}
+{183}{}{Já estive dentro daquele bunker deles. Não são eles que você procura.}
+{184}{}{É só um palpite.}
+{185}{}{Bom, isso me tranquiliza. Eu acho.}
+{186}{}{Espero que você tenha razão.}
+{187}{}{Um palpite não basta. Precisamos de provas.}
+{188}{}{A Beth fica logo depois daquela porta, à direita. Ela cuida da nossa loja de armas. Diga que está trabalhando para nós, e vai ganhar 15% de desconto.}
+{189}{}{Ah, sim, Deathclaw, que seja. São todos loucos. É só a imaginação do povo indo longe demais. Não existe fantasma, nem monstro, nem seja lá o que for. É só se ater à realidade que você vai ficar bem.}
+{190}{}{Sim? Em que posso ajudar?}
+{191}{}{Sei o que vem acontecendo com as suas caravanas.}
+{192}{}{Nada.}
+{193}{}{Uá.}
+{194}{}{Grrr.}
+{195}{}{É mesmo? Então, quem são os desgraçados? Os Mercadores de Água?}
+{196}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{197}{}{Na verdade, foi um grupo de mutantes ENORMES.}
+{198}{}{Foi o Deathclaw. Eu o vi devorar uma caravana inteira.}
+{199}{}{Esqueci.}
+{200}{}{Esqueceu? Muito engraçado, cara. Agora, suma daqui.}
+{201}{}{Esqueceu? Muito engraçado, moça. Agora, suma daqui.}
+{202}{}{Eu sabia que eram eles. Trouxe provas? Vou fazer aqueles desgraçados pagarem.}
+{203}{}{Ahnn. Não. Perdi. Mas pode confiar na minha palavra.}
+{204}{}{Na verdade, não foram eles. Foi um bando de mutantes enormes.}
+{205}{}{Desculpe, tenho que ir.}
+{206}{}{Bom, não posso fazer nada sem provas. Não quero começar outra guerra de mercadores. Se você me trouxer provas, eu as levo à justiça, e vamos acabar com eles.}
+{207}{}{Você só fala merda. Saia da minha frente.}
+{208}{}{O quê? Como? Isso é impossível. Só pode estar brincando. Você está brincando, não está?}
+{209}{}{É, desculpe. Acredite se quiser, foi na verdade um bando enorme de mutantes.}
+{210}{}{Foi terrível. Ele tinha uns dentes grandes e pontudos.}
+{211}{}{Uma caravana inteira? É mesmo? Por acaso pareço tão ingênuo assim? Vá lá e descubra o que está acontecendo de verdade com as nossas caravanas.}
+{212}{}{Uns mutantes enormes estão destruindo as minhas caravanas? Isso é quase tão bom quanto a história do Deathclaw.}
+{213}{}{Não estou brincando. Encontrei o Deathclaw e o matei, mas achei este holodisco no corpo de uma daquelas... criaturas supermutantes.}
+{214}{}{Bom, veja este holodisco. Peguei de um dos mutantes que fazem os ataques.}
+{215}{}{É verdade, eu estava lá e vi. Vou trazer provas.}
+{216}{}{Certo, não acredite em mim.}
+{217}{}{Tenho que ir.}
+{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver....... Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão os seus 500 em grana do Hub. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, será sempre bem-vindo.}
+{219}{}{Por favor, não alimente a paranoia do Butch. Ele é meio sensível quando o assunto é o Deathclaw. Agora me diga, você descobriu mesmo alguma coisa? Foram os Mercadores de Água?}
+{220}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{221}{}{Na verdade, foi um grupo de mutantes ENORMES.}
+{222}{}{Não, foi mesmo o Deathclaw. Eu o vi devorar uma caravana inteira.}
+{223}{}{Esqueci.}
+{224}{}{Ratos, é? E aí, descobriu alguma coisa ou não? São aqueles malditos Mercadores de Água, eu sei que são!}
+{225}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{226}{}{Na verdade, foi um grupo de mutantes ENORMES.}
+{227}{}{Foi o Deathclaw. Eu o vi devorar uma caravana inteira.}
+{228}{}{Esqueci.}
+{229}{}{Mutantes destruíram as nossas caravanas? Isso é quase tão bom quanto aquela do Deathclaw.}
+{230}{}{Não estou brincando. Encontrei o Deathclaw e o matei. Mas também achei este holodisco no corpo daquelas criaturas supermutantes.}
+{231}{}{Bom, veja este holodisco. Peguei de um dos mutantes que fazem os ataques.}
+{232}{}{É a verdade, eu estava lá. Vou trazer provas.}
+{233}{}{Tenho que ir.}
+{234}{}{Então, tem alguma prova de quem anda mexendo com as minhas, quer dizer, com as nossas caravanas?}
+{235}{}{Tenho. Aqui está um holodisco que achei no corpo de uma daquelas... criaturas mutantes enormes.}
+{236}{}{Não, ainda estou procurando. Alguma ideia?}
+{237}{}{Não, eu aviso.}
+{238}{}{Gak!}
+{239}{}{Bom, se esse Deathclaw existe mesmo, talvez você queira examinar o covil dele. Pode haver uma pista lá.}
+{240}{}{Oi. Em que posso ajudar?}
+{241}{}{Descobri o que aconteceu com as caravanas desaparecidas.}
+{242}{}{Ah, nada.}
+{243}{}{Ei! Ouvi dizer que você matou o desgraçado que comandava aqueles mutantes. Muito bem. Você provavelmente salvou a vida de todos no Hub; mas de onde será que eles vinham?}
+{244}{}{É! Mais coisas para matar! Onde será que eles se escondem?}
+{245}{}{Sim, preciso limpar totalmente a área da obra maligna do Mestre. Onde será que eles se escondem?}
+{246}{}{Tem razão! Onde será que eles se escondem?}
+{247}{}{Preciso de uma grana. Tem algum trabalho?}
+{248}{}{Só fiz o meu trabalho. Até mais!}
+{249}{}{É, eu arrebentei. Opa. Quer dizer... Gruk Chak!}
+{250}{}{E aí, amigo. Como vão as coisas?}
+{252}{}{E aí, linda. Como vão as coisas?}
+{253}{}{Como vai a minha moça favorita?}
+{254}{}{Bem, obrigado(a). Você tem mais algum trabalho?}
+{255}{}{Ótimas! Só passei para ver como vão as coisas.}
+{256}{}{Yogwa?}
+{257}{}{As coisas vão muito bem! Não houve mais ataques daqueles malditos mutantes, e o comércio voltou a ser o que era. Na verdade, está bem melhor do que antes. Obrigado por perguntar.}
+{258}{}{Ei, ouvi dizer que você destruiu a base onde ficavam todos aqueles malditos mutantes! Bom trabalho! Pena que não conseguiu encontrar o líder deles.}
+{259}{}{É! Mais alguma coisa para matar. Onde será que o Mestre se esconde?}
+{260}{}{Sim, preciso destruir o Mestre. Não posso dar ao mal a chance de se espalhar ainda mais. Onde será que o Mestre se esconde?}
+{261}{}{O Mestre está prestes a encontrar o seu criador.}
+{262}{}{Tem razão! Onde será que o Mestre se esconde?}
+{263}{}{Primeiro preciso de uma grana. Tem algum trabalho?}
+{264}{}{É, eu arrebentei. Opa. Quer dizer... Gruk Chak!}
+{265}{}{Bom, ouvi dizer que algumas pessoas viram uns grupos dispersos de mutantes bem lá no noroeste. Muito além da Irmandade do Aço.}
+{266}{}{Sabe, desde que os mutantes foram destruídos, os Filhos da Catedral andam agindo de um jeito 'muito' estranho. Cheguei a ouvir um deles falando de você. Parece que estão procurando você desesperadamente.}
+{267}{}{Na verdade, as coisas não vão tão bem. Aqueles mutantes ainda estão causando problemas para as nossas Caravanas. Tivemos que suspender quase todas elas. Mas obrigado por perguntar.}
+{268}{}{Claro, você nos seria útil numa das nossas caravanas. Faz serviço de guarda? O pagamento é o padrão, 400 em grana do Hub. Interessa?}
+{269}{}{Claro}
+{270}{}{Não.}
+{271}{}{O quê? E as caravanas desaparecidas?}
+{272}{}{Que jeito melhor de achar os ladrões do que entrar numa caravana?}
+{273}{}{Vou ficar de olho, mas preciso de umas tampinhas.}
+{274}{}{Deixa pra lá.}
+{275}{}{Tá, mas me avise se mudar de ideia. Na maioria das vezes é dinheiro fácil.}
+{276}{}{Ótimo, é só falar com o nosso condutor de caravanas perto da porta da frente para saber quando sai a próxima. Enquanto você fizer um bom trabalho, os nossos condutores vão contratar você.}
+{277}{}{Vou lhe dar mais uma chance. O pagamento é de 400 em grana do Hub. Vá falar com o condutor de caravanas perto da porta da frente para saber quando sai a próxima.}
+{278}{}{Desculpe, mas já lhe dei uma chance. Acho que você devia ir embora.}
+{279}{}{Você só pode estar brincando. Posso ser muito grato pelo que você fez, mas receio que isso não mude o passado. Acho que você devia ir embora.}
+{280}{}{Não me ouviu? Não vamos contratar você. Por favor, vá embora.}
+{281}{}{Não acho que isso vá adiantar muito, mas você pode trabalhar numa, se quiser.}
+{282}{}{Por que você diz isso?}
+{283}{}{Tem razão, vou bisbilhotar mais um pouco.}
+{284}{}{Tudo bem, eu aceito o trabalho.}
+{285}{}{Ótimo. Não deixe de perguntar por aí.}
+{286}{}{Bom, tá. É só falar com o nosso condutor de caravanas perto da porta da frente quando estiver pronto para partir. Enquanto você fizer um bom trabalho, os nossos condutores vão contratar você.}
+{287}{}{É claro! Não precisa falar comigo. É só falar com o nosso condutor de caravanas.}
+{288}{}{[MAIS]}
+{289}{}{Bom, claro, podemos estar perdendo muitas caravanas, mas é uma porcentagem muito pequena do nosso negócio total. A chance de você estar numa caravana atacada por seja lá o que for que está capturando ou destruindo 'completamente' as nossas caravanas é muito pequena. Quem ou o que quer que esteja fazendo isso deve ter uma força bem grande, ou muito mortífera.}
+{290}{}{Ah, tá. Acho que vou perguntar mais um pouco por aí. }
+{291}{}{Bom, preciso do dinheiro.}
+{292}{}{Olá de novo. O que você faz por mim... quer dizer, o que eu faço por você?}
+{293}{}{Que bom ver você de novo.}
+{294}{}{Eu queria saber, vocês transportam água?}
+{295}{}{Vim por causa do trabalho que foi anunciado.}
+{296}{}{Estou procurando trabalho.}
+{297}{}{O que você faz?}
+{298}{}{Desculpe, tenho que ir.}
+{299}{}{Rarwa.}
+{300}{}{É, que diabos você quer?}
+{301}{}{Já estou de saco cheio de você. O que foi agora?}
+{302}{}{O quê!}
+{303}{}{Você é sempre irritante assim?}
+{304}{}{O que foi, cara?!?!}
+{305}{}{Eu queria saber, vocês transportam água?}
+{306}{}{Vim por causa do trabalho que foi anunciado.}
+{307}{}{Estou procurando trabalho.}
+{308}{}{O que você faz?}
+{309}{}{Desculpe, tenho que ir. }
+{310}{}{Tooka?}
+{311}{}{Você irritou o chefe. Dá o fora daqui!}
+{312}{}{Acho que talvez eu tenha descoberto o que vem acontecendo com as caravanas desaparecidas.}
+{313}{}{Que ótimo! Vá contar ao Butch o que descobriu, e ele me avisa se você mereceu a recompensa.}
+{314}{}{Grdddle Snpp!!!}
+{315}{}{Desculpe, mas não lidamos com... hum... pessoas intelectualmente limitadas.}

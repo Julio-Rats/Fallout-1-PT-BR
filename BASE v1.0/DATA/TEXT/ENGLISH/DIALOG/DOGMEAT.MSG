@@ -1,0 +1,4 @@
+{100}{}{Você vê Dogmeat.}
+{101}{}{Au! Au, au! Au! Au! Au! Au! Au! Au!}
+{102}{}{[Fareja. Fareja.] Grrrr! Rosnado!}
+{103}{}{[Fareja. Fareja.] Au!}

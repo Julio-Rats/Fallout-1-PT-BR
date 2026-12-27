@@ -1,0 +1,84 @@
+{100}{}{Você! Parado aí, em nome da lei!}
+{101}{}{Obrigado por devolver o Chip de Água. Isso vai ajudar muito
+ o moral e evitar que as pessoas violem a lei da Vault.}
+{102}{}{Bom ver você de novo. Posso fazer alguma coisa por você?}
+{103}{}{O que você faz?}
+{104}{}{É, preciso de umas armas.}
+{105}{}{Por que haveria uma porta trancada na Vault?}
+{106}{}{Glop!}
+{107}{}{Hmmm. Acho que você devia estar em outro lugar que não aqui. Tenha um bom dia.}
+{108}{}{Sou responsável pela segurança da Vault e pelo cumprimento da lei. Talvez
+ você não saiba, mas a Vault não funcionaria tão bem se não fosse por mim.}
+{109}{}{Hum. Legal. Valeu.}
+{110}{}{Parece importante.}
+{111}{}{E é. Sem o devido respeito às leis, a Vault
+ logo seria um lugar sem lei e sem rumo. Isso
+ poria em risco a segurança de todos nós.}
+{112}{}{Agora que já estive lá fora, há alguma lei
+ que se aplique especificamente a mim?}
+{113}{}{Vi alguns lugares do mundo lá fora
+ que sofrem porque não têm leis.}
+{114}{}{Bom, mesmo que as armas sejam necessárias no mundo
+ lá fora, não as exiba de maneira ameaçadora aqui
+ dentro. Fora isso, não me ocorre nada em particular.}
+{115}{}{Obrigado(a).}
+{116}{}{Está vendo? Eu sabia que isso aconteceria. As pessoas
+ obedecerem à lei é a única coisa que salvou a Vault
+ da miséria e da destruição. Continue assim.}
+{117}{}{O Supervisor não me autorizou a abrir o arsenal e pegar
+ mais armas para você. Desculpe, mas não posso ajudar. }
+{118}{}{Por favor! Eu realmente preciso delas!}
+{119}{}{Tá. Obrigado(a) mesmo assim.}
+{120}{}{Não. Não posso.}
+{121}{}{Tenha um bom dia.}
+{122}{}{Para manter as armas longe de
+ quem não tem acesso a elas.}
+{123}{}{Quem tem acesso?}
+{124}{}{Isso não parece muito justo.}
+{125}{}{A vida, às vezes, não é justa. Mas
+ a nossa lei é. Tenha um bom dia.}
+{126}{}{O Supervisor, eu e a minha equipe de segurança. Só isso.}
+{127}{}{Parece que só tem acesso quem tem necessidade.}
+{128}{}{É uma lista bem pequena mesmo.}
+{129}{}{É, sim. Preciso voltar ao trabalho.}
+{130}{}{Sim, só pode entrar quem tem necessidade.}
+{131}{}{Bom, eu tenho necessidade. Por favor, abra a porta.}
+{132}{}{Desculpe, é um bom argumento, mas não posso deixar você entrar.}
+{133}{}{Hum. Agora que você falou, parece que tem
+ mesmo. Espere, vou abrir a porta para você.}
+{134}{}{O que posso fazer por você, }
+{135}{}{?}
+{136}{}{Preciso de mais armas.}
+{137}{}{Você está se sentindo bem?}
+{138}{}{Hã-hã.}
+{139}{}{Ótimo. A sua inteligência me deixa
+ pasmo. Nem consigo mais pensar.}
+{140}{}{Desculpe, você já recebeu tudo o que podíamos dar. Tenha um bom dia.}
+{141}{}{Não gosto do seu tipo. Agitadores. Você devia ter vergonha.}
+{142}{}{É, bom, digo o mesmo de você, cabeça de bagre.}
+{143}{}{Não acha que está sendo um pouco duro?}
+{144}{}{Olhe o linguajar, ou vou prender
+ você por desacato à autoridade.}
+{145}{}{É, tá bom. A gente se vê por aí.}
+{146}{}{Chega. Estou farto de você me importunar.}
+{147}{}{Hum. Possivelmente. O meu trabalho devia ser agir
+ com imparcialidade, mas talvez eu tenha passado dos
+ limites desta vez. Vou tentar melhorar no futuro.}
+{148}{}{Hum. Não. Provavelmente não fui duro o bastante.}
+{149}{}{Boa sorte. Espero que você dê conta do recado.}
+{150}{}{É melhor não me decepcionar.}
+{151}{}{Guarde a sua arma agora mesmo.}
+{152}{}{O que você pensa que está fazendo com isso aqui dentro?}
+{153}{}{Só treinando a pontaria.}
+{154}{}{Nada, desculpe. Não era minha intenção sacar a arma.}
+{155}{}{Hung.}
+{156}{}{Cuidado com o que me chama. E não saque uma arma
+ aqui dentro. Isto é a Vault, pelo amor de Deus.}
+{157}{}{É melhor não treinar aqui dentro. Você e eu vamos
+ ter um problema sério se fizer isso de novo.}
+{158}{}{Eu sabia que a vida lá fora ia meter você em encrenca.}
+{159}{}{Alto! Você não tem permissão para entrar aí!}
+
+{1000}{}{Supervisor}
+{1100}{}{Ele é a autoridade suprema da Vault.
+ A Vault segue as decisões dele.}

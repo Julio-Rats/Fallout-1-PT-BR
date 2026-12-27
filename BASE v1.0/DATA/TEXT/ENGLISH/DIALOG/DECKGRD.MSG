@@ -1,0 +1,11 @@
+{100}{}{Você vê um dos guardas do Decker.}
+{101}{}{Você tem que falar com o chefe.}
+{102}{}{É melhor não pisar no nosso calo.}
+{103}{}{Vamos ficar de olho em você.}
+{104}{}{Nem encoste nas suas armas.}
+{105}{}{Se olhar torto para ele, você morre.}
+{106}{}{Cuidado.}
+{107}{}{Eu me rendo!}
+{108}{}{Eu nunca gostei mesmo de trabalhar para esse tal de Decker.}
+{109}{}{Agora que Decker e Kane se foram, eu vou assumir!}
+{110}{}{É melhor tomar cuidado no Hub de agora em diante. Estou de olho em você.}

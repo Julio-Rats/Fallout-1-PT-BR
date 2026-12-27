@@ -26,17 +26,17 @@
 #   SKILL DESCRIPTIONS
 #
 {200}{}{O uso, cuidado e conhecimento geral sobre armas de fogo pequenas. Pistolas, SMGs e rifles.}
-{201}{}{A operação e manutenção de armas realmente grandes. Miniguns, Lançadores de Foguetes, Lanças-chamas e similares.}
+{201}{}{A operação e manutenção de armas realmente grandes. Miniguns, Lançadores de Foguetes, Lança-chamas e similares.}
 {202}{}{O cuidado e operação de armas baseadas em energia. Como armar e operar armas que utilizam tecnologia laser ou plasma.}
 {203}{}{Uma combinação de artes marciais, boxe e outras artes marciais corpo a corpo. Combate com mãos e pés.}
-{204}{}{Uso de armas a curta distância no combate corpo a corpo, ou uso de armas Brancas. Facas, marretas, lanças, bastões e assim por diante.}
+{204}{}{Uso de armas a curta distância no combate corpo a corpo, ou uso de armas brancas. Facas, marretas, lanças, bastões e assim por diante.}
 {205}{}{A habilidade com armas de longo alcance impulsionadas por músculos. Facas, lanças e granadas.}
 {206}{}{Habilidade geral de cura. Usado para curar pequenos cortes, arranhões e outros problemas menores. Em termos de jogo, o uso de primeiros socorros pode curar mais pontos de vida ao longo do tempo do que apenas o descanso.}
 {207}{}{A cura de ferimentos graves e membros comprometidos. Sem esta habilidade, levará um período muito mais longo para restaurar membros comprometidos ao uso.}
 {208}{}{Movimento silencioso e a habilidade de permanecer despercebido. Se bem-sucedido, você será muito mais difícil de localizar. Você não pode correr e se esconder ao mesmo tempo.}
-{209}{}{A habilidade de abrir fechaduras sem a chave apropriada. O uso de chaves ou chaves eletrônicas aumentará muito essa habilidade.}
+{209}{}{A habilidade de abrir fechaduras sem a chave apropriada. O uso de gazuas ou gazuas eletrônicas aumentará muito essa habilidade.}
 {210}{}{A habilidade de fazer as coisas dos outros se tornarem suas. Pode ser usada para roubar de pessoas ou lugares.}
-{211}{}{Encontrar e remover armadilhas. Também o estabelecimento de explosivos para fins de demolição.}
+{211}{}{Encontrar e remover armadilhas. Também a colocação de explosivos para fins de demolição.}
 {212}{}{Abrange uma variedade de habilidades de alta tecnologia, como computadores, biologia, física e geologia.}
 {213}{}{A aplicação prática da habilidade de Ciência. O conserto de equipamentos, máquinas e eletrônicos quebrados.}
 {214}{}{A habilidade de se comunicar de maneira prática e eficiente. A habilidade de convencer os outros de que sua posição está correta. A capacidade de mentir e não ser pego.}
@@ -64,12 +64,12 @@
 {313}{}{+ IN}
 {314}{}{+ (2 x CA)}
 {315}{}{+ (2 x CA)}
-{316}{}{+ (3 x ST)}
+{316}{}{+ (3 x SO)}
 {317}{}{+ (RE + IN)/2}
 #
 #   Skill Use Text
 #
-{500}{}{Você cura %d pontos de dano.}
+{500}{}{Você cura %d pontos de vida.}
 {501}{}{Você já parece saudável.}
 {502}{}{%s já parece saudável.}
 {503}{}{Você falha em fazer qualquer cura.}
@@ -77,7 +77,7 @@
 {510}{}{\nskill_use: habilidade inválida usada.}
 {512}{}{Você não pode curar os mortos.}
 {513}{}{Deixe os mortos descansarem em paz.}
-{514}{}{Esta morto, supere.}
+{514}{}{Está morto, supere.}
 {520}{}{Você cura seu/sua %s.}
 {521}{}{Você cura o %s.}
 {525}{}{Você falha em curar seu/sua %s.}
@@ -95,6 +95,6 @@
 {571}{}{Você rouba o %s.}
 {572}{}{Você é pego plantando a %s.}
 {573}{}{Você planta a %s.}
-{590}{}{Você sobrecarregou seu/sua personagem com essa habilidade.  Espere um pouco.}
-{591}{}{Você esta muito cansado.}
+{590}{}{Você sobrecarregou seu/sua personagem com essa habilidade. Espere um pouco.}
+{591}{}{Você está muito cansado.}
 {592}{}{O esforço poderia matar você.}

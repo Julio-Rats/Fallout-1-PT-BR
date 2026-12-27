@@ -1,0 +1,52 @@
+{100}{}{Ele parece um guarda experiente.}
+{101}{}{É melhor você tomar cuidado por aqui.}
+{102}{}{Esta não é uma boa cidade para se meter em encrenca.}
+{103}{}{Comporte-se, e não precisaremos ser desagradáveis.}
+{104}{}{Você é gente boa.}
+{105}{}{Continue assim.}
+{106}{}{Belo dia, não é?}
+{107}{}{Esta é Junktown. É um bom lugar para viver,
+ desde que você não pise no nosso calo.}
+{108}{}{Cuidado com Gizmo e os capangas dele.}
+{109}{}{Eu gosto do meu chefe.}
+{110}{}{É melhor guardar isso. Junktown é um lugar amigável,
+ meu amigo, e queremos que continue assim.}
+{111}{}{Guardar o quê?}
+{112}{}{Não me diga o que fazer, seu fracassado.}
+{113}{}{Parece justo. Aliás, qual é a lei local sobre armas?}
+{114}{}{Ih.}
+{115}{}{A sua arma, idiota. Killian não vai tomar suas armas,
+ mas é melhor mesmo que elas fiquem no coldre.}
+{116}{}{Ah, desculpe.}
+{117}{}{Nem pensar! Não largo meus berros por ninguém!}
+{118}{}{É melhor se comportar, porque essa é a lei, e eu faço cumprir a
+ lei. Guarde a arma, não a saque a não ser em legítima defesa, e
+ você não terá problemas com os guardas. Desobedeça à lei, e
+ devolveremos você à terra devastada sem lei... vivo ou morto.}
+{119}{}{Claro, já que você pediu com jeitinho.}
+{120}{}{Enfie essas leis!}
+{121}{}{Bom, ahn, por mim tudo bem. Mas é melhor tomar cuidado.}
+{122}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, a não
+ ser em legítima defesa. Se você começar uma briga, a culpa
+ é sua. Fora isso, é seu direito andar armado. Só não puxe
+ uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
+{123}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
+ você cair de cabeça quando era pequeno. Nada de armas.}
+{124}{}{Ei! Você! O que está fazendo andando escondido por aí?}
+{125}{}{Nada.}
+{126}{}{Não estou me escondendo. Só gosto de andar com cautela.}
+{127}{}{Uhhh.}
+{128}{}{Seja lá o que for, não faça isso nesta cidade.}
+{129}{}{O guarda encara você por um momento. Você vê no rosto
+ dele um ar de reconhecimento, e então ele saca a arma.}
+{130}{}{Bom, ahn, tá. Que seja. Só não saia da linha.}
+{131}{}{Obrigado(a), tchau.}
+{132}{}{Certamente. Vou jogar a cautela ao vento, senhor.}
+{133}{}{Certamente. Vou jogar a cautela ao vento, senhora.}
+{134}{}{Guarde essa arma, ou enfrente as consequências!}
+{135}{}{Tá, chega de avisos. Saia da cidade agora e
+ nunca mais volte, ou enfrente as consequências!}
+{136}{}{Ei! O que você pensa que está fazendo?}
+{137}{}{Chega, para você acabou, parceiro.}
+{138}{}{Agora você se encrencou...}
+{139}{}{Vocês, Skulz, estão presos!}

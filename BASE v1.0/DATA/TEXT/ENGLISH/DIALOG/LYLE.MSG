@@ -1,0 +1,21 @@
+{100}{}{Você vê Lyle.}
+{101}{}{Então o ladrão de água é você! Traidor!}
+{102}{}{Que bom que essa provação acabou. Obrigado.}
+{103}{}{Olá, }
+{104}{}{.}
+{105}{}{Olá, Lyle. Como você está aguentando?}
+{106}{}{Estamos indo bem por aqui. Mas espero que você encontre logo o Chip de Água.
+ Está todo mundo com os nervos à flor da pele, e não temos muito tempo.}
+{107}{}{Wahnnnngh!}
+{108}{}{Não muito bem. Desde que roubaram uma das minhas rações
+ de água outro dia, as coisas vêm piorando. Todos estão
+ ficando com medo, e ninguém sabe o que fazer.}
+{109}{}{Que pena. Espero que as coisas melhorem.}
+{110}{}{Vou dar uma olhada e ver o que posso fazer.}
+{111}{}{É, eu também espero.}
+{112}{}{Obrigado. Espero mesmo que você consiga esclarecer isso. E,
+ por favor, encontre logo um novo Chip de Água. Esta loucura
+ nem teria acontecido se tivéssemos um chip funcionando!}
+{113}{}{Obrigado por pegar aquele ladrão. Você está fazendo um bom trabalho.
+ Mas, por favor, encontre logo o chip, senão nada disso vai adiantar!}
+{114}{}{Como você pôde nos trair assim? Me deixe em paz!}

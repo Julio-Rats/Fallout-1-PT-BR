@@ -1,0 +1,32 @@
+{100}{}{Você ganha 400 pontos de experiência por trazer Tandi de volta.}
+{101}{}{Ao sul, você vê um muro de adobe em volta
+ de uma aldeia de aparência pacífica.}
+{102}{}{Um pequeno barraco é tudo o que resta desta área. Felizmente, os seus
+ registros indicam que há ali uma entrada secundária para a Vault-15.}
+{103}{}{Você vê uma pequena construção com uma série de tendas
+ por perto. Os habitantes parecem sujos e mal-encarados.}
+{104}{}{Você encontra uma cidade de tamanho médio. Um muro de carros velhos
+ dificulta a entrada. Uma fumaça turva paira baixa sobre a cidade.}
+{105}{}{Ao sul, você vê uma cidade grande. Há fazendas ao
+ redor dela. Há muita vida neste oásis do deserto.}
+{106}{}{Você se aproxima de uma cidade escura e destruída.
+ Vê-se pouca vida. Um fedor de morte cerca a área.}
+{107}{}{Uma pequena construção cercada por um alambrado fica ao norte.
+ Guardas ameaçadores, de armadura pesada, patrulham a área.}
+{108}{}{Uma grande cratera se estende ao norte.}
+{109}{}{Guardas mutantes podem ser vistos a nordeste, diante de
+ um local fortificado construído na encosta da montanha.}
+{110}{}{Um grande edifício ornamentado se ergue no céu.
+ Uma multidão caminha sem rumo diante dele.}
+{111}{}{Você vê um armazém ao norte, com um fosso de gosma brilhante em volta.}
+{112}{}{Uma grande fábrica fortificada, com paredes pichadas e
+ aberturas ameaçadoras para armas, ergue-se à frente.}
+{113}{}{Os sinais da atividade de gangues são evidentes na casa noturna
+ parcialmente reconstruída e nos pequenos postos avançados daqui.}
+{114}{}{No coração da cidade, uma grande biblioteca, fortificada e restaurada, ergue-se
+ com uma presença austera, mas graciosa. Você tem uma sensação de paz.}
+{115}{}{Uma aldeia cercada, patrulhada por guardas, espera desafiadora ao sul.}
+{116}{}{Você vê uma pegada gigante no chão. Você procura,
+ mas não encontra outros rastros na área.}
+{117}{}{Marcas de queimado e cinzas cobrem a área.}
+{118}{}{Esta área parece ter sido atingida por uma bomba incendiária de alta pressão.}

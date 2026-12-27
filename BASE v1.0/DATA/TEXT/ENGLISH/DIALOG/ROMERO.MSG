@@ -1,0 +1,56 @@
+{100}{}{Você vê Romero.}
+{103}{}{Você vê um membro dos Blades.}
+{104}{}{Você vê um membro dos Blades.}
+{105}{}{Você acha que pode ser Books.}
+{106}{}{Você acha que pode ser Scars.}
+{107}{}{Você acha que pode ser Gunner.}
+{108}{}{Você acha que pode ser Twitch.}
+{109}{}{Você acha que pode ser Hammer.}
+{110}{}{Você acha que pode ser Razor.}
+{111}{}{Parado aí!}
+{112}{}{O quê? O que você quer dizer?}
+{113}{}{Nunca!}
+{114}{}{Vim falar de paz.}
+{115}{}{Certo.}
+{116}{}{Quem faz as perguntas aqui sou eu. O que você faz aqui?}
+{117}{}{Vim procurar um amigo.}
+{118}{}{Vim falar de paz.}
+{119}{}{Quero acabar com a guerra de gangues!}
+{120}{}{Quero beber o sangue dos Blades!}
+{121}{}{Então você está procurando no lugar errado. Suma daqui.}
+{122}{}{Você deve ser um daqueles fracotes de manto roxo.
+ Saia daqui antes que a gente acabe com você.}
+{123}{}{Espere! Não sei do que você está falando. Vim por Adytum.
+ Eles querem que eu faça todo mundo deixá-los em paz.}
+{124}{}{Toma AQUI a sua paz!}
+{125}{}{Desculpe. Já vou indo.}
+{126}{}{Hmm. Se você é mesmo de Adytum, continua sendo um fracassado.
+ Nunca vai haver paz enquanto aqueles Rippers estiverem por aí.}
+{127}{}{Como assim?}
+{128}{}{Ahn, claro.}
+{129}{}{Pergunte à Razor. Ela explica sobre aqueles degenerados sanguinários.}
+{130}{}{Suma!}
+{131}{}{Ei, agora que você é um Blade, preciso pedir um favor.}
+{132}{}{Claro.}
+{133}{}{O que é?}
+{134}{}{De jeito nenhum.}
+{135}{}{Ótimo. Leve este medalhão para a Julianna.
+ Diga a ela que espero vê-la em breve.}
+{136}{}{Parece que me apaixonei por uma garota de Adytum. Como os Reguladores
+ atiram em nós assim que nos veem, não consigo chegar perto dela.}
+{137}{}{Como posso ajudar?}
+{138}{}{Continue.}
+{139}{}{Que azar.}
+{140}{}{Se você levar este medalhão para a Julianna, ficarei em dívida com você.}
+{141}{}{Pode deixar.}
+{142}{}{Ache outra pessoa.}
+{143}{}{Com aliados como você, quem precisa de inimigos? Adeus!}
+{144}{}{Acho que ela também me ama, mas não sei. Os Blades
+ não querem arriscar me deixar tentar invadir Adytum.}
+{145}{}{Que azar.}
+{146}{}{Tá, eu ajudo.}
+{147}{}{Obrigado! Ela me mandou um bilhete. Vamos nos
+ encontrar no lugar dos Seguidores e nos casar.}
+{148}{}{Boas-vindas de volta.}
+{149}{}{Muito obrigado. Agora vamos ficar aqui com os
+ Seguidores, onde podemos viver felizes no casamento.}

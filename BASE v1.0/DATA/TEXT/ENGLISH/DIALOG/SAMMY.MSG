@@ -1,0 +1,18 @@
+{100}{}{Você vê Sammy.}
+{101}{}{caves.map}
+{102}{}{Fale com o Ancião. Primeiro ele tem algo importante para lhe contar.}
+{103}{}{Siga-me. Eu sei o caminho até o covil.}
+{104}{}{Puxa, eu queria que você tivesse coragem para nos ajudar.}
+{105}{}{Tudo pronto para ir? Quando chegarmos ao covil,
+ não há volta até o serviço estar feito.}
+{106}{}{Sim}
+{107}{}{Não}
+{108}{}{caves.map}
+{109}{}{Puxa, eu queria que você tivesse coragem para nos ajudar.}
+{110}{}{Siga-me. Eu sei o caminho até o covil.}
+{111}{}{Tudo pronto para ir? Quando chegarmos ao covil,
+ não há volta até o serviço estar feito.}
+{112}{}{Sim}
+{113}{}{Não}
+{114}{}{Tá, vou esperar aqui. Avise
+ quando estiver pronto para ir.}

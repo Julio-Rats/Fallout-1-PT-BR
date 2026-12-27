@@ -1,0 +1,82 @@
+{100}{}{Você vê o Delegado Fry.}
+{101}{}{Eu esperava encontrar você, assassino de crianças. Espero que a sua estadia não seja longa. Vou prestar muita atenção em você enquanto estiver aqui. Ande na linha na minha cidade, estou louco por uma desculpa para me livrar de escória como você.}
+{102}{}{Olá, amigo. Delegado Tony Fry, às suas ordens.}
+{103}{}{Que lugar é este?}
+{104}{}{Foi um prazer. Tchau.}
+{105}{}{Wug.}
+{106}{}{Ack!}
+{107}{}{Ah, gente nova! Boas-vindas ao Hub! Você chegou à maior cidade
+ da costa. Puxa, talvez a maior cidade do mundo, até onde a
+ gente sabe. Achei que você fosse da caravana, veio com ela?}
+{108}{}{Sim.}
+{109}{}{Não.}
+{110}{}{Não me surpreende. A maioria dos novos moradores da nossa cidade
+ chega com as caravanas, mesmo com as que têm desaparecido. É uma
+ bela cidade, mas cuidado com quem você anda. Gente como o Decker
+ e os capangas dele pode meter você em muita encrenca.}
+{111}{}{Que surpresa. As coisas andam bem difíceis lá fora, principalmente com as
+ caravanas desaparecidas. Mas agora você está em segurança, é só ficar longe
+ do Falcão Maltês. São um bando de encrenqueiros, o Decker e a turma dele.}
+{112}{}{Quem é Decker?}
+{113}{}{É, bom... eu também sou da pesada.}
+{114}{}{O que era aquilo sobre caravanas desaparecidas?}
+{115}{}{Onde posso ganhar algum dinheiro?}
+{116}{}{É só isso, valeu.}
+{117}{}{Se você diz... E então, tem mais alguma pergunta?}
+{118}{}{É uma tragédia, na verdade. Algumas caravanas desapareceram. O Butch, lá
+ da Far Go Traders, está oferecendo uma recompensa por informações ou coisa
+ assim. Dê uma passada no Mercado dos Comerciantes se tiver interesse.}
+{119}{}{Ele é o dono do Falcão Maltês, no Mercado dos Comerciantes, mas eu não me
+ envolveria com ele se fosse você e quisesse ficar longe de encrenca. Ele não
+ passa de um animal assassino, mas o Xerife não me deixa prendê-lo sem provas.}
+{120}{}{Não há de quê. Acredite ou não, a nossa cidade é bem segura, e
+ todos os nossos policiais são muito bem treinados para manter a
+ paz. Você não deve ter problemas, é só evitar o Falcão Maltês.}
+{121}{}{Sinto muito, não entendo. Talvez você precise de cura? Os
+ Filhos da Catedral ficam ao sul. Siga em frente, passe
+ pelo Mercado dos Comerciantes e vá até os Mercadores de
+ Água. Eles ficam bem ao lado dos Mercadores de Água.}
+{122}{}{Ainda estou de olho em você, assassino de crianças.}
+{123}{}{Animal assassino!}
+{124}{}{Não acredito que o Xerife morreu...}
+{125}{}{Aí está você, sua cobra ladra!
+ Quase não reconheci você. Guardas!}
+{126}{}{Claro.}
+{127}{}{Me pegue se for capaz.}
+{128}{}{Não.}
+{129}{}{ARG!}
+{130}{}{Olá de novo. Espero que goste da nossa cidade. Um
+ bom rapaz como você é sempre bem-vindo. Se decidir
+ ficar, com certeza será valioso para o Hub.}
+{131}{}{Olá de novo. Espero que goste da nossa cidade. Uma
+ bela dama como você é sempre bem-vinda. Se decidir
+ ficar, com certeza será valiosa para o Hub.}
+{132}{}{Olá de novo. O que posso fazer por você?}
+{133}{}{Sim? Não tenho o dia todo. Estou tentando vigiar o portão da frente.}
+{134}{}{Quero denunciar um crime!}
+{135}{}{Vocês têm um hospital? Estou com ferimentos.}
+{136}{}{Onde ficam as lojas?}
+{137}{}{Onde tem trabalho por aqui?}
+{138}{}{Tchau.}
+{139}{}{Garro?}
+{140}{}{Ooga.}
+{141}{}{Sério? Eu, ahn, você devia falar com o Xerife. Não posso sair
+ do meu posto agora. Tenho que... ahn, repelir qualquer saqueador
+ que apareça. Além disso, não sou muito bom com relatórios.}
+{142}{}{Ah, desculpe. Eu não tinha percebido. Os Filhos cuidam do Hospital, ao lado
+ dos Mercadores de Água. Vá para o sul, passe pelo Mercado dos Comerciantes, e
+ ele fica logo a noroeste dos Mercadores de Água. Espero que dê tudo certo.}
+{143}{}{Não tem como errar. É de longe a parte mais movimentada da
+ cidade. O Mercado dos Comerciantes fica alguns quilômetros ao
+ sul daqui. O setor norte é o que mais vai interessar a você,
+ é lá que a maioria do nosso povo compra e vende ao público.}
+{144}{}{Ora, no Mercado dos Comerciantes, alguns quilômetros ao sul daqui.
+ Duas das casas de caravanas ficam lá, a terceira fica mais ao sul. Eu
+ recomendo a Far Go Traders. Eles pagam bem e não são muito malucos.}
+{145}{}{Mortos... estão todos mortos...}
+{146}{}{Pfffftttt... Chrrrr...}
+{147}{}{Você sabe onde posso encontrar um Chip de Água? O chip da
+ minha Vault pifou, e precisamos de outro com urgência.}
+{148}{}{Chip de Água? Bom, nunca ouvi falar. Mas, se tem a ver
+ com água, você devia falar com os Mercadores de Água.
+ A sede deles fica mais ao sul, depois do Centro.}

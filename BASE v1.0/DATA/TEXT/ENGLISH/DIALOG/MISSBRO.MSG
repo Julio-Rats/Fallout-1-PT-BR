@@ -1,0 +1,57 @@
+{100}{}{Você vê um homem todo machucado.}
+{101}{}{Obrigado, estranho! Não sei há quantas semanas, talvez meses, aqueles brutamontes me
+ prenderam aqui. Sou muito grato pela sua ajuda, e com certeza a Irmandade do Aço também é.}
+{102}{}{Irmandade do Aço?}
+{103}{}{Bom, que bom que pude ajudar.}
+{104}{}{Você vai ficar bem?}
+{105}{}{Sou da Irmandade. Eu estava procurando você.}
+{106}{}{De nada. Tchau.}
+{107}{}{Ahn.}
+{108}{}{Nunca ouviu falar de nós? Estou surpreso mesmo. Você não deve sair muito do Hub.
+ Devia sair mais. Ficamos a noroeste daqui, no lado oeste da cadeia de montanhas.}
+{109}{}{Agradeço muito a sua ajuda, mas por que está tentando mentir
+ para mim? Acha que não conheço todos os membros da nossa ordem?}
+{110}{}{O Talus me mandou.}
+{111}{}{Bom, você não me conhece porque entrei há pouco tempo.}
+{112}{}{É óbvio que você não sabe do que está falando.}
+{113}{}{Obrigado de novo! Se passar pela Irmandade, eu agradeceria se avisasse
+ ao Talus que estou bem. Ele deve estar preocupado. Tchau, e cuide-se.}
+{114}{}{Ah, vou ficar bem agora, obrigado. Tenho uns amigos por aqui com quem posso ficar enquanto recupero as
+ forças. Vou tentar mandar um recado à Irmandade para avisar que estou a salvo, graças a você. Tchau}
+{115}{}{Como... Ah, desculpe. Você deve ter passado naquele "teste" que os Anciões inventaram. Eu tinha me esquecido completamente disso. Bom, então a minha gratidão é ainda maior. Que bom
+ que você não desistiu. A minha vida podia estar em perigo a qualquer momento. Deve ter demorado para me achar. Esta cidade é enorme. Quantos obstáculos você deve ter superado.}
+{116}{}{Bom, sabe como é... Eu sou bom assim mesmo.}
+{117}{}{Na verdade, foi bem fácil. O Talus sabia para onde você tinha ido.}
+{118}{}{Acho que foi só sorte.}
+{119}{}{Bom, de nada. Só fico feliz por ter achado você.}
+{120}{}{Ah... Bom, mesmo assim, sou muito grato.}
+{121}{}{Acho que sim. Você fez um belo trabalho.}
+{122}{}{Bom, que bom que pude ajudar.}
+{123}{}{Você vai ficar bem?}
+{124}{}{Bom, obrigado de novo. Vou ficar com uns amigos até recuperar as forças. A
+ propósito, eu tomaria cuidado por aqui. Ouvi os meus anfitriões falando de um
+ tal Círculo dos Ladrões. Acho que estamos perto do território deles ou coisa
+ assim. Talvez por isso eles falassem em se mudar para outro lugar. Tchau.}
+{125}{}{Bom, que bom que a sua sorte durou. Já ouvi coisas ruins sobre a
+ Cidade Velha. Os vadios são assustadores, acho que é outra coisa.}
+{126}{}{Se você diz. Só estou grato por ser livre de novo. Não me dou bem com tortura.}
+{127}{}{Não, é sério, o Talus me mandou.}
+{128}{}{Bom, que bom que pude ajudar.}
+{129}{}{Você vai ficar bem?}
+{130}{}{Talvez não. Estou com dificuldade para me lembrar das coisas. Acho que foi algo que me deram para comer.}
+{131}{}{Não, é sério, o Talus me mandou.}
+{132}{}{Bom, que bom que pude ajudar.}
+{133}{}{Você vai ficar bem?}
+{134}{}{Olá de novo.}
+{135}{}{Vou embora logo. Só estou recuperando as forças.}
+{136}{}{Obrigado(a) mais uma vez.}
+
+// Tell me abouts
+{1000}{}{Irmandade}
+{1001}{}{Aco}
+{1002}{}{Talus}
+
+// Answers
+{1100}{}{A única salvação que este planeta torturado e o seu povo têm. Sem eles, a humanidade certamente perecerá.}
+{1101}{}{A única salvação que este planeta torturado e o seu povo têm. Sem eles, a humanidade certamente perecerá.}
+{1102}{}{É o meu mentor e um grande homem. Mal posso esperar para vê-lo de novo.}

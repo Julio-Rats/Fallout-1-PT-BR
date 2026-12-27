@@ -1,0 +1,16 @@
+{100}{}{Vim aqui para chutar bundas e mascar chiclete. E o meu chiclete acabou.}
+{101}{}{A Irmandade está rezando pelo nosso sucesso, senhor.}
+{102}{}{Vamos em frente.}
+{103}{}{Mantenha a sua posição tática, senhor.}
+{104}{}{É melhor irmos andando.}
+{105}{}{Sem tempo para conversa, senhor.}
+{106}{}{Vim aqui para chutar bundas e mascar chiclete. E o meu chiclete acabou.}
+{107}{}{A Irmandade está rezando pelo nosso sucesso, senhora.}
+{108}{}{Vamos em frente.}
+{109}{}{Mantenha a sua posição tática, senhora.}
+{110}{}{É melhor irmos andando.}
+{111}{}{Sem tempo para conversa, senhora.}
+{112}{}{Que bom que você chegou. Vamos tocar fogo neste lugar.}
+{113}{}{Há algo errado nesta sala.}
+{114}{}{Este lugar está começando a me dar arrepios.}
+{115}{}{Está na hora de voltarmos para a Irmandade.}

@@ -1,0 +1,31 @@
+{100}{}{Você vê Sid, assistente da Beth.}
+{101}{}{Bom dia.}
+{102}{}{Boa tarde, senhor!}
+{103}{}{Boa tarde, senhora!}
+{104}{}{Boa noite.}
+{105}{}{Eu sei, eu sei... [sussurro] ela fala demais, né?}
+{106}{}{Boas-vindas à Loja de Armas e Central de Boatos da Beth.}
+{107}{}{Beth, tem alguém aqui para ver você.}
+{108}{}{Boas-vindas ao Palácio dos Prazeres da Beth.}
+{109}{}{Você traz presentes?}
+{110}{}{[sussurro] Não conte a ela nada que não queira que a cidade inteira saiba.}
+{111}{}{De novo?}
+{112}{}{Armas de graça! Venham pegar!}
+{113}{}{Oferta relâmpago no corredor três.}
+{114}{}{Ela é minha, nem pense nisso!}
+{115}{}{Ela gosta de se fazer de difícil.}
+{116}{}{Pausa para o café da manhã.}
+{117}{}{Pausa para o almoço!}
+{118}{}{Boa noite.}
+{119}{}{Bela roupa azul, heh. O 13 é o seu número da sorte?}
+{120}{}{Ah, é o homem misterioso!}
+{121}{}{Ah, é uma mulher misteriosa!}
+{122}{}{Você lê mãos?}
+{123}{}{Ah, a Beth adora couro!}
+{124}{}{Ei, querida, compre a jaqueta de couro dele para mim.}
+{125}{}{Ei, querida, compre a jaqueta de couro dela para mim.}
+{126}{}{Bela armadura com espinhos!}
+{127}{}{É camuflagem, você se mistura tão bem. Espere! Para onde você foi?}
+{128}{}{Ei, essa roupa é de arrasar.}
+{129}{}{Não sou, não!}
+{130}{}{Ei! É a lata ambulante! Como vai?}

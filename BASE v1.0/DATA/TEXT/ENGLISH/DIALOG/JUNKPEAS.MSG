@@ -1,0 +1,4 @@
+{101}{}{Estou ocupado. Me deixe em paz.}
+{102}{}{Onde foi que eu pus aquela coisa...}
+{103}{}{O que você está fazendo aqui?}
+{104}{}{Junktown não é um colírio para os olhos?}

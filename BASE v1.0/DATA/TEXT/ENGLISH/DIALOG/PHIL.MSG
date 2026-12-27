@@ -1,0 +1,52 @@
+{100}{}{Você vê um camponês.}
+{101}{}{Você vê Phil.}
+{102}{}{Esse cachorro não é meu!}
+{103}{}{Isso mesmo, atire nessa fera!}
+{104}{}{Eu não confiaria nessa fera se fosse você. Essa coisa é assassina.}
+{105}{}{Moço,}
+{106}{}{Moça,}
+{107}{}{ eu ficaria muito feliz se você se livrasse dessa droga de cachorro.}
+{108}{}{Por quê?}
+{109}{}{Não, só cuido de coisas importantes.}
+{110}{}{De onde ele veio?}
+{111}{}{Hnnn.}
+{112}{}{Talvez você consiga matar ele de tanto falar.}
+{113}{}{Ele não deixa a gente voltar para dentro de casa, é por isso.}
+{114}{}{Certo.}
+{115}{}{O cachorro não é seu?}
+{116}{}{Era o 'bichinho' de um viajante. Quando o viajante morreu,
+ esse maldito cachorro simplesmente largou o traseiro peludo
+ na minha porta e não quis mais sair. Está ali há dias.}
+{117}{}{Ah.}
+{118}{}{Quem era esse viajante?}
+{119}{}{Como era o viajante?}
+{120}{}{Não sei. Um cara aí. Disse que veio do leste.
+ Como se alguém conseguisse passar pelas terras
+ mortas a leste. Ele se deu mal com o Gizmo,
+ tentando se meter nos negócios dele.}
+{121}{}{Aí o Gizmo mandou uns rapazes darem uma surra nele e
+ jogarem o cara do telhado do cassino. O viajante quebrou
+ o maldito pescoço e morreu. O cachorro ficou furioso.}
+{122}{}{Como era o viajante?}
+{123}{}{Ah, o cara era alto, de cabelo escuro, com um
+ pouco de grisalho nos lados. Estava todo vestido
+ de couro preto, como se isso fosse uma boa
+ ideia no deserto, e levava uma escopeta.}
+{124}{}{Tinha um sotaque engraçado. O cachorro era o companheiro
+ constante dele, seguia o homem por toda parte.}
+{125}{}{Valeu pela fofoca.}
+{126}{}{Eu odeio esse cachorro.}
+
+{127}{}{Valeu pela ajuda.}
+
+# For PEASVICT.SSL script mainly
+# KSW 9/9/97
+
+{128}{}{Ajude a gente!}
+{129}{}{Estamos sendo atacados!}
+{130}{}{Obrigado por nos ajudar a nos defender daqueles malditos saqueadores bêbados. Pela sua ajuda, damos a você estas }
+{131}{}{ tampinhas.}
+{132}{}{Agradecemos a sua ajuda! Juntamos estas }
+{133}{}{ tampinhas e as damos a você por ajudar a nos defender daquela escória.}
+
+

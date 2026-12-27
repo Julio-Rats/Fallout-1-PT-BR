@@ -1,0 +1,28 @@
+{100}{}{Você vê Gwen, uma bandida do deserto.}
+{101}{}{Eu sou Gwen. Sou uma das conselheiras de Garl. Quem é você?}
+{102}{}{Eu sou }
+{103}{}{. O que você faz por aqui?}
+{104}{}{Não sou ninguém especial. Pode me falar sobre o seu acampamento?}
+{105}{}{Hroo?}
+{106}{}{Sou quem vai fazer você cair de amores, meu bem.}
+{107}{}{Como conselheira, eu garanto que nenhum
+ zé-ninguém cause problemas para Garl.}
+{108}{}{E como você faz isso?}
+{109}{}{Você e qual exército?}
+{110}{}{Duvido que você consiga impedir alguém de fazer alguma coisa.}
+{111}{}{Parece que todos os zés-ninguém moram aqui.}
+{112}{}{Hmpf. Se você não é ninguém especial, então
+ não vou perder tempo conversando. Vá embora.}
+{113}{}{Eu impeço que idiotas como você incomodem Garl. Vá embora!}
+{114}{}{Tenho meios de garantir que certos indesejáveis não continuem por aqui.}
+{115}{}{Vejo que me enganei. Você deve
+ fazer bem o seu trabalho. Adeus.}
+{116}{}{Prove!}
+{117}{}{Morra!}
+{118}{}{Faz tanto tempo que não tenho uma boa luta. Pena que você
+ vai perder. Aqui está a prova das minhas habilidades!}
+{119}{}{Você vai se arrepender desse comentário. Será o último!}
+{120}{}{Se isso é o melhor que você sabe fazer,
+ então farei um favor ao mundo matando você.}
+{121}{}{Eu e este exército!}
+{122}{}{Você me irrita. Saia antes que eu fique realmente furiosa.}

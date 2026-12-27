@@ -1,0 +1,14 @@
+{100}{}{Você vê Mike, o guarda da Cidade Velha.}
+{101}{}{É, o que cê quer?}
+{102}{}{ã...bur...hum...}
+{103}{}{Não sou daqui. Que parte da cidade é esta?}
+{104}{}{Você sabe onde posso encontrar um Chip de Água?}
+{105}{}{Hum... Tchau.}
+{106}{}{Ha. Só mais um Drogado. Vá cair em outro lugar, Drogado.}
+{107}{}{É. Você deve ter se perdido. A maioria das pessoas não viria a esta parte da cidade nem morta. Aqui é a Zona Leste, que alguns chamam de Cidade Velha. O fim do fim do mundo.}
+{108}{}{Você sabe onde posso encontrar um Chip de Água?}
+{109}{}{Obrigado(a) pela informação. Tchau.}
+{110}{}{Chip de Água? O que você é? Drogado? Um chip feito de água?}
+{111}{}{Não venha com desaforo para cima de mim, moleque. Agora vou ter que pôr você debaixo da terra.}
+{112}{}{Não sou daqui. Em que parte da cidade estou?}
+{113}{}{Deixa pra lá. Tchau.}

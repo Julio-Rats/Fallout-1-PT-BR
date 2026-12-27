@@ -1,0 +1,99 @@
+{100}{}{Você vê Kyle.}
+{101}{}{Você vê um Cavaleiro.}
+{102}{}{Ahh... Então é você, hein?}
+{103}{}{O quê?}
+{104}{}{Bom, quem é você?}
+{105}{}{Nada. É que ninguém jamais
+ voltou da Ordem Antiga.}
+{106}{}{O que você faz aqui?}
+{107}{}{O quê? Então por que me mandaram para lá?}
+{108}{}{Foi difícil, mas não impossível.}
+{109}{}{Heh, heh. Acho que só queriam se livrar de
+ você, hein? Bom, quem riu por último foi você.}
+{110}{}{É. Me diga, o que você faz aqui?}
+{111}{}{Bom, eu só entrei para conseguir uma Power Armor.}
+{112}{}{Que se danem vocês todos. Vou embora.}
+{113}{}{Conserto coisas, faço manutenção, esse tipo de porcaria.}
+{114}{}{Você conseguiria consertar um Chip de Água?}
+{115}{}{Que tipo de "coisas"?}
+{116}{}{Parece mesmo muito divertido. Até mais.}
+{117}{}{Power Armor e tudo mais que precisa de conserto.}
+{118}{}{Como consigo pôr as mãos numa Power Armor?}
+{119}{}{Eu lhe daria esta Power Armor aqui, mas falta
+ o Motivador Sistólico. Sem ele, ela é inútil.}
+{120}{}{Onde alguém poderia conseguir um desses?}
+{121}{}{Bom, valeu mesmo assim.}
+{122}{}{Bom, eles têm de sobra no almoxarifado, mas o Michael, com
+ aqueles malditos formulários, diz que esta armadura não
+ está dentro das especificações. Malditos burocratas.}
+{123}{}{Como assim, não está dentro das especificações?}
+{124}{}{Então, se eu lhe trouxer um Motivador
+ Sistólico, você conserta para mim?}
+{125}{}{Está vendo este visor aqui? Tive que soldar
+ de novo no lugar, e acho que não ficou
+ tão bonito quanto a inspeção exige.}
+{126}{}{Tem razão. Está uma porcaria. Eu não
+ usaria essa Power Armor nem morto.}
+{127}{}{Dê o fora daqui, parceiro.}
+{128}{}{Opa, espere aí, isso levaria umas boas horas.
+ Eu empresto um manual e as minhas ferramentas,
+ mas quem vai ter que consertar é você.}
+{129}{}{Bom, além do Michael, onde mais eu conseguiria um?}
+{130}{}{É justo. Eu volto.}
+{131}{}{Heh, bom, o Rhombus tem uns dois. Mas eu não pediria um a
+ ele. Só "os Honrados" podem usar estas armaduras aqui. Além
+ disso, acho que ele tem um apego nada natural por elas.}
+{132}{}{Hum. Tá, muito obrigado(a).}
+{133}{}{Acho que não. Nem sei o que é isso.}
+{134}{}{Valeu mesmo assim.}
+{135}{}{Que tipo de mecânico fajuto é você, que
+ não sabe nem consertar um Chip de Água?}
+{136}{}{Como consigo uma Power Armor
+ sem estudar por cem anos?}
+{137}{}{O nome é Kyle. Eu nunca tinha conhecido um mito antes.}
+{138}{}{O que você quer dizer com isso?}
+{139}{}{O que você faz aqui?}
+{140}{}{Nem eu. A gente se vê por aí.}
+{141}{}{Pelas histórias do Maxson, você pensaria
+ que é o nono círculo do inferno.}
+{142}{}{Maxson? O General Maxson?}
+{143}{}{Não o General Maxson, o avô dele, Roger Maxson. Ouvi dizer que você
+ trouxe um disco que conta o que aconteceu com os caras que se rebelaram
+ contra ele e desceram lá para recuperar a tecnologia perdida.}
+{144}{}{É, acho que trouxe. Meu nome é }
+{145}{}{, e o seu?}
+{146}{}{Prefiro não falar disso.}
+{147}{}{É, uns desgraçados. Não acredito que
+ mandaram você para lá daquele jeito.}
+{148}{}{E tudo o que me deram pelo trabalho foi um punhado de munição!}
+{149}{}{Ei, novato, trouxe alguma coisa para mim?}
+{150}{}{Não, eu disse que você me mandou, e ele não quis me dar a peça.}
+{151}{}{Não, ainda nem fui atrás disso.}
+{152}{}{Ainda não tive sorte.}
+{153}{}{Não diga. E eu achando que você era inteligente. Eu falei que
+ aquele cara tem formulários oficiais no lugar do cérebro.}
+{154}{}{Cuidado com quem você chama de idiota.}
+{155}{}{Eu só estava tentando convencer o Michael na conversa.}
+{156}{}{O que posso fazer se o Michael não quer me dar?}
+{157}{}{Já vou.}
+{158}{}{Bom... isso eu tenho que reconhecer. Mas acho que você perdeu a chance
+ de conseguir a peça no almoxarifado. Vai ter que achar outro jeito
+ de arranjar uma. Ou então achar uma Power Armor em outro lugar.}
+{159}{}{Tá, até mais.}
+{160}{}{Onde mais posso desencavar uma?}
+{161}{}{Boa sorte.}
+{162}{}{Suma, estou ocupado.}
+{163}{}{Olá, conseguiu aquela peça?}
+{164}{}{Sim. Aqui está.}
+{165}{}{Sim, mas acho que vou ficar com ela mais um pouco.}
+{166}{}{Ótimo! Só um momento, vou instalar isto na unidade.}
+{167}{}{Pronto, tudo certo. Leve este manual. Se
+ você tem algum jeito para consertar coisas,
+ não vai ter problema. Boa sorte.}
+{168}{}{Depois de tudo isso? Tá, me avise quando quiser
+ que eu instale. Aí você pode começar o conserto.}
+{169}{}{Bom, não sei o que dizer. Acho que você precisa melhorar um pouco as
+ suas habilidades de reparo. Vou guardar a unidade aqui para você.}
+{170}{}{Tá. Obrigado(a). Adeus.}
+{171}{}{Olá de novo. Posso ajudar?}
+{300}{}{[MAIS]}

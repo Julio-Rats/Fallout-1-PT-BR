@@ -1,0 +1,11 @@
+{100}{}{Você vê um prisioneiro abatido dos Saqueadores.}
+{101}{}{Ei, você! Me tire daqui!}
+{102}{}{Fale baixo, vai alertar os guardas!}
+{103}{}{Psiu! Quem é você?}
+{104}{}{Goop}
+{105}{}{Não quero saber. Me tire daqui, por favor!}
+{106}{}{O meu nome é Jack. Sou de Junktown. Esses monstros mataram o resto da minha caravana e me puseram aqui.}
+{107}{}{Tá. Vou ver o que posso fazer.}
+{108}{}{Que chato. Aproveite a estadia.}
+{109}{}{Por favor, só me ajude a sair.}
+{110}{}{Ai! A minha perna. Está machucada. Acho que pode estar quebrada. Por favor, me ajude!}

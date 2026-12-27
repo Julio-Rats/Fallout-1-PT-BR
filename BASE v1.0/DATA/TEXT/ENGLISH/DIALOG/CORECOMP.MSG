@@ -1,0 +1,9 @@
+{100}{}{Este computador monitora as máquinas que mantêm a Vault.}
+{101}{}{A maior parte do seu acesso ao computador foi
+ removida por ordem do sistema de IA da Vault.}
+{102}{}{Este é o Núcleo Central de Computação da
+ Vault 13. Ele controla a maioria dos
+ terminais que você encontra na Vault.}
+{103}{}{Você mexe no computador, mas não
+ descobre mais nada sobre ele.}
+{104}{}{Este troço tem um monte de luzes piscando.}

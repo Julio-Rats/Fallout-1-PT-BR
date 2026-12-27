@@ -1,0 +1,8 @@
+{100}{}{Esta pessoa parece ter sido da Irmandade do Aço.}
+{101}{}{Você se pergunta o que pode ter causado tanto estrago neste membro da Irmandade.}
+{102}{}{Quem fez isso não parece mais estar por perto.}
+{103}{}{Quem fez isso pode estar à espreita mais abaixo no
+ complexo. Talvez seja melhor andar com cautela por aqui.}
+{104}{}{Você se pergunta o que pode ter destruído este robô.}
+{105}{}{Você se pergunta se foi a explosão que destruiu este robô.}
+{106}{}{Isto parece ser algo em que os cientistas daqui estavam trabalhando.}

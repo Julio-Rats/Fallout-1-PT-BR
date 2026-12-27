@@ -1,0 +1,33 @@
+{100}{}{Você vê um Escriba.}
+{101}{}{Vree é a pessoa que mais admiro.}
+{102}{}{Vree é tão bonita.}
+{103}{}{Sophia é muito legal.}
+{104}{}{Derek é bacana.}
+{105}{}{Será que o universo vai continuar se expandindo
+ ou vai acabar desabando sobre si mesmo?}
+{106}{}{Adoro aqueles livros e revistas antigos,
+ mas são tão difíceis de encontrar.}
+{107}{}{Conhecimento é poder.}
+{108}{}{A pena é mais poderosa que a espada.}
+{109}{}{A tecnologia precisa ser preservada.}
+{110}{}{A ciência é tão divertida.}
+{111}{}{Já vi uma nave alienígena uma vez.}
+{112}{}{Sabia que o Sol é, na verdade, uma grande reação nuclear?}
+{113}{}{Sabia que um buraco negro é, na verdade, uma passagem para outro universo?}
+{114}{}{Sabia que o átomo de hidrogênio é 99,9843425% espaço vazio?}
+{115}{}{Um dia será possível viajar no tempo, e talvez consigamos
+ impedir o desastre que arruinou o nosso mundo no passado.}
+{116}{}{Pesquisar é uma das coisas de que mais gosto.
+ Parece que estou tentando resolver um mistério.}
+{117}{}{Ser escriba é o máximo. Você estuda todas as
+ tecnologias antigas e tenta desenvolver outras novas.}
+{118}{}{Estes terminais precisam de melhorias.
+ Talvez a tela devesse ficar deste lado.}
+{119}{}{Desculpe, estou bem no meio de uma possível
+ descoberta. Não posso falar agora.}
+{120}{}{Ei, Iniciado. Você devia treinar para
+ ser Escriba, se ainda não decidiu.}
+{121}{}{Nós, Escribas, projetamos todo o equipamento,
+ as armas e os suprimentos. É bem empolgante.}
+{122}{}{Por favor, não me incomode, estou tentando terminar a minha pesquisa.}
+{123}{}{Aquela logo ali é Vree, ela também é Escriba.}

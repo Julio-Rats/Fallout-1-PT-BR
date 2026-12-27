@@ -1,0 +1,8 @@
+{100}{}{A porta já está destrancada.}
+{101}{}{Você consegue arrombar a fechadura.}
+{102}{}{Parece que você não consegue arrombar a fechadura.}
+{103}{}{O sistema eletrônico de segurança dá um choque em você!}
+{104}{}{Você disparou um alarme nas portas dos suprimentos.}
+{105}{}{A porta tem uma fechadura física que precisará ser arrombada.}
+{106}{}{A segurança eletrônica já está desarmada.}
+{107}{}{Você desarma a segurança eletrônica.}

@@ -1,0 +1,12 @@
+{100}{}{Você vê um Vigia Ghoul.}
+{101}{}{Agora não posso falar. Estou atento ao perigo.}
+{102}{}{Um espião humano!}
+{103}{}{O que você está fazendo aqui embaixo?}
+{104}{}{Hum, nada de mais. E você, o que está fazendo?}
+{105}{}{Estou dando uma olhada por aí.}
+{106}{}{Hã.}
+{107}{}{Ora, nada. Eu moro aqui.}
+{108}{}{Você não vai achar nada aqui. Vá embora.}
+{109}{}{[Concluído]}
+{200}{}{Não vamos conseguir sobreviver sem água.}
+{201}{}{Por favor, fale com o nosso Líder antes de ir embora.}

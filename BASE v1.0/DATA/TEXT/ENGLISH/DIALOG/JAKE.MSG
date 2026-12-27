@@ -1,0 +1,59 @@
+{100}{}{Você vê Jake, dos Seguidores.}
+{101}{}{Você vê um Seguidor do Apocalipse.}
+{102}{}{Boas-vindas, meu amigo! Como posso ajudar você hoje?}
+{103}{}{Mim djuda! Mim djuda!}
+{104}{}{Ouvi dizer que você luta bem. Vamos descobrir.}
+{105}{}{Ouvi dizer que você precisa de ajuda. Qual é o problema?}
+{106}{}{O que você pode me dizer sobre os Seguidores?}
+{107}{}{Você quer ajudar. Acho que você não é bom o
+ bastante para isso. Vá falar com o Neil.}
+{108}{}{Eu adoraria lutar com você, mas estou
+ ocupado demais ajudando Nicole agora.}
+{109}{}{Já imaginava. Você me pareceu um frouxo mesmo.}
+{110}{}{Você é quem sabe. Adeus.}
+{111}{}{Como um frouxo como você virou o segundo no comando?}
+{112}{}{Ei. Só porque não quero lutar não quer dizer
+ que eu seja um frouxo. Só não estou a fim.}
+{113}{}{Eu tinha razão. Só um frouxo.}
+{114}{}{Alguns de nós vão usar o cérebro para ir mais longe neste
+ mundo. Muita coisa se resolve com paz e raciocínio.}
+{115}{}{E quando é que você vai usar o seu cérebro?}
+{116}{}{Você tem razão. Desculpe.}
+{117}{}{Chega. Não vou mais falar com você.}
+{118}{}{Assim é melhor. Bom. Tenho um problema com
+ um espião por aqui. Você vai me ajudar?}
+{119}{}{Vou. O que é?}
+{120}{}{Resolva por conta própria, já que você é tão bom.}
+{121}{}{Acabei de dizer que temos um espião por
+ aqui. Acho que pode ser um dos guardas. Mas
+ também pode ser um batedor. São os únicos
+ dois grupos que têm acesso aos Filhos.}
+{122}{}{Tá. Vou pegar o seu espião e eliminar o problema.}
+{123}{}{Tem alguma pista desse espião?}
+{124}{}{Esqueça. Não vou ajudar.}
+{125}{}{Muito obrigado. Agora vá!}
+{126}{}{Na verdade, nada. A única coisa que sei
+ é que muita informação de baixo nível está
+ chegando aos Filhos. Isso não é bom.
+ Heather acha que é o Neil ou o Peter.}
+{127}{}{Tá. Vou verificar isso.}
+{128}{}{Esqueça. Não vou ajudar.}
+{129}{}{Então não posso deixar você sair.}
+{130}{}{Eu vou, sim. Adeus!}
+{131}{}{Estamos com problemas de informações nossas que
+ vazam para os Filhos. Acho que é um espião.}
+{132}{}{Tá. Então, qual é o problema?}
+{133}{}{Tá, eu cuido desse espião.}
+{134}{}{Já tem alguma pista?}
+{135}{}{Esqueça. Não vou ajudar.}
+{136}{}{No momento, não posso dizer nada. Passe bem.}
+{137}{}{Estou tentando dormir. Não me incomode.}
+{138}{}{Ande logo e encontre aquela escória vil!}
+{139}{}{Eu sempre soube que era a Heather. Ela foi falsa desde o
+ começo. Eu devia ter dito a todos logo de cara o que achava.}
+{140}{}{Nunca aprendi nada com você. O
+ seu treinamento foi inútil.}
+{141}{}{Tenho uma encomenda do Gabriel para você.}
+{142}{}{Hmm. Entendo. Obrigado.}
+{143}{}{Dá o fora.}
+{144}{}{É do jeito difícil. É sempre do jeito difícil.}

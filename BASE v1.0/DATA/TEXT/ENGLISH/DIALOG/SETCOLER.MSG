@@ -1,0 +1,11 @@
+{100}{}{Essa habilidade não vai ajudar aqui.}
+{101}{}{Você encontra um explosivo rudimentar ligado ao baú.}
+{102}{}{Você disparou uma armadilha explosiva!}
+{103}{}{Você desarma a armadilha.}
+{104}{}{Você não desarmou a armadilha.}
+{105}{}{Sem querer, você detonou o explosivo!}
+{106}{}{Sem querer, você detonou o explosivo, porque teve
+ esperteza para encontrá-lo, mas não para deixá-lo quieto.}
+{107}{}{Ooof!}
+{108}{}{Aaargh!}
+{109}{}{Você vê o cofre do Set.}

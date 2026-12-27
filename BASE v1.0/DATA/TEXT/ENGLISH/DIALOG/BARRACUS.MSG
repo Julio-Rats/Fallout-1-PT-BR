@@ -1,0 +1,202 @@
+{100}{}{Você vê Ton.}
+{101}{}{Você vê um membro enorme dos Filhos da Catedral.}
+{102}{}{homem}
+{103}{}{mulher}
+{104}{}{[Concluído]}
+{105}{}{[Mais]}
+{106}{}{Foi mal, cara, mas com a gente você passou do ponto sem volta. Hora de cair no pau!}
+{107}{}{Foi mal, mulher, mas com a gente você passou do ponto sem volta. Hora de cair no pau!}
+{108}{}{Por que eu ia querer falar com alguém que sai
+ por aí matando crianças? Sai da minha frente!}
+{109}{}{Ouvi dizer que você é da pesada. Mas isso não impressiona Ton.
+ Tem algo a dizer ou quer partir para a briga? Vamos nessa!}
+{110}{}{Paz, irmão! Só estou conhecendo o lugar.}
+{111}{}{Não tenho interesse em impressionar você.
+ Se tem algo inteligente a dizer, diga!}
+{112}{}{Partir para cima? Meu senhor, não sou chegada em menininhos magricelas.}
+{113}{}{O que você quer?}
+{114}{}{Você fala demais.}
+{115}{}{Você quer morrer, e eu quero matar alguém. Por mim, fechado.}
+{116}{}{Uaa!}
+{117}{}{Cara, eu já falei com você! Vai levar essa merda para outro lugar!}
+{118}{}{garoto}
+{119}{}{garota}
+{120}{}{Ei, acha que essa sua arma vai te render respeito?
+ Vai te render uma cova, cara. Guarda isso.}
+{121}{}{Ei, acha que essa sua arma vai te render respeito?
+ Vai te render uma cova, garota. Guarda isso.}
+{122}{}{O que você quer, zumbi idiota? Tira essa cara da minha frente antes que eu quebre ela.}
+{123}{}{Eu estava procurando alguém esperto o bastante
+ para me contar o que rola de verdade neste lugar!}
+{124}{}{O que os sacerdotes vão dizer se ouvirem você falando desse jeito?}
+{125}{}{Quando quiser, parceiro. Estou esperando uma boa briga!}
+{126}{}{Ei, qual é o problema? Uns goles e já viramos camaradas!}
+{127}{}{Sabia que até uma criança consegue fazer força no ponto certo do seu joelho
+ e aleijar você para o resto da vida? Só achei que você ia gostar de saber.}
+{128}{}{Quer falar com Ton? Tudo bem. Mas, se eu
+ ouvir a palavra "louvor", mato você.}
+{129}{}{Você não é muito fã de cultos, é?}
+{130}{}{Qual é o seu problema, parceiro?}
+{131}{}{Quero falar com quem manda aqui.}
+{132}{}{Pode deixar. A única coisa que tenho vontade de louvar é uma garrafa de Rad Scorpion.}
+{133}{}{Tudo bem. O primeiro de nós que disser essa palavra morre. Fechado?}
+{134}{}{Olá, moça. Eu sou Ton, uma tonelada do guerreiro mais
+ durão do Mestre. Também fui evoluído pelo VEF e virei
+ algo que você precisa conhecer. Vamos nessa, gata.}
+{135}{}{Nem morta.}
+{136}{}{Está indo um pouco rápido demais. Vamos nos conhecer melhor primeiro.}
+{137}{}{Olá. O VEF me evoluiu para que qualquer um que me
+ irrite morra. Pare de me irritar, homenzinho.}
+{138}{}{Vá xeretar em outro lugar. Ton não gosta da sua companhia.}
+{139}{}{Tudo bem. Quer papo reto? Às vezes é preciso matar. Às vezes eu
+ até gosto. Mas ouvi dizer que você adora matar... o tempo todo.
+ Toda vez que encontro um psicopata, ou ele morre, ou Ton morre.
+ Ton ainda está aqui. Então por que não vai para outro lugar?}
+{140}{}{Cara, eu podia aprender a gostar de você. Ou você é inacreditavelmente
+ babaca, ou tem coragem. Ton não liga para qual dos dois, desde
+ que você não me crie problema. Quer entrar para a turma?}
+{141}{}{O que aconteceu com paz e amor?}
+{142}{}{O que eu teria que fazer?}
+{143}{}{Nem morto, parceiro.}
+{144}{}{Eu crio o problema que quiser, onde quiser. Então vamos começar logo essa bagunça!}
+{145}{}{Ver você sofrer. Vamos lá, hombre, me dê o que eu quero.}
+{146}{}{Cuidado com o que deseja. Você pode não gostar do que vai receber.}
+{147}{}{Prefiro ser seu amigo.}
+{148}{}{Você não vale o meu tempo.}
+{149}{}{Vá em frente. Dê o primeiro golpe. O último é meu.}
+{150}{}{Tudo bem. Acabou a conversa. A primeira jogada é sua.}
+{151}{}{Eu só queria conversar.}
+{152}{}{Você já era...}
+{153}{}{Merda! Você é mais burro que os zumbis! Cai fora daqui!}
+{154}{}{O Mestre quer paz, e quer que a gente consiga a
+ paz para ele, então vamos nos divertir. Capisce?}
+{155}{}{É, mas deve ter mais coisa rolando além disso.}
+{156}{}{O Mestre quer mesmo a paz ou só quer matança?}
+{157}{}{Quem é esse Mestre?}
+{158}{}{Parece bom para mim.}
+{159}{}{O Mestre que se dane! Vamos matar todos!}
+{160}{}{Não é saudável fazer a pergunta errada, compadre. Eles têm todas
+ as respostas que querem que você ouça. Quem faz as perguntas
+ erradas, ou quem pisa na bola, bom, não dura muito tempo por aqui.}
+{161}{}{Eu faço o meu trabalho. Eles gostam quando faço o meu trabalho. Gostam
+ quando o lixo das ruas e os Seguidores param de respirar. Assim os Nightkin
+ podem fazer outras coisas. Não se meta comigo... não é saudável.}
+{162}{}{O que você está fazendo com essa roupa de
+ zumbi? Se você tem atitude, tem que mostrar!}
+{163}{}{Não ligo para as roupas, cara. Só
+ quero saber o que está rolando aqui!}
+{164}{}{Eles incomodam menos quando você não tem
+ cara de quem eles possam querer converter.}
+{165}{}{Não é da sua conta, parceiro.}
+{166}{}{Andei pensando em me converter.}
+{167}{}{Não é atitude. É um estilo de morte.}
+{168}{}{Aqui a gente não bebe. Os Nightkin não gostam. É melhor
+ você se informar mais antes de falar com Ton de novo.}
+{169}{}{Você é maluco! Eu quase podia gostar de você, só que tenho a
+ sensação de que quem anda com você não vive muito. Some daqui.}
+{170}{}{Fique no meio disso por meses e você acaba tão
+ maluco quanto eles. O que você quer de Ton?}
+{171}{}{Como essas pessoas ficaram assim?}
+{172}{}{Quero sexo e violência, sem o sexo. Sabe onde posso conseguir?}
+{173}{}{Estou pirando neste buraco de zumbis e não preciso
+ da sua ajuda para isso. Sai de perto de mim.}
+{174}{}{Esse é o Morpheus. Ele fica lá em cima, a não ser quando dá
+ sermões. Nem isso ele faz muito mais. É esperto e é um vencedor,
+ e é só isso que conta. Vá ver com seus próprios olhos.}
+{175}{}{Você precisa ir lá para o Boneyard, parceiro.
+ Aqui não tem birita, e olha que eu procurei!}
+{176}{}{Concordo. O que Ton pode fazer por você?}
+{177}{}{Vadia! Você não sabe o que está perdendo! Fora daqui!}
+{178}{}{A vida é curta demais para isso. Deixa eu te mostrar por que você não vai querer esperar.}
+{179}{}{Mas eu quero alguém que saiba o que está acontecendo.}
+{180}{}{Não, obrigada. Mas eu não me importaria em ser sua amiga.}
+{181}{}{Cai fora, seu lixo.}
+{182}{}{Claro.}
+{183}{}{A vida É mais curta do que você pensa. Morra, babaca!}
+{184}{}{Eu não sou PEQUENO, vadia!}
+{185}{}{Quem acredita nessa baboseira? Eles precisam
+ programar esses idiotas para acreditar nisso.}
+{186}{}{Como isso aconteceu?}
+{187}{}{Sério?}
+{188}{}{Que bando de fracassados.}
+{189}{}{Conte mais sobre a sua turma.}
+{190}{}{Tá, eu entro.}
+{191}{}{Alguém devia acabar com o sofrimento deles. Alguém como eu...}
+{192}{}{Quando recebemos a ordem, saímos e matamos gente. Gente como
+ os Seguidores ou alguns dos tipos mais perigosos das gangues.}
+{193}{}{Então os Seguidores são um problema?}
+{194}{}{Isso me parece bem doentio.}
+{195}{}{Quem precisa de ordem? Por que não matar todos de uma vez?}
+{196}{}{Tudo bem. Faça o que quiser. Mas eu sairia
+ daqui antes que o ar fique pouco saudável.}
+{197}{}{Seu merdinha irritante. Você é pior que
+ gente de Junktown, seu covarde. Some daqui.}
+{198}{}{O que mais há para saber? Eu como bem, durmo
+ em paz e mato parte da gente que vivia me
+ ferrando. Você quer mais alguma coisa da vida?}
+{199}{}{Quem sabe? Quem se importa? Eu como bem, durmo
+ em paz e mato parte da gente que vivia me
+ ferrando. Você quer mais alguma coisa da vida?}
+{200}{}{Hmmm, Ton nunca pensou nisso. Mas, se me incomodam demais, eu quebro
+ a cara deles. Aí eles param de incomodar Ton. O que você quer?}
+{201}{}{Se converter? Bom, boa sorte. Você vai precisar.}
+{202}{}{Por que eu precisaria de sorte?}
+{203}{}{Isso não parece bom.}
+{204}{}{Valeu. Você é um amigo de verdade.}
+{205}{}{Não preciso de sorte enquanto tiver munição.}
+{206}{}{Essas pessoas, esses zumbis, nem sempre foram assim.
+ Eu até conseguia aturar alguns. Aí eles se converteram.
+ Alguns saíram assim. Outros nem saíram. Ton não gosta
+ disso, mas essa gente paga bem a Ton.}
+{207}{}{Por que você fica pulando entre a primeira e a terceira pessoa?}
+{208}{}{Conte mais sobre o processo de conversão.}
+{209}{}{Você passou pelo processo de conversão?}
+{210}{}{Este lugar é uma espelunca.}
+{211}{}{Sério? Quanto?}
+{212}{}{Ninguém vai fazer isso comigo!}
+{213}{}{Fale com Morpheus ou com Lasher, ou pode incomodar Ton,
+ e Ton dá a você mais violência do que você aguenta.}
+{214}{}{Bom, gata, o que está rolando é que tem um monte de zumbis
+ entoando cânticos, um monte de gente morrendo, e os Filhos vão
+ tomar conta de tudo. E tem você e eu, e nada mais importa!}
+{215}{}{Mas, Barracus, querido, com certeza tem mais coisa acontecendo...}
+{216}{}{Ah, Ton!}
+{217}{}{Esquece, seu nojento. Você não faz o meu tipo.}
+{218}{}{Nada mais importa? Nem pensar! Quero ouvir a parte da gente morrendo!}
+{219}{}{Infelizmente, este é o pior lugar do mundo para conhecer o
+ que Ton faz de melhor. Zumbis demais cortam o meu barato.
+ Aviso quando eu pensar em um lugar mais conveniente...}
+{220}{}{Logo você vai descobrir o que acontece lá em cima. Se é durão,
+ passa por isso numa boa. Aconteceu com Ton, e Ton está muito bem!}
+{221}{}{Ahn... Eu não disse nada. Esqueça o que Ton contou,
+ ou Ton vai fazer você esquecer para sempre!}
+{222}{}{Eles eram uns chorões. Mas Ton
+ fala demais. Sai da minha frente.}
+{223}{}{Tudo bem. Fique na moita até eu dar o sinal. Aí a gente se diverte.}
+{224}{}{São uns covardes. Armam emboscadas contra as nossas patrulhas.
+ Mandam espiões e sabotadores. Sabem que não ganham uma luta
+ de verdade. O Mestre diz que devíamos ter pena deles, mas
+ Ton só quer matar todos. Homem esperto, o Ton.}
+{225}{}{A gente precisa de disciplina, idiota! Agora somos soldados!
+ Obedecemos ordens. Assassinos morrem, mas soldados vencem suas
+ batalhas. Vamos derrotar os Seguidores. Vamos derrotar TODO MUNDO!}
+{226}{}{E quem é que sabe? Talvez seja só Morpheus mexendo os pauzinhos.
+ As coisas vão bem e, se a fonte secar, Ton vai para outro lugar.}
+{227}{}{Bom, não se empolgue demais. Mesmo com os Nightkin,
+ a luta ainda é dura. Mas, se a gente for esperto,
+ sai na frente. É só com isso que Ton se importa.}
+{228}{}{A conversão não é fácil. Está vendo essa gente, todos esses
+ zumbis? Eles eram como você e eu. Ton sobreviveu. Esse
+ pessoal, não. Mas por que Ton devia se importar com você?}
+{229}{}{Não gosta do jeito que Ton fala? Então Ton mata você!}
+{230}{}{Ton passou por isso numa boa. Eu... ahn...
+ eu... ahn... Ton... Ton está muito bem.}
+{231}{}{Eu era da gangue Dead Dog. Sempre com fome, sempre cansado.
+ Este lugar é muito melhor para Ton. Por que eu ia me preocupar
+ com os outros? Ninguém nunca se preocupou comigo.}
+{232}{}{Seu babaca ganancioso! Cai fora daqui antes que Ton mate você!}
+{233}{}{Então saia daqui agora, antes que seja tarde demais.}
+{234}{}{Nada tão importante quanto você e eu. Infelizmente, este é o pior lugar
+ do mundo para conhecer o que Ton faz de melhor. Zumbis demais cortam o
+ meu barato. Aviso quando eu pensar em um lugar mais conveniente...}
+{235}{}{Ora, sua vadia manipuladora! Ninguém brinca com Ton desse jeito!}

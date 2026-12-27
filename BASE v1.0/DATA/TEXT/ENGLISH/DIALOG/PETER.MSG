@@ -1,0 +1,27 @@
+{100}{}{Você vê Peter, líder dos Batedores dos Seguidores.}
+{101}{}{O que está fazendo por aqui? Não vê que estamos ocupados?}
+{102}{}{Hã?}
+{103}{}{Desculpe. Já vou embora.}
+{104}{}{Posso ajudar em alguma coisa?}
+{105}{}{Com quem posso falar para oferecer a minha ajuda?}
+{106}{}{Ótimo. Estou ocupado, e me aparece um idiota na minha cola.
+ Vá procurar o Jake se precisa de alguém para conversar.}
+{107}{}{Claro. Pode começar saindo da minha frente.}
+{108}{}{Com certeza. Mais alguma coisa?}
+{109}{}{Deve haver algo mais que eu possa fazer.}
+{110}{}{Não me deixe de lado.}
+{111}{}{Sim. Você pode sair daqui.}
+{112}{}{Certo. Parece que não vou me livrar de você de
+ nenhum outro jeito. Parece que temos um problema
+ de segurança. Se quer ajudar, descubra o problema.}
+{113}{}{Tá. Pode deixar.}
+{114}{}{Esqueça!}
+{115}{}{Certo. Então saia!}
+{116}{}{Olhe, temos uma falha na segurança. Precisamos encontrar essa falha e acabar com ela.}
+{117}{}{Tá. Pode deixar.}
+{118}{}{Esqueça!}
+{119}{}{Tenho cara de guia? Vá falar com o Jake se está procurando um guia.}
+{120}{}{Saia. Estou tentando terminar um trabalhinho.}
+{121}{}{Precisamos nos livrar daquele espião. Depressa!}
+{122}{}{Bom trabalho em eliminar a Heather. Eu devia saber que era ela. Ela
+ sempre parecia sumir durante os ataques. Tome, pegue isto e vá.}

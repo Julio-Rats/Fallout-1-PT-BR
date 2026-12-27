@@ -1,0 +1,22 @@
+{100}{}{A bomba de água está consertada e funciona bem.}
+{101}{}{A bomba de água não funciona por causa de uma bomba de vácuo quebrada.}
+{102}{}{A bomba de água não está funcionando.}
+{103}{}{Uma peça de maquinaria.}
+{104}{}{Esta bomba de água não funciona por causa de uma bomba de vácuo quebrada.}
+{105}{}{Talvez precise de um fusível novo.}
+{106}{}{A bomba de água não está funcionando.}
+{107}{}{Você não pode consertar a bomba de
+ água sem outra bomba de vácuo.}
+{108}{}{Você não consegue consertar a bomba de água. Talvez ela precise de um fusível novo.}
+{109}{}{Você não consegue consertar a bomba de água.}
+{110}{}{Esta bomba de água não funciona por causa de uma bomba de vácuo quebrada.}
+{111}{}{Esta bomba de água talvez precise de um fusível novo.}
+{112}{}{A bomba de água não está funcionando.}
+{113}{}{Você não nota nada de anormal.}
+{114}{}{A enorme bomba ganha vida com esforço depois que
+ você instala com sucesso as peças que faltavam.}
+{115}{}{De algum modo, você consegue destruir as peças
+ e ainda corta a mão, sofrendo 1 ponto de dano.}
+{116}{}{Você está com dificuldade para fazer estas peças funcionarem.}
+{117}{}{Este item não pode ser usado na bomba.}
+{118}{}{Você ganha 1000 pontos de experiência por consertar a bomba.}

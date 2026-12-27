@@ -1,0 +1,2 @@
+{100}{}{Esta é a biblioteca da Vault. As máquinas de ensino estão ligadas ao núcleo
+ central. Elas transmitem conhecimentos e habilidades aos habitantes.}

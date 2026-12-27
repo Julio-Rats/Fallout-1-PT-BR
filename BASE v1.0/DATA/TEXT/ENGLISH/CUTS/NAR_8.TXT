@@ -1,2 +1,2 @@
-1:Você lutou corajosamente, mas para nenhum proveito.  
-2:Seu corpo deformado e arruinado desce em uma saraivada de balas, e assim termina sua vida na terra devastada.
+1:Você lutou bravamente, mas em vão.  
+2:Seu corpo retorcido e arruinado cai sob uma chuva de balas, e assim termina sua vida na terra devastada.

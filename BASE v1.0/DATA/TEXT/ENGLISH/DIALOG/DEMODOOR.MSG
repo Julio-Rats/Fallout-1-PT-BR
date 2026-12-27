@@ -1,0 +1,1 @@
+{100}{}{Você consegue destrancar a geladeira.}{101}{}{Você está com dificuldade para abrir esta fechadura.}{102}{}{Você vê uma geladeira. Está fechada e trancada.}{103}{}{Você vê uma geladeira. Está aberta.}{104}{}{Você vê uma geladeira. Está fechada.}{105}{}{A porta está trancada.}

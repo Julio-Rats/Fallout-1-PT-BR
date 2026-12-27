@@ -1,0 +1,45 @@
+{100}{}{Você vê Mephisto, um mercador zangado.}
+{101}{}{Você vê um mercador chamado Harms.}
+{102}{}{Você vê um mercador irritado chamado Fowler.}
+{103}{}{Você vê Dixon, um mercador zangado.}
+{104}{}{Você vê Morgan, um mercador.}
+{105}{}{Você vê Marco, um mercador zangado.}
+{106}{}{Você vê Kjolnir, um mercador.}
+{107}{}{Você vê Marzen, um mercador.}
+{108}{}{Você vê Joshua, um mercador irritado.}
+{109}{}{Você vê Anthony, um mercador.}
+{110}{}{Você vê Clark, um mercador.}
+{111}{}{Você vê Malantic, um mercador irritado.}
+{112}{}{Você vê Orlando, um mercador.}
+{113}{}{Você vê um mercador chamado Ilya.}
+{114}{}{Você vê Tracy, um mercador irritado.}
+{115}{}{Dá para acreditar neste caos?}
+{116}{}{Entre na fila.}
+{117}{}{Você não é desta casa.}
+{118}{}{A sua caravana também atrasou?}
+{119}{}{Boa sorte para conseguir resolver alguma coisa.}
+{120}{}{Você viu o Hightower?}
+{121}{}{Se eu fosse você, procurava a Far Go Traders.}
+{122}{}{Está procurando a mestre mercadora? Ela está logo ali.}
+{123}{}{Se a minha carga não sair logo, alguém vai pagar caro.}
+{124}{}{A Martha está logo ali.}
+{125}{}{Você não é mercador, cai fora.}
+{126}{}{O alojamento dos guardas fica do outro lado.}
+{127}{}{Não vou lhe dar dinheiro nenhum, então saia.}
+{128}{}{A minha carga nunca vai sair.}
+{129}{}{Nem pense em invadir o meu território.}
+{130}{}{Por que a minha carga ainda não saiu?}
+{131}{}{Onde estão os meus suprimentos?}
+{132}{}{Os seus preços são terríveis!}
+{133}{}{Onde está o Hightower?}
+{134}{}{Eu devia ter prioridade!}
+{135}{}{A minha carga está duas semanas atrasada!}
+{136}{}{Quero o meu dinheiro de volta!}
+{137}{}{Quero falar com o Hightower.}
+{138}{}{Vou fazer negócio com a Caravana Carmesim.}
+{139}{}{Qual é o problema de vocês?}
+{140}{}{Cansei de esperar!}
+{141}{}{Estou farto de desculpas!}
+{142}{}{A minha carga é mais importante do que a dele!}
+{143}{}{O que você não entende?}
+{144}{}{Faça isso, ou vou procurar outro!}

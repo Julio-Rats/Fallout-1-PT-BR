@@ -1,0 +1,168 @@
+# These are various People combined into one file.
+# They are split into the groups of what they are.
+
+################
+# Flat monotonic people. Nothing interesting. they are apathic.
+{106}{}{Você vê uma mulher.}
+{107}{}{Você vê um homem.}
+
+################
+# The drunk has slurred speech. he's been hitting the booze a bit too hard
+# and is having problems standing and remembering his name
+
+{100}{}{Você vê um bêbado.}
+{110}{}{Me deixe com as minhas mágoas.}
+{111}{}{Cê é o meu melhor amigo.}
+# best friend (slurred)
+
+{112}{}{Ora, você está... (hic) onde eu estou?}
+{113}{}{Quem é você?}
+{114}{}{Eu conheço você?}
+{115}{}{Estou meio enjoado.}
+{116}{}{As bebidas são por minha conta, quer dizer, pela sua.}
+{117}{}{Por que tem dois de você?}
+{118}{}{Fica parado, rapaz!}
+# laddy is male
+
+{119}{}{Fica parada, menina!}
+
+#################
+# Customer and gamble are both genders. Consider male for translation. They are agitated, yet happy to
+# be spending all their money. Consider the people in Las Vegas gambling away their money.
+
+{101}{}{Você vê um cliente.}
+{104}{}{Você vê um jogador.}
+{120}{}{Cai fora, vadio!}
+# == "Get out of here loser"
+
+{121}{}{Você está acabando com a classe deste lugar.}
+# == "you are dropping the class of this place"
+
+{122}{}{Saia daqui, você vai me dar azar!}
+# == "get away. you will bring me bad luck"
+
+{123}{}{Não quebre a minha concentração.}
+{124}{}{Ainda vou ganhar desta droga de jogo!}
+{125}{}{Você é bom nisto?}
+{126}{}{Você viu isso? Era impossível!}
+# referring to dice roll
+
+{127}{}{Acho que eles estão trapaceando.}
+# they is referring to the owners of the Maltese Falcon, the drinking/gambling establishment
+# They is Male
+
+{128}{}{Agora sim, as chances são boas.}
+{129}{}{É coisa certa.}
+# referring to a bet.
+
+{130}{}{O quê? Como eu posso ter perdido?}
+{131}{}{Esta mesa dá azar!}
+# == "this table is cursed/unlucky"
+
+{132}{}{Estou ocupado.}
+{133}{}{Não vê que estou no meio de um jogo?}
+{134}{}{Aposte ou caia fora.}
+
+#################
+# This is a sleazy prostitute who will have sex with anyone who will give
+# her $20. She will be talking a sexy, but lewd voice.
+
+{102}{}{Você vê uma moça muito bonita.}
+{105}{}{Você vê uma mulher, ela parece estar ocupada.}
+{135}{}{Nos deixe em paz, ou eu chamo os guardas.}
+{136}{}{Cuidado, sou amiga íntima do Delegado Fry.}
+{137}{}{Com licença?}
+{138}{}{Nada de espiar!}
+# == "I don't allow people to watch me having sex with someone else."
+
+{139}{}{Não faço em grupo.}
+# == "I don't have sex with more than one person."
+
+{140}{}{Estou cansada demais para mais um.}
+# referring to having another round of sex.
+
+{141}{}{Está sonhando, parceiro, cai fora!}
+{142}{}{Fora daqui, droga!}
+{143}{}{Que diabos você pensa que está fazendo?}
+{144}{}{Olha os modos!}
+{145}{}{Vou chamar a polícia!}
+{146}{}{Nem pense nisso!}
+{147}{}{Saia!}
+{148}{}{Cai fora!}
+{149}{}{Está olhando o quê?}
+{150}{}{Com licença?}
+
+#####################
+# This is a customer for the Hooker. Gender is male. He is aburpt and is really not
+# interested in the player, only having sex with the prostitute
+
+{109}{}{Você vê um mercenário.}
+{151}{}{Dá o fora do nosso quarto!}
+{152}{}{Saia!}
+{153}{}{Você faz parte do pacote?}
+# == "are you part of the group of three/threesome/orgy"
+
+{154}{}{Cai fora, tarado!}
+# == "get out of here, perverse person"
+
+{155}{}{Qual é o seu problema?}
+{156}{}{Cai fora antes que eu me zangue.}
+# "Beat it" == "get out of here"
+
+{157}{}{Arrume a sua.}
+# ==  "get your own hooker"
+
+{158}{}{Ela é minha.}
+# "She" is referring to the hooker.
+
+######################
+# Gambler is Male. The gambler has lost a lot of money and is really upset about
+# having done so.
+
+{108}{}{Você vê um jogador muito irritado.}
+{159}{}{Droga!}
+{160}{}{Você está trapaceando?}
+# referring to the player
+
+{161}{}{Essa devia ter sido minha.}
+# someone else won a bet, this person thinks they should have won instead
+
+{162}{}{Quase!}
+# nearly got his number on the roulette wheel
+
+{163}{}{Foi por pouco.}
+# pulled up a 19 to the dealers 20 in blackjack
+
+{164}{}{Quais são mesmo as regras?}
+# in referrence to a gambling game
+
+{165}{}{Eu era bom nisto.}
+# in referrence to a gambling game
+
+{166}{}{Obrigado(a) por nada.}
+{167}{}{Não acredito!}
+{168}{}{Foi de propósito.}
+# he meant to lose.
+
+######################
+# This is the dealer/roulette shooter for the casino. Monotonic voice and trying to
+# pretend to be happy about being here.
+
+{103}{}{Você vê um homem de aparência estranha.}
+{169}{}{Façam as suas apostas.}
+{170}{}{Mantenha as mãos longe, senhor.}
+# in referrence to taking money from the table while the bet is going on
+
+{171}{}{Ganhou!}
+{172}{}{Que pena, pessoal, quem sabe na próxima.}
+# maybe next time someone can win
+
+{173}{}{Mais um vencedor!}
+{174}{}{Tire as mãos!}
+# don't take the dice off the table while someone is rolling them
+
+{175}{}{Sua vez, senhor.}
+# your turn to bet
+{176}{}{Desculpe, essa aposta não vale.}
+{177}{}{É isso.}
+{178}{}{Mais alguém?}

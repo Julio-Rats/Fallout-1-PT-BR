@@ -1,0 +1,113 @@
+# These are people who are running caravans. either gender, but majority Male
+# Tone of voice similar to truck drivers of California-- rough and partially
+# harsh.
+
+{100}{}{Você vê um Condutor de Caravana.}
+{101}{}{Hoje vai ser um dia longo!}
+{102}{}{Não estou com a menor vontade de trabalhar hoje.}
+{103}{}{Tomara que a gente não seja atacado... ou coisa pior.}
+# attacked by raiders
+
+{104}{}{Desculpe, não precisamos de mais guardas... eu acho.}
+{105}{}{Desculpe, estamos com a equipe completa.}
+# we have enough people for this trip
+
+{106}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+# Merchant Market is a section of town in which people gather.
+
+{107}{}{Tomara que a gente venda tudo.}
+{108}{}{Mal posso esperar para a gente terminar.}
+# finish this job.
+
+{109}{}{Vamos pegar a estrada.}
+{110}{}{Estou pronto para arrebentar umas caras.}
+# i'm ready for some brawling
+
+{111}{}{Já estamos indo!}
+{112}{}{Fez calor de verdade hoje.}
+{113}{}{Puxa, que sede.}
+# i am very thirsty
+
+{114}{}{Que dia é hoje?}
+{115}{}{Vou para o Falcão assim que terminar!}
+# Falcon is short for Maltese Falcon--Drinking and gambling hall
+
+{116}{}{Desculpe, acabamos de voltar de uma rota.}
+{117}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+# Merchant Market is a section of town in which people gather.
+
+{118}{}{Hoje é dia de pagamento!}
+{119}{}{Vou direto para o Bob!}
+# Bob's is short for Bob's Iguana Bits -- eating establishment
+{120}{}{Tenho que pagar o empréstimo hoje!}
+{121}{}{Estou tão cansado.}
+{122}{}{Que viagem longa!}
+
+{123}{}{Hora de encerrar a noite, eu acho.}
+{124}{}{Até amanhã, pessoal.}
+{125}{}{Ai, cara, que noite foi aquela.}
+{126}{}{Estou ficando velho...}
+
+{200}{}{Você vê Mat.}
+{201}{}{Vejo vocês amanhã. Durmam bem e cuidado com os percevejos...}
+{202}{}{Nossa, que sonho esquisito.}
+
+{203}{}{Sim? Em que posso ser útil?}
+{204}{}{Dã?}
+{205}{}{Que lugar é este?}
+{206}{}{Você sabe me dizer onde posso encontrar um Chip de Água?}
+{207}{}{O que todas essas carroças estão fazendo aqui?}
+{208}{}{Ah. Desculpe, confundi você com outra pessoa. Tchau.}
+{209}{}{É. Você podia morrer.}
+
+{210}{}{Tempo demais no deserto, hein? Que pena.}
+{211}{}{Este é o Hub. É um centro de comércio da terra devastada. É a maior cidade que conheço, aqui se encontra quase tudo o que você possa querer. E, se está procurando trabalho, este é o lugar certo. Parece que quase todo mundo aqui quer contratar você para alguma coisa, seja dentro da lei ou não.}
+
+{212}{}{Você sabe me dizer onde posso encontrar um Chip de Água?}
+{213}{}{O que todas essas carroças estão fazendo aqui?}
+{214}{}{Comércio? O que vocês vendem?}
+{215}{}{Aonde vou para conseguir trabalho?}
+{216}{}{Adeus.}
+
+{217}{}{Um Chip de Água? Uau. Essa me pegou. Nunca ouvi falar disso. Talvez deva ver no Armazém Geral, no Centro, quem sabe eles possam ajudar.}
+{218}{}{O que todas essas carroças estão fazendo aqui?}
+{219}{}{Obrigado(a). Adeus.}
+
+{220}{}{São as caravanas. Levamos mercadorias para quase todos os cantos da terra devastada: Junktown, a Irmandade, Shady Sands e vários outros lugares. Necrópolis e o Glow são os únicos que evitamos. Eu comando este grupo, e vamos partir daqui a pouco. O grupo do outro lado da rua acabou de chegar.}
+{221}{}{Esta parece a mesma caravana que vi antes?}
+{222}{}{O que vocês vendem?}
+{223}{}{Que lugar é este?}
+{224}{}{Aonde vou para conseguir trabalho?}
+{225}{}{Obrigado(a). Adeus.}
+
+{226}{}{Hum... Um monte de coisas. Coisas que as pessoas precisam para viver: comida, água, muita água. A água deve ser a mercadoria mais rara da terra devastada.}
+{227}{}{Você sabe me dizer onde posso encontrar um Chip de Água?}
+{228}{}{Aonde vou para conseguir trabalho?}
+{229}{}{Obrigado(a). Adeus.}
+
+{230}{}{Você pode perguntar a quase qualquer um aqui no Hub. Ou pode olhar um dos quadros de empregos. Há alguns espalhados pelo Hub. Com certeza tem mais trabalho do que gente aqui.}
+{231}{}{Que lugar é este?}
+{232}{}{Você sabe me dizer onde posso encontrar um Chip de Água?}
+{233}{}{O que todas essas carroças estão fazendo aqui?}
+{234}{}{Obrigado(a). Adeus.}
+
+{235}{}{[Ri] É. Acho que dá para dizer isso. Depois de um tempo, todas começam a parecer iguais. Mas, acredite, não são.}
+{236}{}{Você morrerá por zombar de mim!!!}
+{237}{}{Aonde vou para conseguir trabalho?}
+{238}{}{Adeus.}
+
+{300}{}{Você vê Luke.}
+{301}{}{São as caravanas. Levamos mercadorias para quase todos os cantos da terra devastada: Junktown, a Irmandade, Shady Sands e vários outros lugares. Acabamos de chegar, e a viagem foi longa. O grupo do outro lado da rua está se preparando para partir.}
+
+{400}{}{Você vê John.}
+{401}{}{O que você está fazendo aqui fora a esta hora?}
+{402}{}{Que idiota. Sai daqui, seu vadio.}
+{403}{}{Um Chip de Água? Nunca nem ouvi falar disso.}
+{404}{}{São as caravanas que eu protejo. Os mercadores levam mercadorias para quase todos os cantos da terra devastada: Junktown, a Irmandade, Shady Sands e vários outros lugares.}
+{405}{}{Bom... Um monte de coisas. Coisas que as pessoas precisam para viver: comida, água, muita água. Já que a água deve ser a mercadoria mais rara da terra devastada.}
+{406}{}{Você pode perguntar a quase qualquer um aqui no Hub. Ou pode olhar um dos quadros de empregos, há alguns espalhados pelo Hub.}
+{407}{}{Sou segurança, contratado pelos mercadores donos da mercadoria destas carroças. O trabalho é perigoso, mas paga bem. Outra noite mesmo, um colega meu foi morto enquanto vigiava as caravanas.}
+{408}{}{O que são as caravanas?}
+{409}{}{Ahhhh. [sarcástico] Que história triste. Que tal se juntar ao seu amigo?}
+{410}{}{Tchau.}
+

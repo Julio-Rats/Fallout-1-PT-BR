@@ -1,2 +1,2 @@
-{100}{}{Este é o elevador. As luzes estão apagadas, mas ele é exatamente igual
- ao do seu cofre.}
+{100}{}{Este é o elevador. As luzes estão apagadas,
+ mas ele é igualzinho ao da sua Vault.}

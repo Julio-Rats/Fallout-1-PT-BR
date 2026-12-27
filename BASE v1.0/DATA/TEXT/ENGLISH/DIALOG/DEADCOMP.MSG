@@ -1,1 +1,1 @@
-{100}{}{Este equipamento não está funcional.}
+{100}{}{Este equipamento não funciona.}

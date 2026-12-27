@@ -1,0 +1,17 @@
+{100}{}{Ei! O que cê pensa que tá fazendo?!}
+{101}{}{Ei, você tem Nuka-Cola?}
+{102}{}{Os negócios vão bem.}
+{103}{}{Gabriel é um ótimo chefe.}
+{104}{}{Belo dia, não é?}
+{105}{}{Fale com o Zack se estiver procurando equipamento.}
+{106}{}{O Zack vende as armas.}
+{107}{}{Mantenha as armas no coldre.}
+{108}{}{Não tente nenhuma gracinha.}
+{109}{}{Aqui dentro a gente seguraria um exército.}
+{110}{}{Uma vez um cara caiu no fosso. Que jeito horrível de morrer.}
+{111}{}{Maldito fosso, os vapores fazem meus olhos arderem.}
+{112}{}{Odeio este trabalho.}
+{113}{}{Saia da minha frente!}
+{114}{}{Não me incomode.}
+{115}{}{Não vê que estou ocupado?}
+{116}{}{Você vê um típico membro dos Gun Runners.}

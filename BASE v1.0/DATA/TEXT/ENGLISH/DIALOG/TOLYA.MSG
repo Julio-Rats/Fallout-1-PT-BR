@@ -1,0 +1,40 @@
+{100}{}{Você vê Tolya, uma bandida do deserto.}
+{101}{}{Olá, eu sou Tolya. Parece que você acabou
+ de chegar do deserto. Quem é você?}
+{102}{}{Eu sou }
+{103}{}{. O que você faz?}
+{104}{}{Pode me falar do seu acampamento?}
+{105}{}{Urgh?}
+{106}{}{Como saqueadora, exploro as terras em busca de novos suprimentos.
+ Algumas cidades já foram agraciadas com a nossa presença.}
+{107}{}{Em outras palavras, você rouba as pessoas que visita.}
+{108}{}{Ei, isso é muito legal da sua parte. Com certeza o Garl está satisfeito com você.}
+{109}{}{Em que lugares você já esteve?}
+{110}{}{Ora, vamos, o Garl me diz para nunca falar com estranhos.
+ Você devia ao menos estar disposto a dizer o seu nome.}
+{111}{}{Você tem razão. Eu sou }
+{112}{}{. Pode me contar algo
+ sobre o seu bando?}
+{113}{}{Olha, sua idiota, não tenho que dizer nada a você.}
+{114}{}{Vá embora, imbecil.}
+{115}{}{Nós nunca roubamos. Só pegamos o que sobra dos
+ outros e redistribuímos entre o nosso povo faminto.}
+{116}{}{Então, no fundo, vocês roubam.}
+{117}{}{Parece uma ótima ideia.}
+{118}{}{Já estive em muitos lugares das terras devastadas. Os mais
+ próximos em que estive são Shady Sands e Junktown. Eles
+ ficam muito gratos pelas viagens que fazemos até lá.}
+{119}{}{Você visita Shady Sands?}
+{120}{}{Onde fica Junktown?}
+{121}{}{Você está começando a me irritar. Acho
+ que vou acabar com esse probleminha.}
+{122}{}{Somos os Khans, e o nosso líder é o Garl. Somos o grupo
+ mais temido das terras devastadas, e com razão. Pegamos o
+ que queremos, e quem entra no nosso caminho paga o preço.}
+{123}{}{Sim, vamos a Shady Sands de vez em quando. Isso traz
+ um pouco de emoção à vida de todos os envolvidos.}
+{124}{}{E Junktown?}
+{125}{}{Ora, Junktown fica só um pouquinho ao sul daqui. Ande algumas
+ milhas e vire à direita no cacto moribundo. Não tem erro!}
+{126}{}{Você também disse que visita Shady Sands.}
+{127}{}{Não me incomode agora. Estou me preparando para o próximo saque.}

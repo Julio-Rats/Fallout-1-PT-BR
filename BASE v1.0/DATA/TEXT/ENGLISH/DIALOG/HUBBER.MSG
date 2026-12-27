@@ -1,0 +1,10 @@
+{100}{}{Você vê um hubense.}
+{101}{}{Uau! Soube que você matou o Deathclaw, bom trabalho!}
+{102}{}{É verdade? O Deathclaw existe... existia mesmo?}
+{103}{}{Soube que você é }
+{104}{}{o homem}
+{105}{}{a mulher}
+{106}{}{ que matou o Deathclaw. Bom trabalho!}
+{107}{}{Obrigado por destruir aquele pesadelo, agora todos podemos dormir um pouco mais tranquilos.}
+{108}{}{É bom que aquele Deathclaw esteja morto mesmo.}
+{109}{}{Tomara que os mutantes que destruíram aquelas caravanas não venham atrás de nós.}

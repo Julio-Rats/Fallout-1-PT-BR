@@ -1,0 +1,273 @@
+{100}{}{Decker não deseja mais falar com você.}
+{101}{}{Você vê Decker.}
+{102}{}{Decker está ocupado demais para falar com
+ você. Faça o seu trabalho e volte mais tarde.}
+{103}{DECK_1}{
+Então. Você procura trabalho. Que sorte. Tenho um que precisa ser feito. Ahh, mas onde estão os meus modos? Qual é o seu nome?}
+{104}{}{Eu sou }
+{105}{}{.}
+{106}{}{O que você tem com isso?}
+{107}{DECK_2}{
+Bem, as gentilezas estão encerradas. Deseja saber do trabalho?}
+{108}{}{É para isso que estou aqui.}
+{109}{}{Não exatamente.}
+{110}{DECK_3}{
+O contexto: há um certo comerciante que... como posso dizer... não está cooperando plenamente com o Submundo.}
+{111}{}{E o trabalho?}
+{112}{DECK_4}{
+Muito simples. Cace o comerciante e a esposa e extermine os dois. }
+{113}{}{Quer dizer matar?}
+{114}{}{Quanto paga o trabalho?}
+{115}{}{Não posso fazer isso!}
+{116}{DECK_5}{
+É só uma questão de semântica, mas sim. Mate os dois. Você aceita o trabalho?}
+{117}{}{Hum, claro... por que não?}
+{118}{}{Não! Isso seria errado!}
+{119}{}{Quanto?}
+{120}{DECK_6}{
+Ah, excelente. O pagamento padrão é de 500 tampinhas para abrir e mais 2500... para fechar.}
+{121}{}{Onde encontro esse comerciante?}
+{122}{DECK_7}{
+Eles moram nos Montes, na rua Barter com a avenida Thunder. Conclua o trabalho e volte.}
+{123}{}{Certo, eu faço.}
+{124}{}{Como você vai saber que eu os matei?}
+{125}{}{Acho que não.}
+{126}{DECK_8}{
+Excelente. Meu assistente fará o pagamento na saída. Por favor, feche a porta ao passar.}
+{127}{deck_9}{Confie em mim. Eu saberei.}
+{128}{}{Certo, eu faço.}
+{129}{}{Passo.}
+{130}{DECK_10}{
+Devo confessar que me sinto um pouco... decepcionado com você. Mas essas coisas acontecem. Lembre-se de que isto é confidencial. Bom dia.}
+{131}{DECK_11}{
+É o pagamento padrão. 500 tampinhas para começar e mais 2500 quando o trabalho estiver feito. Você aceita?}
+{132}{}{Não, obrigado(a).}
+{133}{}{É, eu faço.}
+{134}{DECK_12}{
+Muito bem. O comerciante mora nos Montes, na rua Barter com a avenida Thunder. O pagamento inicial será entregue a você na saída.}
+{135}{DECK_13}{
+Tudo no Hub é da minha conta. Ou você me diz, ou pode ir embora.}
+{136}{}{Meu nome é }
+{137}{}{.}
+{138}{}{Não vou dizer nada a você.}
+{139}{DECK_14}{
+Entendo... Meu assistente levará você até a porta.}
+{140}{DECK_15}{
+Tenho muito orgulho de você. Você é implacável, uma qualidade que admiro. Kane fará o seu pagamento. Espero poder contar com você no futuro.}
+{141}{}{Posso fazer umas perguntas?}
+{142}{}{Obrigado(a).}
+{143}{DECK_16}{
+Dadas as circunstâncias, pode.}
+{144}{}{O que há no Hub?}
+{145}{}{Ouviu algum boato?}
+{146}{}{Deixa pra lá.}
+{147}{Deck_16b}{Seja breve, por favor.}
+{148}{DECK_17}{
+O Mercado dos Comerciantes fica no centro da cidade, cercado por vários estabelecimentos. A oeste ficam os Montes e, a leste, a Cidade Velha.}
+{149}{}{Que tipo de estabelecimentos?}
+{150}{}{Obrigado(a) pela informação. Posso fazer mais algumas perguntas?}
+{151}{DECK_18}{
+Você está no Falcão Maltês. Há também a loja All-In-One, o Arsenal, a Companhia de Empréstimos Amistosos, a polícia e, infelizmente, o hospital dos Filhos da Catedral.}
+{152}{}{Você não parece ser fã dos Filhos. O que houve?}
+{153}{}{Obrigado(a). Posso fazer mais algumas perguntas?}
+{154}{DECK_19}{
+Eles... invadem o espaço alheio. Vamos parar por aí, sim?}
+{155}{}{Certo. Posso fazer mais algumas perguntas?}
+{156}{DECK_20}{
+Não sou guia turístico. Vá ver por conta própria.}
+{157}{}{Posso fazer mais algumas perguntas?}
+{158}{}{É verdade. Guias turísticos seriam muito mais simpáticos.}
+{159}{DECK_21}{
+Não. Por favor, pegue o seu pagamento e saia.}
+{160}{DECK_22}{
+Como disse? }
+{161}{}{Você me ouviu.}
+{162}{}{Nada. Posso fazer mais algumas perguntas?}
+{163}{DECK_23}{
+Você é arrogante. Meu assistente vai atravessar... quer dizer... levar você até a porta.}
+{164}{deck_24}{Não.}
+{165}{}{Bem, posso perguntar outra coisa?}
+{166}{}{Você é um rabugento.}
+{167}{DECK_25}{
+Alguém parece estar roubando caravanas inteiras da Far Go Traders. E o Círculo dos Ladrões anda causando os pequenos transtornos de sempre.}
+# Line 168 has been changed due to gender issues. See lines 232-233.
+{168}{}{}
+{169}{}{Claro.}
+{170}{}{De jeito nenhum!}
+{171}{DECK_27}{
+Excelente. Veja bem, o último trabalho que lhe dei foi um teste, e você se saiu muitíssimo bem. Agora vem um trabalho importante.}
+{172}{}{Que é...?}
+{173}{}{Parece assustador. Acho que não me interessa.}
+{174}{DECK_28}{
+Como você talvez saiba, os Filhos da Catedral vêm ganhando influência nesta cidade e, francamente, não vou tolerar isso.}
+{175}{}{Então, o que você quer que eu faça?}
+{176}{DECK_29}{
+Coisa pequena. Mate a Suma Sacerdotisa, Jain. Quando ela se for, esse pequeno incômodo estará acabado. Interessa?}
+{177}{}{Com certeza.}
+{178}{}{Mas isso seria imoral!}
+{179}{DECK_30}{
+Acho que estou começando a gostar de você. O pagamento é de 1000 adiantadas e 4000 na conclusão. E, confie em mim, saberei quando estiver feito.}
+{180}{}{Certo.}
+{181}{DECK_31}{
+Fale com Kane na saída. Ele dará os detalhes.}
+{182}{DECK_32}{
+E matar o comerciante não foi?}
+{183}{}{Bem, tudo bem, eu faço.}
+{184}{}{Não me importa. Não vou fazer.}
+{185}{DECK_33}{
+O pagamento é de 1000 adiantadas e 4000 na... execução. E, confie em mim, saberei quando tiver acabado.}
+{186}{}{Certo.}
+# Line 187 has been changed due to gender issues. See 234-235.
+{187}{}{}
+{188}{DECK_35}{
+Que pena. Tem certeza de que não quer nem ouvir qual é o trabalho?}
+{189}{}{Tenho, não vou fazer.}
+{190}{}{Certo, qual é?}
+{191}{DECK_36}{Então não temos mais nada a discutir.}
+{192}{DECK_37}{Trabalho excepcional. Acredito que a facção religiosa não vai mais interferir. Fale com Kane para receber a sua recompensa. Meus agradecimentos... e com certeza vou me lembrar de você no futuro.}
+{193}{DECK_38}{Largue isso.}
+{194}{DECK_39}{Sou um homem bastante paciente, mas até eu tenho limites. Kane, dê uma lição neste simplório.}
+{195}{DECK_40}{Pare com isso.}
+{196}{DECK_42}{Fale com Kane sobre isso. Ele pode contar mais.}
+{197}{DECK_43}{Como eu disse...}
+{198}{DECK_44}{Como eu falei...}
+{199}{DECK_45}{Já disse a você...}
+{200}{DECK_46}{Você não estava me ouvindo? Eu disse...}
+{201}{DECK_47}{Fique avisado: não costumo me repetir.}
+{202}{DECK_48}{Não vou dizer isso de novo.}
+{203}{DECK_49}{Você não precisa saber mais nada sobre mim.}
+{204}{DECK_50}{A maioria das pessoas não sai por aí usando o nome da minha organização levianamente. Nós controlamos o Hub.}
+{205}{DECK_51}{Minha mãe, a melhor mulher que já conheci, me deu a ideia deste que é o melhor estabelecimento de entretenimento de todo o Hub.}
+{206}{DECK_52}{Eles roubam dos comerciantes para dar aos pobres, ou alguma bobagem do tipo. São insignificantes para mim. Aquele velho mutante, Harold, deve saber mais.}
+{207}{DECK_53}{É o chefe da polícia. Bom sujeito, se você gosta do tipo correto e honesto. Não é como o pai dele; aquele, sim, era um homem leal.}
+{208}{DECK_54}{Harold está por aqui há um bom tempo. Fica lá na Cidade Velha. Uma boa fonte para certos tipos de informação.}
+{209}{DECK_55}{Eles controlam a água. Vá até o lado sul do Mercado dos Comerciantes e você vai encontrá-los.}
+{210}{DECK_56}{É o chefe dos Mercadores de Água.}
+{211}{DECK_57}{Eles controlavam o hospital até os Filhos assumirem. Agora ficam remoendo isso no armazém deles... muito estranho. Você vai encontrá-los no lado noroeste do Mercado dos Comerciantes.}
+{212}{DECK_58}{É o chefe da Caravana Carmesim.}
+{213}{DECK_59}{São os últimos dos mercadores, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Mercado dos Comerciantes.}
+{214}{DECK_60}{Divertido. Ele se considera o líder da Far Go Traders. Na verdade, é mais uma figura decorativa. Sabe que não deve interferir nos meus negócios.}
+{215}{DECK_61}{É ela quem cuida da Loja de Armas.}
+{216}{DECK_62}{Algo está fazendo as caravanas da Far Go Traders desaparecerem. Eu gostaria de saber a causa, já que isso atrapalha uma parte dos meus negócios.}
+{217}{Deck_63}{Fica no centro da cidade.}
+{218}{DECK_64}{Mitos e lendas. O Deathclaw seria um fantasma ou coisa do tipo.}
+{219}{DECK_65}{A Cidade Velha ocupa todo o lado leste. É onde vive a ralé.}
+{220}{DECK_66}{A maioria dos comerciantes mora lá. É só ir para oeste daqui.}
+{221}{DECK_67}{Uma organização irritante. Em breve talvez precisem de uma demonstração de como se administra o poder.}
+{222}{DECK_68}{Morpheus é o chefe dos Filhos da Catedral. Ele reside lá no Boneyard.}
+{223}{DECK_69}{No momento, ela é a chefe dos Filhos da Catedral no Hub. Tenho motivos para acreditar que isso pode mudar em breve.}
+{224}{DECK_70}{Uma das invenções dos Filhos. Seria alguma divindade menor, ou coisa do tipo.}
+{225}{DECK_71}{É um lugarzinho que vende... armas razoáveis. Fica perto da Far Go Traders.}
+{226}{DECK_72}{É só sair pela porta e ir para o norte. Não tem erro.}
+{227}{DECK_73}{Isso não é importante.}
+{228}{DECK_74}{O quê? Isso não é importante agora.}
+{229}{DECK_75}{Ora. E por que eu ia querer fazer isso?}
+{230}{}{Vejo que você eliminou o meu braço direito. Terei que cuidar de você pessoalmente.}
+{231}{}{Que bom ver o senhor, xerife Greene! Vejo que veio se despedir.}
+
+#
+# TRANSLATION NOTE: The following groups of  lines are identical in English,
+# but they differ in foreign translations. The first line is for the case of the
+# player-character masculine ("my friend" will be masculine); the second line is
+# for the case of the player-character feminine ("my friend" will be feminine).
+#
+
+{232}{DECK_26}{Bom dia de novo, meu amigo. Tenho outro
+ trabalho para você. Tem interesse?}
+{233}{DECK_26}{Bom dia de novo, meu amigo. Tenho outro
+ trabalho para você. Tem interesse?}
+
+{234}{DECK_34}{E eu tinha tantas esperanças em você! Mas não posso
+ permitir que avise os Filhos. Kane, retire nosso amigo
+ daqui e passe a ele algumas instruções sobre o silêncio.}
+{235}{DECK_34}{E eu tinha tantas esperanças em você! Mas não posso
+ permitir que avise os Filhos. Kane, retire nosso amigo
+ daqui e passe a ele algumas instruções sobre o silêncio.}
+
+# Decker Tell-Me-Abouts generic responses
+{980}{DECK_73}{Isso não é importante.}
+{981}{DECK_74}{O quê? Isso não é importante agora.}
+
+#
+# Decker Tell-Me-Abouts
+#
+
+{1000}{}{Decker}
+{1001}{}{Submundo}
+{1002}{}{Maltes}
+{1003}{}{Ladroes}
+{1004}{}{Justin}
+{1005}{}{Harold}
+{1006}{}{Mercadores}
+{1007}{}{Daren}
+{1008}{}{Carmesim}
+{1009}{}{Demetre}
+{1010}{}{Far}
+{1011}{}{Butch}
+{1012}{}{Beth}
+{1013}{}{Desaparecidas}
+{1014}{}{Mercado}
+{1015}{}{Garra}
+{1016}{}{Cidade}
+{1017}{}{Montes}
+{1018}{}{Catedral}
+{1019}{}{Morpheus}
+{1020}{}{Jain}
+{1021}{}{Mestre}
+{1022}{}{Loja}
+{1023}{}{All-In-One}
+{1024}{}{Falcao}
+{1025}{}{Casa Noturna}
+{1026}{}{Greene}
+{1027}{}{Hightower}
+{1028}{}{Caravanas}
+{1029}{}{Romara}
+{1030}{}{Go}
+{1031}{}{Comerciante}
+{1032}{}{Harris}
+{1033}{}{Morte}
+{1034}{}{Deathclaw}
+{1035}{}{Velha}
+{1036}{}{Cidade Velha}
+{1037}{}{Filhos}
+{1038}{}{All}
+
+{1100}{DECK_49}{Você não precisa saber mais nada sobre mim.}
+{1101}{DECK_50}{A maioria das pessoas não sai por aí usando o nome da minha organização levianamente. Nós controlamos o Hub.}
+{1102}{DECK_51}{Minha mãe, a melhor mulher que já conheci, me deu a ideia deste que é o melhor estabelecimento de entretenimento de todo o Hub.}
+{1103}{DECK_52}{Eles roubam dos comerciantes para dar aos pobres, ou alguma bobagem do tipo. São insignificantes para mim. Aquele velho mutante, Harold, deve saber mais.}
+{1104}{DECK_53}{É o chefe da polícia. Bom sujeito, se você gosta do tipo correto e honesto. Não é como o pai dele; aquele, sim, era um homem leal.}
+{1105}{DECK_54}{Harold está por aqui há um bom tempo. Fica lá na Cidade Velha. Uma boa fonte para certos tipos de informação.}
+{1106}{DECK_55}{Eles controlam a água. Vá até o lado sul do Mercado dos Comerciantes e você vai encontrá-los.}
+{1107}{DECK_56}{É o chefe dos Mercadores de Água.}
+{1108}{DECK_57}{Eles controlavam o hospital até os Filhos assumirem. Agora ficam remoendo isso no armazém deles... muito estranho. Você vai encontrá-los no lado noroeste do Mercado dos Comerciantes.}
+{1109}{DECK_58}{É o chefe da Caravana Carmesim.}
+{1110}{DECK_59}{São os últimos dos mercadores, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Mercado dos Comerciantes.}
+{1111}{DECK_60}{Divertido. Ele se considera o líder da Far Go Traders. Na verdade, é mais uma figura decorativa. Sabe que não deve interferir nos meus negócios.}
+{1112}{DECK_61}{É ela quem cuida da Loja de Armas.}
+{1113}{DECK_62}{Algo está fazendo as caravanas da Far Go Traders desaparecerem. Eu gostaria de saber a causa, já que isso atrapalha uma parte dos meus negócios.}
+{1114}{Deck_63}{Fica no centro da cidade.}
+{1115}{DECK_64}{Mitos e lendas. O Deathclaw seria um fantasma ou coisa do tipo.}
+{1116}{DECK_65}{A Cidade Velha ocupa todo o lado leste. É onde vive a ralé.}
+{1117}{DECK_66}{A maioria dos comerciantes mora lá. É só ir para oeste daqui.}
+{1118}{DECK_67}{Uma organização irritante. Em breve talvez precisem de uma demonstração de como se administra o poder.}
+{1119}{DECK_68}{Morpheus é o chefe dos Filhos da Catedral. Ele reside lá no Boneyard.}
+{1120}{DECK_69}{No momento, ela é a chefe dos Filhos da Catedral no Hub. Tenho motivos para acreditar que isso pode mudar em breve.}
+{1121}{DECK_70}{Uma das invenções dos Filhos. Seria alguma divindade menor, ou coisa do tipo.}
+{1122}{DECK_71}{É um lugarzinho que vende... armas razoáveis. Fica perto da Far Go Traders.}
+{1123}{DECK_72}{É só sair pela porta e ir para o norte. Não tem erro.}
+{1124}{DECK_51}{Minha mãe, a melhor mulher que já conheci, me deu a ideia deste que é o melhor estabelecimento de entretenimento de todo o Hub.}
+{1125}{DECK_51}{Minha mãe, a melhor mulher que já conheci, me deu a ideia deste que é o melhor estabelecimento de entretenimento de todo o Hub.}
+{1126}{DECK_53}{É o chefe da polícia. Bom sujeito, se você gosta do tipo correto e honesto. Não é como o pai dele; aquele, sim, era um homem leal.}
+{1127}{DECK_56}{É o chefe dos Mercadores de Água.}
+{1128}{DECK_62}{Algo está fazendo as caravanas da Far Go Traders desaparecerem. Eu gostaria de saber a causa, já que isso atrapalha uma parte dos meus negócios.}
+{1129}{DECK_58}{É o chefe da Caravana Carmesim.}
+{1130}{DECK_59}{São os últimos dos mercadores, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Mercado dos Comerciantes.}
+{1131}{DECK_59}{São os últimos dos mercadores, e digo isso literalmente. Coisa pequena, na maior parte. Procure a nordeste do Mercado dos Comerciantes.}
+{1132}{DECK_60}{Divertido. Ele se considera o líder da Far Go Traders. Na verdade, é mais uma figura decorativa. Sabe que não deve interferir nos meus negócios.}
+{1133}{DECK_64}{Mitos e lendas. O Deathclaw seria um fantasma ou coisa do tipo.}
+{1134}{DECK_64}{Mitos e lendas. O Deathclaw seria um fantasma ou coisa do tipo.}
+{1135}{DECK_65}{A Cidade Velha ocupa todo o lado leste. É onde vive a ralé.}
+{1136}{DECK_65}{A Cidade Velha ocupa todo o lado leste. É onde vive a ralé.}
+{1137}{DECK_67}{Uma organização irritante. Em breve talvez precisem de uma demonstração de como se administra o poder.}
+{1138}{DECK_72}{É só sair pela porta e ir para o norte. Não tem erro.}

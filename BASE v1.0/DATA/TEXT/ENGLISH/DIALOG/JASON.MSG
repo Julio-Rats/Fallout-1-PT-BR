@@ -1,0 +1,76 @@
+{100}{}{Você vê um rapaz de traços marcantes.}
+{101}{}{Você vê Jason Zimmerman.}
+{102}{}{Ei, você é de muito longe?
+ Já viveu muitas aventuras?}
+{103}{}{Sim, sou de uma Vault bem ao norte.}
+{104}{}{Na verdade, sou de Marte. Quer ver a minha lança de fogo?}
+{105}{}{Já vivi algumas aventuras.}
+{106}{}{Na verdade, não fiz tanta coisa assim.}
+{107}{}{Ahn, longe. Vault.}
+{108}{}{Ah. Achei que alguém que passou pela terra devastada
+ lá fora fosse, bom, mais inteligente. Deixa pra lá.}
+{109}{}{O Miles diz que, agora que você conseguiu aquelas peças, ele
+ pode fazer as fazendas funcionarem, e aí não vamos mais precisar
+ vender balas para o Hub. Eu nunca tinha pensado muito nisso
+ até o Smitty comentar que as balas que ele fazia eram }
+{110}{}{vendidas para o Hub, que as vendia para as
+ gangues. Acho que você encontrou uma boa solução.}
+{111}{}{Nunca achei que conseguiríamos parar de lutar com as
+ gangues. Meu pai me contou como você fez com que elas
+ prometessem nos deixar em paz. Sabe, eu achava que sempre
+ ia querer viver aventuras, mas acho que gosto da... bom, da }
+{112}{}{sensação de segurança que temos aqui agora. Chega de se preocupar
+ com um ataque repentino das gangues e de pensar em quem vai morrer.}
+{113}{}{A Lorraine diz que havia uma Vault ao
+ sul daqui, onde muitos dos meus avós
+ moraram. Como é viver numa Vault?}
+{114}{}{É bem chato, na verdade.}
+{115}{}{É muito empolgante. Temos todo tipo de
+ tecnologia, você nem ia acreditar!}
+{116}{}{Ah. Bom, você deve ter vivido algumas aventuras depois de sair, não é?}
+{117}{}{Na verdade, não.}
+{118}{}{Sim, há muito perigo lá fora.}
+{119}{}{Como alguém escreveu um dia, 'Aventura é outra
+ pessoa, bem longe daqui, passando por maus bocados'.}
+{120}{}{Hum. Os mercadores do Hub falam de Radscorpions e coisas assim.}
+{121}{}{Na verdade, é quase tudo deserto.}
+{122}{}{Bom, na verdade, há todo tipo de monstro lá fora.}
+{123}{}{Sério? Que tipos de monstros você já enfrentou?}
+{124}{}{Nada de mais, só uns ratos e coisas assim.}
+{125}{}{É, os guardas do Hub disseram que tem um monte
+ de coisas mutantes radioativas vivendo no
+ deserto. Caçar monstros deve ser o máximo!}
+{126}{}{É, é muito divertido!}
+{127}{}{Não; é mais um sofrimento. Veneno, mordidas, radiação... é mortal.}
+{128}{}{Eu queria poder viver aventuras um dia.}
+{129}{}{Nunca pensei nisso. Eu até gosto de
+ ter água limpa e um lugar para ficar.}
+{130}{}{Eu achava que viver na terra devastada
+ seria... sabe... bruto, perigoso e tudo
+ mais. Mas acho que já temos muito com que
+ nos ocupar aqui, com as gangues e tal.}
+{131}{}{O quê, você é algum tipo de esquisitão ou coisa assim? O
+ Caleb nunca devia ter deixado você passar pelos portões!}
+{132}{}{Que legal. Aqui só temos este poço idiota
+ e aquelas fazendas subterrâneas que o
+ Miles vive tentando fazer funcionar.}
+{133}{}{É, percebi que você não tem um saco de dormir nem
+ nada. Deve ser bem sujo e desconfortável lá fora.}
+{134}{}{Olá de novo. Tem alguma história interessante para contar?}
+{135}{}{O que você quer saber?}
+{136}{}{Na verdade, não.}
+{137}{}{Bom, se fizer alguma coisa interessante, me conte tudo!}
+{138}{}{Me deixe em paz!}
+{139}{}{Graças a Deus você está aqui! Por favor, me ajude a sair daqui!}
+{140}{}{Uh-hum.}
+{141}{}{Não se preocupe, vou tirar a gente daqui.}
+{142}{}{Desculpe, garoto, vire-se!}
+{143}{}{O que você está fazendo aqui?}
+{144}{}{Obrigado!}
+{145}{}{Por favor, não me abandone!}
+{146}{}{Achei que seria divertido sair de Adytum e
+ explorar o mundo. Mas os Rippers me pegaram e
+ estão me prendendo aqui. Por favor, me ajude!}
+{147}{}{Muito bem, vamos sair daqui!}
+{148}{}{De jeito nenhum. Você se meteu nessa, você que saia.}
+{149}{}{Tomara que a gente saia daqui logo!}

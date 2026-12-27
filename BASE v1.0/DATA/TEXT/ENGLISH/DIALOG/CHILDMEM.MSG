@@ -1,0 +1,83 @@
+{100}{}{Você vê um devoto membro dos Filhos da Catedral.}
+{101}{}{Oferecemos a cura do corpo para curar o espírito. Posso ajudar?}
+{102}{}{Sim. Ajude-me.}
+{103}{}{Quem são vocês?}
+{104}{}{Uhn.}
+{105}{}{Muito bem, minha criança. Vamos examinar você agora.}
+{106}{}{Bem-aventurados os pobres de mente. Não há nada
+ de errado com você, minha criança. Vá brincar.}
+{107}{}{Você foi curado. Tome mais cuidado no futuro.}
+{108}{}{Você está ferido.}
+{109}{}{Você não está ferido. Isso é bom.}
+{110}{}{Vejo que você está envenenado.}
+{111}{}{Hmm, um pouco de envenenamento por radiação. Infelizmente, isso não podemos curar.}
+{113}{}{Pedimos uma doação de $}
+{114}{}{ antes de podermos curar você. É aceitável?}
+{115}{}{Sim.}
+{116}{}{Não.}
+{117}{}{Mas eu não tenho esse dinheiro todo!}
+{118}{}{Você aceita $}
+{119}{}{?}
+{120}{}{Os Filhos não pechincham. Então, você aceita o nosso preço?}
+{121}{}{Sim, claro que aceito}
+{122}{}{Não, obrigado(a).}
+{123}{}{Obrigado, meu filho. Oremos pela sua cura.}
+{124}{}{Obrigado, minha filha. Oremos pela sua cura.}
+{125}{}{Pronto. Que a paz e as bênçãos dos Filhos acompanhem você.}
+{126}{}{Você não tem dinheiro suficiente. Se doar tudo
+ o que puder, nós curaremos você. É aceitável?}
+{127}{}{Sim.}
+{128}{}{Não.}
+{129}{}{Se doar tudo o que puder, nós curaremos você. É aceitável?}
+{130}{}{Sim.}
+{131}{}{Não.}
+{132}{}{Você tem mais do que o suficiente para fazer a
+ doação. Precisa estudar matemática, minha criança.}
+{133}{}{Nós somos os Filhos da Catedral. Vivemos e trabalhamos
+ entre os desafortunados que habitam a terra devastada.
+ Se um dia for ao Boneyard, passe na Catedral.}
+{134}{}{Obrigado(a).}
+{135}{}{O que você faz?}
+{136}{}{Somos os que curam e ensinam a paz. Curamos o corpo
+ para curar o espírito. Tudo o que pedimos é uma
+ pequena doação para pagar o nosso material de cura.}
+{137}{}{Parece uma boa ideia para mim.}
+{138}{}{Na minha opinião, parece um monte de besteira.}
+{139}{}{Nós não pedimos a sua opinião. Vejo que você se cansou de ouvir sobre
+ as nossas crenças. Se precisar de mais alguma coisa, estaremos aqui.}
+{140}{}{É a mais sagrada das ideias. Trabalhamos pela paz definitiva
+ na terra devastada. Todas as criaturas viverão como uma só.}
+{141}{}{Obrigado(a). Bom dia.}
+{142}{}{Não temos tempo para conversar. Estamos de
+ partida. Este lugar é perigoso para nós.}
+{143}{}{Por que você está fazendo isso? Não vamos lhe fazer mal!}
+
+
+{1000}{}{Catedral}
+{1001}{}{Mutantes}
+{1002}{}{Mestre}
+{1003}{}{Boneyard}
+{1004}{}{Seguidores}
+{1005}{}{Chip}
+{1006}{}{Apocalipse}
+{1007}{}{Necropolis}
+{1008}{}{Set}
+{1009}{}{Bacia}
+{1010}{}{Salao}
+
+{1100}{}{Somos nós.}
+{1101}{}{São pessoas que sofreram mutação por causa da
+ precipitação nuclear. Mas ainda são boas pessoas.}
+{1102}{}{Todos temos mestres, não é?}
+{1103}{}{O Boneyard é um viveiro de ódio. Há os Seguidores do
+ Apocalipse, as gangues: os Rippers, os Blades e os
+ Gun Runners, e um pequeno povoado chamado Adytum. }
+{1104}{}{São pessoas que querem destruir a paz
+ que o Mestre está tentando estabelecer.}
+{1105}{}{Não faço ideia do que você está falando.}
+{1106}{}{São pessoas que querem destruir a paz
+ que o Mestre está tentando estabelecer.}
+{1107}{}{É aqui. Os tristes restos de um mundo antigo.}
+{1108}{}{Acredito que ele seja um dos ghouls.}
+{1109}{}{Fica logo ali, a nordeste.}
+{1110}{}{Não sei nada sobre isso.}

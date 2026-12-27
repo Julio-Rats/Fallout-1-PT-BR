@@ -1,0 +1,14 @@
+{100}{}{Você vê dois supermutantes. Um parece ferido, e o outro está cuidando dele.}
+{101}{}{Bom, como você se sente agora?}
+{102}{}{[mexe o ombro] Ah, ainda dói um pouco.
+ Pelo menos o sangramento parou.}
+{103}{}{Bom, muito bom. Continue tomando a medicação, e você vai ficar novinho em folha.}
+{104}{}{Excelente. Quando eu puser as mãos
+ naquele humaninho, vou esmagá-lo.}
+{105}{}{Excelente. Quando eu puser as mãos
+ naquela humaninha, vou esmagá-la.}
+{106}{}{Ele fez mesmo um belo estrago da última vez. Espero que o peguem logo.}
+{107}{}{Ela fez um belo estrago da última vez. Espero que a peguem logo.}
+{108}{}{Imagine se todos os nossos planos fossem arruinados por causa de um humaninho.}
+{109}{}{[ri] É, seria uma pena.}
+{110}{}{[ri baixinho]}

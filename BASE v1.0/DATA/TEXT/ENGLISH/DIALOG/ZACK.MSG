@@ -1,0 +1,26 @@
+{100}{}{Você vê Zack.}
+{101}{}{Você vê um membro dos Gun Runners.}
+{102}{}{Oi, eu sou o Zack. Quer comprar armas? Deixe-me ver o que você tem para trocar.}
+{103}{}{Não.}
+{104}{}{Tá.}
+{105}{}{Você pode me dar um desconto?}
+{106}{}{Quer comprar armas? Deixe-me ver o que você tem para trocar.}
+{107}{}{Desculpe incomodar.}
+{108}{}{Foi bom fazer negócio com você.}
+{109}{}{}
+{110}{}{Tá. Volte se precisar de alguma coisa.}
+{111}{}{É melhor se decidir rápido. Veio comprar
+ equipamento, ou veio só para levar um tiro?}
+{112}{}{Você tem um sério problema de atitude.}
+{113}{}{Desculpe, talvez algum equipamento me sirva, no fim das contas.}
+{114}{}{Então que diabos você está fazendo aqui?}
+{115}{}{Nada.}
+{116}{}{Claro.}
+{117}{}{É, bom, até o Gabriel mandar, você
+ paga o preço cheio como todo mundo.}
+{118}{}{Disso eu já não sei.}
+{119}{}{Mostre o que você tem mesmo assim.}
+{120}{}{Ótimo! Mostre o que você tem.}
+{121}{}{Passo mais tarde para pegar esse desconto.}
+{122}{}{Posso ter um desconto melhor?}
+{123}{}{Desculpe. Já dei o melhor desconto que posso.}

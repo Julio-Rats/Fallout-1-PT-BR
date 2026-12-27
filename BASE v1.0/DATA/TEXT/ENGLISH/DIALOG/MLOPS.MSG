@@ -1,0 +1,37 @@
+{100}{}{Você vê um técnico. Ele trabalha com afinco pela Unidade e pelo Mestre.}
+{101}{}{Fazemos o trabalho do Mestre.}
+{102}{}{Fazemos o trabalho do Mestre e não podemos ser interrompidos!}
+{103}{}{Mestre! Um intruso!}
+{200}{}{Você vê Viscious, um líder supermutante. Ele parece cruel.}
+{201}{}{Você vê um supermutante com cara de cruel.}
+{202}{}{A vontade do Mestre prevalece. Que notícias você tem para mim?}
+{203}{}{Hng!}
+{204}{}{Ahn, a guerra vai bem.}
+{205}{}{Tenho uma mensagem do Tenente para o
+ Mestre. Preciso ver o Mestre agora.}
+{206}{}{A única notícia que tenho é que você está prestes a virar adubo.}
+{207}{}{Um intruso!}
+{208}{}{Os seus modos denunciam você, intruso. Vou acabar com a ameaça aqui.}
+{209}{}{Você não pode estar falando sério. Aliás, deve estar mentindo.}
+{210}{}{Ahn, sim, e daí?}
+{211}{}{Não estou. O Tenente não podia confiar esta mensagem ao método de
+ costume. Tenho que ver o Mestre agora mesmo! Não há tempo a perder!}
+{212}{}{Então use a porta e cuidado com o Corredor.
+ Suponho que você esteja com a sua proteção.}
+{213}{}{Claro. Obrigado(a). A Unidade prevalece.}
+{214}{}{Não, na verdade, não. Eu deveria?}
+{215}{}{Claro! Você não pode ter esperança de passar pelo
+ Corredor sem ela. O que você fez com o seu anulador?!}
+{216}{}{Deixei no meu outro manto.}
+{217}{}{O Tenente não teve tempo de me dar um.}
+{218}{}{Ah, humor, gosto disso. [faz uma pausa] Eu não tenho nenhum, é claro. Você precisa
+ pegar um com os sugadores de cérebro no segundo nível. A Unidade prevalece.}
+{219}{}{Então ele foi um tolo, ou você não é quem parece ser. Qual dos dois?}
+{220}{}{É óbvio que ele é um tolo.}
+{221}{}{A segunda opção.}
+{222}{}{Siga em frente e continue a sua missão. Não tenho tempo para você.}
+{300}{}{Há um montinho de bitucas de cigarro no canto da sala.}
+{301}{}{O supermutante caminha até um lado
+ da sala e acende um cigarro.}
+{302}{}{Você vê um supermutante com um cigarro pendurado na boca.}
+{303}{}{O supermutante joga a bituca no canto.}

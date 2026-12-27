@@ -1,0 +1,10 @@
+{100}{}{Obrigado(a), tchau.}
+{101}{}{Tá bom, valeu.}
+{102}{}{Hum. Tchau.}
+{103}{}{Até mais.}
+{104}{}{Obrigado(a).}
+{105}{}{Tá, tchau.}
+{106}{}{[Mais]}
+{107}{}{Zzzzz}
+{108}{}{[Concluído]}
+{109}{}{Não posso usar isso.}

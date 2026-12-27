@@ -1,3 +1,3 @@
-{100}{}{Você vê o Bill.}
-{101}{}{Você não deveria estar aqui! Peguem ele!}
-{102}{}{Você não deveria estar aqui! Peguem ela!}
+{100}{}{Você vê Bill.}
+{101}{}{Você não devia estar aqui! Peguem ele!}
+{102}{}{Você não devia estar aqui! Peguem ela!}

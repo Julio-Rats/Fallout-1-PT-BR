@@ -1,0 +1,89 @@
+{100}{}{Você vê Billy.}
+{101}{}{Ei! Deixe as minhas coisas em paz!}
+{102}{}{Oi.}
+{103}{}{Oi, o que você está fazendo?}
+{104}{}{Você me dá um brahmin?}
+{105}{}{Oi. Ahn, tchau.}
+{106}{}{Arg!}
+{107}{}{Ta.}
+{108}{}{Por que você ia querer um brahmin? Você tem uma caravana? Bom, não
+ importa. Eu só cuido deles. O dono é o Dan, mas ele não vende.}
+{109}{}{Por quê?}
+{110}{}{Eu só estava brincando.}
+{111}{}{Por causa de todas as caravanas desaparecidas. Ele não tem nenhum sobrando, as
+ caravanas usam a maioria. Os outros são vendidos para comida. Bom, é melhor eu
+ parar de falar; o Dan vai ficar bravo se me vir conversando com um estranho.}
+{112}{}{Ah, tá.}
+{113}{}{Nada... quer dizer, estou cuidando dos brahmins.}
+{114}{}{Para que serve a lança? Eles são perigosos? }
+{115}{}{O que é um brahmin?}
+{116}{}{O que é um brahmin? Você deve estar brincando. Ora, eles são uma das
+ principais fontes de comida e de transporte por aqui. Eles puxam as
+ caravanas. O Dan diz que é um trabalho importante, mas é um saco.}
+{117}{}{Ah, eu sabia disso! }
+{118}{}{O Dan tem razão. Você está fazendo um ótimo trabalho.}
+{119}{}{É, é o que parece. Divirta-se.}
+{120}{}{Ei, você é um daqueles moleques vadios, não é?}
+{121}{}{Sério? Você acha? Puxa, valeu.}
+{122}{}{Você não é daqui, né? Vou dar uma dica: não deixe pegarem você roubando!}
+{123}{}{Claro, valeu.}
+{124}{}{Eu nem sonharia em roubar. Roubar é errado.}
+{125}{}{É, acho que estou começando a concordar com você. Este trabalho não é tão ruim, na verdade.
+ Não sei por quê, mas ele me faz sentir bem. Bom, tenho que ir antes que eu arrume encrenca.}
+{126}{}{Por favor, não machuque nem a mim nem ao meu brahmin.}
+{127}{}{Não me machuque!}
+{128}{}{Para com isso!}
+{129}{}{Por favor, me deixe em paz.}
+{130}{}{Você está me assustando.}
+{131}{}{Ei, o que você está tentando fazer? Não tenho nada que você queira.}
+{132}{}{Pare com isso!}
+{133}{}{Perigosos? Não, na verdade não. Eles podem dar uma mordida bem feia,
+ mas são muito legais. Peidam e arrotam um monte. Não sei por quê.}
+{134}{}{Então para que serve a lança?}
+{135}{}{Tá bom, valeu.}
+{136}{}{Ah, eles são teimosos demais quando quero que façam alguma coisa. Eu só dou umas cutucadas de
+ leve para eles andarem... e também não quero chegar muito perto; às vezes eles dão coice.}
+{137}{}{Por favor, não fale comigo. O Dan vai gritar comigo de novo. Ele fica muito
+ puto - quer dizer - bravo quando não presto atenção no que estou fazendo.}
+{138}{}{Ele só está tentando ajudar. Trabalhe bastante e com certeza ele vai ser mais legal.}
+{139}{}{Aqui, garoto, pegue 50 tampinhas e fique longe desse idiota. }
+{140}{}{Certo.}
+{141}{}{Aaaaaarg!}
+{142}{}{Rhu?}
+{143}{}{Por favor, não, já estou encrencado demais.}
+{144}{}{Eu ESTOU trabalhando bastante!}
+{145}{}{Desculpe, não foi isso que eu quis dizer. Ele só está tentando ajudar você. }
+{146}{}{Não está, não, seu pestinha preguiçoso!}
+{147}{}{Certo.}
+{148}{}{É, talvez você tenha razão... na verdade, ele parece bem legal, mas eu queria que não gritasse tanto comigo.}
+{149}{}{Sei, claro.}
+{150}{}{Vai se ferrar, seu velho caquético!}
+{151}{}{Vai se ferrar, sua velha bruxa!}
+{152}{}{UAU! Dá para viver com isso pelo resto da vida! Muito obrigado, moço!}
+{153}{}{UAU! Dá para viver com isso pelo resto da vida! Muito obrigado, moça!}
+{154}{}{UAU! Obrigado... E aí?... Você só está tentando me meter em encrenca de novo!}
+{155}{}{Por favor, não fale comigo, o Dan está muito bravo.}
+{156}{}{Não se preocupe. Tive uma conversa com ele, e ele vai tentar ser mais legal com você.}
+{157}{}{E tem que ficar mesmo! Você é um garoto terrível!}
+{158}{}{Uac.}
+{159}{}{Oi!}
+{160}{}{Aquelas meninas ali são muito bobas.}
+{161}{}{Oi de novo.}
+{162}{}{Os brahmins são legais.}
+{163}{}{O Dan vai me levar ao Falcão se eu fizer um bom trabalho.}
+{164}{}{O Dan vai me levar numa caravana um dia!}
+{165}{}{Vou ser aventureiro quando crescer.}
+{166}{}{Sério? Ah, tá. Espero que você não tenha machucado ele. Ele não é tão ruim. Só grita muito.}
+{167}{}{Olá de novo.}
+{168}{}{O que é mesmo que você faz? }
+{169}{}{Você me dá um brahmin?}
+{170}{}{Só passei para ver como vão as coisas. Tchau.}
+{171}{}{Arg!}
+{172}{}{Ta.}
+{173}{}{É melhor eu voltar ao trabalho.}
+{174}{}{Aquelas meninas ali são muito bobas.}
+{175}{}{Oi de novo.}
+{176}{}{Vou ser aventureiro quando crescer.}
+{177}{}{Os brahmins cag... ahn, fazem muito cocô.}
+{178}{}{Não posso falar agora.}
+{179}{}{Não quero me meter em encrenca.}

@@ -1,0 +1,28 @@
+{100}{}{Você vê um Cavaleiro.}
+{101}{}{Você vê um Escriba.}
+{102}{}{O que você está fazendo aqui?}
+{103}{}{Quem é você?}
+{104}{}{Eu já não vi você antes?}
+{105}{}{Este é o meu quarto, por favor, saia.}
+{106}{}{Por favor, saia do meu quarto.}
+{107}{}{Este não é o seu quarto.}
+{108}{}{Os quartos dos Iniciados ficam no segundo nível.}
+{109}{}{Você se perdeu?}
+{110}{}{Acho que os seus aposentos ficam no nível dois.}
+{111}{}{Eu gostaria de um pouco de privacidade.}
+{112}{}{Oi, bom ver você.}
+{113}{}{Olá.}
+{200}{}{Oi}
+{201}{}{Olá}
+{202}{}{Bom dia}
+{203}{}{Sim?}
+{204}{}{O quê?}
+{205}{}{E aí?}
+{206}{}{O que você quer?}
+{207}{}{Quer alguma coisa?}
+{209}{}{Vá embora}
+{210}{}{Pare de me incomodar}
+{211}{}{Me deixe em paz}
+{212}{}{Você está me irritando}
+{213}{}{Ele ignora você}
+{214}{}{Ela ignora você}

@@ -1,0 +1,156 @@
+{100}{}{Você vê Bob, dono do Iscas de Iguana do Bob.}
+{101}{}{Tá, tá, estou com o seu dinheiro.}
+{102}{}{Estou com mais despesas. Preciso aumentar o pagamento.}
+{103}{}{Que se dane. Quero TODO o seu dinheiro agora, ou você é um Bob morto.}
+{104}{}{Não aguento a pressão. Vou cancelar os pagamentos.}
+{105}{}{Quero informações sobre o Decker.}
+{106}{}{Quero informações sobre o Doc Morbid.}
+{107}{}{Me vê uma iguana no espeto.}
+{108}{}{Sinto muito. Não pago mais. Faça o que quiser comigo.}
+{109}{}{Bob, achei que fôssemos camaradas! Aliás, eu estava pensando em promover
+ você na minha organização. Em vez disso, você me trai. Que decepção...}
+{110}{}{Bob, por que eu aceitaria um não como resposta? Ainda mais de um canalha como você?}
+{111}{}{Que bom ver você se impondo.}
+{112}{}{A sua reputação já era, Bob. Já e-ra!}
+{113}{}{Tudo bem, mais tarde decido o que fazer com você.}
+{114}{}{Bom, foi bom conhecer você, Bob. Mande um 'oi' ao Satanás por mim.}
+{115}{}{Já de volta tão cedo? Não está na hora do pagamento.}
+{116}{}{Você é muito cara de pau de aparecer por aqui. Cai fora!}
+{117}{}{Ei, não quero confusão!}
+{118}{}{Oi! Boas-vindas ao Iscas de Iguana do Bob, o restaurante da família. Posso anotar o seu pedido?}
+{119}{}{Esqueça.}
+{120}{}{Vai mesmo? Bom, tá...}
+{121}{}{Ele é um filho da mãe perverso. É melhor não se meter com ele. Mais alguma coisa?}
+{122}{}{Tudo bem. Quanto você quer que eu pague?}
+{123}{}{Quero }
+{124}{}{ tampinhas a cada cinco dias.}
+{125}{}{Doc Morbid? Só sei que ele fica lá para os lados de Junktown
+ e é a fonte de comida mais barata que encontrei. É só isso!}
+{126}{}{Vamos ver o que tenho no estoque.}
+{127}{}{Tenho uma iguana inteira por vinte tampinhas.}
+{128}{}{Tenho corte nobre especial por oito tampinhas.}
+{129}{}{Vou querer uma das de verdade.}
+{130}{}{Nada para mim agora. Estou de dieta.}
+{131}{}{Vou querer um dos cortes nobres.}
+{132}{}{Um corte nobre cairia bem agora. Até pago por ele.}
+{133}{}{Ahh... Mim sem fome agora.}
+{134}{}{Tudo bem! Pegue o seu dinheiro e suma!}
+{135}{}{Vá se catar! Não pago você nunca mais! Cai fora!}
+{136}{}{Ah, claro. Por que não acha outro para ferrar?}
+{137}{}{Quem joga merda acaba sujando os dedos. Saia daqui!}
+{138}{}{Claro que vai. Cai fora!}
+{139}{}{Desculpe. A iguana acabou.}
+{140}{}{Só temos iguana inteira no espeto. Vinte tampinhas cada.}
+{141}{}{Só temos corte nobre especial. Mas é uma delícia. Oito tampinhas cada.}
+{142}{}{Claro. Temos iguana inteira no espeto por vinte tampinhas e os nossos pedaços nobres especiais por oito.}
+{143}{}{Vou querer uma iguana inteira.}
+{144}{}{Vou querer o corte nobre especial.}
+{145}{}{Sabe, ouvi dizer que o seu corte nobre tem gosto de galinha. Você gosta de comer gente covarde?}
+{146}{}{Nada de porção de frouxo! Mim quer iguana toda! Ugh!}
+{147}{}{Hmm, cheiro bom! Mim quer nobre!}
+{148}{}{Nunca vi nenhum por aqui. Os Mercadores de Água não precisam disso.}
+{149}{}{Mercadores de Água?}
+{150}{}{O sr. Decker é um empresário distinto em um negócio nada distinto. Mais alguma coisa?}
+{151}{}{}
+{152}{}{Que tipo de negócio?}
+{153}{}{Do que você está falando?}
+{154}{}{Dos seus ingredientes secretos. Quão fresco o cadáver precisa estar antes
+ de ficar com gosto amargo? Você usa mutantes, humanos ou uma mistura?}
+{155}{}{Encontrei uma nota fiscal no covil do Doc Morbid. Uma nota de cadáveres...}
+{156}{}{Se a sua memória falhou, posso falar com o xerife.}
+{157}{}{O Corte Nobre Especial é feito de gente!!!! É feito de gente!!!}
+{158}{}{Nada. Desculpe tocar no assunto. Bom, posso fazer mais alguma coisa por você?}
+{159}{}{Bom, agora ele está morto, e o meu caixa melhorou por causa disso.}
+{160}{}{Alguém matou o Decker. Estamos de luto. [risinho]}
+{161}{}{Alguém atirou no xerife Greene. Mas não sei do delegado.}
+{162}{}{Daren Hightower foi assassinado. E todo aquele dinheiro não conseguiu salvá-lo. Irônico, né?}
+{163}{}{Alguém roubou um colar dos Hightower. Cara, foi um erro e tanto. Já podem se considerar mortos!}
+{164}{}{Alguém matou a Jain lá na Catedral. Ouvi dizer que ela era uma chata de galochas!}
+{165}{}{Bom, a única novidade é que os Filhos da Catedral assumiram
+ o Hospital. Anda bem parado por aqui ultimamente.}
+{166}{}{Mais alguma coisa?}
+{167}{}{Cara, vou falir em uma semana. Mais alguma coisa, ó todo-poderoso?}
+{168}{}{Não gosto da sua atitude.}
+{169}{}{Desculpe, você não tem dinheiro para isso.}
+{170}{}{Uma iguana inteira saindo! Mais alguma coisa?}
+{171}{}{Você sabe do que é feito e ainda quer? Perto de você, o Decker parece um voluntário de caridade! Mais alguma coisa?}
+{172}{}{Não gosto da sua atitude.}
+{173}{}{Desculpe, você não tem dinheiro para isso.}
+{174}{}{Um corte nobre especial de iguana saindo! Mais alguma coisa?}
+{175}{}{Boa escolha. Perder uns quilinhos não faria mal a você.}
+{176}{}{O... o quê! Ah, entendi, você está brincando...}
+{177}{}{Claro que estou...}
+{178}{}{Não estou, não. Vou fazer você pagar pelo seu crime.}
+{179}{}{Não estou, não. E quero a minha parte nisso.}
+{180}{}{Você deve ser novo na cidade para me perguntar sobre os Mercadores de
+ Água. Água é vida, e não há poder muito maior do que o de vida e morte.}
+{181}{}{Quem comanda os Mercadores de Água?}
+{182}{}{Se há algo que envolva miséria e sofrimento no Hub, ou o
+ Decker controla, ou quer controlar. Mais alguma coisa?}
+{183}{}{Não sei do que você está falando e não gosto das
+ suas calúnias! Sugiro que não apareça mais aqui.}
+{184}{}{Não faça isso! Tá bom, ando usando umas porções duvidosas. Mas não é como se eu
+ estivesse matando alguém. As coisas do Doc Morbid já estão mortas, não estão?}
+{185}{}{Com certeza estão, Bob. Tenha um bom dia...}
+{186}{}{Canibalismo é crime contra a humanidade, Bob. Vou fazer você pagar por isso.}
+{187}{}{Talvez sim. Talvez não. Não me importa. Quero a minha parte nisso.}
+{188}{}{Fale baixo! Não preciso que você saia dizendo isso pelo Hub inteiro...}
+{189}{}{Acho que faltei com a educação. Tenha um bom dia...}
+{190}{}{Sabe, a delegacia fica logo do outro lado da rua. Eu devia mesmo dar um passeio.}
+{191}{}{Posso falar ainda mais alto. Mas também posso calar a boca. O barulho é barato, o silêncio é caro.}
+{192}{}{Como é que eu vou pagar você se você comer todo o meu estoque?
+ Tá bom! Leve outra iguana! Tomara que se engasgue com ela!}
+{193}{}{Não gosto da sua atitude.}
+{194}{}{Azar o seu. Quer dinheiro, eu dou. Quer comida, eu dou. Quer
+ morrer, eu providencio. Mas "gostar" não faz parte da conta.}
+{195}{}{Nada que eu me lembre. Agora, se me dá licença, tenho um negócio para tocar.}
+{196}{}{Desculpe, a iguana acabou.}
+{197}{}{Só temos iguana inteira no espeto. Vinte tampinhas.}
+{198}{}{Só temos corte nobre especial. Oito tampinhas.}
+{199}{}{De novo? Cara, você deve estar com fome. Temos iguana inteira no espeto
+ por vinte tampinhas e os nossos pedaços nobres especiais por oito.}
+{200}{}{Vou querer uma iguana inteira.}
+{201}{}{Vou querer o corte nobre especial.}
+{202}{}{Sabe, ouvi dizer que o seu corte nobre tem gosto de galinha. Você gosta de comer gente covarde?}
+{203}{}{Nada de porção de frouxo! Mim quer iguana toda! Ugh!}
+{204}{}{Hmm, cheiro bom! Mim quer nobre!}
+{205}{}{Como é que eu vou pagar você se você comer todo o meu estoque?
+ Tá bom! Leve outra iguana! Tomara que se engasgue com ela!}
+{206}{}{Não gosto da sua atitude.}
+{207}{}{Ahn, tchau.}
+{208}{}{Espere aí. Precisamos achar um jeito de chegar a um entendimento!}
+{209}{}{O único jeito de me calar é me matando.}
+{210}{}{Desculpe, nada feito.}
+{211}{}{Tudo bem. O que eu ganho com isso?}
+{212}{}{Tudo bem. Quanto você quer que eu pague?}
+{213}{}{Quero }
+{214}{}{50}
+{215}{}{75}
+{216}{}{100}
+{217}{}{150}
+{218}{}{200}
+{219}{}{ tampinhas a cada cinco dias.}
+{220}{}{Acho que não vou chantagear você. Pode continuar.}
+{221}{}{Se eu fosse você, mudaria de ideia, meu chapa. Já morreu gente por menos no Hub.}
+{222}{}{Tudo bem. Negócio fechado. }
+{223}{}{ tampinhas, a cada cinco dias. Então nos vemos daqui a cinco...}
+{224}{}{Isso eu não aceito de jeito nenhum. Não posso pagar mais do que já pago a você.}
+{225}{}{Que pena, Bob. Eu odiaria ter que abrir o bico.}
+{226}{}{Tudo bem. Ficamos com o acordo atual... por enquanto.}
+{227}{}{Você pode pagar um funeral, Bob?}
+{228}{}{Tudo bem. Talvez seja bom que nossos caminhos não se cruzem de novo.}
+{229}{}{Você pode até ser um passarinho cantor, mas eu sou a galinha dos ovos de ouro. Você
+ não vai cantar, não enquanto eu for a única galinha que você tem. Agora suma!}
+{230}{}{É a primeira coisa sensata que ouço você dizer. Agora suma!}
+{231}{}{Me vê uma iguana no espeto.}
+{232}{}{O que você pode me dizer sobre um Chip de Água?}
+{233}{}{O que você pode me dizer sobre o Decker?}
+{234}{}{Acho que precisamos conversar sobre o Doc Morbid e alguns dos seus ingredientes secretos.}
+{235}{}{Você sabe algo sobre as caravanas desaparecidas?}
+{236}{}{O quê, eu, confusão? De onde você tirou essa ideia?}
+{237}{}{Alguma coisa interessante acontecendo no Hub?}
+{238}{}{Mim com fome! Grrrrr!}
+{239}{}{Que coisa terrível. Coitada dessa gente. Ah, coitada dessa gente. Perder a vida de um
+ jeito tão medonho! Posso fazer mais alguma coisa por você? Servir uma comidinha, talvez?}
+{240}{}{Nada, tchau.}
+{241}{}{Mim ir agora.}

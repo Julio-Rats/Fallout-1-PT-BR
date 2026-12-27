@@ -33,7 +33,7 @@
 {3100}{}{Parede T de Aço}
 {3200}{}{Parede T de Aço}
 {3300}{}{Parede T de Aço}
-{3400}{}{Paredão de Aço 4 vias}
+{3400}{}{Parede de Aço 4 Vias}
 {3500}{}{Fim da Parede de Aço}
 {3600}{}{Fim da Parede de Aço}
 {3700}{}{Fim da Parede de Aço}
@@ -163,19 +163,19 @@
 {15800}{}{Parede de Pedra}
 {15900}{}{Parede de Pedra}
 {16000}{}{Parede de Pedra}
-{16100}{}{Trilho de Aço}
-{16200}{}{Trilho de Aço}
-{16300}{}{Trilho de Aço}
-{16400}{}{Trilho de Aço}
-{16500}{}{Trilho de Aço}
-{16600}{}{Trilho de Aço}
-{16700}{}{Trilho de Aço}
-{16800}{}{Trilho de Aço}
-{16900}{}{Trilho de Aço}
-{17000}{}{Trilho de Aço}
-{17100}{}{Trilho de Aço}
-{17200}{}{Trilho de Aço}
-{17300}{}{Trilho de Aço}
+{16100}{}{Grade de Aço}
+{16200}{}{Grade de Aço}
+{16300}{}{Grade de Aço}
+{16400}{}{Grade de Aço}
+{16500}{}{Grade de Aço}
+{16600}{}{Grade de Aço}
+{16700}{}{Grade de Aço}
+{16800}{}{Grade de Aço}
+{16900}{}{Grade de Aço}
+{17000}{}{Grade de Aço}
+{17100}{}{Grade de Aço}
+{17200}{}{Grade de Aço}
+{17300}{}{Grade de Aço}
 {17400}{}{Parede da Caverna}
 {17500}{}{Parede da Caverna}
 {17600}{}{Parede da Caverna}
@@ -1148,23 +1148,23 @@
 {114100}{}{Parede}
 {114200}{}{Parede}
 {114300}{}{Parede}
-{114400}{}{Tanque de Agua}
+{114400}{}{Tanque de Água}
 {114401}{}{}
-{114500}{}{Tanque de Agua}
+{114500}{}{Tanque de Água}
 {114501}{}{}
-{114600}{}{Tanque de Agua}
+{114600}{}{Tanque de Água}
 {114601}{}{}
-{114700}{}{Tanque de Agua}
+{114700}{}{Tanque de Água}
 {114701}{}{}
-{114800}{}{Tanque de Agua}
+{114800}{}{Tanque de Água}
 {114801}{}{}
-{114900}{}{Tanque de Agua}
+{114900}{}{Tanque de Água}
 {114901}{}{}
-{115000}{}{Tanque de Agua}
+{115000}{}{Tanque de Água}
 {115001}{}{}
-{115100}{}{Tanque de Agua}
-{115200}{}{Tanque de Agua}
-{115300}{}{Tanque de Agua}
+{115100}{}{Tanque de Água}
+{115200}{}{Tanque de Água}
+{115300}{}{Tanque de Água}
 {115400}{}{Parede}
 {115500}{}{Entrada Destruída}
 {115600}{}{Entrada Destruída}

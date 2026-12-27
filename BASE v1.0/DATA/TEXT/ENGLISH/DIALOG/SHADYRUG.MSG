@@ -1,2 +1,2 @@
 {100}{}{Você vê um tapete esfarrapado.}
-{101}{}{Você fica pensando em que tipo de material poderia ter sido usado para produzir esse tapete.}
+{101}{}{Você se pergunta que tipo de material pode ter sido usado para fazer este tapete.}

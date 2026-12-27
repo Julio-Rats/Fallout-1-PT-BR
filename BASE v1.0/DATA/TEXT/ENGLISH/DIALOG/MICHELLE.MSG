@@ -1,0 +1,69 @@
+{100}{}{Você vê Michelle.}
+{101}{}{}
+{102}{}{}
+{103}{}{Você vê um membro dos Blades.}
+{104}{}{Você vê um membro dos Blades.}
+{105}{}{Você acha que pode ser Books.}
+{106}{}{Você acha que pode ser Scars.}
+{107}{}{Você acha que pode ser Gunner.}
+{108}{}{Você acha que pode ser Twitch.}
+{109}{}{Você acha que pode ser Hammer.}
+{110}{}{Você acha que pode ser Razor.}
+{111}{}{O que você está fazendo aqui?}
+{112}{}{Hhrrrnnn.}
+{113}{}{Nada. Juro.}
+{114}{}{Só estou dando uma olhada.}
+{115}{}{Isto! *pof*}
+{116}{}{Um imbecil. Acho melhor você sair daqui.
+ Senão, pode acabar virando alvo de treino.}
+{117}{}{Arroo!}
+{118}{}{Arook.}
+{119}{}{Nada, é? Acho que você está escondendo alguma
+ coisa. Fale logo, antes que veja as suas tripas.}
+{120}{}{Na verdade, sou marciano.}
+{121}{}{Vim acabar com a guerra das gangues.}
+{122}{}{Não estou tramando nada.}
+{123}{}{Estou tramando ISTO! *paf*}
+{124}{}{Todo mundo sabe que marcianos não existem. Todos os
+ alienígenas de verdade são de Vênus. Agora você morre!}
+{125}{}{Claro, e eu sou a Rainha do México.}
+{126}{}{Juro. Quero acabar com as guerras para poder ajudar Adytum.}
+{127}{}{Majestade, eu realmente busco pôr fim às guerras.}
+{128}{}{Se a sua inteligência fosse maior, eu
+ tentaria explicar os benefícios da paz.}
+{129}{}{Se veio para isso, então vai ter que tentar achar
+ a Razor. Ela vai lhe dizer o que achamos disso.}
+{130}{}{Ahn, obrigado(a). Eu acho.}
+{131}{}{Tá. Adeus.}
+{132}{}{Está zombando de mim, é? Acho que não dava para
+ esperar mais de uma criança. Ah, a propósito: tome!}
+{133}{}{Conversa bonita não leva você muito longe.
+ Aqui, leva a uns sete palmos do chão.}
+{134}{}{Se você não está tramando nada, então nós arrumamos
+ algo para você. Acho que 'alvo' é uma boa opção.}
+{135}{}{Já olhou. Agora, o que você quer? Pense
+ rápido. Pode ser a diferença entre sair
+ daqui andando e virar residente permanente.}
+{136}{}{Eu gostaria de morar aqui.}
+{137}{}{Na verdade, sou um Ripper disfarçado.}
+{138}{}{Quero trazer paz às gangues.}
+{139}{}{Ir embora.}
+{140}{}{Nada de especial. Só olhando o
+ lixo que vai ser reciclado.}
+{141}{}{Ninguém falou em viver. Você só residiria aqui.
+ Por tempo indeterminado. Aproveite a estadia.}
+{142}{}{Que bom que você disse isso. Eu estava mesmo querendo afiar isto aqui. }
+{143}{}{Logo vou ter um couro para afiar isto.}
+{144}{}{Não tão depressa. Daqui só se sai
+ sendo um Blade ou dentro de um saco.}
+{145}{}{Então quero ser um Blade.}
+{146}{}{De que tamanho é esse saco?}
+{147}{}{Você esqueceu a terceira opção. Eu!}
+{148}{}{Sem chance. Mas aqui vai um teste: se conseguir
+ achar a Razor, pode falar com ela sobre isso.}
+{149}{}{Grande o bastante para enfiar os pedaços do seu corpo quando acabarmos.}
+{150}{}{Não sou a Bela Adormecida. Não preciso
+ que me acordem. Saia ou morra.}
+{151}{}{Soube que você está atrás da cabeça do desgraçado.
+ Dê uma torcidinha a mais na faca por mim.}
+{152}{}{Que bom ver você de novo. O Buraco está aberto e pronto para abrigar você mais uma vez.}

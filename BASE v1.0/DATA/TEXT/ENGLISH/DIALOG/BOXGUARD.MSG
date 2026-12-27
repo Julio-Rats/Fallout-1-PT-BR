@@ -1,0 +1,8 @@
+{100}{}{Puta merda! Matem isso!}
+{101}{}{Atirem nessa fera antes que ela coma ele!}
+{102}{}{Armas!}
+{103}{}{Tirem ele de lá!}
+{104}{}{Não entre no ringue, otário.}
+{105}{}{Ei, aonde você pensa que vai?}
+{106}{}{Fale com o Gustofer se quiser apostar.}
+{107}{}{Lutas de boxe às 2:00, a cada três dias.}

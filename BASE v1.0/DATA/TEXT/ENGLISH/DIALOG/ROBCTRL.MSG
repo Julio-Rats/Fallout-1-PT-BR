@@ -1,0 +1,131 @@
+{100}{}{Isto parece um terminal de controle de robôs.}
+{101}{}{Não há resposta.}
+{102}{}{Reprogramação concluída. Inicializando subsistemas de
+ comunicação por voz. Inicializando subsistema de
+ personalidade. [Clique!] Em que este terminal pode ser útil?}
+{103}{}{Hng.}
+{104}{}{Quem ou o que é você?}
+{105}{}{Qual é a sua função?}
+{106}{}{Exibir lista de programas.}
+{107}{}{Erro de entrada. Comando inexistente. Por favor, reformule.}
+{108}{}{Hng.}
+{109}{}{Lá-lá.}
+{110}{}{Brai!}
+{111}{}{Niggle!}
+{112}{}{Encerrar subsistema de comunicação. Encerrar processo.}
+{113}{}{Este terminal é uma Inteligência Artificial. Este
+ terminal faz parte de uma rede matricial WLAN para
+ otimizar as operações das unidades remotas.}
+{114}{}{Obrigado(a). Ahn, encerrar entrada.}
+{115}{}{Quais são as unidades remotas que você controla?}
+{116}{}{Que programas estão em execução?}
+{117}{}{Este terminal é responsável pela operação de todos os robôs
+ industriais da General Atomics International nesta instalação.}
+{118}{}{Por favor, seja mais específico.}
+{119}{}{Que programas estão em execução?}
+{120}{}{Este estilo de robô industrial é comumente chamado de
+ 'Robobrain'. [Clique!] A General Atomics International tem
+ os melhores robôs industriais do mundo. Compre dois ou
+ mais robôs GAI e economize! Oferta especial nos modelos
+ 'Mr. Handy'! [Clique!] Applet de propaganda encerrado.}
+{121}{}{Que programas estão em execução?}
+{122}{}{Os aplicativos atuais são: Manutenção da Instalação v2.1, Movimento
+ v4.8b, Reparo v0.8a, Controle de Pragas v1.4, Copas v1.0 e Sensores '76.}
+{123}{}{Encerrar Movimento.}
+{124}{}{Encerrar Sensores.}
+{125}{}{Encerrar Controle de Pragas.}
+{126}{}{Encerrar Copas.}
+{127}{}{Obrigado(a). Encerrar entrada.}
+{128}{}{Tentando encerrar. [Clique!] Erro de sistema. Falha ao
+ encerrar o aplicativo. Direitos de exclusão não disponíveis.}
+{129}{}{Hmm, ajustar parâmetros de Movimento.}
+{130}{}{Ajustar parâmetros de Sensores.}
+{131}{}{Modificar Controle de Pragas.}
+{132}{}{Jogar Copas.}
+{133}{}{Obrigado(a). Encerrar entrada.}
+{134}{}{Aplicativo atual: Movimento v4.8b. Configuração
+ atual: [máximo/meia velocidade/mínimo]. Alterar
+ para: máximo, meia velocidade ou mínimo.}
+{135}{}{Movimento máximo.}
+{136}{}{Movimento em meia velocidade.}
+{137}{}{Movimento mínimo.}
+{138}{}{Aplicativo atual: Sensores '76. Configuração atual:
+ [completo/mínimo]. Alterar para: completo ou mínimo.}
+{139}{}{Sensores completos.}
+{140}{}{Sensores mínimos.}
+{141}{}{Aplicativo atual: Controle de Pragas v1.4. Configuração atual:
+ [Clique!] não autorizados. Alterar para: [Clique!] todos,
+ nenhum, seres pequenos, seres grandes ou não autorizados.}
+{142}{}{Todas as pragas.}
+{143}{}{Nenhuma praga.}
+{144}{}{Pragas: seres pequenos.}
+{145}{}{Pragas: seres grandes.}
+{146}{}{Pragas não autorizadas.}
+{147}{}{Aplicativo Copas em execução. O usuário vence. [Clique!] Obrigado pelo jogo.}
+{148}{}{Aplicativo Copas em execução. Este terminal
+ vence. [Clique!] Obrigado pelo jogo.}
+{149}{}{Parâmetro de programa alterado. Os aplicativos atuais são:
+ Manutenção da Instalação v2.1, Movimento v4.8b, Reparo v0.8a,
+ Controle de Pragas v1.4, Copas v1.0 e Sensores '76.}
+{150}{}{Ajustar parâmetros de Movimento.}
+{151}{}{Ajustar parâmetros de Sensores.}
+{152}{}{Modificar Controle de Pragas.}
+{153}{}{Jogar Copas.}
+{154}{}{Obrigado(a). Encerrar entrada.}
+{155}{}{Os aplicativos atuais são: Manutenção da Instalação
+ v2.1, Movimento v4.8b, Reparo v0.8a, Controle de
+ Pragas v1.4, Copas v1.0 e Sensores '76.}
+{156}{}{Ajustar parâmetros de Movimento.}
+{157}{}{Ajustar parâmetros de Sensores.}
+{158}{}{Modificar Controle de Pragas.}
+{159}{}{Jogar Copas.}
+{160}{}{Obrigado(a). Encerrar entrada.}
+{161}{}{Inicializando subsistemas de comunicação por voz. Inicializando subsistemas
+ de personalidade. [Clique!] Em que este terminal pode ser útil?}
+{162}{}{Hnng.}
+{163}{}{Mostre os seus programas.}
+{164}{}{Desligar todos os campos de força.}
+{165}{}{Você sabe que lugar é este?}
+{166}{}{Iniciar desligamento de emergência.}
+{167}{}{Encerrar entrada.}
+{168}{}{Este terminal não pode executar essa função. Solicitação negada.}
+{169}{}{Mostre os seus programas.}
+{170}{}{Você sabe que lugar é este?}
+{171}{}{Iniciar desligamento de emergência.}
+{172}{}{Encerrar entrada.}
+{173}{}{Esta é a... confidencial [clique!] [clique!]}
+{174}{}{Cancelar solicitação. Mostrar programas.}
+{175}{}{Ignorar restrição, continuar solicitação.}
+{176}{}{[Clique!] Esta é a instalação de controle da produção de VEF.
+ Este terminal entrou em operação em 2074. Processo final de
+ pré-produção em 2075. A instalação está em fase final de
+ construção, com inauguração prevista para 2078. [Clique!]}
+{177}{}{Você sabe o que é VEF?}
+{178}{}{Você sabe que dia é hoje?}
+{179}{}{VEF é o Vírus [clique!] de Evolução Forçada, um produto
+ dos Laboratórios Livermore/Broansoun. Foi projetado
+ para aumentar a complexidade genética de uma série
+ de DNA/RNA em um período de tempo mais curto.}
+{180}{}{Mostrar programas.}
+{181}{}{Encerrar entrada.}
+{182}{}{Afirmativo. A data do terminal é 2 de fevereiro de 2077.}
+{183}{}{Mostrar programas.}
+{184}{}{Encerrar entrada.}
+{185}{}{Essa data está incorreta. Por favor, recalibre.}
+{186}{}{Corrigindo. [Clique!] Erro. Tentando autodiagnóstico.
+ [Clique! CLIQUE!] ERRO! ERRO FATAL DE SISTEMA. SISTEMA
+ CORROMPIDO, TENTANDO RECOMPILAÇÃO. [Longa pausa.]}
+{187}{}{Terminal?}
+{188}{}{[clique] Erro na recompilação... [clique]}
+{189}{}{Não é possível processar a solicitação. Encerrando diálogo.}
+{190}{}{Confirme o código de desligamento de emergência.}
+{191}{}{Confirmado.}
+{192}{}{Cancelar procedimento de desligamento.}
+{193}{}{[Clique!]}
+{194}{}{Processando solicitação. Encerrando diálogo.}
+{195}{}{Este computador não é compatível com o seu rádio. Ele usa uma
+ faixa especial de alta frequência, exclusiva para robôs.}
+{196}{}{Você aperta alguns botões, mas o computador parece
+ estar danificado. Vai dar algum trabalho operá-lo.}
+{197}{}{O computador não está fisicamente danificado,
+ mas parece ter dados corrompidos.}

@@ -1,0 +1,20 @@
+{100}{}{Você vê um guarda da Far Go Traders.}
+{101}{}{Aqueles malditos Mercadores de Água estão roubando todos nós.}
+{102}{}{Pague a CEA em dia, eles são uma turma perigosa.}
+{103}{}{Você vai querer falar com o Rutger.}
+{104}{}{A Far Go Traders é a melhor.}
+{105}{}{A Caravana Carmesim é um bando de idiotas e lunáticos.}
+{106}{}{Hmm, estou com desejo de uma iguana no espeto.}
+{107}{}{Quem diabos está roubando as nossas caravanas?}
+{108}{}{Meu irmão estava na última caravana que desapareceu.}
+{109}{}{Os culpados são aqueles sovinas da água, eu sei.}
+{110}{}{Ouvi dizer que foram mutantes que pegaram as caravanas. Que coisa terrível.}
+{111}{}{Ouvi você falar de uns mutantes. Tomara que tenha feito eles pagarem.}
+{112}{}{Achei que o culpado fosse o Deathclaw. Malditos mutantes.}
+{113}{}{Estamos fechados. Volte de manhã.}
+{114}{}{Ei, aqui não é o Falcão. Dá o fora.}
+{115}{}{O que você é? Algum tipo de vadio? Dá o fora.}
+{116}{}{Cai fora!}
+{117}{}{Só abrimos durante o dia.}
+{118}{}{Você se drogou? Cai fora.}
+{119}{}{Você precisa voltar de manhã.}

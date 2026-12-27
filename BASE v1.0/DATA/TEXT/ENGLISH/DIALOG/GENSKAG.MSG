@@ -1,0 +1,17 @@
+{100}{}{Você vê um vadio.}
+{101}{}{Este lugar é bacana! É muito melhor que o meu antigo.}
+{102}{}{Gosto daqui!}
+{103}{}{Tem tanto espaço. Se eu tivesse alguma coisa, ia sobrar lugar.}
+{104}{}{Cadê o meu cachorro?}
+{105}{}{Estou com sede.}
+{106}{}{Tem comida?}
+{107}{}{Estou com fome.}
+{108}{}{Já está na hora de dormir?}
+{109}{}{Pode ficar com o meu lugar antigo.}
+{110}{}{Estou com sono, por que você está aqui?}
+{111}{}{Esta minha casa! Você sai!}
+{112}{}{Esta minha casa! Você sai!}
+{113}{}{Cadê o meu travesseiro?}
+{114}{}{Estou com sono.}
+{115}{}{Não me machuque.}
+{116}{}{É você que machuca as pessoas!}

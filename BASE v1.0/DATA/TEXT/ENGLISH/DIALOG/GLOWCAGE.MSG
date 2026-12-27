@@ -1,2 +1,2 @@
-{100}{}{Ao que tudo indica, esta gaiola continha animais de laboratório
- para experimentos. De alguma forma, as grades foram arrancadas.}
+{100}{}{Parece que esta jaula continha animais de laboratório
+ para testes. De algum modo, as barras foram arrancadas.}

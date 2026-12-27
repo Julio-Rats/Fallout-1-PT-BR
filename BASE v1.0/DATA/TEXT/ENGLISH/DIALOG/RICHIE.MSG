@@ -1,0 +1,36 @@
+{100}{}{Você vê Richie.}
+{101}{}{Você não devia fazer isso. Vou ter que impedir você!}
+{102}{}{Você não devia estar aqui. Sabe que eu devia matar você?}
+{103}{}{O seu turno acabou. Vim render você.}
+{104}{}{Inspetor de cofres do Hub. Estou aqui para inspecionar o cofre. Saia da frente.}
+{105}{}{Garoto, resista. Acabe agora com o ciclo da violência!}
+{106}{}{Quem te contou isso?! Moço, se me atacar, vai ser o maior erro da sua vida!}
+{107}{}{Oi, garoto! O que tem no cofre de aço?}
+{108}{}{Tarde demais, marginal. Você já era.}
+{109}{}{Ahn... é... runk...}
+{110}{}{Eu nem devia estar falando com você! Cai fora!}
+{111}{}{Já não era sem tempo! Que calor aqui dentro! E que tédio! Se eu não precisasse deste
+ emprego para sustentar a minha família, mandava o Lorenzo se catar. Até amanhã.}
+{112}{}{Eu não devia sair daqui, e você não devia estar aqui. Fora!}
+{113}{}{Vocês, fiscais do Hub, me dão nojo! Inspecionando o cofre dos meus chefes! O que vem agora, mais impostos?
+ Um homem não pode mais ganhar a vida honestamente sem vocês, burocratas, tentando controlar tudo? Um dia
+ desses vamos reagir. É, um dia desses o homem comum vai dar em vocês, ricaços, a joelhada no saco que vocês
+ merecem. Um dia desses a gente pega vocês de jeito... Mal posso esperar... Aliás, não é nada pessoal. Sei
+ que você só está fazendo o seu trabalho. Vou sair da sua frente enquanto faz a inspeção. Tchau.}
+{114}{}{Não me venha com essa merda! Suma daqui agora, ou vou ter que atirar em você!}
+{115}{}{Ah, é? Pois ninguém pisa em Richie Glowsteader e sai impune!}
+{116}{}{Ah, só uns dez mil em grana do Hub. Espero que você não esteja pensando em roubar. Eu
+ teria que te matar. Quase matei alguém uma vez, então nem pense em se meter comigo!}
+{117}{}{Cara, como você é burro. Ah, desculpe, não quis ofender. Vamos tentar de novo. "Sim" quer dizer
+ que eu estouro a sua cabeça. "Não" quer dizer que você tira o traseiro daqui. Qual vai ser?}
+{118}{}{Ah... sim...}
+{119}{}{Ahn... não...}
+{120}{}{Runk! Runk!}
+{121}{}{Cara, eu não consigo! Ia ser como atirar num bicho burro. Só suma daqui, tá?}
+{122}{}{Muito bem. Agora vá andando. Com certeza você acha alguém que te dê comida...}
+{123}{}{Talvez um runk queira dizer "sim" e dois runks queiram dizer "não". Tá, "runk"
+ quer dizer que eu te mato. "Runk, runk" quer dizer que você vai embora. Tá?}
+{124}{}{Runk}
+{125}{}{Runk, runk.}
+{126}{}{Runk, runk, runk!}
+{127}{}{Três runks. Merda, isso não está funcionando. Talvez, se eu simplesmente te ignorar, você acabe indo embora...}

@@ -1,0 +1,18 @@
+{100}{}{Você vê um guarda.}
+{101}{}{Ei! Você não trabalha aqui.}
+{102}{}{Não vê que estou tentando descansar?}
+{103}{}{Hora de descansar e relaxar um pouco.}
+{104}{}{Não estamos contratando, fale com os mercadores.}
+{105}{}{O serviço de guarda tem sido bem calmo ultimamente.}
+{106}{}{Este é o alojamento dos guardas! Nada de vadios.}
+{107}{}{Você é novo?}
+{108}{}{Me deixe em paz, estou cansado.}
+{109}{}{Alguém topa um jogo de cartas?}
+{110}{}{Quem quer o meu turno da noite?}
+{111}{}{Amanhã vamos ao Falcão.}
+{112}{}{Claro.}
+{113}{}{Quem quer caçar escorpiões esta semana?}
+{114}{}{Meus pés estão doendo.}
+{115}{}{Acho que eu devia dormir um pouco.}
+{116}{}{Já é dia de pagamento?}
+{117}{}{Tenho saudade do serviço nas caravanas.}

@@ -1,0 +1,4 @@
+{100}{}{A explosão fecha o túnel com um estrondo poderoso!}
+{101}{}{Você derruba os explosivos e eles detonam!}
+{102}{}{A explosão só aumenta o buraco. Agora não seria mais possível fechá-lo.}
+{103}{}{Você ganha pontos de experiência por usar explosivos com sucesso.}

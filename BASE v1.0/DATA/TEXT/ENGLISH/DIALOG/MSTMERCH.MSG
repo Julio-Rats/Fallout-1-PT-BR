@@ -1,0 +1,69 @@
+{100}{}{Você vê uma Mestre Mercadora}
+{101}{}{Prendam este ladrão!}
+{102}{}{...Não me importa o que eles dizem. Precisamos de peças novas... Ah, sim. Desculpe. O que posso fazer por você?}
+{103}{}{Quero um trabalho.}
+{104}{}{Você tem um Chip de Água?}
+{105}{}{Nada, tchau.}
+{106}{}{Shek.}
+{107}{}{Claro, ótimo. Está contratado. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir. Mais alguma coisa?}
+{108}{}{Não.}
+{109}{}{Sim, você tem um Chip de Água?}
+{110}{}{Vé?}
+{111}{}{Desculpe, não tenho tempo para bobagens!}
+{112}{}{Chip de Água... hmm. Ah, aqueles velhos chips de controle de purificação das Vaults. Bom, com certeza
+ falo pela cidade inteira quando digo que você não vai achar um aqui. Sem o equipamento adequado,
+ eles não valem nada. Só uma Vault, ou talvez Necrópolis, teria uso para um. Por que a pergunta?}
+{113}{}{Necrópolis? Por que precisariam de um?}
+{114}{}{O chip da minha Vault quebrou, e estou procurando outro.}
+{115}{}{Só curiosidade.}
+{116}{}{Não posso dizer.}
+{117}{}{É mesmo? Bom, como você já deve ter ouvido, fornecemos muita água por toda a região.
+ Com certeza poderíamos combinar o envio de uma caravana até a sua Vault, por um preço.}
+{118}{}{De quanto estamos falando?}
+{119}{}{Não sei se posso confiar em você.}
+{120}{}{Não, valeu.}
+{121}{}{É, se você diz.}
+{122}{}{Então, sinto muito, acho que não posso ajudar.}
+{123}{}{Não pode confiar em mim?!? Todo dia confiam em mim para entregar água a gente
+ muito mais paranoica do que você! O que você acha que somos? Terroristas?}
+{124}{}{Tá, tudo bem. Quanto você quer para começar as Caravanas?}
+{125}{}{Desculpe. Não quis insinuar nada, mas não posso correr o risco.}
+{126}{}{Bom, se mudar de ideia, me avise. Agora fiquei muito curiosa.}
+{127}{}{Olá de novo.}
+{128}{}{Preciso de um Chip de Água.}
+{129}{}{Ainda estou procurando um Chip de Água.}
+{130}{}{Quero um trabalho.}
+{131}{}{Tchau.}
+{132}{}{Claro, ótimo. Está contratado. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir.}
+{133}{}{Já falamos sobre isso. Está disposto a pagar o preço para as caravanas de água começarem?}
+{134}{}{Antes você comentou que Necrópolis talvez tivesse um Chip de Água. Por que precisariam de um?}
+{135}{}{De quanto estamos falando?}
+{136}{}{Não, ainda não.}
+{137}{}{Bom, na verdade é só um palpite. Já tentamos abrir uma rota de caravanas para Necrópolis, mas eles se recusaram a negociar
+  conosco. Ninguém em sã consciência recusa água hoje em dia, a não ser que tenha um fornecimento confiável. Imagino que
+ tenham o próprio purificador, ou já teriam morrido há muito tempo. Então, quer que a gente vá até a sua Vault?}
+{138}{}{Sim, quanto vai me custar?}
+{139}{}{Não, valeu.}
+{140}{}{Bom, é bem longe. 2000 tampinhas devem cobrir a caravana inicial, e com certeza a sua
+ Vault terá coisas para trocar e nos manter por um tempo. Mas, com as nossas reservas
+ atuais, calculo que só conseguiremos manter a sua Vault por mais uns 100 dias.}
+{141}{}{Tudo bem, aqui está o dinheiro.}
+{142}{}{A Vault deve conseguir cobrir a maior parte do pagamento inicial. Que tal eu lhe dar 1000 para começar?}
+{143}{}{É bem longe, mas a Vault tem mercadorias de sobra para reembolsar o que você gastar agora. Então, que tal 500?}
+{144}{}{Não tenho o dinheiro, volto quando tiver.}
+{145}{}{Parece que você não tem dinheiro suficiente, volte quando tiver. Lembre-se, você precisa de }
+{146}{}{ tampinhas.}
+{147}{}{Tá, posso começar a mandar as caravanas para a sua Vault hoje. Agora, é bom você saber que as
+ caravanas ficam bem visíveis atravessando o deserto. Então, mandá-las para aqueles lados vai dar
+ uma boa pista a quem estiver procurando a sua Vault. Ainda tem certeza de que quer que elas vão?}
+{148}{}{Acho que não.}
+{149}{}{Sim, a Vault precisa de água.}
+{150}{}{Parece justo. A tecnologia das Vaults alcança um preço muito bom aqui no Hub.}
+{151}{}{Desculpe, mas só posso aceitar o pagamento integral.}
+{152}{}{Parece justo. A tecnologia das Vaults alcança um preço muito bom aqui no Hub.}
+{153}{}{Desculpe, mas só posso aceitar o pagamento integral.}
+{154}{}{Você vai pagar o valor que pedi para pôr as caravanas de água na estrada?}
+{155}{}{Tá, elas partem em algumas horas.}
+{156}{}{Desculpe, mas os Mercadores de Água não vão mais negociar com você.}
+{157}{}{Você tem as }
+{158}{}{ tampinhas para começarmos a caravana de água até a sua Vault?}

@@ -1,0 +1,4 @@
+{100}{}{A oeste, você vê uma luz natural. Pela primeira vez
+ na vida, você está olhando para o mundo lá fora.}
+{101}{}{A oeste, você vê estrelas num céu aberto. Pela primeira
+ vez na vida, você está olhando para o mundo lá fora.}

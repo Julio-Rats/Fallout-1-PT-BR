@@ -1,0 +1,177 @@
+{100}{}{Você vê diante de si Talius, um membro dos Seguidores.}
+{101}{}{Por favor, retire-se. Estou tentando repousar aqui. Volte durante o dia.}
+{102}{}{Saudações, irmã. Meu nome é Talius. Como posso ajudar hoje?}
+{103}{}{Saudações, irmão. Meu nome é Talius. Como posso ajudar hoje?}
+{104}{}{Hã?}
+{105}{}{Mim }
+{106}{}{. Mim }
+{107}{}{.}
+{108}{}{Eu sou }
+{109}{}{. O que você está fazendo aqui?}
+{110}{}{Pode morrer!}
+{111}{}{Não se preocupe comigo, Mutuna! Como você entrou aqui?}
+{112}{}{Saudações para você também. Eu me chamo }
+{113}{}{. Como você veio parar nos domínios dos Seguidores?}
+{114}{}{Pode me contar como alguém com as suas alterações entrou para os Seguidores?}
+{115}{}{Vejo que você é um tanto lento. Eu também já tive a
+ sua inteligência. Mas, graças aos ensinamentos dos
+ Seguidores, consegui superar as minhas limitações.}
+{116}{}{Não sabe.}
+{117}{}{Esperto demais. Morre agora.}
+{118}{}{Peço desculpas. Às vezes me deixo levar. Gostaria de uma ajuda para o cérebro?}
+{119}{}{É. Do seu!}
+{120}{}{Você juda. Você juda!}
+{121}{}{Tome. Pegue estas pílulas bonitas. Deixam você mais esperto.}
+{122}{}{Sim, }
+{123}{}{. Entusiasma-me que reconheça a alcunha que lhe
+ foi dada. Como posso ajudar nesta bela manhã?}
+{124}{}{Ué?}
+{125}{}{Cérebro doer. Mim matar você. Pegar cérebro.}
+{126}{}{Estou aqui para ajudar esta boa gente a
+ compreender como funcionam os Filhos da Catedral.}
+{127}{}{Então você é um espião dos Filhos?}
+{128}{}{Como você pode saber algo sobre os Filhos?}
+{129}{}{O que você pode fazer? Você é um mutante.}
+{130}{}{Não, não sou espião. Embora muitos pensem assim. Há um espião em
+ nossa humilde morada. Contudo, não conseguimos desmascará-lo.}
+{131}{}{Então como você ajuda os Seguidores?}
+{132}{}{Conte o que sabe sobre esse espião. Talvez eu possa ajudar.}
+{133}{}{Azar o seu, Mutuna!}
+{134}{}{Acho que encontrei o espião. Agora vou eliminar o problema.}
+{135}{}{Outrora, fui como você. Mas, pela ação dos Nightkin
+ em Necrópolis, fui lançado a este estado.}
+{136}{}{Que horror. Mas azar o seu. A gente se vê por aí.}
+{137}{}{Por que você estava em Necrópolis?}
+{138}{}{De onde você era originalmente?}
+{139}{}{E agora vou transformar você mais uma vez. Descanse aos pedaços.}
+{140}{}{Há algum tempo, vivi num lugar bem ao norte daqui. Estavam com um problema no
+ abastecimento de água e procuravam pessoas para achar um modo de resolvê-lo.}
+{141}{}{Então você se ofereceu.}
+{142}{}{Onde ficava esse lugar?}
+{143}{}{Você achou um modo de resolver o problema?}
+{144}{}{Mas por que Necrópolis?}
+{145}{}{Sim. O supervisor da comunidade me deu uma escopeta e
+ alguns cartuchos. Porém, eles se perderam há muitos
+ anos. Como nunca encontrei nada, não pude voltar.}
+{146}{}{Que horror mesmo. Eu queria poder fazer alguma coisa.}
+{147}{}{Que pena. Preciso ir.}
+{148}{}{Onde ficava esse lugar?}
+{149}{}{Você chegou a achar um modo de resolver o problema da água?}
+{150}{}{Por que você foi a Necrópolis?}
+{151}{}{Há um modo de você ajudar. Quem fez
+ isto comigo precisa ser detido.}
+{152}{}{Quem é?}
+{153}{}{O líder deles comanda um exército de mutantes. O que ele faz
+ é pegar humanos puros e transformá-los. Não tenho plena
+ certeza, pois me deixaram inconsciente antes do processo.}
+{154}{}{Então vou matá-los por você.}
+{155}{}{Parece arriscado demais para mim. Tô fora.}
+{156}{}{Agradeço a sua bondade. Você me presta um grande
+ serviço. Por favor, aceite isto como sinal de boa
+ vontade. Eu o surrupiei do corpo de um renegado falecido.}
+{157}{}{Fique em paz, então. Compreendo a sua inquietação. Quiçá
+ outro venha ajudar a remover esta ameaça. Tenha um bom dia.}
+{158}{}{O lugar de onde vim ficava nas montanhas, bem ao norte.
+ Era uma pequena Vault em que viviam muitas pessoas.}
+{159}{}{Você chegou a achar um modo de resolver o problema da água?}
+{160}{}{Por que você foi a Necrópolis?}
+{161}{}{Qual era o nome dessa Vault?}
+{162}{}{Parece legal. Preciso correr.}
+{163}{}{Infelizmente, não. Ouvi dizer que outros foram enviados da
+ Vault em busca de um modo de consertar a bomba de água.}
+{164}{}{Nada mais ouvi sobre eles.}
+{165}{}{Por que você foi a Necrópolis?}
+{166}{}{Qual era o nome dessa Vault?}
+{167}{}{Parece legal. Preciso correr.}
+{168}{}{Ouvi de alguns outros viajantes que Necrópolis tinha
+ um modo de produzir água sem muita dificuldade.}
+{169}{}{Então fui até lá ver o que faziam.}
+{170}{}{O que você encontrou?}
+{171}{}{Você acabou com eles?}
+{172}{}{Sentiu-se em casa lá?}
+{173}{}{Encontrei lá uma grande quantidade daquelas coisas Mutantes. Foram
+ eles que me capturaram e me transformaram na minha forma atual.}
+{174}{}{Ao que parece, cometeram um erro, pois segui um
+ rumo evolutivo diferente do dos aprimorados.}
+{175}{}{Que dureza. A gente se vê por aí.}
+{176}{}{Vou tomar cuidado com eles. Valeu pela informação.}
+{177}{}{Quem os liderava?}
+{178}{}{Não. Matei apenas alguns dos mutantes. Houve outro mutante, um
+ ghoul chamado Set, que me ajudou a eliminar a maioria deles.}
+{179}{}{Pelo que soube por último, restava só uma meia dúzia de mutantes.}
+{180}{}{Que ótimo. Bom, a gente se vê por aí.}
+{181}{}{O resto deles já se foi. O Set está indo bem.}
+{182}{}{São de fato boas notícias. Exulto ao ouvir da destruição de um
+ mal e da libertação de uma cidade. Por favor, aceite isto.}
+{183}{}{Sarcasmo e desfeitas não abalarão a minha índole benevolente.
+ Chegou a hora de você partir. Tenha um bom dia.}
+{184}{}{A minha Vault não tinha nome. Tinha apenas o número 13.}
+{185}{}{É de lá que eu venho.}
+{186}{}{Nunca ouvi falar desse lugar.}
+{187}{}{Valeu pela informação. Agora vou contar tudo àqueles Mutantes.}
+{188}{}{É mesmo? O Supervisor enfim decidiu permitir
+ que as pessoas viajem para fora da Vault?}
+{189}{}{Não, ele ainda tem medo do mundo lá fora.}
+{190}{}{Não, ele teme pela segurança dos moradores.}
+{191}{}{Sim, ele acha que tudo está seguro.}
+{192}{}{Era o que eu imaginava. Ele sempre foi um homem cauteloso. Lamento a responsabilidade
+ que ele carrega. Que você tenha melhor sorte do que eu nesta busca insensata.}
+{193}{}{Alegra-me ouvir que ele recobrou o juízo e deixou as pessoas
+ saírem. Embora aqui fora esteja longe de ser seguro, fará
+ bem restaurar a terra mais uma vez. Adeus, meu amigo.}
+{194}{}{Duvido que tivesse ouvido, vindo do mundo exterior. Agora preciso repousar.
+ Por favor, tome cuidado lá fora com aquelas criaturas que só querem destruir.}
+{195}{}{Não, duvido que você consiga tal coisa.}
+{196}{}{Tente me impedir.}
+{197}{}{Por que você diz isso?}
+{198}{}{Porque vou impedir você.}
+{199}{}{Sei muito pouco. Só sei que os nossos batedores são
+ os únicos que vão até os Filhos para espioná-los.
+ Mais ninguém tem permissão, por causa do perigo.}
+{200}{}{Então pode ser um batedor. Vou investigar isso.}
+{201}{}{Acho que é você. Agora morra!}
+{202}{}{Eu gostaria que você tivesse mais intelecto.
+ Não importa, em breve darei cabo de você.}
+{203}{}{Tudo o que sei dos Filhos é que estão mancomunados
+ com esses Nightkin, os supermutantes.}
+{204}{}{Foram eles que me transformaram do meu estado original, em Necrópolis.}
+{205}{}{Que horror. Mas azar o seu. A gente se vê por aí.}
+{206}{}{Por que você estava em Necrópolis?}
+{207}{}{De onde você era originalmente?}
+{208}{}{E agora vou transformar você mais uma vez. Descanse aos pedaços.}
+{209}{}{Embora a minha aparência seja diferente, tenho muito
+ conhecimento a transmitir a quem quiser ouvir.}
+{210}{}{Não tenho tempo para isto, estou indo.}
+{211}{}{O que você pode me contar?}
+{212}{}{Aqueles que os Seguidores e os Filhos chamam de Nightkin
+ não são o que parecem. Foram criados por alguém chamado
+ Tenente. Creio que ele talvez siga outra pessoa.}
+{213}{}{Grande informação. Bom, já vou.}
+{214}{}{O que você pode me contar sobre esse Tenente?}
+{215}{}{Não há muito que eu saiba sobre ele. Na última vez que o vi, antes
+ da minha infeliz transformação, ele procurava humanos puros.}
+{216}{}{Vou pensar nisso por um tempo. Obrigado(a).}
+{217}{}{Você arriscaria uma hipótese sobre o motivo disso?}
+{218}{}{Por ora, não tenho certeza. Talvez outro
+ grupo que procure atrapalhá-los saiba.}
+{219}{}{Obrigado(a). Bom dia.}
+{220}{}{Lamento, mas não posso tolerar insolência. Retire-se.}
+{221}{}{A minha entrada para os Seguidores foi, na verdade, bem
+ simples. Foram os Seguidores que me salvaram dos efeitos
+ completos da transformação numa fera hedionda.}
+{222}{}{Não entendo bem. Por favor, continue.}
+{223}{}{Outrora, fui como você é agora... um humano puro. Mas, por intervenção
+ dos Nightkin, fui levado a um lugar muito distante daqui.}
+{224}{}{Por favor, continue.}
+{225}{}{Eu não estava em condições de observar o que se passou. Só
+ soube que acordei aqui e que o bom médico cuidou de mim.}
+{226}{}{Lamento muito a sua provação. Vou encontrar
+ quem fez isso com você e remediar a situação.}
+{227}{}{Lamento ouvir isso. Infelizmente, estou
+ muito ocupado tentando sobreviver. Adeus.}
+{228}{}{Por favor, faça justiça contra o infame que
+ procura minar a confiança dos Seguidores.}
+{229}{}{Excelente trabalho em remover do nosso meio aquela dissimulada, a Heather.}
+{230}{}{Você vê um ghoul medonho.}
+{231}{}{De algum modo, ele lembra alguém a você.}
+{232}{}{Infelizmente, não tenho mais tempo para lhe dedicar. Tenha um bom dia.}

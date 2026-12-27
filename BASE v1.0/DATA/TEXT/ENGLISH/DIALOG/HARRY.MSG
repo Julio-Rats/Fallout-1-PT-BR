@@ -1,0 +1,169 @@
+{100}{}{Você vê Harry, o Supermutante.}
+{101}{Harry_0}{Ei! Você não parecer ghoul. Por que isso?}
+{102}{}{É que hoje eu caprichei muito no visual.}
+{103}{}{Mas eu sou um ghoul!}
+{104}{}{Deixe-me adivinhar... é porque eu não sou um ghoul?}
+{105}{}{Uh?}
+{106}{Harry_0a}{Hã?}
+{107}{Harry_0a}{Hã?}
+{108}{Harry_0b}{Ué?}
+{109}{}{Mãe?}
+{110}{Harry_01}{Oooo... Isso foi capricho, hein?}
+{111}{}{Não, eu só estava brincando, não sou um ghoul}
+{112}{}{O que você faz aqui?}
+{113}{Harry_02}{Você não ghoul! Mim sabia, mim sabia! Não enganar Harry!}
+{114}{}{Ééé, isso é bem óbvio.}
+{115}{}{Você tem razão. E, agora que você sabe, vou ter que te matar.}
+{116}{Harry_03}{Você não ghoul. Ordem dizer: não ghoul, não poder ficar aqui.}
+{117}{}{Quem está dando ordens a você?}
+{118}{}{Tá, valeu. Já vou indo.}
+{119}{Harry_04}{Tenente mandar mim vigiar lugar. Não deixar ninguém entrar.
+ Normais, menos ainda. Levar normais pro Tenente. Ei...}
+{120}{}{Mas eu não sou normal!}
+{121}{}{Tá, vamos ver o Tenente.}
+{122}{}{Dane-se. Que tal: 'Não deixar você viver'?}
+{123}{Harry_05}{Oh ho-ho, você logo descobriiir.}
+{124}{Harry_06}{Ah, ahn, tá. Ter um bom... dia.}
+{125}{Harry_07}{Harry achar que agora ele quebrar sua cabeça.}
+{126}{Harry_08}{Ooo... Harry confuso. Você não ghoul. Você não normal. Hmm, o que você? [Resmungando]}
+{127}{}{Sou uma nova raça de supermutante.}
+{128}{}{Sou um robô muito avançado.}
+{129}{}{Tudo bem, eu sou um normal.}
+{130}{Harry_09}{Não! Harry saber que você não. Não gostar de você!}
+{131}{Harry_10}{Ah, tá. Harry pensar no que fazer.}
+{132}{Harry_11}{Não gostar de você. Agora machucar você. Muito.}
+{133}{Harry_12}{Ahn, olá, moça bonita. Você muito bonita.}
+{134}{}{Está ocupado? Um homem grande e forte viria a calhar.}
+{135}{}{Chegue um pouco mais perto. Tenho uma coisa para você.}
+{136}{Harry_13}{Harry ter que guardar lugar. Ter que ficar bem aqui.}
+{137}{}{Ah, entendi. Então tenha um bom dia.}
+{138}{}{Isso me deixa triste.}
+{139}{Harry_14}{Ei, você ser normal! Ter que levar você pro Tenente. Agora!}
+{140}{}{Por favor, não faça isso. Deixe-me ir.}
+{141}{}{Ah, dane-se! Veja só este charme feminino, mutante!...}
+{142}{Harry_15}{Ohhh... Ir embora rápido, ou Harry ficar em apuros.}
+{143}{Harry_16}{Tá. Ir embora agora. Harry ter que ficar de
+ olho em humanos. Não ter tempo pra você.}
+{144}{Harry_17}{O que você ter pra mim?}
+{145}{}{Um tapinha só para você...}
+{146}{}{Um beijinho só para você.}
+{147}{Harry_18}{Você machucar amigos de Harry! Mim... machucar... você!}
+{148}{Harry_19}{Ohhh... Você de novo? O que querer agora?}
+{149}{}{Quero que você me leve aos seus superiores.}
+{150}{}{Nada, só estou de passagem.}
+{151}{}{Voltei para te encher de porrada.}
+{152}{Harry_20}{Hum... Tá. Então ir andando.}
+{153}{Harry_21}{Ei, você ser normal! Você vir com Harry!}
+{154}{Harry_22}{Hmm... Tá. Levar você pro Tenente.}
+{155}{Harry_23}{Hummm... sim. Você normal puro. Tenente ficar feliz. Levar embora, levar embora.}
+{156}{}{Espere, espere! Você não entende.}
+{157}{}{Vou matar você com as minhas próprias mãos.}
+{158}{Harry_24}{Não precisar. Harry seguir ordens. Levar pro Tenente.}
+{159}{Harry_25}{Harry achar que não, mas você poder tentar. Vamos lá, pessoal.}
+{160}{Harry_26}{Ei, Harry ouvir falar de você. Você quebrar os Tanques!}
+{161}{}{É, quebrei. E agora vou acabar com você.}
+{162}{}{Sim, fui eu. O que você vai fazer a respeito?}
+{163}{}{Uh-hum.}
+{164}{Harry_27}{Uhh, mim deixar você ir. Tá? Você não mostrar cara aqui de novo? Por favor?}
+{165}{}{Não basta.}
+{166}{}{Adeus. Espero não ver você de novo.}
+{167}{}{Uhh.}
+{168}{Harry200}{Não ter que contar nada pra você!}
+{169}{Harry201}{Você matar Larry!}
+{170}{Harry202}{Você matar Gary!}
+{171}{Harry203}{Você matar meu irmão, Barry!}
+{172}{Harry204}{Você matar Terry!}
+{173}{Harry205}{Você matar Sally! Ele ter nome ruim mesmo. Mas não ser motivo pra matar ele!}
+{174}{Harry26}{Não me amolar. Me deixar em paz!}
+{175}{Harry207}{Uhhh... Não saber.}
+{176}{Harry300}{Mim não saber, mas achar que ele tipo um chefe.}
+{177}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{178}{Harry302}{Set um frouxo. Ele achar que manda no lugar, mas nós mandar.}
+{179}{Harry303}{A o quê?}
+{180}{Harry304}{Hmph! Fracotes.}
+{181}{Harry305}{Fracos. Não saber por que Tenente querer normais. Eles não prestar!}
+{182}{Harry306}{Aqui, bobão. [Suspiro] Você burro?}
+{183}{Harry307}{A U' U' U' Un, mim não saber.}
+{184}{Harry308}{Legais, pra gente pequena. Harry machucado uma vez,
+ e eles deixar melhor. Deixar perfeito de novo!}
+{185}{}{HARRY LUTAR AGORA}
+{186}{}{HARRY LUTAR AGORA}
+{187}{}{HARRY LUTAR AGORA}
+{188}{}{HARRY LUTAR AGORA}
+{189}{}{HARRY ESPERAR 30 SEGUNDOS}
+{190}{}{HARRY SAIR AGORA}
+{191}{}{Você não vai me levar a lugar nenhum!}
+{192}{}{Tá, leve-me ao seu chefe.}
+{193}{}{O mutante ignora você.}
+
+
+
+#
+# Harry Tell-Me-Abouts
+#
+{970}{Harry_0b}{Ué?}
+
+{980}{Harry_0a}{Hã?}
+{981}{Harry_0b}{Ué?}
+{982}{Harry207}{Uhhh... Não saber.}
+{983}{Harry303}{A o quê?}
+{984}{Harry200}{Não ter que contar nada pra você!}
+
+{1000}{}{Mestre}
+{1001}{}{Tenente}
+{1002}{}{Set}
+{1003}{}{Bacia}
+{1004}{}{Ghouls}
+{1005}{}{Norm}
+{1006}{}{Necropolis}
+{1007}{}{Unidade}
+{1008}{}{Catedral}
+{1009}{}{Chip}
+{1010}{}{Salao}
+{1011}{}{Agua}
+{1012}{}{Humano}
+{1013}{}{Normais}
+{1014}{}{Normais}
+{1015}{}{Filhos}
+{1016}{}{Filhos da Catedral}
+{1017}{}{Bacia Hidrografica}
+{1018}{}{Tenente}
+{1019}{}{Tenente}
+{1020}{}{Ten}
+{1021}{}{Tenente}
+{1022}{}{Larry}
+{1023}{}{Barry}
+{1024}{}{Gary}
+{1025}{}{Terry}
+{1026}{}{Sally}
+
+{1100}{Harry300}{Mim não saber, mas achar que ele tipo um chefe.}
+{1101}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{1102}{Harry302}{Set um frouxo. Ele achar que manda no lugar, mas nós mandar.}
+{1103}{Harry306}{Aqui, bobão. Hmpf. Você burro?}
+{1104}{Harry304}{Hmpf! Fracotes.}
+{1105}{Harry305}{Fracos. Não saber por que Tenente querer normais. Eles não prestar!}
+{1106}{Harry306}{Aqui, bobão. Hmpf. Você burro?}
+{1107}{Harry307}{A U-U-U-Un, mim não saber.}
+{1108}{Harry308}{Legais, pra gente pequena. Harry machucado uma vez,
+ e eles deixar melhor. Deixar perfeito de novo!}
+{1109}{Harry303}{A o quê?}
+{1110}{Harry207}{Uhhh... Não saber.}
+{1111}{Harry207}{Uhhh... Não saber.}
+{1112}{Harry305}{Fracos. Não saber por que Tenente querer normais. Eles não prestar!}
+{1113}{Harry305}{Fracos. Não saber por que Tenente querer normais. Eles não prestar!}
+{1114}{Harry305}{Fracos. Não saber por que Tenente querer normais. Eles não prestar!}
+{1115}{Harry308}{Legais, pra gente pequena. Harry machucado uma vez,
+ e eles deixar melhor. Deixar perfeito de novo!}
+{1116}{Harry308}{Legais, pra gente pequena. Harry machucado uma vez,
+ e eles deixar melhor. Deixar perfeito de novo!}
+{1117}{Harry306}{Aqui, bobão. Hmpf. Você burro?}
+{1118}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{1119}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{1120}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{1121}{Harry301}{Ele Tenente. Ele meu chefe. Não contar pra ele, mas, em dia bom, Harry dar conta dele.}
+{1122}{Harry200}{Não ter que contar nada pra você!}
+{1123}{Harry200}{Não ter que contar nada pra você!}
+{1124}{Harry200}{Não ter que contar nada pra você!}
+{1125}{Harry200}{Não ter que contar nada pra você!}
+{1126}{Harry200}{Não ter que contar nada pra você!}

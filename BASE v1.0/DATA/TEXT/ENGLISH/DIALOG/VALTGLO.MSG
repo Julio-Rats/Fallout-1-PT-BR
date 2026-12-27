@@ -1,0 +1,4 @@
+{100}{}{Você vê um ghoul que brilha.}
+{101}{}{O ghoul ignora você.}
+{102}{}{O líquido claro não corre mais. Sem a
+ corrente, todos teremos o descanso final.}

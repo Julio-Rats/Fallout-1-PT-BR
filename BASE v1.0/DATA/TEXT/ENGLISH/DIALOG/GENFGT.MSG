@@ -1,0 +1,8 @@
+{100}{}{Você vê um Comerciante da Far Go Traders.}
+{101}{}{Dá o fora.}
+{102}{}{Suma, ou não vai viver para se arrepender.}
+{103}{}{Vadio!}
+{104}{}{Quer levar uma, marginal?}
+{105}{}{Quer apanhar mais?}
+{106}{}{Não me faça machucar você de novo!}
+{107}{}{Você quer morrer ou coisa assim? Cai fora.}

@@ -1,0 +1,5 @@
+{100}{}{Esta pessoa devia estar muito perto da explosão.}
+{101}{}{Este corpo está tão carbonizado que nem dá para imaginar o que foi um dia.}
+{102}{}{Os ventos inconstantes levaram parte das cinzas embora.}
+{103}{}{A explosão nuclear deve ter causado este estrago.}
+{104}{}{As cinzas escorrem por entre os seus dedos.}

@@ -1,0 +1,7 @@
+{100}{}{Você vê um cachorro. Ele parece estar seguindo você.}
+{101}{}{Você vê um cachorro.}
+{102}{}{Au!}
+{103}{}{Grrr!}
+{104}{}{Você ganha 100 pontos de experiência por ajudar Phil a resolver o seu dilema canino.}
+{105}{}{Parece que você fez amizade com este cachorro.}
+{106}{}{O cachorro parece achar que você é o dono dele.}

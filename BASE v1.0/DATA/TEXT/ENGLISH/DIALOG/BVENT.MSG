@@ -1,0 +1,3 @@
+{100}{}{É aqui que deveria estar a entrada principal da Vault.}
+{101}{}{O desabamento parece natural. Você não encontra
+ nenhum sinal de sabotagem ou de explosivos.}

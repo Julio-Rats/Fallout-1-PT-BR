@@ -1,0 +1,130 @@
+{100}{}{Você vê um homem grande, forte e corpulento.}
+{101}{}{A gente não acabou de se conhecer? Você veio me matar?}
+{102}{}{Sei que pais não costumam abraçar os filhos, mas eu te amo, pai!}
+{103}{}{Mestre, era nisto que eu devia me transformar, Mestre?}
+{104}{}{Não existe nada como um Dane...}
+{105}{}{Qual é a sua cor preferida, amigo? A minha é leite!}
+{106}{}{Você é um idiota, Dane. Eles vão matar você logo, e você merece! Fracote! Fracote!}
+{107}{}{Mãe, você achou que eles soltariam a bomba?}
+{108}{}{Fizeram tudo com graça e muita pompa!}
+{109}{}{Meu nome é Dane, e não é Tromba!}
+{110}{}{Sua poesia é um lixo, cara! Um lixo! Lixo! Lixo!}
+{111}{}{Eu gosto do Mr. Handy! Quero transar com aquelas mãozinhas fofas dele...}
+{112}{}{Eu sou louco. Fiquei louco. Ah, meu deus, eu pirei de vez! Pense na paz! Pense na Unidade!}
+{113}{}{Eu quero um cavalo! Preciso de um cavalo! Tragam-me um cavalo, droga! Um cavalo!}
+{114}{}{Eles estão nos vigiando agora mesmo! Mr. Nightkin! Felix e Timothy! Gatos! Cachorros! Nightkin!}
+{115}{}{Cale a boca! Eles vão achar que você é um maluco babaca! Você precisa se controlar!}
+{116}{}{Lasher! Você tem que matar o Lasher! Salve a criança! Coitada da pequena Criança das Flores. Coitado de mim.}
+{117}{}{Cale a boca, seu filho da mãe! Controle-se!}
+{118}{}{[Cantando desafinado] Eu, perdido, me encontrei, e agora posso ver! E batismo, nunca mais eu vou querer!}
+{119}{}{Sabe, uma vez eu ouvi o Morpheus sacudindo o punho para os Nightkin. Ou será que eu cheirei?}
+{120}{}{Vocês são tolos de chorar por mim. Nunca chore pelo leite derramado... nem por mercadoria estragada.}
+{121}{}{Alguém sabe consertar uma torradeira?}
+{122}{}{Claro que sabem, idiota! O que eles não conseguem consertar é a sua cabeça, seu filho da mãe!}
+{123}{}{São as armas, seu babaca! A pólvora é inteligente e má e controla o seu cérebro! Quanto mais pólvora perto de você, mais maluco você fica! BUM! BUM! BUM!}
+{124}{}{ ... Eu só quero botar fogo no muuuuundo!!!}
+{125}{}{Quer lutar? Eu era muito bom nisso... até os Nightkin me vencerem. Mas precisou de dois deles. Os Nightkin são fortes de verdade!}
+{126}{}{Eles são mutantes, seu tolo! Claro que são fortes!}
+{127}{}{Os pinguins também. E os búfalos giratórios. Eles são disparados de enormes canhões de bisão. Cuidado com as mulheres-búfalo. Elas jogam um bisão em cima de você tão rápido que você nem sabe o que o atingiu! Ha!}
+{128}{}{Eu não conheço você de algum lugar? O seu cérebro também dói?}
+{129}{}{Claro que você o conhece, Dane, seu idiota! Ele é nosso inimigo! Tem que ser destruído!}
+{529}{}{Claro que você a conhece, Dane, seu idiota! Ela é nossa inimiga! Tem que ser destruída!}
+{130}{}{Não ligue para ele, é um babaca. Eu amo você. Você me ama?}
+{131}{}{Eu morava em Penticton, na Colúmbia Britânica. Ou talvez tenha visto num mapa dos velhos tempos. Aqueles é que eram bons tempos. Queria ter vivido naquela época...}
+{132}{}{Você não se cansou de falar comigo? Isto não foi incrivelmente chato?}
+{133}{}{Você não se cansou de falar sozinho, seu esquizofrênico desgraçado?}
+{134}{}{Eu me odeio. Quero morrer, mas você conta comigo. Conta comigo para dizer algo que dê sentido a toda essa minha baboseira! Algo importante!}
+{135}{}{Por que o importante não pode ser eu, para variar?}
+{136}{}{MUUUUUU! MUUUUUUU! MUUUUUUUUU! MUUUUUUU!}
+{137}{}{MUUUUUU! MUUUUUUU! MUUUUUUUUU! MUUUUUUU!}
+{138}{}{Estou entediado. Pior ainda, me ferraram. Isso não tem mais graça. Já teve a sensação de ser só um monte de cordas que eles nem se deram ao trabalho de pendurar? Estou espalhado pelo chão!}
+{139}{}{MUUUUUU! MUUUUUUU! MUUUUUUUUU! MUUUUUUU!}
+{140}{}{Chega de brahmins! Você vai começar a feder como eles! Aí todo mundo vai vomitar!}
+{141}{}{Eu era louco, sabe, até passar pelo processo dos Servidores. Eu era louco, mas agora só estou em pedaços. Pedaços! Pedaços!}
+{142}{}{Filho da mãe, eu sou um quebra-cabeça! Você me ajuda a me montar?}
+{143}{}{Não acredito que alguém ainda está falando comigo...}
+{144}{}{É tudo um jogo, sabe. Um jogo, e eu sou uma das peças. E uma criança ficou com muita raiva e começou a pisar em mim. Pisou e pisou e pisou e pisou, e no fim eu quebrei!}
+{145}{}{Talvez eles arranquem o meu cérebro! Arranquem o meu cérebro e me transformem no bichinho deles! Aqui, Dane! Pega a bola, Dane! Pega, Dane! Pega, Dane! Pega, Dane! Execute todos, seu cachorro descerebrado!}
+{146}{}{Por que você acha que o chamam de Mestre?}
+{147}{}{A vida é uma droga, mas a morte é uma droga pior, e não dá para voltar no tempo e impedir o nosso nascimento, então de que adianta?}
+{148}{}{Acho que eles já entenderam, babaca! Eles sabem que o processo dos Servidores acaba com você! Sabem que essa 'máquina de batismo' só estraga...}
+{149}{}{Meu nome é Dane. Sou um viking. Gosto de patos. Eu violo e saqueio! Você quer violar e saquear comigo?}
+{150}{}{Ah, Deus! Mestre, não Deus! Pelo menos eu me lembro do meu nome. Pelo menos isso ainda me resta. A maioria dos outros fracassos não se lembrava, antes de levarem tiros. E nem deram cadáveres bonitos. Prática de tiro dos Nightkin!}
+{151}{}{E houve os que perderam a cabeça por completo. Eu queria que estivessem mortos.}
+{152}{}{Acho que vou chamar o meu primeiro filho de Fallout. Eu tive um filho uma vez, mas a radiação o comeu na barriga da mamãe.}
+{153}{}{Babaca! Você só riu! Antes você não dava a mínima para ele nem para a mãe dele!}
+{154}{}{Mutantes não podem ter filhos. E todos nós vamos virar mutantes! Você não entende o que isso significa?! O mundo será estéril! Estéril! Estéril! Não teremos filhos! Todos vamos morrer!}
+{155}{}{Parem ele! Parem ele! Parem ele! Alguém faça ele parar!}
+{156}{}{Mestre! Eu não devia ter dito nada. Ouvi o Nightkin chorando e fiquei com pena.}
+{157}{}{O que é o mal? O mal é quando o bem fica completamente ferrado! O mal é quando gente corajosa não consegue mais ter coragem! Mal ao contrário é quase lama! Tem que haver um padrão moral em algum lugar!}
+{158}{}{Cale a boca, babaca! Padrão moral! Aqui é que não está!}
+{159}{}{Sabe, eu achava que a religião era uma vocação nobre, e talvez seja; mas não dá para entrar nela às cegas, ou eles tomam conta do seu cérebro.}
+{160}{}{... zumbis são uma vergonha para Deus, sabia?}
+{161}{}{Mas por que Deus faz pessoas que quebram com tanta facilidade?}
+{162}{}{Acho que finalmente posso responder a algumas perguntas. Desculpe a demora.}
+{163}{}{Para que serve este lugar?}
+{164}{}{Fale sobre os Nightkin.}
+{165}{}{O que está acontecendo por aqui?}
+{166}{}{O que fizeram com você?}
+{167}{}{Quem é o Mestre?}
+{168}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{169}{}{Você fala feito burro!}
+{170}{}{Isto é o batistério. É aqui que fazem os Servidores. Quando os acólitos já foram doutrinados, são trazidos para cá e passam pelo processo. Alguns poucos sobrevivem...}
+{171}{}{A maioria perde o juízo, mas ainda é útil. Jogam todos lá embaixo, fazem discursos sobre o Mestre, e eles ficam vagando num estupor. Você viu os zumbis. Ótima mão de obra escrava... e soldados...}
+{172}{}{O corpo de John Brown apodrece no caixão. O corpo de John Brown apodrece no caixão. O corpo de John Brown apodrece no caixão, e o Mestre vai ferrar a multidãããão...}
+{173}{}{Pare com isso. Está ficando bem difícil não desmoronar.}
+{174}{}{Fale sobre os Nightkin.}
+{175}{}{O que está acontecendo por aqui?}
+{176}{}{O que fizeram com você?}
+{177}{}{Quem é o Mestre?}
+{178}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{179}{}{Ops! Não consigo mais me segurar! Uhu! Uhu! Uhu!}
+{180}{}{São mutantes. Já ouvi eles falando. Sou muito sorrateiro. Conheço todos os segredos deles. Eles me odeiam. Me odeiam muito.}
+{181}{}{Eu estou ferrado, mas esta é só a Fase 1 do Plano Catedral de Ferrar Todo Mundo. Quando os servidores sofrem a lavagem cerebral completa, vão para a Fase 2. É aí que o Mestre os batiza no VEF-2!}
+{182}{}{A maioria morre ali mesmo. Mas os que sobrevivem viram mutantes. Mutantes ENORMES. Nightkin! O Mestre acha que só os Nightkin podem sobreviver. Ele quer transformar todos em Nightkin porque eles são durões!}
+{183}{}{Sabe toda essa baboseira de paz e unidade? Para o Mestre, não é baboseira mesmo. Ele acha de verdade que está salvando o mundo!}
+{184}{}{Estéreis! Todos vamos ser aberrações horrendas e estéreis! Estéreis! Estéreis! Estéreis! Meu nome não é Errol! Estéreis!}
+{185}{}{Fale sobre os Nightkin.}
+{186}{}{O que está acontecendo por aqui?}
+{187}{}{O que fizeram com você?}
+{188}{}{Quem é o Mestre?}
+{189}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{190}{}{MUUUU! MUUUUU! MUUUU! Brahmins Nightkin passando! Aí vem um leite estéril!}
+{191}{}{É o fim do mundo como o conhecemos. Exércitos mutantes na Vault, a culpa não é minha, é do Mestre. Quando tivermos a Unidade, aí é que a diversão do Mestre começa DE VERDADE.}
+{192}{}{Fale sobre os Nightkin.}
+{193}{}{Que tipo de diversão?}
+{194}{}{O que fizeram com você?}
+{195}{}{Quem é o Mestre?}
+{196}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{197}{}{Ops! Não consigo mais me segurar! Uhu! Uhu! Uhu!}
+{198}{}{Me jogaram em produtos químicos, me encheram de buracos, tocaram barulhos altos para mim. Esse tipo de merda. Tentaram me transformar em algo que não sou. Pais fazem isso o tempo todo.}
+{199}{}{Está doendo muito.}
+{200}{}{Para que serve este lugar?}
+{201}{}{Fale sobre os Nightkin.}
+{202}{}{O que está acontecendo por aqui?}
+{203}{}{Quem é o Mestre?}
+{204}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{205}{}{Você fala feito burro!}
+{206}{}{Eu também machucava muita gente. Eu era um garanhão! Ora, eu era um deus!
+ Um deus durão, filho da mãe! Mas não bastava! Eu era uma máquina de combate
+ marchando a passo de ganso! Mas agora eu sou... eu sou... me ajude...}
+{207}{}{Sabe, os Nightkin dizem que ele é mais feio do que
+ eles. Então ele deve ser um filho da mãe horrendo.}
+{208}{}{Ele é o Homem! O Homem com o Plano!
+ Ele faz planos porque nos ama! E, se
+ o mundo ficar no caminho dele, que se
+ dane! Porque é isso que é o amor!}
+{209}{}{Para que serve este lugar?}
+{210}{}{Fale sobre os Nightkin.}
+{211}{}{O que está acontecendo por aqui?}
+{212}{}{O que fizeram com você?}
+{213}{}{Você quer morrer? Posso acabar com o seu sofrimento.}
+{214}{}{Você fala feito burro!}
+{215}{}{É o amor que faz o cacto crescer! É o amor que faz o brahmin mugir! O amor é ferrar, é ferrar com a sua vida! Eu odeio o amor! Eu amo o ódio! Se o Mestre nos odiasse, estaríamos bem!}
+{216}{}{Cadê a sua consciência, cara? Você acha que a vida deve ser um quadro bonito, sem sofrimento? A vida É sofrimento! Sofrimento, e o que quer que a gente decida fazer a respeito!}
+{217}{}{Aguentar! Amar! Transar! Odiar! Correr riscos! Entediar os outros! Bater em babacas! Fazer amizade com outros babacas! Fugir dos seus erros! Encarar os seus erros! Radiação!}
+{218}{}{Ter filhos e fazer tudo de novo, às vezes melhor, às vezes pior!}
+{219}{}{Isso é a vida, cara! É como estar bêbado; olhe de um jeito, e é uma vergonha lamentável! Olhe de outro, e a sensação é ótima! Mas é tudo a mesma coisa! É tudo vida!}
+{220}{}{Ah, ha! Ha! Ha! Ha! Ha! Você tem razão! Somos todos burros! Não entendeu? Ha! Ha! Ha!}
+{221}{}{Estou meio amargo agora. Como um chá Orange Pekoe esquecido na chuva. Ha! Gostei dessa frase! Acho que vou ficar repetindo! Estou meio amargo agora. Como um chá Orange Pekoe esquecido na chuva...}
+{222}{}{[MAIS]}

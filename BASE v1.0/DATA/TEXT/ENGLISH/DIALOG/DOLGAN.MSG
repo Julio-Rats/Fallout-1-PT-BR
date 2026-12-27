@@ -1,0 +1,32 @@
+{100}{}{Você vê Snake.}
+{101}{}{Você vê Dolgan.}
+{102}{}{}
+{103}{}{}
+{104}{}{Você vê um membro dos Blades.}
+{105}{}{Você vê um membro dos Blades.}
+{106}{}{Você acha que pode ser Books.}
+{107}{}{Você acha que pode ser Scars.}
+{108}{}{Você acha que pode ser Gunner.}
+{109}{}{Você acha que pode ser Twitch.}
+{110}{}{Você acha que pode ser Hammer.}
+{111}{}{Você acha que pode ser Razor.}
+{112}{}{Cai fora! Isto é só para lutadores de verdade.}
+{113}{}{Então, acha que consegue encarar o Tangler e aqueles
+ frouxos? Vem cá, vou te ensinar a usar essa lâmina.}
+{114}{}{Agora você está um pouco melhor nisso.
+ Vá dar uma surra no Tangler por mim.}
+{115}{}{Belo trabalho retalhando aqueles Rippers. O que posso fazer por você?}
+{116}{}{Você pode me ensinar mais técnicas com lâminas?}
+{117}{}{Como eu entro nos Gun Runners?}
+{118}{}{Nada, obrigado(a).}
+{119}{}{Claro. Mas vai levar a maior parte do dia
+ para melhorar só um pouco. Ainda quer?}
+{120}{}{Sim.}
+{121}{}{Não.}
+{122}{}{Pronto. Você melhorou um
+ pouco. Boa sorte para você.}
+{123}{}{Beleza. Volte quando quiser mais treino.}
+{124}{}{Parece que deixamos entrar um tolo. Bom, se você quer entrar
+ no lugar deles, há uma pequena falha no fosso. Procure por
+ ela e corra feito louco. Talvez até consiga atravessar.}
+{125}{}{Obrigado(a).}

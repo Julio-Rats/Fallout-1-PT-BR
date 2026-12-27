@@ -1,0 +1,77 @@
+{100}{}{Pare!}
+{101}{}{Morra, humano!}
+{102}{}{Até a morte.}
+{103}{}{Você pagará pelos seus pecados!}
+{104}{}{Vou esmagar você!}
+{105}{}{Unidade para sempre!}
+{106}{}{Pelo Mestre!}
+{107}{}{Você não devia estar armado nesta
+ área, irmãozinho. Explique-se.}
+{108}{}{Você não devia estar armada nesta
+ área, irmãzinha. Explique-se.}
+{109}{}{Hngg.}
+{110}{}{Tudo bem, eu trabalho aqui.}
+{111}{}{Tudo bem, eu tenho um passe.}
+{112}{}{Estou com armas por permissão do Tenente.}
+{113}{}{Que tipo de traição é esta?!}
+{114}{}{Então mostre o passe.}
+{115}{}{Eu, ahn, deixei no meu outro manto.}
+{116}{}{Está bem aqui, grampeado na frente da minha arma.}
+{117}{}{Então apresse-se com a sua tarefa, mas fique avisado... estou de olho em você.}
+{118}{}{Sim, irmãozinho. O que precisa de mim?}
+{119}{}{Sim, irmãzinha. O que precisa de mim?}
+{120}{}{Hng!}
+{121}{}{Hmm, onde fica esse tal de Mestre?}
+{122}{}{Louvada seja a Unidade, irmão.}
+{123}{}{Não cabe a mim guiar você no caminho da Unidade. Saia!}
+{124}{}{Você é claramente um infiel! Pague pelos seus pecados!}
+{125}{}{Aqui é aqui. Por que a pergunta?}
+{126}{}{Ah, ahn, por nada.}
+{127}{}{Vou chutar o traseiro dele daqui até, ahn, algum lugar bem longe!}
+{128}{}{Que pergunta? Eu disse 'Salve o Mestre, adeus'.}
+{129}{}{Você me insulta! Morra!}
+{130}{}{Louvada seja a Unidade.}
+{131}{}{Você não parece acreditar no que diz. Será
+ verdade? Ou você abandonou o caminho dos justos?}
+{132}{}{Você confunde o tremor da minha voz com medo,
+ quando na verdade é algum tipo de resfriado.}
+{133}{}{Na verdade, acho que a sua espécie está condenada. Aqui,
+ deixe-me provar isso com a ajuda dos meus amigos...}
+{134}{}{Quando se tornar um de nós, você não
+ temerá coisas tão pequenas. Suma.}
+{135}{}{O que você quer desta vez? Tenho pouco tempo para a sua conversa.}
+{136}{}{Labbo!}
+{137}{}{Tenho pouco tempo para a sua vida... Morra!}
+{138}{}{Nada, desculpe.}
+{139}{}{Louvada seja a Unidade, irmão.}
+{140}{}{Você é claramente um intruso!}
+{141}{}{Sai da minha frente.}
+{142}{}{Não tenho tempo para você. Pare de me incomodar.}
+{200}{}{Você vê um Sargento Supermutante.}
+{201}{}{Ei, isto parece uma bomba nuclear. Por que está aqui?}
+{202}{}{Esta é a arma de último recurso do nosso Mestre. Se encontrarmos
+ um inimigo que não possamos derrotar em batalha, vamos destruí-lo
+ com isto. Mas duvido que um dia isso aconteça. Nem mesmo o nosso
+ Mestre quer liberar de novo o terrível poder do átomo!}
+{203}{}{Tá, obrigado(a).}
+{204}{}{Ela funciona?}
+{205}{}{De nada. Agora fique quieto, preciso me
+ concentrar em vigiar este dispositivo.}
+{206}{}{Ah, funciona, sim. Nós a mantemos em perfeito
+ estado, pronta para ser detonada a qualquer
+ momento. A Unidade não será derrotada!}
+{207}{}{Ah, obrigado(a).}
+{208}{}{Vocês não têm medo de que alguém roube um
+ manto e entre aqui de fininho para detoná-la?}
+{209}{}{Não. Estamos aqui para protegê-la de intrusos. Ninguém conseguiria
+ chegar ao dispositivo sem que percebêssemos. Além disso, a chave
+ de ativação nuclear, necessária para armá-lo, não está aqui.}
+{210}{}{Ah, faz sentido. Obrigado(a).}
+{211}{}{Bom, para eu me sentir em segurança,
+ pode me dizer onde está a chave?}
+{212}{}{Ah, claro, sem problema. O Tenente guarda a chave. Ele fica
+ na Base Militar, então nem está por aqui. Isso impede que a
+ bomba nuclear seja detonada embaixo do nosso amado Mestre.}
+{213}{}{Obrigado(a) pelo seu tempo.}
+{214}{}{[O enorme mutante encara você por um momento, com as sobrancelhas
+ peludas erguidas] Acho que você está fazendo perguntas demais.}

@@ -1,1 +1,1 @@
-{100}{}{Você ganha 500 pontos de experiência por parar os Radscorpions.}
+{100}{}{Você ganha 500 pontos de experiência por deter os Radscorpions.}

@@ -1,0 +1,5 @@
+{100}{}{À sua frente está um Computador Mach IV.}
+{101}{}{Parece que o sistema está reiniciando.}
+{102}{}{O sistema parece ter travado.}
+{103}{}{O monitor pisca.}
+{104}{}{A tela mostra padrões de cores estranhos.}

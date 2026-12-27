@@ -1,0 +1,33 @@
+{100}{}{Comporte-se perto do Doc, e não vou precisar
+ arrebentar a sua cara à moda antiga.}
+{101}{}{Estamos fechados. Volte mais tarde.}
+{102}{}{Preciso ver o Doc.}
+{103}{}{Tá, pode deixar.}
+{104}{}{É muito importante que eu veja o doutor.}
+{105}{}{Hnnn.}
+{106}{}{Belo tempo está fazendo, né?}
+{107}{}{Que pena. Sai daqui e só volte de
+ manhã. O consultório não abre à noite.}
+{108}{}{Espere aí um segundo, tenho que ver com o Doc.}
+{109}{}{O que você quer agora?}
+{110}{}{Preciso ver o Doc.}
+{111}{}{O doutor pode atender?}
+{112}{}{Hnnn!}
+{113}{}{Nem pensar. O Doc está dormindo. Volte mais tarde.}
+{114}{}{Sei lá, por que você não fala com ele?}
+{115}{}{É, tá. Fora.}
+{116}{}{Ei, isto é propriedade particular. É melhor ir saindo, agora.}
+{117}{}{Vá comer estrume.}
+{118}{}{Se não sair da minha frente, quem
+ vai precisar do doutor é você.}
+{119}{}{Não sabe que as mulheres são o sexo frágil?}
+{120}{}{Acha que eu sou fraca? Então veja isto...}
+{121}{}{Já estou indo embora.}
+{122}{}{Pegue essas ameacinhas e corra para casa, para a
+ mamãe. Você está falando com um homem de verdade.}
+{123}{}{Acha que eu sou fraca? Então veja isto...}
+{124}{}{Já estou indo embora.}
+{125}{}{Opa! Se quer mesmo falar com ele, fique à vontade.}
+{126}{}{Bom, quando o doutor está aqui?}
+{127}{}{O doutor atende das 8 às 5. Agora dá o fora daqui.}
+{128}{}{Quando o doutor está aqui?}

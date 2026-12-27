@@ -1,0 +1,9 @@
+{100}{}{Você vê Rufus.}
+{101}{}{Por favor, não me mate...}
+{102}{}{Psiuuu! Tô tentando jogar o meu jogo!}
+{103}{}{Silêncio! Tô tentando jogar o meu jogo. Cyberhood, Príncipe da Matrix, que clássico!}
+{104}{}{Droga! O meu personagem apanhou de novo. O Roger é um fracote...}
+{105}{}{Onde está a chave do Ciberespaço? Já andei por todo o maldito prédio Kruz...}
+{106}{}{Por acaso você sabe a senha para entrar no Malibu Stu's? Ah, deixa pra lá...}
+{107}{}{Essa Kaira, que gata!}
+{108}{}{Não me incomode. Tô tentando resolver este maldito quebra-cabeça do pato...}

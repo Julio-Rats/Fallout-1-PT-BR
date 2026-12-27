@@ -1,0 +1,5 @@
+{100}{}{Você vê uma bomba de água.}
+{101}{}{O projeto desta bomba parece muito
+ diferente do da bomba da sua Vault.}
+{102}{}{Você percebe que as peças da bomba são
+ incompatíveis com as da sua Vault.}

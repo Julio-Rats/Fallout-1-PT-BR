@@ -1,0 +1,53 @@
+{100}{}{Você vê Jerry, um jovem Iniciado.}
+{101}{}{Você vê um Iniciado Cavaleiro.}
+{102}{}{Você vê um Iniciado Escriba.}
+{103}{}{Oi! Você deve ser o Irmão }
+{104}{}{, o novo iniciado que veio de fora. O meu nome é Jerry, sou
+ o seu novo colega de quarto. Eu também sou iniciado! Tenho
+ estudado tanto. Você é Iniciado Cavaleiro ou Escriba?}
+{105}{}{Ainda não decidi.}
+{106}{}{Cavaleiro.}
+{107}{}{Escriba.}
+{108}{}{Uk.}
+{109}{}{É, ser Cavaleiro seria ótimo, eles têm muita ação e podem construir
+ todas as coisas. Ainda não decidi, mas também estou pendendo para
+ Cavaleiro. Estou entediando você? Algumas pessoas dizem que falo
+ demais, mas acho que elas não entendem. É que tenho muito a dizer.}
+{110}{}{Não, de jeito nenhum.}
+{111}{}{Preciso ir. Prazer em conhecer você.}
+{112}{}{É, os Escribas têm uma função tão criativa. Seria ótimo
+ inventar armas novas, modificar as antigas e registrar 
+ cada detalhe de cada item da Irmandade. Estou entediando
+ você? Algumas pessoas dizem que falo demais, mas acho
+ que elas não entendem. É que tenho muito a dizer.}
+{113}{}{É, eu também ainda estou tentando decidir. É tão
+ difícil, os dois são muito empolgantes. Aliás, se
+ quiser a cama de cima, é só me avisar, eu não ligo.}
+{114}{}{Obrigado(a), tchau.}
+{115}{}{Você está bem? Talvez precise ver o médico, ou talvez só precise
+ dormir um pouco. Bom, é melhor eu voltar aos estudos. Tchau.}
+{116}{}{Ah, a propósito, fico feliz que você seja o meu novo colega de
+ quarto. O último vivia de tampões nos ouvidos, não sei por quê.
+ Enfim, fique à vontade para deixar o que quiser aqui, eu não
+ ocupo muito espaço. Quer a cama de cima? Eu troco se você
+ quiser... você não ronca, né? Ah, não importa. Até mais.}
+{117}{}{É, foi o que pensei. Bom, fico feliz que você seja o meu novo
+ colega de quarto. O último vivia de tampões nos ouvidos, não sei
+ por quê. Enfim, fique à vontade para deixar o que quiser aqui,
+ eu não ocupo muito espaço. Quer a cama de cima? Eu troco se você
+ quiser... você não ronca, né? Ah, não importa. Até mais.}
+{118}{}{Se eu estiver roncando, é só me avisar.}
+{119}{}{O Thomas diz que falo demais.}
+{120}{}{O Talus diz que eu seria um bom Cavaleiro se não falasse tanto.}
+{121}{}{Que bom ver você de novo, colega de quarto!}
+{122}{}{Não dormi bem ontem à noite.}
+{123}{}{Oi de novo.}
+{124}{}{Amanhã vou sair numa patrulha.}
+{125}{}{Vou ser Iniciado Veterano daqui a alguns anos.}
+{126}{}{Este não é o seu quarto, por favor, saia.}
+{127}{}{Acho que você está no quarto do Jerry.}
+{128}{}{Boa sorte, você vai dividir o quarto com o Jerry, o tagarela.}
+{129}{}{Que cê tá fazendo aqui?}
+{130}{}{Você também é Iniciado?}
+{131}{}{Veio visitar?}
+{132}{}{O seu quarto é o primeiro à esquerda de quem entra.}

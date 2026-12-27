@@ -1,0 +1,5 @@
+{100}{}{Este é o disco do Código de Conduta da Irmandade.}
+{101}{}{O Pip-Boy mostra: Arquivo encontrado no sistema. Cancelando a transferência.}
+{102}{}{O Pip-Boy mostra: Transferindo dados do disco.}
+{103}{}{Você vê um disco decodificador.}
+{104}{}{Você vê um holodisco.}

@@ -1,0 +1,36 @@
+{100}{}{Você vê Troy.}
+{101}{}{Parabéns, humano. Você foi selecionado para se
+ juntar a um grupo de elite de devotos. Siga-me.}
+{102}{}{Por acaso isso não tem nada a ver com os boatos de um exército de supermutantes à solta, tem?}
+{103}{}{Aonde vamos?}
+{104}{}{O que está esperando? Vamos!}
+{105}{}{Acho que não.}
+{106}{}{Que fedor horrível e nojento de cadáver é esse? Ah, é você!}
+{107}{}{Ruh?}
+{108}{}{Siga-me e vai descobrir. Ou, dito de outra forma, siga-me e viva, tolo!}
+{109}{}{Então, se eu não for, eu morro? Isso não me parece muito religioso.}
+{110}{}{Você me convenceu. Vamos bater perna!}
+{111}{}{Acho que não.}
+{112}{}{Não comece o que não pode terminar, aberração!}
+{113}{}{Excelente!}
+{114}{}{Você não devia brincar com Lady Jain nem com os Filhos.}
+{115}{}{Você não devia insultar o que não pode matar. Agora,
+ vai vir comigo e viver, ou quer ficar aqui e morrer?}
+{116}{}{Estou indo!}
+{117}{}{Esqueça.}
+{118}{}{Nossa, alguns mutantes não sabem mesmo levar uma brincadeira!}
+{119}{}{Se eu continuar sentindo o seu cheiro, vou cair duro de qualquer jeito!}
+{120}{}{Sua besta idiota! Você vem ou fica?}
+{121}{}{Ahn... Vai!}
+{122}{}{Ahn... Mim fica!}
+{123}{}{Não me atormente com a sua indecisão! Qual é a sua resposta, humano?}
+{124}{}{Vou com você. Vamos.}
+{125}{}{Esqueça.}
+{126}{}{Como ousa me pressionar! Ninguém me diz o que fazer!}
+{127}{}{Cão insolente! Você vai morrer agora!}
+{128}{}{Não me atormente com os seus gracejos! Qual é a sua resposta, humano?}
+{129}{}{Vou com você. Vamos.}
+{130}{}{Esqueça.}
+{131}{}{Não me pressione, amigo. Ainda estou tentando
+ pensar numa boa resposta espertinha...}
+{132}{}{O mutante ignora você.}

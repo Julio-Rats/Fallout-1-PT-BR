@@ -1,0 +1,9 @@
+{100}{}{Você parece muito aflito. Precisa de ajuda?}
+{101}{}{Preciso de cura.}
+{102}{}{Urrr.}
+{103}{}{O meu marido, Razlo, pode ajudar você... peça a ele.}
+{104}{}{Desculpe, mas não entendo você.}
+{105}{}{Você vai ter que voltar de manhã. Por
+ favor, deixe a gente dormir em paz.}
+{106}{}{Não, valeu.}
+{107}{}{Não, não preciso de cura.}

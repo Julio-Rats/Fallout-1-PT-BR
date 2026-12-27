@@ -1,0 +1,66 @@
+{100}{}{Você vê o Irmão Thomas.}
+{101}{}{Muito bem, crianças. Hoje vamos ver um pouco de artes marciais.}
+{102}{}{No combate corpo a corpo, a técnica que vocês usam depende
+ do tamanho, do alcance e da rapidez do adversário.}
+{103}{}{Se tiverem oportunidade, testem o adversário.}
+{104}{}{Não apressem o ataque.}
+{105}{}{Muito bem, meu pequeno, tente machucar o pobre vovô.}
+{106}{}{Ah!}
+{107}{}{Uhh.}
+{108}{}{Bom, por enquanto é só isso, então vamos revisar.}
+{109}{}{Viram como ele perdeu o equilíbrio?}
+{110}{}{Avançar demais deixa vocês abertos a um contra-ataque.}
+{111}{}{Quando atacarem, tomem cuidado para não avançar demais.}
+{112}{}{Por que avançar demais é tão ruim?}
+{113}{}{Se há a oportunidade de matar, não é melhor aproveitar?}
+{114}{}{É arriscar demais a própria vida.}
+{115}{}{Avançar demais deixa a sua guarda vulnerável
+ a um contra-ataque e tira o seu equilíbrio.}
+{116}{}{Um empurrãozinho, e vocês caem sentados no chão.}
+{117}{}{Tá, vamos deixar outro moleque tentar a sorte com o vovô.}
+{118}{}{Vamos ver se você aprendeu com o exemplo anterior.}
+{119}{}{Nada mau, esse último golpe quase me pegou.}
+{120}{}{Tem certeza de que quer ser Iniciado Escriba?}
+{121}{}{Seria uma pena desperdiçar esse talento.}
+{122}{}{Vamos deixar você na reserva. Tá?}
+{123}{}{Só estou brincando com você.}
+{124}{}{Talvez você queira reconsiderar a carreira de Cavaleiro.}
+{125}{}{Pense nisso.}
+{126}{}{Obrigado, Irmão Thomas.}
+{127}{}{Espero que todos tenham notado como
+ o Irmão Anthony não avançou demais.}
+{128}{}{Ele também tentou usar o meu peso e o meu tamanho contra mim.}
+{129}{}{As artes marciais têm o seu lado bom e o seu lado ruim.}
+{130}{}{Vamos aprender muitos estilos diferentes para entender
+ melhor os pontos fortes e fracos de cada um.}
+{131}{}{Tá. Mostre do que é capaz.}
+{132}{}{Muito bem. Você durou muito mais do que eu esperava.}
+{133}{}{Pode voltar para a fila.}
+{134}{}{Bom, espero que vocês tenham conseguido acompanhar o que aconteceu.}
+{135}{}{Ele é um lutador nato.}
+{136}{}{Vamos fazer mais uma.}
+{137}{}{Prestem muita atenção...}
+{138}{}{e lembrem-se de sempre socar através do alvo.}
+{139}{}{Façam de conta que o alvo está alguns
+ centímetros além do ponto de impacto.}
+{140}{}{Hum, Irmão Thomas?}
+{141}{}{Sim, meu pedacinho de barro.}
+{142}{}{Não devíamos fazer isso nos chutes também?}
+{143}{}{Mas é claro.}
+{144}{}{Muito bem. Acho que vamos deixar você viver.}
+{145}{}{Brincadeira, tentem sorrir de vez em quando.}
+{146}{}{Isto não é uma situação de vida ou morte.}
+{147}{}{Haverá tempo de sobra para isso mais tarde.}
+{200}{}{Nada mau.}
+{201}{}{Isso foi muito bom.}
+{202}{}{Tá, você está aprendendo.}
+{203}{}{Mantenha o foco.}
+{204}{}{Fique de olho em mim.}
+{205}{}{Não avance demais.}
+{206}{}{Nunca tire os olhos do adversário.}
+{207}{}{Trabalhe os bloqueios.}
+{208}{}{Mantenha o centro de gravidade baixo.}
+{209}{}{Excelente!}
+{210}{}{Postura perfeita.}
+{211}{}{Estou impressionado.}
+{300}{}{Você ganha 500 pontos de experiência por assistir ao treinamento.}

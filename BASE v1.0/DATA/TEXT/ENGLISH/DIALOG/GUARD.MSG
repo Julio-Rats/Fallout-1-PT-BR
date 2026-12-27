@@ -1,0 +1,11 @@
+{100}{}{Medo nenhum.}
+{101}{}{Estou com medo.}
+{102}{}{Estou de serviço. Vá embora.}
+{103}{}{Comporte-se nesta cidade, ou vai se ver comigo.}
+{104}{}{Tem uma rosquinha aí?}
+{105}{}{Já teve a sensação de que alguém está vigiando
+ você? De que um ser distante controla você? Eu já.}
+{106}{}{Você soube o que o Radscorpion fez com o
+ Bill? Ainda estão procurando as pernas dele.}
+{107}{}{Então você acha que dá conta de um Radscorpion, é?}
+{108}{}{Você não me parece muito durão.}

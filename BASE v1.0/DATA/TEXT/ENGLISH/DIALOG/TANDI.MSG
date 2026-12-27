@@ -1,0 +1,221 @@
+{100}{}{Você vê Tandi.}
+{101}{}{O que mais há por estas bandas?}
+{102}{}{O que está acontecendo por aqui?}
+{103}{}{Você ouviu alguma história lá do sul?}
+{104}{}{O que você acha daqui?}
+{105}{}{Bom, é só isso. Valeu pelo seu tempo.}
+{106}{TAND_1}{Oi! Ouvi dizer que tinha um viajante na cidade, mas não
+ acreditei muito até ver você. Meu nome é Tandi, e o seu?}
+{107}{}{Meu nome é }
+{108}{}{.}
+{109}{}{O meu nome é }
+{110}{}{. Não
+ esqueça.}
+{111}{}{Uhhh?}
+{112}{tand_2}{Bom... o que você está achando da nossa cidadezinha? Já deu tédio?}
+{113}{}{É legal. Mas posso fazer umas perguntas?}
+{114}{}{Nem me fale. Não há nada para fazer aqui além de ver os brahmins cruzarem.}
+{115}{}{É legal, eu acho.}
+{116}{}{Bom, sim. É um pouco chata.}
+{117}{TAND_3}{ Claro, eu acho. Nunca saí daqui, então não sei
+ se vou ajudar muito. Mas do que cê precisa?}
+{118}{TAND_4}{É. Bom, você não mora aqui. Não há nada
+ interessante para fazer, e, pode acreditar,
+ derrubar brahmins perde a graça bem rápido.}
+{119}{}{Se o tédio é tanto, por que você não vai embora?}
+{120}{}{Bom, com certeza você está exagerando.}
+{121}{}{Parece agradável e seguro aqui.}
+ {122}{TAND_5}{Eu, ir embora? Quem me dera. Não sei o bastante para ir sozinha,
+ e mais ninguém quer ir, e, o pior de tudo, o meu pai diz que teria
+ um ataque do coração se acontecesse alguma coisa comigo! }
+{123}{}{Situação difícil. Mas posso fazer umas perguntas?}
+{124}{}{Droga, tenho que ir. Boa sorte.}
+{125}{TAND_6}{Ahn... Preciso ficar parado ali agora. }
+{126}{TAND_12}{Experimente morar aqui a vida toda e veja
+ se gosta! Quer saber mais alguma coisa?}
+{127}{TAND_13}{É, bem seguro... e tão chato que acho que o meu
+ cérebro vai vazar pela orelha a qualquer momento.}
+{128}{}{Por que você não vai embora?}
+{129}{}{Lamento ouvir isso, mas não tenho muito
+ tempo. Posso fazer umas perguntas?}
+{130}{TAND_14}{Finalmente! Mais alguém que percebe! Claro,
+ você já deve ter ido a todos os lugares, então
+ isto aqui deve ser um inferno para você.}
+{131}{}{Se o tédio é tanto, por que você não vai embora?}
+{132}{}{Bom, com certeza você está exagerando.}
+{133}{}{Parece agradável e seguro aqui.}
+{134}{TAND_15}{Junktown fica a sudoeste, mas não sei a que
+ distância. Aí tem um lugar esquisito mais abaixo,
+ chamado Cidade da Morte. Ah, ah, sim, tem aquele
+ outro lugar... Ah, droga, como era? Ah, é, o Hub.}
+{135}{tand_15a}{Tem um monte de cidades lá no sul. Mas, já que
+ você viaja tanto, com certeza já sabe disso.}
+{136}{}{Obrigado(a).}
+{137}{TAND_16}{Sem problema. Mais alguma coisa?}
+{300}{tand_16a}{É, tanto faz.}
+{138}{TAND_20}{Temos Radscorpions! Quer dizer, sei que não é
+ uma coisa boa, mas ninguém morreu das ferroadas.
+ E é o mais perto de emoção que temos aqui!}
+{139}{TAND_21}{Nada de mais, desde que você acabou com aqueles
+ Radscorpions. Puxa, eu queria ter visto isso.}
+{140}{TAND_22}{O mesmo de sempre. Um té-dio.}
+{142}{tand_23b}{Umas coisas aí.}
+{141}{tand_23g}{A história mais esquisita que ouvi é sobre o Deathclaw.}
+{143}{}{Obrigado(a).}
+{144}{}{Deathclaw?}
+{145}{TAND_24}{É legal, eu acho. Quer dizer, é o meu lar e tal,
+ mas é tão chato! Sabe, eu quero ver o mundo.}
+{146}{}{Se o tédio é tanto, por que você não vai embora?}
+{147}{}{Bom, com certeza não é tão ruim assim.}
+{148}{}{Parece agradável e seguro aqui.}
+{150}{tand_27f}{Escuta... ahn... mas eu... ahn... eu-eu gosto de homem,
+ tá? Ufa! Ahn, com licença, tenho umas coisas para fazer.}
+{149}{tand_27m}{Não sou desse tipo de garota, moço. Vá
+ procurar um brahmin ou coisa assim.}
+{151}{TAND_28}{Bom, obrigada pela conversa. Não aparecem
+ muitos estranhos aqui, então é sempre bom
+ falar com gente nova. Bom, até mais! }
+{152}{}{Tchau.}
+{153}{TAND_29}{Ahn, escuta. Preciso ir cuidar dos brahmins.
+ Foi, ahn, bom conversar com você. }
+{154}{tand_30a}{Olá de novo! Em que
+ posso ajudar agora?}
+{155}{}{Posso fazer mais algumas perguntas?}
+{156}{}{Nada. Adeus.}
+{157}{TAND_35}{Ahn... ei, valeu. Até mais.}
+{158}{TAND_36}{Oi! Fiquei com medo de que você já tivesse ido embora
+ e eu não pudesse agradecer por me resgatar. Ah! Foi
+ demais! Ação, aventura... Enfim, se houver alguma
+ coisa que eu possa fazer por você, é só pedir.}
+{159}{}{Que tal mais umas perguntas?}
+{160}{}{Que tal você e eu... bom, sabe... sairmos juntos.}
+{161}{}{Não, é só isso, valeu.}
+{162}{}{Dungh!!}
+{163}{TAND_37}{Quem é você? O que você quer?}
+{164}{}{Meu nome é }
+{165}{}{, e o seu pai me mandou.}
+{166}{}{Sou a sua fada madrinha. O que você acha?}
+{167}{}{Dã.}
+{168}{TAND_38}{O meu pai mandou você!? Veio me tirar daqui?}
+{169}{}{Sim, então fique quietinha aí. Vou tirar você daqui.}
+{170}{}{Não, ele só me mandou dar uma olhada em você.}
+{171}{TAND_39}{Bom, qual é o seu plano?}
+{172}{}{É só esperar as portas se abrirem. Aí saia correndo!}
+{173}{}{Vou lutar com o líder dos Khans
+ em troca da sua liberdade.}
+{174}{TAND_40}{É só isso? Esse é o seu plano? Ugh! Tudo
+ bem. Mas depressa. Ouvi eles conversando
+ e não gostei dos planos deles. }
+{175}{TAND_41}{Você? Lutar com ele? Só pode estar
+ brincando! [Suspiro] Escuta, se pensar
+ em outro plano, me avise, tá? }
+{176}{TAND_42}{Ah, que sarcasmo, hein? Você vai
+ me tirar daqui ou não vai!?}
+{177}{}{Vou. Aguente firme e, quando vir a porta aberta, saia correndo.}
+{178}{}{Vou lutar com o líder dos Khans em troca da sua liberdade.}
+{179}{TAND_43}{Ah, é você de novo!
+ Vai me tirar daqui?}
+{180}{}{Sim, então fique quietinha aí. Vou tirar você daqui.}
+{181}{}{Não, só passei para dizer oi.}
+{182}{}{Dã.}
+{183}{tand_43a}{Olá, tem alguém aí? Dá para me tirar
+ daqui? DÁ PARA ME TIRAR DAQUI!}
+{184}{tand_43b}{Não é hora de conversar, temos que sair daqui.}
+{185}{TAND_44}{Aradesh é o meu pai. Ele é legal, para um pai.}
+{186}{TAND_45}{Sou eu. Quem mais você achou que fosse?}
+{187}{TAND_46}{Razlo é o velho do lado leste da cidade. Mas é
+ um médico muito bom, mesmo sendo um fóssil. }
+{188}{TAND_47}{Seth é o capitão dos guardas. O meu pai tentou
+ juntar nós dois uma vez, mas ele não é o meu tipo.}
+{189}{TAND_48}{Agatha é a mais velha daqui. Todos nós a adoramos, principalmente
+ as histórias dela. Passe lá para vê-la se quiser um bom causo.}
+{190}{TAND_49}{Um bando bem ruim, pelo que ouvi. O meu
+ pai sabe mais sobre eles. Ele nunca me
+ conta muito sobre o mundo lá fora.}
+{191}{TAND_50}{É de lá que tiramos toda a nossa água. Está aqui desde antes de eu nascer.}
+{192}{TAND_51}{Eu cheguei a ver um, mesmo que de longe. São criaturas
+ horríveis, com garras e um ferrão enorme. E o veneno
+ deles pode ser mortal se não for tratado. Você devia
+ falar com o meu pai, Aradesh, ele sabe mais sobre eles. }
+{193}{TAND_52}{Ouvi uma história de um viajante que veio do sul. Ele disse que o Deathclaw
+ era uma criatura que matava gente à noite. Disse que ninguém consegue
+ pegá-lo, porque ele desaparece como fumaça. Não que eu acredite, claro.}
+{194}{TAND_53}{Junktown é uma cidade pequena a sudoeste. Dizem que é muito boa
+ para o comércio, mas o meu pai nem quer pensar nisso. Ele diz que
+ precisamos ficar 'protegidos'. É, tá bom. Presos, isso sim. }
+{195}{TAND_54}{Dizem que o Hub é uma cidade ótima, ao sul.
+ Sempre quis conhecer, mas nunca tive a chance. }
+{196}{TAND_55}{Não sei, mas o cara que me contou sobre
+ esse lugar morria de medo dele. Disse que
+ os mortos-vivos andavam pelas ruas! }
+{197}{TAND_62}{Não sei. Mas talvez seja bom perguntar ao Seth ou ao meu pai.}
+{198}{TAND_63}{Hmm... Não me diz nada. }
+{199}{TAND_64}{Hum... não. Nunca ouvi falar. }
+{200}{TAND_65}{Ei! O que você pensa que está fazendo? Ponha isso de volta! }
+{201}{TAND_66}{Chega! Vou contar para o meu pai! }
+{202}{TAND_67}{Que diabos você pensa que está fazendo? Pare com isso! }
+{203}{TAND_68}{O que você está fazendo aqui? É melhor
+ sair antes que o meu pai acorde.}
+{204}{TAND_69}{Como eu falei...}
+{205}{TAND_70}{Escuta, eu já disse... }
+{206}{TAND_71}{De novo? Alô? Quantas vezes vou ter que dizer
+ isso? Você tem cera demais no ouvido ou o quê?}
+{207}{TAND_72}{Ah, é, já ouvi falar disso, mas você devia
+ falar com a Agatha. Ela sabe mais do que eu.}
+{208}{}{Vamos embora daqui.}
+
+{300}{}{Uau! Isto não se parece nada com Shady Sands.}
+{301}{}{Ei, o que é aquilo ali?}
+{302}{}{Mal posso esperar para contar ao pessoal de Shady Sands sobre o mundo lá fora.}
+{303}{}{Viu mais algum radscorpion?}
+{304}{}{Para onde vamos agora?}
+{305}{}{Quando vamos chegar lá?}
+
+
+{980}{TAND_62}{Não sei. Mas talvez seja bom perguntar ao Seth ou ao meu pai.}
+{981}{TAND_63}{Hmm... Não me diz nada. }
+{982}{TAND_64}{Hum... não. Nunca ouvi falar. }
+
+{1000}{}{Aradesh}
+{1001}{}{Tandi}
+#{1002}{}{Razlo}
+{1002}{}{Seth}
+{1003}{}{Saqueadores}
+{1004}{}{Poco}
+{1005}{}{Escorpioes}
+{1006}{}{Garra}
+{1007}{}{Junktown}
+{1008}{}{Hub}
+{1009}{}{Cidade}
+{1010}{}{Escorpiao}
+{1011}{}{Khans}
+
+{1100}{TAND_44}{Aradesh é o meu pai. Ele é legal, para um pai.}
+{1101}{TAND_45}{Sou eu. Quem mais você achou que fosse?}
+#{1102}{TAND_46}{Razlo é o velho do lado leste da cidade. Mas é
+ um médico muito # bom, mesmo sendo um fóssil. }
+{1102}{TAND_47}{Seth é o capitão dos guardas. O meu pai tentou
+ juntar nós dois uma vez, mas ele não é o meu tipo.}
+{1103}{TAND_49}{Um bando bem ruim, pelo que ouvi. O meu pai sabe mais sobre
+ eles. Ele nunca me conta muito sobre o mundo lá fora.}
+{1104}{TAND_50}{É de lá que tiramos toda a nossa água. Está aqui desde antes de eu nascer.}
+{1105}{TAND_51}{Eu cheguei a ver um, mesmo que de longe. São criaturas
+ horríveis, com garras e um ferrão enorme. E o veneno
+ deles pode ser mortal se não for tratado. Você devia
+ falar com o meu pai, Aradesh, ele sabe mais sobre eles. }
+{1106}{TAND_52}{Ouvi uma história de um viajante que veio do sul. Ele disse que o Deathclaw
+ era uma criatura que matava gente à noite. Disse que ninguém consegue
+ pegá-lo, porque ele desaparece como fumaça. Não que eu acredite, claro.}
+{1107}{TAND_53}{Junktown é uma cidade pequena a sudoeste. Dizem que é muito boa
+ para o comércio, mas o meu pai nem quer pensar nisso. Ele diz que
+ precisamos ficar 'protegidos'. É, tá bom. Presos, isso sim. }
+{1108}{TAND_54}{Dizem que o Hub é uma cidade ótima, ao sul.
+ Sempre quis conhecer, mas nunca tive a chance. }
+{1109}{TAND_55}{Não sei, mas o cara que me contou sobre esse lugar morria de
+ medo dele. Disse que os mortos-vivos andavam pelas ruas! }
+{1110}{TAND_51}{Eu cheguei a ver um, mesmo que de longe. São criaturas
+ horríveis, com garras e um ferrão enorme. E o veneno
+ deles pode ser mortal se não for tratado. Você devia
+ falar com o meu pai, Aradesh, ele sabe mais sobre eles. }
+{1111}{TAND_49}{Um bando bem ruim, pelo que ouvi. O meu pai sabe mais sobre
+ eles. Ele nunca me conta muito sobre o mundo lá fora.}

@@ -1,0 +1,12 @@
+{100}{}{Paladino}
+{101}{}{Bom dia, Iniciado.}
+{102}{}{Se precisar de alguma coisa, fale com Vree.}
+{103}{}{Vree está logo ali, se você precisar falar com alguém.}
+{104}{}{Tenho que achar tempo entre as patrulhas e o treinamento para
+ pôr os estudos em dia. Acho que estou ficando meio enferrujado.}
+{105}{}{Você tem que manter a mente e o corpo
+ em plena forma o tempo todo, Iniciado.}
+{106}{}{Nós, Escribas, projetamos todo o equipamento,
+ as armas e os suprimentos. É bem empolgante.}
+{107}{}{Ser um Paladino não é só combate, filho.}
+{108}{}{Ser Paladino não é só combate, minha senhora.}

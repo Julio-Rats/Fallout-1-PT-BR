@@ -1,0 +1,5 @@
+{100}{}{O pistoleiro não lhe dá atenção.}
+{101}{}{O pistoleiro lança um sorriso de desprezo ao passar por você.}
+{102}{}{Você vê um pistoleiro mal-encarado.}
+{103}{}{Gizmo manda lembranças!}
+{104}{}{Você ganha 400 pontos de experiência por ajudar Killian a enfrentar o assassino.}

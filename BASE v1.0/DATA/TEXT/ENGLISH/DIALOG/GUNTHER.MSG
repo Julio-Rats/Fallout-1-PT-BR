@@ -1,0 +1,34 @@
+{100}{}{Você vê Gunther.}
+{101}{}{Você vê um homem sério, na casa dos trinta anos.}
+{102}{}{Boas-vindas à minha humilde casa. O que posso fazer por você?}
+{103}{}{Você pode me falar um pouco sobre o Hub?}
+{104}{}{Onde encontro munição e armas por aqui?}
+{105}{}{O que você faz por aqui?}
+{106}{}{Quem é a lei por aqui?}
+{107}{}{Claro, o que mais você gostaria de saber?}
+{108}{}{É uma cidade enorme, a maior que já vi na vida. O
+ centro da cidade fica ao sul, e as outras áreas se
+ espalham em todas as direções a partir de lá.}
+{109}{}{Onde encontro suprimentos?}
+{110}{}{Se eu estivesse procurando trabalho, por onde seria bom começar?}
+{111}{}{Posso fazer outra pergunta?}
+{112}{}{Valeu pela informação. Adeus.}
+{113}{}{Compro tudo de que preciso do Mitch, perto
+ do Falcão Maltês. É só seguir para o sul.}
+{114}{}{De vez em quando faço um trabalho em uma das caravanas que saem daqui.
+ Se estiver procurando esse tipo de serviço, é só falar com uma das casas
+ de comércio. Prefiro a Far Go Traders, mas já trabalhei com todas.}
+{115}{}{Bom, compro a maior parte das minhas coisas com a
+ Beth, na Loja de Armas. Ela tem uma boa variedade.}
+{116}{}{E se eu estivesse procurando algo um pouco mais 'exótico'?}
+{117}{}{Mencionar o seu nome ajuda no preço?}
+{118}{}{Ouvi dizer que tem um sujeito na Cidade
+ Velha que vende coisas mais pesadas.}
+{119}{}{Acho que não, ela tem uma queda pelo guarda-costas dela, o Sid. Mas talvez você
+ possa tentar o Butch, ele comanda a Far Go Traders... que é a dona da loja dela.}
+{120}{}{Eu me viro. Trabalho nas caravanas quando estou com
+ pouco dinheiro e ajudo um pouco os fazendeiros do sul.}
+{121}{}{Bom, você deve ter passado pelo Delegado Fry no caminho para cá. O chefe dele
+ é o Xerife Greene, que você encontra na Delegacia na maior parte do tempo.}
+{122}{}{Biscoiiitooo!}
+{123}{}{Desculpe, mas o que você diz não faz sentido. Talvez o Dr. Thorndyke, dos Filhos da Catedral, possa ajudar você.}

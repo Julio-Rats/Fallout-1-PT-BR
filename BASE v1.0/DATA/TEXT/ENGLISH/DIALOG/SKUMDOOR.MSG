@@ -1,0 +1,5 @@
+{100}{}{A porta do Skum Pitt está trancada.}
+{101}{}{Você consegue destrancar a porta.}
+{102}{}{Você mexe na porta, mas não consegue destrancá-la.}
+{103}{}{Você ouve algo estalar. Parece que a fechadura emperrou.}
+{104}{}{A porta não está trancada.}

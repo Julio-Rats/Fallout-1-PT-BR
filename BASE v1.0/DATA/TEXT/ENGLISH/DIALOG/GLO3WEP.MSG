@@ -1,0 +1,8 @@
+{100}{}{Esta parece ser a porta de um depósito de armas.}
+{101}{}{Você arromba a fechadura da porta.}
+{102}{}{Você não consegue arrombar a fechadura da porta.}
+{103}{}{Este item é inútil na porta.}
+{104}{}{A porta está trancada.}
+{105}{}{Você arromba a fechadura da porta.}
+{106}{}{Você não consegue arrombar a fechadura da porta.}
+{107}{}{Esta habilidade é inútil na porta.}

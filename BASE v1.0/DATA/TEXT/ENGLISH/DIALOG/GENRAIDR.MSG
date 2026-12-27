@@ -1,0 +1,41 @@
+{100}{}{O Saqueador tem medo demais de Garl para continuar falando com você.}
+{101}{}{Você vê um Saqueador durão do deserto.}
+{102}{}{É o Mão da Morte. Ele voltou!}
+{103}{}{Com licença, Mão da Morte. Desculpe incomodar.}
+{104}{}{Você voltou para matar o seu filho?}
+{105}{}{Aiiii! Um fantasma!}
+{106}{}{Os mortos voltaram a andar! O Mão da Morte retornou!}
+{107}{}{Prazer.}
+{108}{}{Oi.}
+{109}{}{Estou esperando Garl esmagar Shady Sands. Quero saquear alguma coisa.}
+{110}{}{Boas-vindas, amigo.}
+{111}{}{Que bom que você pôde voltar para uma visita.}
+{112}{}{A menos que queira confusão, é melhor guardar isso.}
+{113}{}{Quer festejar? Se não, guarde a arma.}
+{114}{}{Ah, você é durão, é?}
+{115}{}{Garl Mão da Morte ama os seus guerreiros. Guarde essa coisa e vá falar com ele.}
+{116}{}{Então você se acha durão, é? Mexa comigo e nós dois vamos descobrir.}
+{117}{}{Não vou com a sua cara.}
+{118}{}{Vá embora!}
+{119}{}{O que você quer?}
+{120}{}{Estou procurando uma mulher chamada Tandi. Você a viu?}
+{121}{}{Nada. Só dando uma olhada.}
+{122}{}{Hã?}
+{123}{}{Ah. Você deve estar procurando trabalho. Vá falar
+ com Garl na sala grande e nos deixe em paz.}
+{124}{}{Então faça isso em outro lugar.}
+{125}{}{Não. Eu não vi. Por que a pergunta?}
+{126}{}{Nada. É só uma pessoa amiga que estou procurando.}
+{127}{}{A cabeça dela está a prêmio. Se eu conseguir matá-la, ganho uma boa grana.}
+{128}{}{Você está mentindo. Onde ela está?}
+{129}{}{Ah, tá.}
+{130}{}{Sério? Como ela é?}
+{131}{}{Mais ou menos 1,80 m. Loira. É de Shady Sands.}
+{132}{}{É, ela está aqui. Está na casa grande. Sabe, se a gente contar para o Garl,
+ ele vai querer uma parte da recompensa. Talvez seja bom pensar nisso.}
+{133}{}{Você não parece falar sério. Acho que está tramando alguma coisa. E,
+ se estiver dizendo a verdade, fico com a recompensa só para mim.}
+{134}{}{Eu... eu não posso dizer mais nada, ou Garl me mata.}
+{135}{}{Vá se catar!}
+{136}{}{Não vou com a sua cara. É melhor sair de perto de mim.}
+{137}{}{O quê? Vá embora!}

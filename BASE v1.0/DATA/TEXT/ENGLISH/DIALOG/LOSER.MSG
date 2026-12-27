@@ -1,0 +1,8 @@
+{100}{}{Tem comida?}
+{101}{}{Puxa, que fome. Eu queria uns hambúrgueres de brahmin.}
+{102}{}{Por favor, senhor, me dê um pouco de comida.}
+{103}{}{Por favor, senhora, me dê um pouco de comida.}
+{104}{}{Eu queria tanto achar um pouco de comida por aqui.}
+{105}{}{Estou morrendo de fome!}
+{106}{}{Trabalho em troca de comida.}
+{107}{}{Comiiiida... me dê comida agora!}

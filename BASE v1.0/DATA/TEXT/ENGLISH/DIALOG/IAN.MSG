@@ -1,0 +1,286 @@
+{100}{}{Você vê um homem baixo e atarracado.}
+{101}{}{Não gostamos de gente da sua laia por aqui.}
+{102}{}{Olá, estranho. Você parece novo
+ por aqui. Qual é o seu nome?}
+{103}{}{Meu nome não importa.}
+{104}{}{Eu sou }
+{105}{}{.}
+{106}{}{Urgh?}
+{107}{}{Bom, então você também não.}
+{108}{}{Prazer em conhecer. Eu sou o Ian.}
+{109}{}{O que você faz aqui?}
+{110}{}{Eu gostaria de saber mais sobre este lugar. Pode me ajudar?}
+{111}{}{Desculpe, mas não tenho tempo a perder com imbecis.}
+{112}{}{Eu era guarda dos mercadores do Hub. Mas levei um tiro num
+ ataque de bandidos. Tenho ficado aqui, já que o povo ajudou
+ na minha recuperação. Mesmo assim, o que sei do mundo lá
+ fora e a minha experiência me tornam útil por aqui. Agora
+ Shady Sands é o meu lar. De vez em quando até visito Junktown
+ ou o Hub para fazer algum comércio, já que sou a única
+ pessoa daqui que realmente já saiu da cidade.}
+{113}{}{Você vê Ian.}
+{114}{}{Lamento pelo seu ferimento.}
+{115}{}{Onde ficam esse Hub e Junktown?}
+{116}{}{Pode me falar sobre os bandidos?}
+{117}{}{Shady Sands é uma comunidade pequena, mas autossuficiente.
+ O único problema aqui são os bandidos e os Radscorpions.}
+{118}{}{Por que os Radscorpions são um problema?}
+{119}{}{Há muitos bandidos?}
+{120}{}{Há vários. Eles vêm de grupos diferentes. Roubam a nossa
+ comida e às vezes atiram em algumas pessoas. Seth organizou
+ os guardas para ajudar a repelir os ataques.}
+{121}{}{Pode me falar sobre Seth?}
+{122}{}{Há grupos diferentes? Quais são?}
+{123}{}{Os Radscorpions são muito perigosos. Eles têm um
+ ferrão venenoso na cauda e são muito rápidos.
+ Aradesh anda procurando um jeito de se livrar deles.
+ Se tiver coragem, fale com Aradesh sobre eles.}
+{124}{}{Obrigado. Está sarando bem, graças ao Razlo.}
+{125}{}{Seth é um guerreiro muito corajoso. De vez
+ em quando ele vai às cavernas dos Radscorpions
+ e mata alguns, mas eles sempre acabam voltando.
+ São demais para ele enfrentar.}
+{126}{}{Os Radscorpions são mesmo tão perigosos?}
+{127}{}{Em que posso ajudar?}
+{128}{}{São três grupos: os Khans, os Vipers
+ e os Jackals. Eles praticamente se
+ odeiam, mas todos atacam Shady Sands.}
+{129}{}{Fale mais sobre Shady Sands.}
+{130}{}{Ele tem a postura confiante e tranquila de um lutador experiente.}
+# TRANSLATION NOTE
+# The player-character's name is inserted by the code in between lines 131 and 132.
+{131}{}{Então, }
+{132}{}{, o que posso fazer por você?}
+{133}{}{Fale dos saqueadores.}
+{134}{}{Fale dos Radscorpions.}
+{135}{}{Fale de Shady Sands.}
+{136}{}{Fale de Seth.}
+{137}{}{Pode me explicar como chegar ao Hub e a Junktown?}
+{138}{}{Nada, obrigado(a).}
+{139}{}{O Hub é um grande centro de comércio bem ao sul de Shady Sands. É comandado por vários
+ grupos de mercadores com caravanas: os Mercadores de Água, a Caravana Carmesim e a
+ Far Go Traders. Junktown fica um pouco ao sul e um bom trecho a oeste. É menor, mas
+ ainda é um bom lugar para parar e beber alguma coisa. Quem cuida de lá é um sujeito
+ chamado Killian Darkwater, que é o lojista, o xerife e o prefeito do lugar.}
+{140}{}{Obrigado(a).}
+{141}{}{Posso não ser mais um grande lutador, mas ainda
+ sou bom o bastante para vencer gente como você!}
+# TRANSLATION NOTE
+# The player-character's name is inserted by the code in between lines 142 and 143.
+{142}{}{O que posso fazer por você, }
+{143}{}{?}
+{144}{}{Hmm. Nada. Deixa pra lá, Ian.}
+{145}{}{Você já pode ir.}
+{146}{}{Pode me explicar como chegar ao Hub e a Junktown?}
+{147}{}{Bom, já que você pede, tudo bem. A gente se vê.}
+{148}{}{Não, obrigado. Precisam de mim aqui.}
+{149}{}{Pode me dar uma ajuda? A sua experiência seria útil.}
+{150}{}{Vamos lá. Vai ser bom voltar à ação!}
+{151}{}{Esta é a loja do Killian, um armazém geral. Killian
+ é um bom homem, e eles têm bastante estoque.}
+{152}{}{O cassino do Gizmo. Um antro de jogatina e atividades
+ do submundo. Cuidado; dizem que os jogos são viciados.}
+{153}{}{Este lugar me dá arrepios.}
+{154}{}{Que diabos aconteceu aqui?}
+{155}{}{Vai ser um osso duro de roer.}
+{156}{}{Hmm. Oferta tentadora, já que este lugar fica chato. Vamos fazer
+ assim. Preço de tabela. 100 tampinhas, e negócio fechado.}
+{157}{}{Fechado.}
+{158}{}{Não, valeu.}
+{159}{}{Que tal uma parte dos lucros em vez disso?}
+{160}{}{Tudo bem, eu ajudo em troca da minha parte do saque.}
+{161}{}{Não, acho que não. Volte quando tiver umas tampinhas.}
+{162}{}{Esta é a Loja de Armas. É da Beth. Ela é
+ boa de armas, mas melhor ainda de fofoca.}
+{163}{}{As armas do Jake. Preços altos, mas armas muito boas.}
+{164}{}{O escritório dos Mercadores de Água. São eles que mandam e desmandam
+ no Hub, já que fornecem a água que mantém tudo funcionando.}
+{165}{}{Esta é a Caravana Carmesim. Já trabalhei para
+ eles. Fazem muitos serviços de alto risco.}
+{166}{}{A Far Go Traders, comandada pelo Butch Harris. Ele nãopão
+ épé muipuitopo espesperpertopo, se é que você me entende.}
+{167}{}{Ah, o Falcão Maltês é que é o lugar certo.
+ Boa música, boa bebida e boa companhia.}
+{168}{}{Mas que filho da mãe mais feio!}
+{169}{}{Você ganha 100 pontos de experiência por convencer Ian a participar da sua missão.}
+{170}{}{Já ouvi falar de alguns destes lugares, mas nunca tinha entrado
+ num. Parece bonito e limpo... limpo até demais para o meu gosto.}
+{171}{}{Não que você tenha me perguntado, mas esse homem
+ precisa lhe dar um pouco de espaço para respirar.}
+{172}{}{Sabe, essa mulher não conseguiria conduzir nem um tango, quanto mais uma revolução.}
+{173}{}{Com que armas você é bom?}
+{174}{}{Atiro bem com quase qualquer tipo de pistola e também
+ sei usar submetralhadora. E sei manejar uma faca.}
+
+#
+# Translation note
+# The following line is directed at Katja, a female scavenger, not at the player.
+# Ian is noting that he thinks that the Boneyard was a worse place than the
+# mutants' military base.
+#
+
+{175}{}{Achei que o Boneyard fosse pior.}
+
+
+{200}{}{Saque a sua melhor arma na próxima vez que entrarmos em combate.}
+{201}{}{Pode deixar.}
+{202}{}{Posso fazer alguma coisa por você antes de ir?}
+{203}{}{Hum, pode. Acho que a gente devia continuar junto, no fim das contas.}
+{204}{}{Ahn, não. Valeu.}
+
+#
+# Ian tell-me-abouts
+#
+
+{1000}{}{Agua}
+{1001}{}{Guerra}
+{1002}{}{Shady}
+{1003}{}{Junktown}
+{1004}{}{Hub}
+{1005}{}{Saqueadores}
+{1006}{}{Caravanas}
+{1007}{}{Chip}
+{1008}{}{Sands}
+{1009}{}{Seguidores}
+{1010}{}{Catedral}
+{1011}{}{Garl}
+{1012}{}{Mestre}
+{1013}{}{Unidade}
+{1014}{}{Set}
+{1015}{}{Bacia}
+{1016}{}{Necropolis}
+{1017}{}{Salao}
+{1018}{}{Biblioteca}
+{1019}{}{Supervisor}
+{1020}{}{Medico}
+{1021}{}{Cura}
+{1022}{}{Vault}
+{1023}{}{Vault-13}
+{1024}{}{Vault13}
+{1025}{}{Killian}
+{1026}{}{Gizmo}
+{1027}{}{Boneyard}
+{1028}{}{Cassino}
+{1029}{}{Loja}
+{1030}{}{Deathclaw}
+{1031}{}{Exodo}
+{1032}{}{Iniciados}
+{1033}{}{Paladinos}
+{1034}{}{Escribas}
+{1035}{}{Filhos}
+{1036}{}{Irmandade}
+{1037}{}{Tanques}
+{1038}{}{Militar}
+{1039}{}{Base}
+{1041}{}{Apocalipse}
+{1042}{}{Mutantes}
+{1043}{}{Morpheus}
+{1044}{}{Khans}
+{1045}{}{Tandi}
+{1046}{}{Alya}
+{1047}{}{Diana}
+{1048}{}{Gwen}
+{1049}{}{Petrox}
+{1050}{}{Tolya}
+{1051}{}{Bebida}
+{1052}{}{Drogas}
+{1053}{}{Seth}
+{1054}{}{Aradesh}
+{1055}{}{Razlo}
+{1056}{}{Zimmerman}
+{1057}{}{Reguladores}
+{1058}{}{Scavs}
+{1059}{}{Blades}
+{1060}{}{Nicole}
+{1061}{}{Tenente}
+{1062}{}{Psiquicos}
+{1063}{}{Experimentos}
+{1064}{}{Policia}
+{1065}{}{Mercadores}
+
+{1100}{}{Não faço ideia do que seja um Chip de Água. Desculpe, amigo.}
+{1101}{}{Aconteceu há algumas décadas. Basicamente, um monte
+ de países ficou meio nervoso, e tudo fez BUM!}
+{1102}{}{Um vilarejo pequeno e pacífico. Deve ser a
+ comunidade mais promissora da terra devastada.}
+{1103}{}{Uma cidade de tamanho médio feita de sucata, sob o comando de um
+ xerife chamado Killian. Fica a poucos dias a sudoeste de Shady Sands.}
+{1104}{}{O Hub é o maior centro de comércio do Novo Oeste. Quem manda lá é principalmente
+ um grupo chamado Mercadores de Água, mas há outros comerciantes também. É uma
+ cidade próspera, mas há muita briga política entre os comerciantes.}
+{1105}{}{Há vários grupos diferentes de saqueadores por aí.
+ O mais organizado se chama Khans; eles parecem achar
+ que podem conquistar o mundo ou coisa assim.}
+{1106}{}{A maioria das caravanas vem do Hub. Elas viajam por toda parte. Trabalhei
+ para um grupo chamado Caravana Carmesim antes do meu infeliz ferimento.}
+{1107}{}{Não faço ideia do que seja um Chip de Água. Desculpe, amigo.}
+{1108}{}{Um vilarejo pequeno e pacífico. Deve ser a
+ comunidade mais promissora da terra devastada.}
+{1109}{}{Desculpe, amigo. Não sei muita coisa.}
+{1110}{}{Desculpe, amigo. Não sei muita coisa.}
+{1111}{}{Garl é um idiota que acha que pode dominar o mundo
+ com aqueles saqueadores de meia-tigela. É, tá bom.}
+{1112}{}{Desculpe, amigo. Não sei muita coisa.}
+{1113}{}{Desculpe, amigo. Não sei muita coisa.}
+{1114}{}{Desculpe, amigo. Não sei muita coisa.}
+{1115}{}{Desculpe, amigo. Não sei muita coisa.}
+{1116}{}{Não é aquela cidade mítica dos mortos?}
+{1117}{}{Desculpe, amigo. Não sei muita coisa.}
+{1118}{}{Desculpe, amigo. Não sei muita coisa.}
+{1119}{}{Desculpe, amigo. Não sei muita coisa.}
+{1120}{}{Razlo é um ótimo médico. Procure por ele se estiver ferido.}
+{1121}{}{Razlo é muito bom em curar as pessoas,
+ e o suco de junja dele vale a pena!}
+{1122}{}{Desculpe, amigo. Não sei muita coisa.}
+{1123}{}{Desculpe, amigo. Não sei muita coisa.}
+{1124}{}{Desculpe, amigo. Não sei muita coisa.}
+{1125}{}{Killian é o prefeito de Junktown. Também tem uma loja lá. É um
+ sujeito decente. Nunca trabalhei para ele, mas parece boa gente.}
+{1126}{}{Gizmo tem um cassino em Junktown. Mas ouvi dizer que é viciado.}
+{1127}{}{Desculpe, amigo. Não sei muita coisa.}
+{1128}{}{O cassino é o grande projeto do Gizmo em Junktown. Atrai
+ muitos turistas e dinheiro, mas traz problemas junto.}
+{1129}{}{Killian tem um bom armazém geral em Junktown.}
+{1130}{}{Desculpe, amigo. Não sei muita coisa.}
+{1131}{}{Desculpe, amigo. Não sei muita coisa.}
+{1132}{}{Desculpe, amigo. Não sei muita coisa.}
+{1133}{}{Desculpe, amigo. Não sei muita coisa.}
+{1134}{}{Desculpe, amigo. Não sei muita coisa.}
+{1135}{}{É, tem umas crianças em Shady Sands. E daí? Nenhuma é minha.}
+{1136}{}{Desculpe, amigo. Não sei muita coisa.}
+{1137}{}{Desculpe, amigo. Não sei muita coisa.}
+{1138}{}{Desculpe, amigo. Não sei muita coisa.}
+{1139}{}{Desculpe, amigo. Não sei muita coisa.}
+{1141}{}{Sabe, sempre vamos ter guerra. Só que
+ a próxima vai ser lutada com paus.}
+{1142}{}{Vi umas coisas esquisitas quando protegia caravanas para o Hub.
+ Coiotes, louva-a-deus e escorpiões mutantes, coisas assim.}
+{1143}{}{Desculpe, amigo. Não sei muita coisa.}
+{1144}{}{São um grupo lamentável de saqueadores que atacam Shady Sands
+ e acham que vão dominar o mundo ou alguma besteira dessas.}
+{1145}{}{É a filha de Aradesh. É um doce de pessoa,
+ mas tem alguém me esperando em casa.}
+{1146}{}{Desculpe, amigo. Não sei muita coisa.}
+{1147}{}{Desculpe, amigo. Não sei muita coisa.}
+{1148}{}{Desculpe, amigo. Não sei muita coisa.}
+{1149}{}{Desculpe, amigo. Não sei muita coisa.}
+{1150}{}{Desculpe, amigo. Não sei muita coisa.}
+{1151}{}{Tem cerveja?}
+{1152}{}{Usei um pouco de Psycho uma vez, num ataque a uma caravana. Fiquei todo agitado. Estranho.}
+{1153}{}{Seth é o capitão dos guardas. Cá entre nós, ele não conseguiria
+ proteger uma fruta nem se ela estivesse pregada na perna dele.}
+{1154}{}{Aradesh é o líder de Shady Sands. Um homem
+ bondoso e paciente, embora seja meio pirado.}
+{1155}{}{Ei, se precisar de ajuda, o homem é o Razlo. Ele é um ótimo médico.}
+{1156}{}{Desculpe, amigo. Não sei muita coisa.}
+{1157}{}{Desculpe, amigo. Não sei muita coisa.}
+{1158}{}{Desculpe, amigo. Não sei muita coisa.}
+{1159}{}{Desculpe, amigo. Não sei muita coisa.}
+{1160}{}{Desculpe, amigo. Não sei muita coisa.}
+{1161}{}{Desculpe, amigo. Não sei muita coisa.}
+{1162}{}{Sei lá. Acho que tem alguma coisa aí,
+ sim, mas não há provas suficientes.}
+{1163}{}{Desculpe, amigo. Não sei muita coisa.}
+{1164}{}{Desculpe, amigo. Não sei muita coisa.}
+{1165}{}{Alguns mercadores vêm do Hub para
+ negociar com Junktown. É tudo o que sei.}

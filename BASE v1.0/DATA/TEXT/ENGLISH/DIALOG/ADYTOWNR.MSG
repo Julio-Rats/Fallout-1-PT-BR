@@ -1,20 +1,20 @@
-{100}{}{Você vê um habitante de Adytum.}
-{101}{}{Parece chuva... como sempre.}
-{102}{}{Lamento, tenho que ir. Tenho trabalho pra fazer.}
-{103}{}{Nós não recebemos muitos forasteiros por aqui.}
+{100}{}{Você vê um habitante de Adytown.}
+{101}{}{Parece que vai chover... como sempre.}
+{102}{}{Desculpe, preciso ir. Tenho trabalho a fazer.}
+{103}{}{Não recebemos muita gente de fora por aqui.}
 {104}{}{Tenho que voltar ao trabalho.}
-{105}{}{Eu voltaria para o Hub, se eu fosse você.}
-{106}{}{Bom dia... se é que se pode chamar assim.}
-{107}{}{Sim... tanto faz.}
-{108}{}{Sem tempo para falar.}
+{105}{}{Se eu fosse você, voltaria para o Hub.}
+{106}{}{Bom dia... se é que dá para chamar isto de bom.}
+{107}{}{É... tanto faz.}
+{108}{}{Não tenho tempo para conversar.}
 {109}{}{Não posso falar agora.}
-{110}{}{Espero que a chuva não esteja brilhando como ontem.}
-{111}{}{Parece que nós vamos estar com pouca comida de novo.}
-{112}{}{Eu espero que as caravanas passem novamente em breve.}
-{113}{}{Nós temos uma chance de conseguir agora.}
-{114}{}{Adytum será a cidade que nós queremos que ela seja.}
-{115}{}{Obrigado a você pela sua ajuda.}
-{116}{}{Obrigado a você por nos livrar dos Reguladores.}
-{117}{}{Obrigado a você pela nossa liberdade.}
-{118}{}{É bom que ver que os Reguladores se foram.}
-{119}{}{Bem-vindo a Nova Adytum.}
+{110}{}{Tomara que a chuva não esteja brilhando como ontem.}
+{111}{}{Parece que vai faltar comida de novo.}
+{112}{}{Espero que as caravanas passem de novo logo.}
+{113}{}{Agora temos uma chance de dar certo.}
+{114}{}{Adytum vai ser a cidade que nós queremos.}
+{115}{}{Obrigado(a) pela sua ajuda.}
+{116}{}{Obrigado(a) por nos livrar dos Reguladores.}
+{117}{}{Obrigado(a) pela nossa liberdade.}
+{118}{}{Que bom que os Reguladores se foram.}
+{119}{}{Boas-vindas à Nova Adytum.}

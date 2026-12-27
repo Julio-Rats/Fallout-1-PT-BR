@@ -1,0 +1,8 @@
+{100}{}{Você vê um prisioneiro.}
+{101}{}{Eu não matei ninguém!}
+{102}{}{Sou inocente!}
+{103}{}{Tá olhando o quê?}
+{104}{}{Eu só peguei emprestado. Juro!}
+{105}{}{Cadê o meu pão e a minha água?}
+{106}{}{Armaram para mim!}
+{107}{}{Ninguém sabe o quanto eu já sofri...}

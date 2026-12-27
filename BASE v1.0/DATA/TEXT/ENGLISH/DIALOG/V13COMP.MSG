@@ -1,0 +1,5 @@
+{100}{}{Você usa o computador da porta. O computador não reconhece o seu código de acesso.}
+{101}{}{Você usa o computador da porta. Um alto-falante ganha vida com um estalo.}
+{102}{}{Desculpe, mas não podemos deixar você entrar agora.
+ Ahn, problemas técnicos. Tente de novo mais tarde.}
+{103}{}{Você vê o computador da porta de entrada da Vault-13.}

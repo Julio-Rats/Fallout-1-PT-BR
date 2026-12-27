@@ -1,0 +1,4 @@
+{100}{}{É algum tipo de criatura supermutante
+ enorme! E ela tem uma arma muito grande!}
+{101}{}{Levar ele para Harry. Ele saber o que fazer.}
+{102}{}{Nós dever levar ela para Harry. Ele ter planos para todas as mulheres.}

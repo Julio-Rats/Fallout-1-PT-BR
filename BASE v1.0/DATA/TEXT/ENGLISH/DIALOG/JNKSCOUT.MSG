@@ -1,0 +1,11 @@
+{100}{}{Você vê um viajante.}
+{101}{}{O que você quer, estranho?}
+{102}{}{Quem é você?}
+{103}{}{O que você está fazendo aqui fora?}
+{104}{}{Onde fica a cidade mais próxima?}
+{105}{}{Nada, obrigado(a).}
+{106}{}{Ahn...}
+{107}{}{Sou batedor.}
+{108}{}{Estou de olho em saqueadores e monstros.}
+{109}{}{Seria Junktown. Não fica longe daqui.}
+{110}{}{Você vê um guarda de Junktown.}

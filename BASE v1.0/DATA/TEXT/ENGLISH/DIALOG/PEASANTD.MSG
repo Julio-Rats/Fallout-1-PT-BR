@@ -1,0 +1,13 @@
+{100}{}{Você vê um camponês.}
+{101}{}{Ah, tá, o grandalhão fugindo de um cachorro assustador.
+ Phil, você mostrou mesmo pra ele. É, mostrou, sim.}
+{102}{}{Que cê tá fazendo, Phil? Tá
+ conferindo a sola desses tênis, né?}
+{103}{}{Cara, esse cachorro parece faminto.
+ Está doido para comer você vivo, Phil.}
+{104}{}{Isso não é meio exagerado para um
+ pobre animal indefeso, não acha?}
+{105}{}{Que belo cachorrinho você tem aí.}
+{106}{}{Com certeza o Phil ficaria grato se
+ você se livrasse do cachorro dele.}
+{107}{}{Obrigado por cuidar daquele cachorro.}

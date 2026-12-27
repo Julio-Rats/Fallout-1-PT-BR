@@ -1,0 +1,18 @@
+{100}{}{Você vê um cofre trancado.}
+{101}{}{Você vê um cofre destrancado.}
+{102}{}{O cofre está trancado.}
+{103}{}{Ao abrir o cofre, você detectou e desarmou uma armadilha.}
+{104}{}{Ao abrir o cofre, você detectou uma armadilha, mas a disparou sem querer.}
+{105}{}{Ao abrir o cofre, você detectou uma armadilha, mas não conseguiu desarmá-la.}
+{106}{}{O cofre já está destrancado.}
+{107}{}{Você conseguiu destrancar o cofre.}
+{108}{}{As suas várias tentativas de destrancar o cofre dispararam uma armadilha.}
+{109}{}{Você não conseguiu destrancar o cofre, e a fechadura emperrou.}
+{110}{}{Você não conseguiu destrancar o cofre.}
+{111}{}{Você encontra uma armadilha no cofre e consegue desarmá-la.}
+{112}{}{Você encontra uma armadilha no cofre.}
+{113}{}{Ao procurar armadilhas no cofre, você dispara uma sem querer.}
+{114}{}{Você não encontra nada ao procurar armadilhas no cofre.}
+{115}{}{Você conseguiu desarmar a armadilha.}
+{116}{}{Você disparou a armadilha sem querer.}
+{117}{}{Você não conseguiu desarmar a armadilha.}

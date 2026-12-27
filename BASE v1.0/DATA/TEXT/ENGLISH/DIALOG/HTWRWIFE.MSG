@@ -1,0 +1,7 @@
+{100}{}{Você vê a Esposa de Hightower.}
+{101}{}{Ah, olá. Você deve ser um dos sócios do meu marido.}
+{102}{}{Olá de novo.}
+{103}{}{Meu Deus!!! Tem alguém na casa!!!}
+{104}{}{Leve o que quiser! Mas vá embora!}
+{105}{}{Como você entrou?!?}
+{106}{}{Guardas!!! Socorro!!!}

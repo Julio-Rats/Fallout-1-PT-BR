@@ -1,0 +1,5 @@
+{100}{}{Você chegou na hora certa, amigo. Desejo uma viagem segura.}
+{101}{}{Precisamos da sua ajuda!}
+{102}{}{Vou matar você!}
+{103}{}{Me deixe em paz!}
+{104}{}{Protejam a caravana!}

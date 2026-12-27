@@ -1,0 +1,4 @@
+{100}{}{O armário está trancado.}
+{101}{}{Você quebrou as suas gazuas.}
+{102}{}{Você destranca o armário.}
+{103}{}{Você não consegue destrancar o armário.}

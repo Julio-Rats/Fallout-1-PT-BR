@@ -1,0 +1,13 @@
+{100}{}{O armário está trancado.}
+{101}{}{Você percebe uma armadilha no armário e a desarma.}
+{102}{}{Você percebe uma armadilha no armário, mas não consegue desarmá-la.}
+{103}{}{Você percebe uma armadilha no armário e a dispara sem querer!}
+{104}{}{Você desarma a armadilha.}
+{105}{}{Você não consegue desarmar a armadilha.}
+{106}{}{Você dispara a armadilha sem querer!}
+{107}{}{Você destranca o armário.}
+{108}{}{Você não consegue abrir a fechadura do armário.}
+{109}{}{O armário já está destrancado.}
+{110}{}{Ao mexer na fechadura, você trava os
+ pinos. Agora não há como abri-la.}
+{111}{}{Você nota que há um explosivo caseiro no armário.}

@@ -1,0 +1,31 @@
+{100}{}{Você vê Shark.}
+{101}{}{Você vê um homem de dentes limados.}
+{102}{}{Sua vadia!}
+{103}{}{Ei, carne fresca! E aí, o que te traz ao nosso território,
+ camarada? Veio se divertir um pouco? Às suas custas, claro.}
+{104}{}{Na verdade, vim chutar traseiros e mascar chiclete... o resto você adivinha.}
+{105}{}{O que vocês fazem para se divertir por aqui?}
+{106}{}{Ahn, eu já estava de saída. Tchau.}
+{107}{}{Só passei para tomar uma bebida e ter um pouco de... diversão.}
+{108}{}{Glopf!}
+{109}{}{A gente bate em gente metida que nem você!}
+{110}{}{Não tão depressa! Ninguém entra assim no nosso lugar sem pagar o imposto da dor. }
+{111}{}{Acho que você serve. Rapazes, peguem ela.}
+{112}{}{Deixa eu te apresentar o cobrador de impostos. Ele se chama Sr. Marreta!}
+{113}{}{Acho que não!}
+{114}{}{Bom, pra diversão de hoje à noite, a gente decidiu quebrar este lugar todo!
+ Heh. Pegue o que conseguir carregar, e vamos ver o sangue correr, hein?}
+{115}{}{Acho que só vou pegar uma cerveja.}
+{116}{}{Quebrar e pegar? Tô dentro!}
+{117}{}{Hoje não, estou com dor de cabeça.}
+{118}{}{Nah, prefiro comer alguma coisa... tubarão grelhado, talvez!}
+{119}{}{Ah, seu fracassado. Volta correndo pra mamãe.}
+{120}{}{Você de novo? Nossa, tem gente que não aprende mesmo!}
+{121}{}{Só passei para uma bebida rápida.}
+{122}{}{Já estou de saída, deixa pra lá.}
+{123}{}{Glorpf!}
+{124}{}{Nada mau. Acho que também vou tomar uma. Claro, uma
+ cerveja sempre tem que descer com um pouco de sangue!}
+{125}{}{Achei que a esta altura você já teria entendido que é pra cair fora.
+ Acho que me enganei. Bom, pelo menos vai ser divertido bater em você!}
+{126}{}{A gente volta, velho. Isto ainda não acabou.}

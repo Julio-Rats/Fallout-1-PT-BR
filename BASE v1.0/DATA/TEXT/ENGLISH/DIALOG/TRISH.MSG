@@ -1,0 +1,92 @@
+{100}{}{Você vê Trish, garçonete do Skum Pitt.}
+{101}{}{Que diabos você está fazendo no meu quarto?}
+{102}{}{Gug!}
+{103}{}{Opa, desculpe. Achei que este fosse o meu quarto.}
+{104}{}{Desculpe. Tchau.}
+{105}{}{De jeito nenhum! Não curto isso! Vá falar com a Sinthia, no fim
+ do corredor. Ela pode estar livre, mas nunca sai de graça.}
+{106}{}{É, tá bom. Tanto faz. Este é o meu quarto. Dá o fora.}
+{107}{}{Que diabos você está fazendo no meu quarto?}
+{108}{}{Grub!}
+{109}{}{Opa, desculpe. Achei que este fosse o meu quarto.}
+{110}{}{Você conhece um cara chamado Saul?}
+{111}{}{Eu achava que sim. Agora, já não tenho tanta certeza.}
+{112}{}{Ele gosta muito de você.}
+{113}{}{Acho que você devia dar o fora nele.}
+{114}{}{É o que ele diz. Se gostasse, não faria o que está fazendo.}
+{115}{}{O que é isso?}
+{116}{}{O boxe, né?}
+{117}{}{Claro que você diria isso. Você quer o lugar dele, né?}
+{118}{}{Nah. Você é magrela demais.}
+{119}{}{Claro.}
+{120}{}{Só me deixe em paz.}
+{121}{}{Talvez você tenha razão. Talvez eu precise
+ entender o que ele faz e deixar por isso mesmo.}
+{122}{}{As lutas dele, claro. Eu não entendo.}
+{123}{}{É coisa de homem.}
+{124}{}{É claro que não, querida.}
+{125}{}{É claro que é o boxe. Ele é um cara muito legal,
+ mas precisa largar isso antes que acabe morto.}
+{126}{}{Talvez seja isso que ele queira fazer.}
+{127}{}{Ei, eu conheci você no Skum Pitt. Que diabos está fazendo no meu quarto?}
+{128}{}{Plato}
+{129}{}{Eu queria ver você mais de perto.}
+{130}{}{Eu queria umas informações, e não queria
+ perguntar na frente daquele barman.}
+{131}{}{Me deixa em paz, seu fracassado. A Sinthia pode ser
+ o seu tipo de mulher, mas eu com certeza não sou.}
+{132}{}{É melhor me deixar em paz. Eu realmente não quero falar com você.}
+{133}{}{Desculpe incomodar.}
+{134}{}{Saia do meu quarto!}
+{135}{}{Vou chamar a Marcelles, e ela vai te dar uma surra.}
+{136}{}{O meu namorado acabaria com você.}
+{137}{}{Olha, este é o meu quarto. Por favor, saia.}
+{138}{}{Obrigada por ajudar com o Saul. Ele é um cara muito bacana.}
+{139}{}{Você fez o meu namorado morrer. Eu devia te odiar, mas sabia que isso
+ ia acontecer mais cedo ou mais tarde. Por favor, me deixe em paz.}
+{140}{}{Ei, obrigada por me ajudar quando aqueles Skulz me atacaram.
+ Hoje em dia não há muita gente disposta a fazer isso.}
+{141}{}{Hnnn.}
+{142}{}{De nada. A gente se vê por aí.}
+{143}{}{De nada. Posso fazer umas perguntas?}
+{144}{}{Acho que sim.}
+{145}{}{Quem é o dono do bar?}
+{146}{}{Quem é Gizmo?}
+{147}{}{Por que você gritou o nome do Saul?}
+{148}{}{Obrigado(a), tchau.}
+{149}{}{O Neal é o dono do bar. É um cara legal, sempre me
+ tratou bem. A gente namorava, mas ele ficou sério
+ demais pro meu gosto. Não quero ficar viúva.}
+{150}{}{Ah! Saul, cadê você?!?}
+{151}{}{Zzzz}
+{152}{}{Desculpe, estamos fechados. Volte mais tarde.}
+{153}{}{Nada, obrigado(a).}
+{154}{}{O Gizmo administra o Cassino. Ele queria ficar
+ com o bar do Neal, mas o Neal não quer vender.}
+{155}{}{ O Killian e o Gizmo não se gostam. Um deles vai ter que
+ ir embora da cidade ou acabar enterrado debaixo dela.}
+{156}{}{Boas-vindas ao Skum Pitt. Posso trazer uma bebida?}
+{157}{}{Sim, o que vocês têm?}
+{158}{}{O Saul é o meu namorado. Ele é muito bom pra mim.}
+{159}{}{Na verdade, posso fazer umas perguntas?}
+{160}{}{Não, na verdade, não pode. Se não vai
+ pedir uma bebida, veio ao lugar errado.}
+{161}{}{O que vai querer?}
+{162}{}{O Gizmo, bom, o Gizmo pretende ficar com o bar. E, se o Neal
+ não vender, aposto que vão acontecer umas coisas ruins.}
+{163}{}{Um dia, algum marginal vai matar o Neal por uma porcaria
+ de copo d'água ou alguma idiotice dessas. Caso não tenha
+ notado, cuidar de um bar é trabalho duro hoje em dia.}
+{164}{}{Nuka-Cola, 3 tampinhas.}
+{165}{}{Cerveja, 5 tampinhas.}
+{166}{}{Bebida forte, 20 tampinhas.}
+{167}{}{Você vê uma garçonete.}
+{168}{}{Mesmo assim, trabalhar para o Gizmo vai acabar matando ele.}
+{169}{}{Não, mas você não pode mudá-lo, e ele não pode mudar você. Se
+ não gosta do que ele faz, então devia procurar outra pessoa.}
+{170}{}{Hnnngh! Hoo!}
+{171}{}{Desculpe, parece que você já está meio alto.}
+{172}{}{Você ganha 300 pontos de experiência por
+ ajudar a derrotar os Skulz na briga do bar.}
+{173}{}{Você ganha 250 pontos de experiência por salvar o relacionamento de Saul e Trish.}
+{174}{}{Aqui está. Aproveite.}

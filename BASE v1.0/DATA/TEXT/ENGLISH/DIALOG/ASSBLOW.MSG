@@ -1,87 +1,87 @@
 {100}{}{Kalnor, um guarda de Junktown.}
-{101}{}{Melhor você tomar cuidado por aqui.}
-{102}{}{Esta não é uma boa cidade para se entrar em problemas.}
-{103}{}{Comporte-se e nós não teremos que ser desagradáveis com você.}
-{104}{}{Você está bem.}
-{105}{}{Continue com o bom trabalho.}
-{106}{}{Dia bacana, não e?}
-{107}{}{Esta é Junktown. Um bom lugar para se viver, contanto que você
- fique do nosso lado bom.}
-{108}{}{Cuidado com o Gizmo e seus capangas.}
+{101}{}{É melhor você tomar cuidado por aqui.}
+{102}{}{Esta não é uma boa cidade para se meter em encrenca.}
+{103}{}{Comporte-se, e não precisaremos ser desagradáveis.}
+{104}{}{Você é gente boa.}
+{105}{}{Continue assim.}
+{106}{}{Belo dia, não é?}
+{107}{}{Esta é Junktown. É um bom lugar para viver,
+ desde que você não pise no nosso calo.}
+{108}{}{Cuidado com Gizmo e os capangas dele.}
 {109}{}{Eu gosto do meu chefe.}
-{110}{}{É melhor você guardar isso. Junktown é um lugar amigável, amigo, e nós
- queremos mantê-lá assim.}
-{111}{}{Guardar o que?}
-{112}{}{Não me diga o que fazer, garoto perdedor.}
-{113}{}{Me parece justo. A propósito, qual é a lei local a respeito das armas?}
-{114}{}{Um.. bem...}
-{115}{}{Suas armas, idiota. Killian não vai tirar ela de suas mãos, mas é melhor você
- mantê-las em seu coldre.}
-{116}{}{Ahh, lamento.}
-{117}{}{De jeito nenhum! Não vou abandonar meus atiradores por ninguém!}
-{118}{}{É melhor você se comportar, pois é a lei, e eu a cumpro.
- Guarde sua arma. Não a saque a menos que seja em legítima defesa e
- você não terá problemas com nós, guardas. Desobedeça à lei e nós
- o devolveremos ao deserto sem lei ? vivo ou morto.}
-{119}{}{Com certeza, já que você me esclareceu as ideias desse jeito.}
-{120}{}{Foda-se as suas leis!}
-{121}{}{Bom, por mim tudo bem. Mas é melhor você ter cuidado.}
-{122}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, exceto em legítima defesa. Se
- você começar uma briga, a culpa é sua. Fora isso, você tem o direito
- de andar armado. Só não saque uma faca ou arma sem justa causa.
- Tenha um bom dia.}
-{123}{}{Ei, você aí, nada de armas! E não me importa se sua mãe te deixou cair
- de cabeça quando você era criança. Nada de armas.}
-{124}{}{Ei, você aí! O que está fazendo se esgueirando por aí?}
+{110}{}{É melhor guardar isso. Junktown é um lugar amigável,
+ meu amigo, e queremos que continue assim.}
+{111}{}{Guardar o quê?}
+{112}{}{Não me diga o que fazer, seu fracassado.}
+{113}{}{Parece justo. Aliás, qual é a lei local sobre armas?}
+{114}{}{Ih, ferrou.}
+{115}{}{A sua arma, idiota. Killian não vai tomar suas armas,
+ mas é melhor mesmo que elas fiquem no coldre.}
+{116}{}{Ah, desculpe.}
+{117}{}{Nem pensar! Não largo meus berros por ninguém!}
+{118}{}{É melhor se comportar, porque é a lei, e quem faz a lei ser cumprida
+ sou eu. Guarde a arma. Só a saque em legítima defesa, e você não
+ terá problemas com os guardas. Desobedeça à lei, e nós mandaremos
+ você de volta para o deserto sem lei... vivo ou morto.}
+{119}{}{Claro, já que você pediu com jeitinho.}
+{120}{}{Enfie essas leis!}
+{121}{}{Bom, ahn, por mim tudo bem. Mas é melhor tomar cuidado.}
+{122}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, a não
+ ser em legítima defesa. Se você começar uma briga, a culpa
+ é sua. Fora isso, é seu direito andar armado. Só não puxe
+ uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
+{123}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
+ você cair de cabeça quando era pequeno. Nada de armas.}
+{124}{}{Ei! Você! O que está fazendo andando escondido por aí?}
 {125}{}{Nada.}
-{126}{}{Eu não estou me escondendo. Eu apenas gosto de caminhar cautelosamente.}
-{127}{}{Ummmm....}
-{128}{}{Seja lá o que você estiver fazendo, não faça isso nesta cidade.}
-{129}{}{Ei! Nada de gente suspeita por aqui! Vaza daqui antes que a gente te expulse!}
-{130}{}{Bem, ummm... Ok. Que assim seja. Apenas não faça nada fora do normal.}
-{131}{}{Obrigado, tchau.}
-{132}{}{Certamente. Vou arriscar tudo, senhor.}
-{133}{}{Certamente. Vou arriscar tudo, senhora.}
-{134}{}{É melhor você tomar cuidado por aqui, porque estaremos de olho em você.}
-{135}{}{Bem-vindo a Junktown. O que eu posso fazer por você?}
-{136}{}{Nada, obrigado.}
+{126}{}{Não estou me escondendo. Só gosto de andar com cautela.}
+{127}{}{Uhhh.}
+{128}{}{Seja lá o que for, não faça isso nesta cidade.}
+{129}{}{Ei! Nada de gente suspeita na cidade! Saia daqui antes que a gente ponha você para fora!}
+{130}{}{Bom, ahn, tá. Que seja. Só não saia da linha.}
+{131}{}{Obrigado(a), tchau.}
+{132}{}{Certamente. Vou jogar a cautela ao vento, senhor.}
+{133}{}{Certamente. Vou jogar a cautela ao vento, senhora.}
+{134}{}{É melhor olhar por onde anda, porque vamos estar de olho em você.}
+{135}{}{Boas-vindas a Junktown. O que posso fazer por você?}
+{136}{}{Nada, obrigado(a).}
 {137}{}{O que você está fazendo aqui? Que lugar é este?}
-{138}{}{Onde eu posso obter um pouco de suprimentos?}
-{139}{}{Wa-wa!}
-{140}{}{Não sei não. Talvez seja melhor você perguntar para o Killian.
- Ele está ao norte. É por ali, tá?}
-{141}{}{Com o que se parece? Eu sou um guarda, e estou de olho em
- estranhos como você. E este lugar se chama Junktown. Ei, não de risadas.
- Acontece que eu gosto mesmo do nome. Aqui normalmente fazemos negócios. Às vezes também trocamos
- com aqueles bastardos metidos do Hub. Ei, pera ai... você não é de o Hub, não é?}
-{142}{}{O que? O Hub? Com certeza eu sou de lá!}
-{143}{}{Eu? Não, eu não sou do Hub.}
-{144}{}{Bom, então você já deve conhecer a maioria das regras. Tenha um bom dia. E me desculpe por
- ter chamado vocês de bastardos.}
-{145}{}{Sim! Sem problema. Tchau.}
-{146}{}{Vai me causar severo trauma mental. Até mais tarde.}
-{147}{}{Hum. Certo. Não nos cabe fazer perguntas. Tenha um bom dia e
- não cause problemas.}
-{148}{}{Ah, droga. O lugar certo para isso é o Darkwater's. O Killian é quem administra.
- Fica um pouco mais ao norte. O Killian tem os melhores suprimentos da cidade.}
+{138}{}{Onde posso conseguir suprimentos?}
+{139}{}{Uá-uá!}
+{140}{}{Não sei dizer. Talvez seja melhor ver com o Killian.
+ Ele fica ao norte. É para lá, subindo, tá?}
+{141}{}{O que parece? Sou um guarda e estou de olho em estranhos como
+ você. E este lugar se chama Junktown. Ei, não ria. Eu até gosto
+ do nome. A gente vive mais do comércio. Às vezes negociamos com
+ aqueles desgraçados metidos do Hub. Ei, você não é do Hub, é?}
+{142}{}{O quê? Do Hub? Claro que sou!}
+{143}{}{Eu? Não, não sou do Hub.}
+{144}{}{Então você deve conhecer a maioria das regras. Tenha
+ um bom dia. E desculpe por aquilo de desgraçados, tá?}
+{145}{}{É! Ei, sem problema. Tchau.}
+{146}{}{Isso vai me causar um trauma psicológico grave. Até mais.}
+{147}{}{Hmmm. Tá. Não cabe a nós fazer perguntas.
+ Tenha um bom dia e não arrume encrenca.}
+{148}{}{Ah, puxa. O lugar para isso é a loja do Darkwater. É o Killian que cuida
+ dela. Fica um pouco ao norte. Killian tem os melhores suprimentos da cidade.}
 {149}{}{Obrigado(a). Tchau.}
-{150}{}{Você quer me mostrar aonde você guarda os "seus" suprimentos?}
-{152}{}{Ummm... não. Lamento. Eu tenho muito trabalho a fazer aqui.}
+{150}{}{Quer me mostrar onde você guarda os "seus" suprimentos?}
+{152}{}{Ahn, não. Desculpe, moça. Tenho trabalho a fazer aqui.}
 {153}{}{Tenha um bom dia.}
-{154}{}{Mantenha-se fora de problemas.}
-{155}{}{Nossa, espero que meu substituto chegue logo. Parece que
- Estou de guarda há uma eternidade.}
-{156}{}{Sinto muito, os portões estão fechados para esta noite. Volte pela manhã.}
+{154}{}{Fique longe de encrenca.}
+{155}{}{Puxa, tomara que meu substituto chegue logo.
+ Parece que estou de guarda desde sempre.}
+{156}{}{Sinto muito, os portões ficam fechados à noite. Volte de manhã.}
 {157}{}{Ei, eu preciso entrar!}
-{158}{}{Sem problema. Vejo você amanha de manha.}
-{159}{}{Peço desculpas por incomodá-lo, senhor, mas gostaria de entrar em sua cidade.
- Pode ver que não causarei nenhum mal.}
-{160}{}{Aham...!}
-{161}{}{VOL . . . TA . . . A . . . MANHA.... Sacou?}
-{162}{}{Lamento, regras são regras e tenho que cumprir. Nenhum estranho pode ser aceito durante a noite.}
-{163}{}{Bem, eu não deveria fazer isso, mas você me parece uma pessoa bem legal.
- Entre, mas não crie problemas, meu emprego depende disto.}
-{164}{}{EEi! É você! Entre, }
-{165}{}{. Que bom te ver de novo!}
-{166}{}{Ei, é melhor você dar meia-volta e sair daqui.}
-{167}{}{Vá entrando.}
+{158}{}{Sem problema. Até amanhã de manhã.}
+{159}{}{Desculpe incomodar, senhor, mas eu gostaria de entrar na
+ sua cidade. Dá para ver que eu não faria mal a ninguém.}
+{160}{}{Hunh-huh!}
+{161}{}{Volte... de... dia...}
+{162}{}{Desculpe, regras são regras. Nenhum estranho entra durante a noite.}
+{163}{}{Bom, eu não devia fazer isso, mas você parece
+ gente boa. Pode entrar, mas não arrume encrenca.}
+{164}{}{Ei! É você! Pode entrar, }
+{165}{}{. Que bom ver você de novo!}
+{166}{}{Ei, é melhor dar meia-volta e sair daqui.}
+{167}{}{Pode entrar.}

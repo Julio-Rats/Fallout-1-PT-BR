@@ -1,0 +1,6 @@
+{100}{}{Você vê uma criatura brilhante.}
+{101}{}{Mmmm...}
+{102}{}{Ahhh...}
+{103}{}{O Brilhante murmura alguma coisa e depois
+ se cala. Ele está babando sem parar}
+{104}{}{Não há resposta.}

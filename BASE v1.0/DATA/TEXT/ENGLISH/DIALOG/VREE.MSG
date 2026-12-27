@@ -1,0 +1,205 @@
+{100}{}{Você vê Vree.}
+{101}{Vree00}{Desculpe, você está atrapalhando a minha meditação. Por favor, saia.}
+{102}{}{Desculpe. Volto outra hora.}
+{103}{}{Eu vou voltar.}
+{104}{}{Como eu ia saber os seus horários?}
+{105}{}{Uhhh?.}
+{106}{Vree01}{Não levante a voz para mim. Vou ter que chamar
+ um dos Irmãos para ensinar bons modos a você?}
+{107}{}{Desculpe.}
+{108}{}{É, tá bom. Tanto faz.}
+{109}{}{Ai, que medo.}
+{110}{Vree02}{Saudações. É um belo dia para aprender. Posso ajudar?}
+{111}{}{Sei que você é a Mestre Escriba, mas o que isso quer dizer?}
+{112}{}{Preciso de umas informações técnicas.}
+{113}{}{Ahn...}
+{114}{Vree03}{Eu registro o conhecimento dos nossos antepassados para as gerações futuras.}
+{115}{}{Interessante. Quer dizer que você sabe das coisas.}
+{116}{Vree03a}{Sim. Acho que dá para dizer que eu sei 'das coisas'.}
+{117}{Vree17}{Em que posso ajudar?}
+{118}{Vree17a}{Pode perguntar.}
+{119}{}{Preciso consertar um Chip de Água. Você pode me ajudar?}
+{120}{}{Eu gostaria de saber mais sobre as armas que fazemos aqui.}
+{121}{}{Ouvi algo sobre holodiscos. Como posso lê-los?}
+{122}{}{Como posso evitar o envenenamento por radiação?}
+{123}{}{O que está causando todas as mutações?}
+{124}{Vree18}{Fale com os cavaleiros. Peça a eles que mostrem
+ uma das últimas pistolas laser que projetei.}
+{125}{}{Valeu!}
+{126}{}{Tenho outra pergunta...}
+{127}{Vree19}{Você ainda não é capaz de usar corretamente o conhecimento sagrado.}
+{128}{Vree21}{Use o seu Pip-Boy 2000 para ler os discos. Insira o
+ disco no leitor. Se você tiver as habilidades de
+ informática necessárias, deve conseguir examinar os dados.}
+{129}{}{Onde posso aprender informática?}
+{130}{}{Obrigado(a).}
+{131}{}{Posso fazer outra pergunta?}
+{132}{Vree22}{A Irmandade tem alguns cursos automatizados
+ que você pode fazer. Venha, eu mostro.}
+{133}{Vree23}{Use este terminal para aprender o básico da operação de computadores.}
+{134}{Vree24}{Você não é muito inteligente, né? Está
+ usando um leitor de holodiscos no braço.}
+{135}{Vree25}{Você precisaria de remédios antirradiação. Eu tenho alguns.
+ Tome-os imediatamente se achar que está perto de radiação.}
+{136}{}{Valeu!}
+{137}{}{Posso perguntar outra coisa?}
+{138}{Vree26}{Não beba a água que brilha.}
+{139}{Vree27}{Com as armas nucleares e biogenéticas usadas na Guerra,
+ é surpreendente que não haja mais mutações. No entanto,
+ se conseguirmos resistir, tudo vai ficar bem.}
+{140}{}{Por que você diz isso?}
+{141}{}{Você tem razão. Vamos ficar bem.}
+{142}{}{Tenho outra pergunta...}
+{143}{Vree28}{Todos os mutantes que estudei eram estéreis... não conseguem se
+ reproduzir com outra criatura. Se pudéssemos limpar as fontes
+ de mutação, simplesmente viveríamos mais do que os mutantes.}
+{144}{}{Parece um bom plano.}
+{145}{}{Teoria interessante. Alguma prova?}
+{146}{}{Tenho outra pergunta...}
+{147}{Vree29}{Tome este holodisco, ele tem cópias das autópsias que fiz em cadáveres de
+ mutantes. Mostra claramente que nenhum mutante conseguiria se reproduzir.}
+{148}{}{Obrigado(a).}
+{149}{}{Posso perguntar outra coisa?}
+{150}{Vree30}{Acho que não devo contar nada a você. Talvez mais
+ tarde, se provar o seu valor à causa da Irmandade. }
+{151}{Vree31}{Tenho certeza de que você está no lugar
+ errado. Por favor, saia, estou bem ocupada.}
+{152}{Vree32}{Você vai destruir o conhecimento que pode salvar o mundo!}
+{153}{}{É, começando por você.}
+{154}{}{Não. Estou detendo quem poderia causar outra guerra nuclear.}
+{155}{Vree33}{Nunca! A Irmandade vai garantir que isso jamais aconteça de novo!}
+{156}{}{É o que todos dizem... menos você. Você vai estar morta.}
+{157}{Vree34}{Em que posso ajudar?}
+{158}{}{Tenho uma notícia importante sobre o Kedrick. Ele é um traidor.}
+{159}{}{O que você faria se houvesse corrupção dentro da Irmandade?}
+{160}{}{Nuhh. Nuh-uh-nuh!}
+{161}{Vree35}{Muito bem. Dá mesmo para notar que as lições ajudaram.}
+{162}{Vree36}{Kedrick? Ele é um membro leal da Irmandade desde sempre.
+ Duvido que você sequer saiba o que isso significa.}
+{163}{}{Sei, sim. Kedrick é um traidor e
+ planeja derrubar os seus líderes.}
+{164}{}{Pode ser.}
+{165}{Vree37}{Tem certeza disso? Talvez devêssemos falar com o Ancião-Mor.}
+{166}{Vree38}{Não me incomode com insinuações. Leve provas
+ ao Ancião-Mor, ou não diga nada sobre isso.}
+{167}{Vree39}{O que precisa ser feito. Esmagar a heresia
+ e remover os responsáveis pela mancha.}
+{168}{}{Mesmo que fosse um membro de confiança da Irmandade?}
+{169}{}{E quem faria a remoção?}
+{170}{Vree40}{Mesmo assim. Mas seria preciso apresentar provas.}
+{171}{}{Kedrick é um traidor. Ele planeja matar os Anciões.}
+{172}{}{Vou conseguir as provas.}
+{173}{Vree41}{Então precisamos ir ao Ancião-Mor. Traga
+ as suas provas, e vamos falar com ele.}
+{174}{Vree42}{O Ancião-Mor e o Rhombus, é claro.}
+{175}{Vree43}{Você soube do Iniciado desaparecido? Que coisa terrível!}
+{176}{}{Concordo.}
+{177}{}{Nuh-huh.}
+{178}{Vree44}{Se você puder ajudá-lo, eu ficaria muito grata.}
+{179}{Vree45}{As boas ações devem ser recompensadas. Por
+ ajudar o Iniciado, aceite isto, por favor.}
+{180}{Vree46}{Ah, é você. O que você quer?}
+{181}{}{Vim pedir desculpas.}
+{182}{}{Desculpe, sala errada.}
+{183}{Vree47}{Obrigada pelo pedido de desculpas. }
+{184}{Vree47a}{Bom dia.}
+{185}{Vree48}{Isso parece um problema de fabricação. Nós só cuidamos
+ da teoria e do projeto. Peça ajuda a um dos cavaleiros.}
+{186}{}{Valeu mesmo assim.}
+{187}{}{Posso perguntar outra coisa?}
+{188}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{189}{Vree201}{Não sei nada sobre isso. Mas parece
+ algo que eu devia pesquisar.}
+{190}{Vree202}{Desculpe, não é uma das minhas especialidades.
+ Talvez um dos outros Irmãos saiba.}
+{191}{Vree203}{Guardas! Guardas!}
+{192}{Vree204}{Você destruiu o meu quarto!}
+{193}{Vree205}{O que pensa que está fazendo com as minhas coisas?}
+{194}{Vree300)}{Quem? Espere, esse nome me parece familiar.
+ Talvez seja o líder de alguns dos mutantes.}
+{195}{Vree301}{Imagino que você esteja falando da última guerra nuclear. A Irmandade
+ está fazendo tudo o que pode para restaurar o que foi perdido.}
+{196}{Vree302}{São dispositivos de armazenamento de cristal sintético, de alta densidade,
+  lidos a laser. Cada um guarda mais de 4.000 gigabytes de informação.}
+{197}{Vree303}{A única salvação deste planeta torturado e do seu
+ povo. Sem nós, a humanidade certamente perecerá.}
+{198}{Vree304}{Não sei. Pergunte ao pessoal da Fabricação.}
+{199}{Vree305}{Ele garante que a Irmandade permaneça no caminho da retidão.}
+{200}{Vree306}{Ele faz cumprir a vontade do Ancião-Mor. À força, se necessário.}
+{300}{}{Interessante.}
+{301}{}{Tá, isso deve resolver.}
+{302}{}{Isso deve corrigir aquilo.}
+{303}{}{Ótimo.}
+{304}{}{Eu sabia que isso ia funcionar.}
+{305}{}{Qual era mesmo a fórmula?}
+{306}{}{O algoritmo está errado, não pode ser.
+ Deve haver algo errado com o computador.}
+{307}{}{Aqui está.}
+{308}{}{Tá, então, se fizermos isto... sim, acho que vai funcionar.}
+{400}{}{Você pode usar este terminal para melhorar as suas Habilidades de Informática.}
+{401}{}{A lição termina seis horas depois. Você sente um cansaço enorme.}
+
+
+
+{980}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+
+
+#
+# Vree Tell-Me-Abouts
+#
+
+
+{1000}{}{Mestre}
+{1001}{}{Guerra}
+{1002}{}{Discos}
+{1003}{}{Irmandade}
+{1004}{}{Chip}
+{1005}{}{Anciao}
+{1006}{}{Rhombus}
+{1007}{}{Exodo}
+{1008}{}{Exercito estranho}
+{1009}{}{Mercadores}
+{1010}{}{Caravanas desaparecidas}
+{1011}{}{Hub}
+{1012}{}{Filhos da Catedral}
+{1013}{}{Iniciados}
+{1014}{}{Escribas}
+{1015}{}{Cavaleiros}
+{1016}{}{Paladinos}
+{1017}{}{Holo}
+
+{1100}{Vree300}{Quem? Espere, esse nome me parece familiar.
+ Talvez seja o líder de alguns dos mutantes.}
+{1101}{Vree301}{Imagino que você esteja falando da última guerra nuclear. A Irmandade
+ está fazendo tudo o que pode para restaurar o que foi perdido.}
+{1102}{Vree302}{São dispositivos de armazenamento de cristal sintético, de alta densidade,
+  lidos a laser. Cada um guarda mais de 4.000 gigabytes de informação.}
+{1103}{Vree303}{A única salvação deste planeta torturado e do seu
+ povo. Sem nós, a humanidade certamente perecerá.}
+{1104}{Vree304}{Não sei. Pergunte ao pessoal da Fabricação.}
+{1105}{Vree305}{Ele garante que a Irmandade permaneça no caminho da retidão.}
+{1106}{Vree306}{Ele faz cumprir a vontade do Ancião-Mor. À força, se necessário.}
+{1107}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1108}{Vree201}{Não sei nada sobre isso. Mas parece
+ algo que eu devia pesquisar.}
+{1109}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1110}{Vree201}{Não sei nada sobre isso. Mas parece
+ algo que eu devia pesquisar.}
+{1111}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1112}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1113}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1114}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1115}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1116}{Vree200}{Por favor, fale com um dos outros escribas. Estou
+ tentando terminar uns relatórios para os outros Anciões.}
+{1117}{Vree302}{São dispositivos de armazenamento de cristal sintético, de alta densidade,
+  lidos a laser. Cada um guarda mais de 4.000 gigabytes de informação.}

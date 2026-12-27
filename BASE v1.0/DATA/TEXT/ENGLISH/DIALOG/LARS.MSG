@@ -1,0 +1,116 @@
+{100}{}{Você vê um homem muito musculoso, de bigode e cheio de cicatrizes.}
+{101}{}{Você vê Lars, o sargento da guarda de Junktown.}
+{102}{}{Ele traz as cicatrizes de velhas feridas e parece um veterano.}
+{103}{}{Ele tem cicatrizes de facadas e de tiros. Os músculos
+ retesados mostram um homem endurecido pela adversidade.}
+{104}{}{Sabe, não é sensato tentar roubar os
+ guardas aqui em Junktown, moleque!}
+{105}{}{Posso ajudar, estranho?}
+{106}{}{Então, o que há para fazer por aqui?}
+{107}{}{Pode me dar um panorama geral de Junktown?}
+{108}{}{Quem é você?}
+{109}{}{Eergh.}
+{110}{}{Se é você que comanda os guardas daqui,
+ acho que tenho umas informações para você.}
+{111}{}{Ei! Você! Sabemos quem você é, seu monstro!}
+{112}{}{Muita coisa, desde que você ande na linha com a gente. Temos a
+ loja do Killian Darkwater, onde você pode negociar. E tem o
+ Cassino do Gizmo, se você gosta de jogo. Ou, se só quer beber
+ alguma coisa, pode ir até o Skum Pitt. Só não faça muita bagunça.}
+{113}{}{Ei, eu gosto de bagunça!}
+{114}{}{Bom, é melhor se controlar. Somos uma cidade livre, mas não toleramos
+ quem pisa no calo dos outros. Não cause problemas, e não dará
+ motivo para que os meus homens e eu caiamos em cima de você.}
+{115}{}{Mas que estraga-prazeres!}
+{116}{}{Olha, parceiro, o meu trabalho aqui é manter a paz, e, se eu tiver que quebrar
+ umas cabeças para isso, algumas pessoas vão sair machucadas. Então, cuidado.}
+{117}{}{Eu e os meus homens trabalhamos para o Killian Darkwater. Mantemos
+ um pouco de ordem nesta cidade, lidando com todos os assassinos,
+ ladrões e outros canalhas que chegam do deserto. Se quer o meu
+ conselho, fique longe do Gizmo também. Aquele balofo comanda um
+ negócio desonesto, mas ainda não conseguimos provar nada. Ele e os
+ lacaios dele, os Skulz, vão cair em breve, se depender do Killian.}
+{118}{}{Que chatice. Aqui não tem diversão nenhuma.}
+{119}{}{Bom saber que alguém mantém a paz por aqui. Obrigado(a).}
+{120}{}{Então, o que impede vocês da lei de simplesmente prender o Gizmo e os Skulz?}
+{121}{}{Ei, é o nosso trabalho. Mas é bom
+ saber que alguém dá valor. Obrigado.}
+{122}{}{Temos que fazer tudo do jeito certo. Sabemos que o jogo do Gizmo é viciado e tal,
+ mas precisamos de provas concretas para derrubá-lo. O mesmo vale para os Skulz;
+ eles espancam alguém, nós prendemos um ou dois deles, mas nada muda. Simplesmente
+ não temos nenhuma prova direta que ligue eles às mortes ou aos assaltos.}
+{123}{}{Talvez eu possa ajudar com isso.}
+{124}{}{Bom, boa sorte.}
+{125}{}{Ora, se você acha que consegue algo contra algum deles, a
+ ajuda seria bem-vinda. Se o assunto é o Gizmo, fale com o
+ Killian. Mas, se conseguir alguma informação sobre os Skulz,
+ é só voltar aqui, que os rapazes e eu cuidamos deles.}
+{126}{}{Valeu. Cuidado por aí.}
+{127}{}{Sou o chefe da guarda aqui em Junktown. Meu
+ nome é Lars. E você, estranho, quem é?}
+{128}{}{Eu sou }
+{129}{}{.}
+{130}{}{Cai fora, não preciso dizer nada a você.}
+{131}{}{Boas-vindas a Junktown, }
+{132}{}{. Em que posso ajudar?}
+{133}{}{Pode me contar um pouco sobre Junktown?}
+{134}{}{Só procurando algo para fazer. Alguma sugestão?}
+{135}{}{Bom dia, viajante. Precisa de alguma coisa?}
+{136}{}{O quê?}
+{137}{}{Estou procurando algum trabalho.}
+{138}{}{Só passei para dizer oi.}
+{139}{}{Tenho um testemunho sobre as atividades
+ ilegais em que os Skulz estavam envolvidos.}
+{140}{}{Sim, eu comando os guardas daqui. O que você tem para mim?}
+{141}{}{Nada, só queria saber.}
+{142}{}{Tenho um testemunho da Sherry de que os Skulz
+ estão envolvidos em atividades ilegais.}
+{143}{}{Então você tem informações sobre os Skulz, é? O que pode me contar?}
+{144}{}{Eles estão envolvidos em assaltos e mortes por aqui.}
+{145}{}{Convenci um dos membros, a Sherry, a testemunhar que
+ eles estavam envolvidos em atividades criminosas.}
+{146}{}{Isso é ótimo, mas não posso prender todos eles só com a palavra de uma
+ pessoa. Preciso de provas concretas ou do testemunho de alguém de dentro.}
+{147}{}{Vou ver o que posso fazer.}
+{148}{}{Tenho o testemunho da Sherry, uma ex-integrante da gangue.}
+{149}{}{Excelente. Vou buscá-la para fazer umas perguntas, e com certeza vou conseguir
+ todas as informações de que preciso para pôr todos eles atrás das grades.}
+{150}{}{Olha, isto não é brincadeira. Tem gente se machucando aqui. Se achar
+ uma prova de verdade, volte, mas, senão, não me faça perder tempo!}
+{151}{}{Se você não tem nada contra um pouco de trapaça, preciso de alguém que consiga
+ provas concretas contra os Skulz, mostrando que estão envolvidos em atividades
+ ilegais aqui. Ou pode falar com o Killian; talvez ele tenha algum trabalho para você.}
+{152}{}{Obrigado pela ajuda. Junktown está um
+ pouco mais segura agora, graças a você.}
+{153}{}{Circulando, circulando.}
+{154}{}{Você ganha 300 pontos de experiência por se arriscar contra os Skulz.}
+{155}{}{Tudo pronto para ajudar a derrubar o Gizmo?}
+{156}{}{Pode apostar. Vamos pegar aquela banheira de banha.}
+{157}{}{Não, mudei de ideia.}
+{158}{}{Muito bem, vamos lá.}
+{159}{}{Bom, é melhor você esperar aqui para não ser pego no fogo cruzado.}
+{160}{}{O Killian me mandou para ajudar a expulsar o Gizmo da cidade.}
+{161}{}{O Killian me mandou. Vamos derrubar o Gizmo.}
+{162}{}{Obrigado por toda a ajuda. Aqui estão 500
+ tampinhas. Você sempre será bem-vindo em Junktown.}
+{163}{}{O quê? Hmm. É o que vamos ver. Vou mandar uns homens fazerem
+ uma emboscada para quando eles tentarem. Você vai estar lá?}
+{164}{}{Não, obrigado(a), já fiz a minha boa ação do dia.}
+{165}{}{Sim.}
+{166}{}{Os Skulz estão planejando matar o Neal!}
+{167}{}{Os homens de Lars eliminam rapidamente os Skulz.}
+{168}{}{Parece que Lars talvez ainda esteja vivo, mas com certeza está fora do combate.}
+{169}{}{Forasteiro, você acaba de estragar tudo. Precisávamos de provas para
+ derrubar o Gizmo direitinho, dentro da lei. Olha, cá entre nós, estou
+ feliz de ver aquele gordo filho da puta fora do caminho, mas não podemos
+ tolerar assassinato. É melhor sair de Junktown e nunca mais voltar.}
+{170}{}{Não gostamos do seu tipo aqui. Você tem uns quinze
+ segundos antes que eu arranque a sua cabeça a tiros.}
+{171}{}{Olá de novo! O que posso fazer por você?}
+{172}{}{Uh-hum.}
+{173}{}{Nuh-uh.}
+{174}{}{Você ganha 500 pontos de experiência por
+ ajudar a eliminar a gangue dos Skulz.}
+
+{1000}{}{Gizmo}
+{1100}{}{Ele comanda o cassino. É um vigarista.}

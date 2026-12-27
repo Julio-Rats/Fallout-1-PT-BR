@@ -1,0 +1,6 @@
+{100}{}{Você vê um cozinheiro atarefado preparando uma refeição.}
+{101}{}{Estou ocupado demais para conversar. Tenho que aprontar esta refeição!}
+{102}{}{Hmmm! Que cheiro bom. Aposto que está uma delícia!}
+{103}{}{Estou ocupado demais para conversar. Tenho que aprontar esta refeição!}
+{104}{}{Ora, obrigado. Com certeza você vai gostar. Agradeço o
+ elogio. Vou falar de você para todos os meus amigos.}

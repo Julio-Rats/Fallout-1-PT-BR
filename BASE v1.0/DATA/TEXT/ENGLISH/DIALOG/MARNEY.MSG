@@ -1,0 +1,32 @@
+{100}{}{Você vê o Dr. Solone, médico.}
+{101}{}{Você vê a Enfermeira Marney.}
+{102}{}{Você vê um médico.}
+{103}{}{Você vê uma enfermeira.}
+{104}{}{Boas-vindas. Em que posso ajudar hoje?}
+{105}{}{Hurrgh.}
+{106}{}{Eu me machuquei. Pode cuidar de mim?}
+{107}{}{Pode me ensinar medicina?}
+{108}{}{Sim, vejo que você tem alguns ferimentos.
+ Isso pode levar algum tempo. Quer que
+ eu tente tratar as suas feridas?}
+{109}{}{Ahã.}
+{110}{}{Nã-não.}
+{111}{}{Sim, por favor.}
+{112}{}{Não, obrigado(a).}
+{113}{}{Pronto. Isso deve deixar você em forma.
+ Por favor, tome mais cuidado lá fora.}
+{114}{}{Você é bom nisso. Pode me ensinar a tratar ferimentos?}
+{115}{}{Tá. Obrigado(a).}
+{116}{}{Posso ensinar um pouco. Mas vai levar
+ várias horas. Está disposto a ficar?}
+{117}{}{Sim.}
+{118}{}{Desculpe, estou sem tempo.}
+{119}{}{Você aprende muito bem. Espero que
+ continue do nosso lado. Adeus.}
+{120}{}{Como quiser. Boa sorte lá fora.}
+{121}{}{Posso ensinar um pouco, mas não muito. Vai
+ levar algum tempo. Está disposto a ficar?}
+{122}{}{Sim.}
+{123}{}{Lamento, mas não tenho tempo sobrando.}
+{124}{}{Você aprende com excelência. Desejo-lhe boa sorte.}
+{125}{}{Nada por enquanto. Mas valeu.}

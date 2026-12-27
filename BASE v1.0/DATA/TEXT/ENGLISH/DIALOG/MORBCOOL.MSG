@@ -1,0 +1,7 @@
+{100}{}{Você não tem coragem de remexer nos pedaços.}
+{101}{}{O isopor está cheio de pedaços de órgãos e partes de corpos.}
+{102}{}{Os pedaços no isopor foram cortados bem pequenos e resfriados para transporte.
+ Ninguém vai receber transplante nenhum com estes nacos do tamanho de uma mordida.}
+{103}{}{Partes de corpos enchem o isopor.}
+{104}{}{O isopor está cheio de partes de corpos, cortadas
+ em pedacinhos e cobertas de gelo. Estranho.}

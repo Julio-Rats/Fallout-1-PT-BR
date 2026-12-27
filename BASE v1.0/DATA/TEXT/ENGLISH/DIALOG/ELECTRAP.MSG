@@ -1,0 +1,2 @@
+{100}{}{A parte do piso ao seu lado está eletrificada.}
+{101}{}{Uma parte do piso eletrificado foi desativada.}

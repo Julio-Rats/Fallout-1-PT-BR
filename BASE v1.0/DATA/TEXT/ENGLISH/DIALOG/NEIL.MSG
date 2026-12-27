@@ -1,0 +1,122 @@
+{100}{}{Você vê Neil, o chefe da guarda dos Seguidores.}
+{101}{}{Você vê Neil, o chefe da guarda dos Seguidores.}
+{102}{}{Se procura alguém para conversar, fale com
+ o Peter. Estou tentando dormir um pouco.}
+{103}{}{Por que você está aqui?}
+{104}{}{Hrr. Arrooo?}
+{105}{}{Nã-nã.}
+{106}{}{MATAR!!}
+{107}{}{Eu sou }
+{108}{}{. Me mandaram procurar você.}
+{109}{}{Eu sou }
+{110}{}{. E você já era.}
+{111}{}{O que você pode me dizer sobre os Seguidores?}
+{112}{}{Vim oferecer a minha ajuda.}
+{113}{}{Busco meios de levar a paz a esta terra devastada e desolada.}
+{114}{}{Desculpe, mas não consigo entender você. Agora, o que está fazendo aqui?}
+{115}{}{Nã-nã.}
+{116}{}{Mim Matar!!}
+{117}{}{Juda. Mim juda.}
+{118}{}{Se não está fazendo nada, então sugiro que vá embora. Agora!}
+{119}{}{Você quer ajudar? Talvez me seja útil.}
+{120}{}{Sim. Mim juda! Mim juda!}
+{121}{}{Não. Não juda!}
+{122}{}{Você é simples o bastante para achar alguém que os outros são espertos
+ demais para achar. Há um espião por aqui que está entregando os
+ nossos segredos aos Filhos. Ache o espião. Mate o espião. Vá.}
+{123}{}{Foi o que pensei. Suma daqui.}
+{124}{}{Eu já imaginava que o Jake não confiasse em
+ mim para dar conta do recado. Só ele poderia
+ ter mandado você. Então você sabe do espião.}
+{125}{}{Não foi o Jake que me mandou. Foi um dos seus guardas.}
+{126}{}{Sei um pouco. O Jake foi de poucas palavras.}
+{127}{}{Que história é essa de espião? Talvez eu possa ajudar.}
+{128}{}{Os meus guardas não são tolos. Mandaram você à pessoa certa. Há
+ um vazamento aqui, e precisamos descobrir onde fica e tapá-lo.}
+{129}{}{Alguma pista?}
+{130}{}{Eu luto, não conserto canos. Se tem vazamentos, fale com outra pessoa.}
+{131}{}{Acho que o vazamento é você. Morra!!}
+{132}{}{Esqueça. Não sou lacaio de ninguém.}
+{133}{}{Até agora, só sabemos que a pessoa precisa ter acesso à Catedral
+ dos Filhos. Acho que pode ser um dos nossos batedores.}
+{134}{}{Tá. Vou verificar isso agora mesmo.}
+{135}{}{Tem certeza de que não é um guarda?}
+{136}{}{Então, azar. Agora você nunca vai pegar a pessoa.}
+{137}{}{Tenho certeza absoluta. Eles só têm acesso aos
+ salões dos Seguidores. Não têm permissão para sair.}
+{138}{}{Então não sei quem poderia ser.}
+{139}{}{Então vou investigar os batedores.}
+{140}{}{Acho que estão acobertando alguma coisa aqui. Morra!}
+{141}{}{É por isso que estou lhe pedindo para dar uma olhada
+ por aí e ver se acha alguém. Você vai ajudar?}
+{142}{}{Sim.}
+{143}{}{Não.}
+{144}{}{Obrigado. Isso significa muito para nós.}
+{145}{}{Então preciso deter você, para que não avise ninguém.}
+{146}{}{Como ele virou o segundo no comando é algo que não consigo entender.
+ Já que ele falou tão pouco, eu explico. Temos um informante passando
+ aos Filhos parte dos nossos padrões de movimentação.}
+{147}{}{Alguma pista?}
+{148}{}{Eu luto, não conserto canos. Se tem vazamentos, fale com outra pessoa.}
+{149}{}{Acho que o vazamento é você. Morra!!}
+{150}{}{Esqueça. Não sou lacaio de ninguém.}
+{151}{}{Você nem sabe? Acho que não teria como; a maioria das pessoas
+ aqui não sabe. Alguém está passando informações dos nossos
+ movimentos aos Filhos. Precisamos nos livrar dessa pessoa.}
+{152}{}{Alguma pista?}
+{153}{}{Acho que o vazamento é você. Morra!!}
+{154}{}{Esqueça. Não sou lacaio de ninguém.}
+{155}{}{Quanto você está disposto a oferecer?}
+{156}{}{Não tenho muito dinheiro. Que tal 200 tampinhas?}
+{157}{}{Desculpe, estou sem um tostão.}
+{158}{}{A sua vida.}
+{159}{}{Parece justo para mim.}
+{160}{}{Agora vou acabar com esse vazamento nos Seguidores!}
+{161}{}{Então, azar.}
+{162}{}{O que você gostaria de saber?}
+{163}{}{Quem é o líder?}
+{164}{}{Por que vocês estão atacando os Filhos?}
+{165}{}{Onde posso conseguir primeiros socorros?}
+{166}{}{Nada. Só conferindo.}
+{167}{}{Nada. Obrigado(a).}
+{168}{}{A nossa líder é a Nicole. Uma pessoa muito boa,
+ mas meio avoada. Quer saber mais alguma coisa?}
+{169}{}{Por que vocês estão atacando os Filhos?}
+{170}{}{Onde posso conseguir cura?}
+{171}{}{Nada. Só conferindo. *paf*}
+{172}{}{Nada. Obrigado(a).}
+{173}{}{Os Filhos não são o que parecem. Estão escondendo alguma coisa.
+ Algo relacionado com aqueles Nightkin. Mais alguma coisa?}
+{174}{}{Quem é o líder?}
+{175}{}{Onde posso conseguir cura?}
+{176}{}{Nada. Só conferindo. *paf*}
+{177}{}{Nada. Obrigado(a).}
+{178}{}{Há o curandeiro dos Filhos, mas não confio neles. Também temos sempre
+ um médico ou uma enfermeira de plantão aqui. Mais alguma coisa?}
+{179}{}{Quem é o líder?}
+{180}{}{Por que vocês estão atacando os Filhos?}
+{181}{}{Nada. Só conferindo. *paf*}
+{182}{}{Nada. Obrigado(a).}
+{183}{}{Lamento muito ouvir isso. Que os pedaços estejam convosco!}
+{184}{}{Quem mandou vocês?}
+{185}{}{O seu guarda me mandou.}
+{186}{}{O Jake me mandou.}
+{187}{}{Eu me mandei.}
+{188}{}{Deixa pra lá. Adeus.}
+{189}{}{Um tanto cheio de si. Não preciso de você. Fale com a
+ Nicole se quiser oferecer os seus serviços. Boa noite.}
+{190}{}{Então é melhor procurar a Nicole. Ela
+ pode ajudar mais com isso. Boa noite.}
+{191}{}{Vá achar aquele espião. Precisamos manter os nossos planos em segredo por mais tempo.}
+{192}{}{Bom trabalho em descobrir e eliminar a Heather. As intromissões dela quase
+ causaram a morte de todos. Eu queria que houvesse algo mais que pudéssemos fazer.}
+{193}{}{Talvez eu possa ajudar mais uma vez.}
+{194}{}{Boa sorte para você.}
+{195}{}{Como?}
+{196}{}{Posso treinar os Seguidores em algumas habilidades
+ de guerra. Talvez as suas chances melhorem.}
+{197}{}{Posso ir embora. Adeus.}
+{198}{}{Seria maravilhoso. Obrigado.}
+{199}{}{Agora vocês estão um pouco mais preparados. Boa noite.}
+{200}{}{Obrigado pelos seus ensinamentos. Agora temos
+ uma chance de derrotar aqueles Filhos.}

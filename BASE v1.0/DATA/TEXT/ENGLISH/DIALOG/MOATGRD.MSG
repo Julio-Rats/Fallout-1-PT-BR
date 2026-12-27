@@ -1,0 +1,23 @@
+{100}{}{Você vê um guarda.}
+{101}{}{O que você quer aqui?}
+{102}{}{Urr?}
+{103}{}{Só estou dando uma olhada.}
+{104}{}{Quero comprar umas armas.}
+{105}{}{}
+{106}{}{}
+{107}{}{Não tenho paciência para piadas. Se não
+ sair desta área agora, vou atirar em você!}
+{108}{}{Não gostamos de gente intrometida. Vá embora agora, e eu não atiro em você.}
+{109}{}{}
+{110}{}{}
+{111}{}{Você fede como um brahmin, mas aposto que não é tão inteligente.}
+{112}{}{}
+{113}{}{Ahh, muito bom. Clientes são sempre bem-vindos. Pode
+ entrar, mas, por favor, mantenha as armas no coldre.
+ Procure o Zack, ele consegue tudo de que você precisar.}
+{114}{}{}
+{115}{}{Preciso falar com o seu chefe. É muito importante.}
+{116}{}{Ah, tá. O Gabriel vai falar com você. Pode entrar.}
+{117}{}{É, eu me lembro de você. Pode entrar.}
+{118}{}{Preciso falar com o Gabriel. É muito importante.}
+{119}{}{Quero comprar armas do Zack.}

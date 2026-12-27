@@ -1,0 +1,129 @@
+{100}{}{Você vê o Condutor de Caravana da Far Go Traders.}
+{101}{}{Oi, se cê quer um trabalho numa caravana, fale com o Rutger. Ele está logo ali.}
+{102}{}{Cê vai ter que falar com o Rutger.}
+{103}{}{Então você se alistou. Que bom. Só para saber, a gente parte mais ou menos a cada dez dias. Nos dias
+ 8, 18 e 28 de cada mês. No momento, estamos viajando para a Irmandade, Junktown e o Boneyard de L.A.}
+{104}{}{E qual é o pagamento?}
+{105}{}{Hum.}
+{106}{}{Cê recebe 400 em grana do Hub. Cê pode dizer que não é muito, mas a gente sai com
+ frequência e cê não vai perder a vida tão fácil. E esse é o pagamento de cada
+ trecho; não que você tenha que fazer os dois, mas, se fizer, recebe 800 no total. }
+{107}{}{ A gente parte hoje. Tem interesse?}
+{108}{}{ Data da partida: }
+{109}{}{Vazio}
+{110}{}{}
+{111}{}{. Tem interesse?}
+{112}{}{Ainda dou um trabalho a você, mesmo que... deixa pra lá. Tem interesse?}
+{113}{}{Claro. }
+{114}{}{Não.}
+{115}{}{Talvez.}
+{116}{}{Yaya.}
+{117}{}{Tae?}
+{118}{}{Beleza. Sem problema. É só avisar se mudar de ideia.}
+{119}{}{Dá para se decidir de uma vez?}
+{120}{}{Volte se acabar precisando do que fazer. Partimos nos dias 8, 18 e 28. Tchau.}
+{121}{}{Ahn, não vai dar certo se cê não sabe diferenciar o pé direito do esquerdo. Desculpe, grandalhão.}
+{122}{}{Volte quando estiver melhor.}
+{123}{}{Cara, cê não parece nada bem. Devia pôr alguma coisa no estômago, só fique longe do Bob.}
+{124}{}{Dá o fora daqui!}
+{125}{}{Não podia deixar as minhas coisas em paz, né? Por que fez isso?}
+{126}{}{Porque eu sou um monstro verde e malvado do espaço, e eu sou... 'mau'!}
+{127}{}{Eu não queria, mas estou com fome e tenho filhos para alimentar.}
+{128}{}{Vou arrancar o seu coração com uma colher! }
+{129}{}{(Render-se)}
+{130}{}{(Atacar)}
+{131}{}{Então cê cospe na minha cara, é? Acho que o único jeito de
+ enfiar isso na sua cabeça dura é arrancar ela do pescoço.}
+{132}{}{Tá, mas isso não torna a coisa certa. Mesmo assim, cê vai ter que sair daqui.}
+{133}{}{Acha que eu ia acreditar nessa baboseira? Guardas!}
+{134}{}{Talvez uma temporada na cadeia melhore os seus modos. Vai
+ vir por bem, ou vamos ter que fazer isso do jeito difícil?}
+{135}{}{Vejo você no inferno!}
+{136}{}{Sim. Me desculpe.}
+{137}{}{Então cê é durão, é? Só querendo outra briga?}
+{138}{}{Se cê não sair daqui, vou chamar a polícia!}
+{139}{}{Guardas! Polícia!}
+{140}{}{Acho que cê devia ir embora...}
+{141}{}{Desculpe, mas não vou oferecer um trabalho a você.}
+{142}{}{Eu adoraria dar um trabalho a você, mas não vai rolar.}
+{143}{}{Saia.}
+{144}{}{Bonitinho, mas gente do seu tipo não é a minha praia.}
+{145}{}{Então tá bom! O pagamento é de 400 em grana do Hub. Qual rota você prefere?}
+{146}{}{Que bom. Volte nesta data: }
+{147}{}{8}
+{148}{}{18}
+{149}{}{28}
+{150}{}{}
+{151}{}{}
+{152}{}{Irmandade do Aço }
+{153}{}{. É quando cê parte. Como sempre, o pagamento é de 400 em grana do Hub.}
+{154}{}{Certo.}
+{155}{}{Desculpe, não posso esperar.}
+{156}{}{Não sei bem o que aconteceu, mas a caravana inteira se perdeu. Engraçado acontecer
+ uma coisa dessas e só você sobrar de pé, né? As coisas não costumam ser assim. Por
+ causa disso, acho que não posso mais contratar você. Com certeza cê entende por quê.}
+{157}{}{Junktown}
+{158}{}{Boneyard de L.A. }
+{159}{}{Hum, agora não. Talvez outra hora.}
+{160}{}{Que bom, vou reunir o resto da equipe.}
+{161}{}{Ótimo.}
+{162}{}{Vá andando. Boa sorte!}
+{163}{}{Tente evitar encrenca, não vá atrás dela.}
+{164}{}{Tome cuidado lá fora, o Boneyard não é dos lugares mais seguros...}
+{165}{}{Que bom. Aquelas pistas pretas são bem estranhas, mas são ótimas para viajar.}
+{166}{}{Tem mesmo gente ruim para aqueles lados. Eu tomaria cuidado com quem você lida por lá.}
+{167}{}{Ótimo. Junktown não é um lugar ruim.}
+{168}{}{Ah, e passe no Killian e mande um 'oi' por mim. Cara, os bons tempos que a gente passou nas caravanas...}
+{169}{}{Ouvi dizer que tem um médico esquisito para aqueles lados. Negocia com mortos, é o que dizem.}
+{170}{}{Que diabos cê estava pensando quando largou aquela caravana? Ela voltou inteira, mas foi pura sorte.}
+{171}{}{Posso ter outra chance?}
+{172}{}{Nada.}
+{173}{}{Não estou nem aí!}
+{174}{}{Ig wa neeka rooola?}
+{175}{}{Lig.}
+{176}{}{Cê estragou tudo de novo. Parece que não leva jeito para este tipo de trabalho.}
+{177}{}{Por que eu daria?}
+{178}{}{Não devia.}
+{179}{}{Porque, se não der, vou abrir um buraco na sua cabeça.}
+{180}{}{Eu tinha mais o que fazer do que ficar com uma caravana idiota.}
+{181}{}{Eu não sabia que não podia sair. Tudo parecia bem.}
+{182}{}{Entendi... cê estava drogado. Bom, leve essa vida, se é o que quer.}
+{183}{}{Lamento que você pense assim.}
+{184}{}{Me surpreende que cê não tenha feito isso antes. Já que é
+ assim, não vai fazer mal a ninguém se eu der outra chance.}
+{185}{}{Cê fez um bom trabalho. Quer se alistar em outra?}
+{186}{}{Claro.}
+{187}{}{Não.}
+{188}{}{Talvez.}
+{189}{}{Iiik!}
+{190}{}{Lub.}
+{191}{}{Pegou todo o seu equipamento? A gente parte hoje.}
+{192}{}{Sim.}
+{193}{}{Não!}
+{194}{}{Ack!}
+{195}{}{Se não, eu passo para outro, não se preocupe. Você
+ não tem obrigação... até sair com a caravana, certo?}
+{196}{}{A próxima caravana só sai nesta data: }
+{197}{}{8}
+{198}{}{18}
+{199}{}{28}
+{200}{}{}
+{201}{}{}
+{202}{}{}
+{203}{}{. Volte aqui se ainda quiser o trabalho. }
+{204}{}{janeiro }
+{205}{}{fevereiro }
+{206}{}{março }
+{207}{}{abril }
+{208}{}{maio }
+{209}{}{junho }
+{210}{}{julho }
+{211}{}{agosto }
+{212}{}{setembro }
+{213}{}{outubro }
+{214}{}{novembro }
+{215}{}{dezembro }
+{216}{}{Irmandade do Aço, lá vamos nós! Bom... eu não vou com vocês, mas cê entendeu.}
+{217}{}{Tá, agora sai da minha frente. Aqueles fanáticos da Irmandade estão esperando você.}
+{218}{}{Tomara que você goste de montanhas! Cê vai direto para elas. Deve ter muita ação por lá.}
+{219}{}{Tudo pronto, e cê vai passar bem no meio das montanhas! Vai ser demais!}

@@ -1,0 +1,28 @@
+{100}{}{Você vê um Nightkin à sua frente.}
+{101}{}{Morra!}
+{102}{}{Deixe-me ou morra!}
+{103}{}{Não gosto do seu tom. Se a minha mensagem não chegar ao
+ Mestre, vou garantir que a sua morte seja lenta e dolorosa.}
+{104}{}{Eu só queria elogiar essa bela corcunda nas suas
+ costas. Já o seu hálito precisa de uns cuidados...}
+{105}{}{Você poderia me levar até quem manda aqui?}
+{106}{}{Cara, você precisa de uma bebida mais do que eu!}
+{107}{}{Não vou sair!}
+{108}{}{Tá. Mim sai.}
+{109}{}{Não é sensato brincar com os Nightkin. Fora daqui!}
+{110}{}{Acho que não.}
+{111}{}{Vou gostar de ver você morrer!}
+{112}{}{Você não escuta? Não é sensato ignorar os Nightkin.}
+{113}{}{Preciso falar com você. É urgente!}
+{114}{}{Ninguém nunca me acusou de ter juízo!}
+{115}{}{Só quero falar com quem manda aqui!}
+{116}{}{Era para você ser durão ou coisa assim?}
+{117}{}{Desculpe! Tenha um bom dia.}
+{118}{}{Quer ver o que não é sensato? Não é sensato me responder torto, babaca!}
+{119}{}{Vá lá para cima. Outros da minha espécie vão julgar o valor da sua mensagem.}
+{120}{}{Este é o seu último aviso!}
+{121}{}{Claro que é! Grande coisa...}
+{122}{}{Eu preciso MESMO falar com quem manda aqui!}
+{123}{}{Tá! Tá! Desculpe! Tenha um bom dia.}
+{124}{}{Sabe qual é o seu erro? Você dá avisos. Eu não. Morra!}
+{125}{}{[concluído]}

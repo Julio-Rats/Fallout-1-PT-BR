@@ -1,0 +1,32 @@
+{100}{}{Você vê um mercador viajante de origem asiática.}
+{101}{}{Você vê Duc, o mercador viajante.}
+{102}{}{Ora, olá, andarilho. Meu nome é Duc, e estou indo a Shady Sands para
+ fazer uns negócios. Será que alguma mercadoria interessa a você?}
+{103}{}{O que você tem à venda?}
+{104}{}{Você vai a Shady Sands com frequência?}
+{105}{}{Erf!}
+{106}{}{Vou lhe mostrar.}
+{107}{}{Sim, Shady Sands faz parte da minha rota normal de comércio.
+ Você pode viajar conosco até lá, por segurança, se quiser.}
+{108}{}{Claro, parece bom.}
+{109}{}{Não, obrigado(a).}
+{110}{}{Ah, desculpe... não percebi que você era tão burro.}
+{111}{}{Deve levar só um dia, mais ou menos. Vamos!}
+{112}{}{ShadyW.map}
+{113}{}{Pouca gente enfrenta o deserto sem companhia. Quem é você?}
+{114}{}{Não é da sua conta.}
+{115}{}{Eu sou }
+{116}{}{.}
+{117}{}{Erf!}
+{118}{}{Olá de novo! O que posso fazer por você?}
+{119}{}{Posso me juntar ao seu grupo até Shady Sands?}
+{120}{}{O que você tem à venda?}
+{121}{}{Nada, obrigado(a).}
+{122}{}{O que você quer?}
+{123}{}{Nada, desculpe.}
+{124}{}{O que você tem à venda?}
+{125}{}{Erf!}
+{126}{}{Tome cuidado se estiver viajando só. Algumas pessoas
+ de Shady Sands desapareceram há pouco tempo.}
+{127}{}{Ei, ouvi falar de como você salvou aquela
+ mulher de Shady Sands. Bom trabalho.}

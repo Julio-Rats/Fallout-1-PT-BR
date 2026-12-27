@@ -1,0 +1,13 @@
+{100}{}{Você destranca a porta.}
+{101}{}{Você quebrou as suas gazuas!}
+{102}{}{Você não consegue abrir esta fechadura.}
+{103}{}{Você não conseguiu arrombar a fechadura.}
+{104}{}{A porta está trancada.}
+{105}{}{A porta está aberta.}
+{106}{}{A porta está fechada, mas destrancada.}
+{107}{}{A porta está trancada.}
+{108}{}{A porta range alto.}
+{109}{}{A porta já está destrancada.}
+{110}{}{Arrombar esta fechadura está além da sua capacidade.}
+{200}{}{Não há fechadura para arrombar nesta porta.}
+{201}{}{Você nota algumas irregularidades na parede.}

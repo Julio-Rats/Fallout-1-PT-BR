@@ -1,0 +1,5 @@
+{100}{}{Fechado por ordem do Xerife Justin Greene.}
+{101}{}{Há uma pequena placa na barraca.}
+{102}{}{Procurado: Bob "Iguana" Frazier, vivo ou morto. Se você
+ tiver qualquer informação sobre o paradeiro dele ou sobre
+ os responsáveis pela fuga, avise o Xerife imediatamente.}

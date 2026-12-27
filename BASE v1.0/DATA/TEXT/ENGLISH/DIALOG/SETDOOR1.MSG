@@ -1,0 +1,8 @@
+{100}{}{Você arromba a fechadura.}
+{101}{}{Você não consegue abrir esta fechadura.}
+{102}{}{Você quebrou as suas gazuas.}
+{103}{}{Você não sabe abrir a fechadura com gazua.}
+{104}{}{A porta está trancada.}
+{105}{}{A porta está aberta.}
+{106}{}{A porta está fechada e destrancada.}
+{107}{}{nheeeeeec}

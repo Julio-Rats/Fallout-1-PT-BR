@@ -1,0 +1,11 @@
+{100}{}{Você vê um Guarda da Irmandade.}
+{101}{}{Você não devia estar aqui dentro, Iniciado.}
+{102}{}{O que você está fazendo aqui dentro?}
+{103}{}{A sala da guarda é para guardas. Você não é guarda. Você
+ está na sala da guarda. Portanto, VOCÊ devia sair.}
+{104}{}{Por favor, saia, você não devia estar aqui.}
+{105}{}{Ei, Iniciados não entram.}
+{106}{}{Isto não é a biblioteca, meu rapaz. Se
+ quer folhear livros, vá à biblioteca.}
+{107}{}{Isto não é a biblioteca, minha jovem. Se
+ quer folhear livros, vá à biblioteca.}

@@ -1,0 +1,102 @@
+{100}{}{Você vê Sherry.}
+{101}{}{Você vê um membro de gangue.}
+{102}{}{}
+{103}{}{Quem é você e o que está fazendo aqui?}
+{104}{}{Eu sou }
+{105}{}{. Sou novo nesta cidade.}
+{106}{}{Não é da sua conta, sua rapariga!}
+{107}{}{Puwah?}
+{108}{}{Pelo jeito é, já que todo mundo sabe que este é o território dos
+ Skulz. É melhor dar o fora antes que alguém resolva te machucar.}
+{109}{}{Pode vir!}
+{110}{}{Desculpe, achei que aqui fosse o banheiro. Tchau.}
+{111}{}{Os Skulz? Quem são eles?}
+{112}{}{É, eu sabia. Só estou passando o tempo.}
+{113}{}{Cai fora, seu mané, antes que um de nós resolva te arrebentar.}
+{114}{}{Nossa, desculpe.}
+{115}{}{É? Pode vir!}
+{116}{}{Coitado de você. É melhor ir andando. Aqui não é seguro,
+ ainda mais pra alguém como você, que não ia entender.}
+{117}{}{Somos nós! Somos a gangue mais barra-pesada da cidade. Na
+ verdade, somos a única gangue. Mas ninguém mexe com a gente.}
+{118}{}{Então vocês meio que mandam na cidade, é?}
+{119}{}{Que legal. Até mais.}
+{120}{}{Ah. Bom, é melhor não. Quer dizer, você não é um dos Skulz, e este lugar é nosso.
+ Então é melhor sumir daqui, antes que o Victor fique com coceira nos dedos.}
+{121}{}{Na verdade, acho que vou ficar.}
+{122}{}{Quem é Victor?}
+{123}{}{Certo, estou de saída.}
+{124}{}{Certo. O funeral é seu.}
+{125}{}{O Victor está bem ali. É o pior de todos nós. Gosta
+ de torturar as iguanas que pega. Pra falar a verdade,
+ eu não gosto muito dele, mas ele é um dos nossos.}
+{126}{}{Bom, tem o Victor, e o Shark, que fica no Skum Pitt. O Vinnie
+ também, e mais uns dois caras que aparecem de vez em quando.}
+{127}{}{Onde fica o Skum Pitt?}
+{128}{}{Ah, o Skum Pitt é um bar de quinta ao norte daqui, perto do cassino do Gizmo.}
+{129}{}{Pode apostar! Ninguém mexe com a gente! Bom, menos o Killian,
+ mas ele é legal e tal. É tipo o xerife. A gente faz o que quer.}
+{130}{}{A gente só fica por aí, e às vezes joga no Gizmo's ou se diverte
+ um pouco no Skum Pitt. Às vezes fazemos uns bicos pro Gizmo
+ ou pra algum viajante. O Victor também gosta de seguir as
+ pessoas. Pensando bem, acho melhor você ficar longe dele.}
+{131}{}{Vocês trabalham para o Gizmo? O que pode me contar sobre ele?}
+{132}{}{Então, o que é que vocês fazem?}
+{133}{}{Quem faz parte da gangue?}
+{134}{}{Por que você anda com esses caras?}
+{135}{}{Somos como uma família! Cuidamos uns dos outros. Bom, menos o Shark, que vive
+ quebrando as coisas. E o Victor, que olha pras pessoas de um jeito esquisito.
+ Mas o Vinnie é legal. E a gente faz as coisas junto. Sabe, somos amigos e tal.}
+{136}{}{Ah, é você de novo! Sabe, não deve fazer bem pra saúde
+ ficar por aqui se você não é um dos Skulz. E você não é.}
+{137}{}{É, bom, os seus Skulz não conseguiriam derrubar nem
+ um brahmin dormindo, muito menos me enfrentar.}
+{138}{}{O que você tem feito ultimamente?}
+{139}{}{É mesmo? É o que vamos ver! Victor!}
+{140}{}{Nada de mais, na verdade. Não tem muito o que fazer. Quer
+ dizer, o Shark anda arrumando umas brigas no Skum Pitt,
+ como sempre, mas o que mais tem pra fazer por aqui?}
+{141}{}{Ahn, não muito, eu acho.}
+{142}{}{Você podia tentar fazer outra coisa.
+ Deve ter algum talento ou passatempo.}
+{143}{}{Bom, eu até gosto de desenhar. E o Vinnie diz que eu cozinho
+ muito bem. Mas, quer dizer, ei, a gente se diverte e tal, sabe?}
+{144}{}{Acho que dá para entender.}
+{145}{}{Mas o que você vai fazer quando ficar mais velha?
+ Para onde vai a sua vida? Como vai ganhar dinheiro?}
+{146}{}{Hum, bom, nunca pensei muito nisso. Quer dizer, o Vinnie
+ e o Victor ganham algum dinheiro, e o Shark às vezes
+ serve de guarda-costas pros visitantes daqui. Sei lá.}
+{147}{}{É melhor você cair fora enquanto ainda pode.}
+{148}{}{Ei, pega leve! Você parece os pais do Vinnie
+ falando. A gente se apoia, tá? Então não enche.}
+{149}{}{Acho que sim. Nunca pensei muito nisso.}
+{150}{}{Oi! Como vai você? Faz um tempo.}
+{151}{}{Estou bem, valeu.}
+{152}{}{Já estive melhor.}
+{153}{}{Tudo certo. E você?}
+{154}{}{Que pena ouvir isso! Talvez você devesse alugar um quarto e dormir um pouco. Fale
+ com a Marcelles. Ah, e tome, posso preparar alguma coisa pra você comer, se quiser.}
+{155}{}{Seria ótimo, valeu.}
+{156}{}{Não, valeu, mas a gente se vê por aí.}
+{157}{}{Ah, estou muito melhor, obrigada! Agora eu cozinho no Skum
+ Pitt e na Crash House. Cansa um pouco em algumas noites,
+ mas gosto de cozinhar e conheço todo tipo de gente
+ interessante. E ainda me pagam. Obrigada pela sua ajuda.}
+{158}{}{Prontinho. Bom apetite. E a gente se vê por aí!}
+{159}{}{É um cara gordo enorme que manda no Cassino. Ele quer mandar em Junktown,
+ mas o Killian mantém ele na linha. Só que ele paga muito bem. De vez em
+ quando contrata o Vinnie ou o Victor pra cuidar de umas pessoas que dão
+ problema pra ele, como um estranho que apareceu aqui há algumas semanas.}
+{160}{}{Você quer que eu entregue os meus amigos?!?}
+{161}{}{Sim, preciso das suas informações.}
+{162}{}{Desculpe. Esqueça que eu perguntei.}
+{163}{}{Eles vêm machucando pessoas, e vão continuar machucando se
+ ninguém os impedir. Você mudou a sua vida para melhor. Agora
+ tem a chance de ajudar a melhorar a vida dos outros também.}
+{164}{}{Hmm. Bom, quer dizer, eles são meus amigos. Mas acho que
+ não deviam poder machucar as pessoas desse jeito. E acho
+ que confio em você, já que me ajudou. Tudo bem.}
+{165}{}{Não, não posso fazer isso! São meus amigos! Posso não ser mais
+ dos Skulz, mas não vou virar as costas pros meus velhos amigos.}
+{166}{}{Preciso da sua ajuda. Preciso do seu testemunho para prender os Skulz de uma vez por todas.}

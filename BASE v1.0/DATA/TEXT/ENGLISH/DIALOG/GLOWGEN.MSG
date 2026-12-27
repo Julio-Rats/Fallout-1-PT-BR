@@ -1,0 +1,9 @@
+{100}{}{Você vê um gerador.}
+{101}{}{Os geradores estão ligados.}
+{102}{}{Estes geradores parecem estar desligados.
+ Será que você consegue religá-los?}
+{103}{}{Os geradores já estão ligados.}
+{104}{}{Você liga os geradores, e todos os
+ sistemas parecem voltar a funcionar.}
+{105}{}{Você não consegue ligar os geradores.}
+{106}{}{Falta-lhe conhecimento para consertar este sistema.}

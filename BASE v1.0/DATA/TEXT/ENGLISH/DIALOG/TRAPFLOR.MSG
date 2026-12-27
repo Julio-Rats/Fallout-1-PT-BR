@@ -1,0 +1,4 @@
+{100}{}{ sente que há uma armadilha por perto.}
+{101}{}{Você sente que há uma armadilha por perto.}
+{102}{}{ dispara uma armadilha, alertando a base da sua presença.}
+{103}{}{Você dispara uma armadilha, alertando a base da sua presença.}

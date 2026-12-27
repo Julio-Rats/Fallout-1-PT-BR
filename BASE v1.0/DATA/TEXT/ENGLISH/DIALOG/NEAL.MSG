@@ -1,0 +1,64 @@
+{100}{}{Você vê Neal, o barman.}
+{101}{}{Você vê um barman.}
+{102}{}{Ele parece exausto de tanto trabalho.}
+{103}{}{Ei! Não pense que vai se safar dessa, ladrão!}
+{104}{}{Estamos fechados. Volte lá pelas quatro horas.}
+{105}{}{Zzzz}
+{106}{}{Boas-vindas ao Skum Pitt. O que cê manda?}
+{107}{}{Ahn, quero uma bebida.}
+{108}{}{Estou procurando informações.}
+{109}{}{Meu nome é }
+{110}{}{. Que lugar é este?}
+{111}{}{Gaa hnnngh!}
+{112}{}{Ótimo. O que cê quer?}
+{113}{}{Nuka-Cola, 3 tampinhas.}
+{114}{}{Cerveja, 5 tampinhas.}
+{115}{}{Bebida forte, 20 tampinhas.}
+{116}{}{Tá, então, o que cê quer saber?}
+{117}{}{O que há para saber sobre esta cidade?}
+{118}{}{Quem é o estranho com cara de perigoso ali no canto?}
+{119}{}{Quem são aqueles babacas?}
+{120}{}{[Neal olha para você intrigado por um momento.] Nunca
+ viu um bar antes, estranho? Este é o meu lugar, o Skum
+ Pitt. Você compra bebidas aqui. E me dá gorjeta.}
+{121}{}{Ahn, claro. Eu sabia. Então, pode me servir uma bebida?}
+{122}{}{É. Hum, posso conseguir outras informações?}
+{123}{}{Ah. Valeu.}
+{124}{}{É, igualmente, parceiro.}
+{125}{}{Que troféu é aquele na prateleira?}
+{126}{}{Bom, logo ali a oeste fica o cassino do Gizmo. Eu me surpreenderia se
+ você não soubesse; a maioria do pessoal daqui acabou de perder o dinheiro
+ lá. Do outro lado da cidade ficam o armazém geral do Killian e a Crash
+ House da Marcelles. O Killian é um cara legal, toca um negócio honesto,
+ tem tudo de que você precisa. A Crash House é onde você cura a bebedeira
+ depois de passar tempo demais aqui. [Neal ri baixinho.]}
+{127}{}{Valeu. Pode me servir uma bebida?}
+{128}{}{Obrigado(a) pela informação. A gente se vê por aí.}
+{129}{}{O nome do cara é Tycho. Parece que é um ranger lá do leste ou coisa
+ assim. Um lutador bem perigoso, pelo que ouvi, mas um sujeito correto.}
+{130}{}{Posso fazer outras perguntas?}
+{131}{}{Ah, aqueles. São os Skulz. Uma gangue daqui. Só
+ gentinha. Às vezes puxam briga ou causam uma
+ confusãozinha. Mas o Killian costuma manter eles na linha.}
+{132}{}{Aqui está. Aproveite.}
+{133}{}{Ei! Você roubou a minha urna!}
+{134}{}{Não é um troféu, é uma urna. Ela guarda as cinzas da minha
+ esposa... fora este bar, é a coisa mais importante da minha vida.}
+{135}{}{Mais alguma coisa?}
+{136}{}{Quero mais umas informações.}
+{137}{}{Não, valeu.}
+{138}{}{Ah.}
+{139}{}{É, quero uma bebida.}
+{140}{}{Volte quando tiver dinheiro.}
+{141}{}{O que vai ser?}
+{142}{}{O que aconteceu com aquele troféu que ficava ali em cima?}
+{143}{}{Obrigado. Você não sabe o que isto significa para
+ mim. Nunca mais vai pagar por uma bebida neste bar.}
+{144}{}{Recuperei a sua urna.}
+{145}{}{Algum verme roubou. Não era um troféu, era uma urna. Guardava as cinzas da
+ minha esposa... fora este bar, era a coisa mais importante da minha vida.}
+{146}{}{Deem o fora daqui, seus malditos marginais! Se algum
+ de vocês encostar nela de novo, eu mato o bando todo!}
+{147}{}{O dia em que eu não der conta de uns merdinhas como vocês é o dia em que eu morro!}
+{148}{}{Que diabos cê tá fazendo? Estamos fechados. Sai já daqui!}
+{149}{}{Malditos moleques, vou mostrar uma coisa a vocês!}

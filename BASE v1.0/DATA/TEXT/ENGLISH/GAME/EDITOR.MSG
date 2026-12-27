@@ -23,30 +23,30 @@
 {112}{}{PTS PERÍCIA}
 {113}{}{Nível:}
 {114}{}{Exp:}
-{115}{}{Prox. Nível:}
+{115}{}{Próx. Nível:}
 {116}{}{PTS PERSONA}
 {117}{}{PERÍCIAS}
 {118}{}{Você deve usar todos os pontos de}      # 1
 {119}{}{personagem antes de começar o jogo!}    # 2
 #
 {120}{}{Pontos de Personagem}
-{121}{}{Quantia de pontos de personagem livres que devem ser adicionados a uma das estatística básicas.}
-{122}{}{Proximo Nível}
-{123}{}{A quantia de pontos de experiência necessários pra promover pro próximo nível.}
+{121}{}{Quantia de pontos de personagem livres que podem ser adicionados a uma das estatísticas básicas.}
+{122}{}{Próximo Nível}
+{123}{}{A quantia de pontos de experiência necessária para passar ao próximo nível.}
 {124}{}{Benefícios}
 {125}{}{Karma}
 {126}{}{Mortes}
 {127}{}{Benefícios adicionam habilidades únicas. A cada três níveis de experiência, você pode escolher um benefício. Se possuir o traço hábil, poderá escolher somente a cada quatro níveis de experiência.}
 {128}{}{Estes são os efeitos das escolhas que você faz durante o jogo.}
-{129}{}{Um contador que mantém rastro dos tipos e números das criaturas que você matou ou viu serem mortas na sua presença.}
-{130}{}{Pontos de perícias}
-{131}{}{Use pontos de perícias livres para aumentar o nível de uma perícia.}
+{129}{}{Um contador que registra os tipos e números das criaturas que você matou ou viu serem mortas na sua presença.}
+{130}{}{Pontos de Perícia}
+{131}{}{Use pontos de perícia livres para aumentar o nível de uma perícia.}
 #
 {132}{}{No nível máximo.}           # 1
 {133}{}{Incapaz de incrementar.}    # 2
 {134}{}{No nível mínimo.}           # 1
 {135}{}{Incapaz de decrementar.}    # 2
-{136}{}{Não há ponto de perícia livre disponível}
+{136}{}{Não há ponto de perícia livre disponível.}
 {137}{}{Base:}
 {138}{}{IDENTIDADE}
 {139}{}{TRAÇOS OPCIONAIS}
@@ -55,13 +55,13 @@
 {142}{}{Você deve selecionar três perícias de}      # 1
 {143}{}{identificação antes de iniciar o jogo!}     # 2
 {144}{}{Perícias de Identificação}
-{145}{}{Perícias de Identificação são perícias nas quais seu/sua personagem se especializa. Para cada escolhida ganha +20% e aumenta 2x mais rápido. Você deve escolher 3 perícias de Identificação.}
+{145}{}{Perícias de Identificação são perícias nas quais seu/sua personagem se especializa. Cada escolhida ganha +20% e aumenta 2x mais rápido. Você deve escolher 3 perícias de Identificação.}
 {146}{}{Traços Opcionais}
 {147}{}{Traços opcionais descrevem seu/sua personagem em mais detalhes. Todos os traços terão efeitos positivos e negativos. Você pode escolher até 2 traços durante a criação.}
 {148}{}{Você já tem o máximo de}          # 1
 {149}{}{dois traços!}                     # 2
 {150}{}{Perícias}
-{151}{}{Perícias são conhecimentos aprendidos. Perícias aumentam com a experiência ou eventos especiais durante o jogo. Mais alto o nível da perícias melhor você é nela.}
+{151}{}{Perícias são conhecimentos aprendidos. Perícias aumentam com a experiência ou eventos especiais durante o jogo. Quanto mais alto o nível da perícia, melhor você é nela.}
 #
 {152}{}{ESCOLHA UM BENEFÍCIO}
 {153}{}{ESCOLHA NOVO TRAÇO}
@@ -69,7 +69,7 @@
 {155}{}{ESCOLHA NOVA IDENTID.}
 {156}{}{TRAÇOS}
 #
-{157}{}{Todas as estatística devem estar entre}  # 1
+{157}{}{Todas as estatísticas devem estar entre}  # 1
 {158}{}{1 e 10 antes de começar o jogo!}         # 2
 
 
@@ -85,7 +85,7 @@
 {206}{}{M.Bom}      # Very Good
 {207}{}{Ótimo}      # Great
 {208}{}{Exclnt}     # Excellent
-{209}{}{Heroic}     # Heroic
+{209}{}{Heroico}     # Heroic
 
 #
 # Abbreviated Derived/Non Derived stat names
@@ -103,7 +103,7 @@
 {310}{}{Chance Crítica}
 {311}{}{Carregar Peso}
 {312}{}{Envenenado}
-{313}{}{Irradiando}
+{313}{}{Irradiado}
 {314}{}{Dano no Olho}
 {315}{}{Braço Dir Mutilado}
 {316}{}{Braço Esq Mutilado}
@@ -116,13 +116,13 @@
 # Poisoned
 {400}{}{Seu/Sua personagem foi envenenado(a). O veneno causará dano ao longo do tempo, até que seja curado ou eliminado do seu organismo.}
 # Radiation
-{401}{}{Seu/Sua personagem está sofrendo de uma quantia significante de envenenamento por radiação. Maior o dano por radiação, mais mortal o efeito.}
+{401}{}{Seu/Sua personagem está sofrendo de uma quantia significativa de envenenamento por radiação. Quanto maior o dano por radiação, mais mortal o efeito.}
 # Eye Damage
-{402}{}{Isto significa que seu/sua personagem foi seriamente atingido em um ou ambos dos seus olhos. Isto afeta sua Percepção.}
+{402}{}{Isto significa que seu/sua personagem foi seriamente atingido(a) em um ou em ambos os olhos. Isto afeta sua Percepção.}
 # Crippled right arm
-{403}{}{O braço dir foi severamente ferido e não consegue funcionar bem. Se um braço foi incapacitado, você não pode usar armas de duas mãos. Se ambos os braços foram incapacitados, você não consegue atacar com armas.}
+{403}{}{O braço dir. foi severamente ferido e não consegue funcionar bem. Se um braço foi incapacitado, você não pode usar armas de duas mãos. Se ambos os braços foram incapacitados, você não consegue atacar com armas.}
 # Crippled left arm
-{404}{}{O braço esq do seu/sua pers. foi severamente ferido e não consegue funcionar bem. Se um braço foi incapacitado, você não pode usar armas de 2 mãos. Se ambos os braços foram incapacitados, você não consegue atacar com armas.}
+{404}{}{O braço esq. do seu/sua pers. foi severamente ferido e não consegue funcionar bem. Se um braço foi incapacitado, você não pode usar armas de 2 mãos. Se ambos os braços foram incapacitados, você não consegue atacar com armas.}
 # Crippled right leg
 {405}{}{Seu/Sua personagem tem uma perna direita incapacitada.}
 # Crippled left leg
@@ -169,21 +169,21 @@
 # ASCII text file printing text
 #
 {620}{}{FALLOUT}                        # Title line 1
-{621}{}{REGISTRO PESSOAL DO VAULT-13}   # Title line 2
+{621}{}{REGISTRO PESSOAL DA VAULT-13}   # Title line 2
 {622}{}{horas}                          # Title line 3
 # -
 # -
-#{000}{}{         Força: 00       Pts de Dano: 000/000         Sequência: 00}
+#{000}{}{         Força: 00       Pts de Vida: 000/000         Sequência: 00}
 #{000}{}{     Percepção: 00    Classe de Arm.: 000          Taxa de Cura: 00}
-#{000}{}{   Resistência: 00       Pts de Ação: 000        Chance Crítico: 000%}
+#{000}{}{   Resistência: 00       Pts de Ação: 000        Chance Crítica: 000%}
 #{000}{}{       Carisma: 00     Combate Prox.: 000         Carregar Peso: 000 lbs.}
-#{000}{}{  Inteligencia: 00       Res ao Dano: 000%}
-#{000}{}{     Agilidade: 00    Res a Radiação: 000%}
+#{000}{}{  Inteligência: 00       Res ao Dano: 000%}
+#{000}{}{     Agilidade: 00    Res à Radiação: 000%}
 #{000}{}{         Sorte: 00      Res a Veneno: 000%}
 #
 {623}{}{ ::: Estatísticas :::}
 {624}{}{          Força:}
-{625}{}{       Pts de Dano:}
+{625}{}{       Pts de Vida:}
 {626}{}{       Sequência:}
 # -
 {627}{}{      Percepção:}
@@ -192,17 +192,17 @@
 # -
 {630}{}{    Resistência:}
 {631}{}{       Pts de Ação:}
-{632}{}{       Chance Crítico:}
+{632}{}{       Chance Crítica:}
 # -
 {633}{}{        Carisma:}
 {634}{}{     Combate Prox.:}
 {635}{}{        Carregar Peso:}
 # -
-{636}{}{   Inteligencia:}
+{636}{}{   Inteligência:}
 {637}{}{      Res. ao Dano:}
 # -
 {638}{}{      Agilidade:}
-{639}{}{   Res. a Radiação:}
+{639}{}{   Res. à Radiação:}
 # -
 {640}{}{          Sorte:}
 {641}{}{     Res. a Veneno:}
@@ -215,16 +215,16 @@
 {645}{}{Homem}
 {646}{}{Mulher}
 #-
-#{000}{}{ Nível: 00                 Exp: 000,000   Prox. Nível: 000,000}
+#{000}{}{ Nível: 00                 Exp: 000,000   Próx. Nível: 000,000}
 {647}{}{ Nível:}
 {648}{}{                  Exp:}
-{649}{}{Prox. Nível:}
+{649}{}{Próx. Nível:}
 #-
 {650}{}{ ::: Traços :::         ::: Benefícios :::        ::: Karma :::}
 #-
-{651}{}{ ::: habilidades :::           ::: Mortes :::}
+{651}{}{ ::: Habilidades :::           ::: Mortes :::}
 #-
-{652}{}{ ::: Inventario :::}
+{652}{}{ ::: Inventário :::}
 #-
 {653}{}{                                        Peso Total:}
 
@@ -244,16 +244,16 @@
 #
 # Karma description strings
 #
-{1100}{}{Esta é uma estatística que representa sua reputação geral. Mais alto o número, melhor conhecido e respeitado você é. Se sua reputação é negativa, você é odiado por alguns por suas ações más.}
-{1101}{}{Você matou um grande número de pessoas. Isto não é geralmente uma coisa boa para ficar conhecido. Pessoas do lado errado da trilha contudo gostarão um pouco mais de você.}
-{1102}{}{Suas ações revelaram que você ser um campeão das pessoas. Sua guerra contra o mal e vilania é amplamente conhecida. Pessoas honráveis respeitarão mais você.}
-{1103}{}{Você matou crianças, a juventude da terra devastada. Isto é considerado ser uma coisa realmente ruim. Sua pessoa má, má.}
-{1104}{}{Você aprecia totalmente a Nuka-Cola, o pop do mundo pós-nuclear.}
-{1105}{}{Você está viciado na droga Buffout. Você deve tomar este químico numa base diária ou sofrer os efeitos de abstinência.}
-{1106}{}{Você está sofrendo do vício em Mentats. Você deve tomar este químico particular ou sofrer com o efeito rebote.}
-{1107}{}{Você tem um vício em drogas. Se você não tomar Psycho numa agenda regular, você sofrerá, Se você o fizer, outros sofrerão.}
-{1108}{}{Seu corpo viciou em Radaway. Embora não seja uma ameaça a vida, você precisa tomá-lo regularmente.}
-{1109}{}{Você tem um problema com álcool. Realmente, você tem muitos problemas com o seu hábito de beber.}
+{1100}{}{Esta é uma estatística que representa sua reputação geral. Quanto mais alto o número, mais conhecido e respeitado você é. Se sua reputação é negativa, você é odiado por alguns por suas más ações.}
+{1101}{}{Você matou um grande número de pessoas. Isto geralmente não é uma coisa boa para ficar conhecido. Pessoas do lado errado da lei, contudo, gostarão um pouco mais de você.}
+{1102}{}{Suas ações revelaram que você é um campeão do povo. Sua guerra contra o mal e a vilania é amplamente conhecida. Pessoas honradas respeitarão mais você.}
+{1103}{}{Você matou crianças, a juventude da terra devastada. Isto é considerado uma coisa realmente ruim. Sua pessoa má, muito má.}
+{1104}{}{Você aprecia totalmente a Nuka-Cola, o refri do mundo pós-nuclear.}
+{1105}{}{Você está viciado na droga Buffout. Você deve tomar este químico diariamente ou sofrer os efeitos da abstinência.}
+{1106}{}{Você está sofrendo do vício em Mentats. Você deve tomar este químico em particular ou sofrer com o efeito rebote.}
+{1107}{}{Você tem um vício em drogas. Se você não tomar Psycho regularmente, você sofrerá. Se você tomar, outros sofrerão.}
+{1108}{}{Seu corpo viciou em RadAway. Embora não seja uma ameaça à vida, você precisa tomá-lo regularmente.}
+{1109}{}{Você tem um problema com álcool. Na verdade, você tem muitos problemas com o seu hábito de beber.}
 {1110}{}{TEMPORÁRIO - O que é isto?}
 
 

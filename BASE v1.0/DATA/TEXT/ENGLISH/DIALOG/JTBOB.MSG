@@ -1,0 +1,68 @@
+{100}{}{Você vê a figura abatida de Bob.}
+{101}{}{Por favor, não me mate! Juro que consigo o seu dinheiro!}
+{102}{}{Dã-hã.}
+{103}{}{É, é melhor você pagar.}
+{104}{}{Acho que entrei no quarto errado.}
+{105}{}{Do que você está falando?}
+{106}{}{Ack! Você deve ser o Fred, o Burro, Assassino
+ Impiedoso da Poeira. Por favor, não me mate!}
+{107}{}{Aqui. Aqui. Leve isto. É tudo o que eu tenho.}
+{108}{}{Quer dizer que você não veio me matar?}
+{109}{}{Não. É o seu dia de sorte.}
+{110}{}{Não. Quem estaria ameaçando você?}
+{111}{}{Obrigado. Só fiquei meio nervoso quando você entrou aqui com }
+{112}{}{ na mão.}
+{113}{}{Obrigado. Só fiquei meio nervoso quando você entrou aqui com }
+{114}{}{ na mão.}
+{115}{}{Nossa, achei que você fosse do Cassino. Tão certo quanto
+ há areia no deserto, eu devo muito dinheiro a eles.}
+{116}{}{Por que você deve tanto dinheiro a eles?}
+{117}{}{A quem do cassino você deve esse dinheiro?}
+{118}{}{Quanto dinheiro você deve?}
+{119}{}{Hmmm. Valeu pela informação.}
+{120}{}{Eles trapaceiam. Joguei um pouco nos caça-níqueis e um pouco de pôquer. Mas eu sou melhor
+ jogador do que isso. Juro que aquelas máquinas são viciadas. Perdi muito dinheiro.}
+{121}{}{A quem do cassino você deve esse dinheiro?}
+{122}{}{Quanto dinheiro você deve?}
+{123}{}{Hmmm. Valeu pela informação.}
+{124}{}{Uns capangas. Dizem que trabalham para o Chefe do Cassino,
+ mas eu nunca o vi. Um se chamava Izo, eu acho, e o outro era
+ um grandalhão com cara de mafioso. Malditos trapaceiros.}
+{125}{}{Por que você deve tanto dinheiro a eles?}
+{126}{}{Quanto dinheiro você deve?}
+{127}{}{Hmmm. Valeu pela informação.}
+{128}{}{Ah, nem tanto. Uns dois mil. Só joguei umas quatro ou cinco horas.
+ Bom, talvez um pouco mais. Eles me deram uns vales, e não tenho
+ o bastante aqui para cobrir. Preciso voltar ao Hub e pegar um
+ dinheiro. Tenho medo de que me batam se eu tentar ir embora.}
+{129}{}{Por que você deve tanto dinheiro a eles?}
+{130}{}{A quem do cassino você deve esse dinheiro?}
+{131}{}{Hmmm. Valeu pela informação.}
+{132}{}{Ah, é você de novo. Espero que tenha se saído melhor do que eu.}
+{133}{}{Ei, o que você está fazendo no meu quarto? Você é do Cassino?}
+{134}{}{Nhhh!}
+{135}{}{É, eu sou do Cassino.}
+{136}{}{Não, só estou dando uma olhada.}
+{137}{}{Qual é o problema com o Cassino?}
+{138}{}{Ai, meu Deus. Achei que você fosse do Cassino. Que susto.}
+{139}{}{Ah, tá. Tchau.}
+{140}{}{Por quê?}
+{141}{}{Bom, me meti em encrenca lá. Devo muito dinheiro a eles.}
+{142}{}{Por que você deve tanto dinheiro a eles?}
+{143}{}{A quem do cassino você deve esse dinheiro?}
+{144}{}{Quanto dinheiro você deve?}
+{145}{}{Hmmm. Valeu pela informação.}
+{146}{}{Ah, é você de novo. Por um momento, você me
+ assustou. Não viu ninguém do Cassino por aqui, viu?}
+{147}{}{Hnnn!}
+{148}{}{Não.}
+{149}{}{Sim, consegui mesmo.}
+{150}{}{Ei, tenho umas perguntas para você.}
+{151}{}{Ótimo, ótimo. Só preciso de mais uns dias, e vou ganhar o dinheiro
+ deles de volta e muito mais. Sou um jogador melhor do que eles pensam.}
+{152}{}{Ack! Ai, meu Deus! Estou encrencado! Tchau.}
+{153}{}{Vamos lá, pode disparar. Ih, escolheu mal as palavras, Bob. Escolheu mal as palavras.}
+{154}{}{Por que você deve tanto dinheiro a eles?}
+{155}{}{A quem do cassino você deve esse dinheiro?}
+{156}{}{Quanto dinheiro você deve?}
+{157}{}{Hmmm. Valeu pela informação.}

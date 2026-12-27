@@ -1,2 +1,2 @@
-{100}{}{Você vê um membro da gangue dos ghouls.}
-{101}{}{Você não deveria estar aqui! Cara, vou ter que te dar uma surra.}
+{100}{}{Você vê um membro de uma gangue de ghouls.}
+{101}{}{Você não devia estar aqui! Cara, vou ter que te encher de porrada.}

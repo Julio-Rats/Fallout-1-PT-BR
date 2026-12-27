@@ -1,0 +1,15 @@
+{100}{}{Escriba}
+{101}{}{Pesquisar é uma das coisas de que mais gosto.
+ Parece que estou tentando resolver um mistério.}
+{102}{}{Ser escriba é o máximo. Você estuda todas as
+ tecnologias antigas e tenta desenvolver outras novas.}
+{103}{}{Estes terminais bem que precisavam de uma
+ melhoria. Talvez a gente devesse pôr a tela aqui.}
+{104}{}{Desculpe, estou bem no meio de uma possível
+ descoberta. Não posso falar agora.}
+{105}{}{Ei, Iniciado. Você devia treinar para
+ ser Escriba, se ainda não decidiu.}
+{106}{}{Nós, Escribas, projetamos todo o equipamento,
+ as armas e os suprimentos. É bem empolgante.}
+{107}{}{Por favor, não me perturbe. Estou tentando terminar a minha pesquisa.}
+{108}{}{Aquela ali é a Vree. Ela também é escriba.}

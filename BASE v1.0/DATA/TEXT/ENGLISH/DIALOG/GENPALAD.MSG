@@ -1,0 +1,23 @@
+{100}{}{Você vê um Paladino.}
+{101}{}{Desculpe, não posso falar, Iniciado.}
+{102}{}{Bom dia.}
+{103}{}{Sabia que dá para sobreviver semanas
+ sem água dentro de uma Power Armor?}
+{104}{}{Não é ótimo uma boa luta?}
+{105}{}{Gosto muito dos novos rifles laser, mas as
+ velhas pistolas laser são as minhas preferidas.}
+{106}{}{As patrulhas noturnas do perímetro são muito perigosas.
+ Eu não iria muito longe à noite se fosse você.}
+{107}{}{Tome cuidado, o mundo lá fora é mortal.}
+{108}{}{Acho que a minha armadura está com uma mancha!}
+{109}{}{A Irmandade é ótima. Nunca vivi nada fora dela,
+ mas não é possível que exista coisa melhor.}
+{110}{}{Bom dia, Iniciado.}
+{111}{}{Se precisar de alguma coisa, fale com Vree.}
+{112}{}{Vree está logo ali, se você precisar falar com alguém.}
+{113}{}{Preciso achar tempo entre as patrulhas e o treinamento para manter
+ os estudos em dia. Acho que estou ficando um pouco enferrujado.}
+{114}{}{Você tem que manter a mente e o corpo
+ em plena forma o tempo todo, Iniciado.}
+{115}{}{Ser Paladino não é só combate, meu filho.}
+{116}{}{Ser Paladino não é só combate, minha senhora.}

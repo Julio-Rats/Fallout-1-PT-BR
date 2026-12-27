@@ -1,0 +1,111 @@
+{100}{}{Você vê à sua frente um batedor atento.}
+{101}{}{Quem vem lá?}
+{102}{}{Eu. Eu.}
+{103}{}{Quem vem aonde?}
+{104}{}{Eu venho!}
+{105}{}{Carrasco da Morte!}
+{106}{}{Fique em paz. Venho como amigo.}
+{107}{}{Eueu? Bom, saia daqui! Isto é
+ propriedade dos Filhos da Catedral.}
+{108}{}{Hã? Mim fica!}
+{109}{}{Hã? Você morre!}
+{110}{}{Mim não quer ir.}
+{111}{}{Ótimo. De todas as pessoas que eu podia parar, parei
+ uma bucha de canhão. O que posso fazer por você?}
+{112}{}{Hora de nanar!}
+{113}{}{Nahnah.}
+{114}{}{Djuda ocê.}
+{115}{}{Certo. Sugiro que saia daqui antes que se machuque.}
+{116}{}{Você quer me ajudar? Duvido. O que você tem?}
+{117}{}{Nahnah.}
+{118}{}{Isso!}
+{119}{}{Vaut.}
+{120}{}{Pelo visto, estou perdendo tempo. Cai fora!}
+{121}{}{Vaut. Vaut? O que é um vaut?}
+{122}{}{Numnum.}
+{123}{}{Nonah.}
+{124}{}{Valt! Valt!}
+{125}{}{Ah, você quer doce. Desculpe, não tenho. Adeus.}
+{126}{}{Ah, uma Vault. Deve ser muito legal. Talvez você possa falar com
+ um dos meus superiores sobre isso. Estou meio ocupado agora.}
+{127}{}{Aqui é muito perigoso. Monstros grandes e maus tomaram conta deste
+ lugar. Estamos tentando salvar o que dá antes que eles voltem.}
+{128}{}{Não vai! Não vai!}
+{129}{}{Ih, ferrou.}
+{130}{}{Tchautchau.}
+{131}{}{Tá. Você é quem sabe. Quando eles voltarem, você pode ser o jantar deles.}
+{132}{}{Mim mata! Mim mata!}
+{133}{}{Tchautchau.}
+{134}{}{Pode tentar. Mas não sei se vai chegar muito longe. Boa sorte para você.}
+{135}{}{Xi, isso mesmo. Eles são terríveis. Estamos tentando fazê-los
+ entender que pessoas e monstros podem viver juntos.}
+{136}{}{Ah. Tá. Tchautchau.}
+{137}{}{Diga logo quem você é antes que eu estoure a sua cabeça.}
+{138}{}{Sou dos Seguidores. Aonde foi todo mundo?}
+{139}{}{Sou um de vocês. Agora me deixe passar.}
+{140}{}{Eu sou }
+{141}{}{. Não esqueça!}
+{142}{}{Não sou obrigado(a).}
+{143}{}{MORRA!!!}
+{144}{}{Venha comigo. Vou mostrar aonde todos foram.}
+{145}{}{Então você é dos Seguidores?}
+{146}{}{Claro! Quem mais eu seria?}
+{147}{}{Não, sou membro dos Filhos.}
+{148}{}{Que bobagem a minha. Confundi você com outra
+ pessoa. Venha comigo. Vou mostrar o caminho.}
+{149}{}{Não me lembro de você. Qual é o nome?}
+{150}{}{Eu sou }
+{151}{}{. Como pôde se esquecer de mim?}
+{152}{}{Não é da sua conta.}
+{153}{}{Sou o seu pior pesadelo.}
+{154}{}{Desculpe. Ainda não me lembro de você. Talvez
+ alguém mais se lembre de quem você é.}
+{155}{}{Sim, eu me lembro de você. Mandaram a gente ficar de olho. A vingança será minha!}
+{156}{}{Você está na minha área de patrulha. É da minha conta, sim. Fale ou morra!}
+{157}{}{Tudo bem. Eu sou }
+{158}{}{. Isso lhe diz alguma coisa?}
+{159}{}{Hmmm. Eu acho... MATAR!}
+{160}{}{Deixe-me pensar.}
+{161}{}{Vejamos. É }
+{162}{}{. Certo?}
+{163}{}{Sim, sua anta.}
+{164}{}{Sim.}
+{165}{}{Não, idiota. É Espreitador da Morte!}
+{166}{}{Ótimo. Só queria conferir para a sua lápide.}
+{167}{}{Então não preciso deixar você vivo. Boa noite.}
+{168}{}{E quem é você?}
+{169}{}{Sou dos Seguidores. Aonde foi todo mundo?}
+{170}{}{Sou um de vocês. Agora me deixe passar.}
+{171}{}{Eu sou }
+{172}{}{. Não esqueça!}
+{173}{}{Não sou obrigado(a)!}
+{174}{}{MORRA!!!}
+{175}{}{Carrasco da Morte, é? Para mim, tem mais cara de isca de minhoca.}
+{176}{}{Se você vem como amigo, prove.}
+{177}{}{Ajudei a matar os Seguidores.}
+{178}{}{Ajudei a matar os Rippers.}
+{179}{}{Ajudei a matar aquelas coisas mutantes.}
+{180}{}{Ajudei a matar os Filhos.}
+{181}{}{Sério? Acho que o meu chefe gostaria de saber mais sobre isso.
+ Vá procurar Orfeo. Ele pode recompensar você pela ajuda.}
+{182}{}{Para alguém que vem em paz, você mata bastante.
+ Mas aqueles Rippers estavam causando muitos
+ problemas. Orfeo pode recompensar você pela ajuda.}
+{183}{}{Você mata criaturas inofensivas, que são o resultado da
+ natureza destrutiva do homem, e depois fala em paz?}
+{184}{}{Desculpe. Eles eram feios, então atirei.}
+{185}{}{Eles estavam ferindo gente por toda parte.}
+{186}{}{Agora vou matar você.}
+{187}{}{Ainda vou deixar você vivo. Acho melhor levar você
+ para purificar esses pensamentos de destruição.}
+{188}{}{Engraçado. Pensei ter visto alguns deles
+ na rua tentando acabar com as gangues.}
+{189}{}{Eles atacaram os Blades?}
+{190}{}{O que aconteceu com Adytum?}
+{191}{}{Morra, escória!}
+{192}{}{Aqueles fracassados já não existem.}
+{193}{}{Que bom. Bem, adeus.}
+{194}{}{E agora você também não vai existir.}
+{195}{}{É daí que eu conheço você. É hora do troco!}
+{196}{}{Você de novo. Achei que já teria aprendido a esta
+ altura. É muito pouco e tarde demais, eu acho.}

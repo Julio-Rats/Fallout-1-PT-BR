@@ -1,4 +1,4 @@
-{100}{}{Você vê um guarda da gangue dos ghouls.}
-{101}{}{Vai embora.}
-{102}{}{Eu não gosto do seu tipo.}
+{100}{}{Você vê um guarda de uma gangue de ghouls.}
+{101}{}{Vá embora.}
+{102}{}{Não gosto de gente da sua laia.}
 {103}{}{Saia agora!}

@@ -1,0 +1,33 @@
+
+{100}{}{Oi! Boas-vindas à minha loja de carros seminovos. Qual destas belezinhas interessa a você hoje?}
+{101}{}{Você deve estar brincando. Estes carros são todos sucata.}
+{102}{}{Ahn, nada, obrigado(a).}
+{103}{}{Lug!}
+{104}{}{Ah, sinto muito, você não parece ter como pagar o nosso financiamento.}
+{105}{}{Mas, senhor, estes são belos exemplares de veículos automotores.}
+{106}{}{Senhora, estes são veículos excelentes.}
+{107}{}{Não é possível que estejam funcionando.}
+{108}{}{Ah, claro. Tá. Tchau.}
+{109}{}{Estes carros passaram por uma revisão completa de 100 itens feita pela nossa dedicada oficina.}
+{110}{}{E onde fica a sua oficina?}
+{111}{}{Você é doido.}
+{112}{}{Adeus.}
+{113}{}{Logo ali, senhor. [O vendedor aponta para o nada.]}
+{114}{}{Logo ali, senhora. [O vendedor aponta para o nada.]}
+{115}{}{Onde? Não tem nada ali.}
+{116}{}{Você é maluco.}
+{117}{}{Como assim? Eles estão trabalhando em um Corvega '56 que acabamos de comprar. Uma excelente compra, devo dizer.}
+{118}{}{Tá, se você diz.}
+{119}{}{Você é completamente louco.}
+{120}{}{Tchau.}
+{121}{}{E temos uma garantia excelente. Você também pode trazer o carro de volta para trocar o óleo. A primeira troca é grátis. O que me diz?}
+{122}{}{Inclua um tanque cheio e negócio fechado.}
+{123}{}{Você precisa de ajuda.}
+{124}{}{Vou embora agora.}
+{125}{}{Sinto muito, não temos gasolina. Quem sabe da próxima vez. Adeus.}
+{126}{}{Que ofensa. Não sou obrigado a ouvir isso de um cliente. Tenha um bom dia.}
+{127}{}{Estou no intervalo do café, volte mais tarde.}
+{128}{}{Fique à vontade, leve um para um test drive.}
+{129}{}{Você devia levar esse com a pintura antiferrugem.}
+{130}{}{Posso oferecer um alarme automotivo?}
+{131}{}{Oi! Eu sou o Bob.}

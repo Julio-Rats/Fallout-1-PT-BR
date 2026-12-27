@@ -1,2 +1,2 @@
 {100}{}{Você vê o Delegado Fry.}
-{101}{}{O xerife está no comando desta operação.  Fale com ele.}
+{101}{}{Quem comanda esta operação é o xerife. Fale com ele.}

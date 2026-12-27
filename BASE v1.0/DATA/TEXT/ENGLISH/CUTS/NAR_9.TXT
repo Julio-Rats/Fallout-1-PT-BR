@@ -1,7 +1,7 @@
 1:Está feito.
-2:Vault Treze pertence a Unidade e ao Mestre.
+2:A Vault Treze pertence à Unidade e ao Mestre.
 3:Seu conhecimento das defesas da Vault salvou muitas vidas mutantes durante o ataque.
-4:Você pessoalmente fez a morte final quando você tirou a vida do Supervisor.
-5:Você certamente se tornará um dos melhores soldados para a Unidade, e suas habilidades você verá recompensadas frequentemente no futuro.
+4:Foi você quem deu o golpe final ao tirar a vida do Supervisor.
+5:Você certamente se tornará um dos melhores soldados da Unidade, e suas habilidades serão recompensadas muitas vezes no futuro.
 6:Você está feliz.
-7:Mas permanece a mais pequena dúvida do que poderia ter sido...
+7:Mas resta uma minúscula dúvida sobre o que poderia ter sido...

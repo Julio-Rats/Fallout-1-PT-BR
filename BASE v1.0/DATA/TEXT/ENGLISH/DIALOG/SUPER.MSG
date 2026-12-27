@@ -1,0 +1,6 @@
+{100}{}{É algum tipo de criatura supermutante
+ enorme! E ela tem uma arma muito grande!}
+{101}{}{Você está em solo da Unidade. É melhor eu levar você.}
+{102}{}{Tá.}
+{103}{}{Acho que não.}
+{104}{}{Uáá?}

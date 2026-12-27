@@ -1,1 +1,1 @@
-{100}{}{Vai embora!}
+{100}{}{Cai fora!}

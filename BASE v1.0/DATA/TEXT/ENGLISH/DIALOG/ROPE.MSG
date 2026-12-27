@@ -1,0 +1,7 @@
+{100}{}{Não é fácil escalar o poço do elevador sem uma corda.}
+{101}{}{Você consegue prender uma corda no poço do elevador.}
+{102}{}{Você não pode descer pelo buraco usando só a viga de metal.}
+{103}{}{Você consegue amarrar a corda à viga de metal.}
+{104}{}{Não é fácil descer o poço do elevador sem uma corda.}
+{105}{}{Você consegue lançar uma corda para dentro do poço do elevador.}
+{106}{}{Não é preciso prender outra corda no poço do elevador.}

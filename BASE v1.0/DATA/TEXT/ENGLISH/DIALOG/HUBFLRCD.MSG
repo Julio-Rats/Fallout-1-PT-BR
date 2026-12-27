@@ -1,0 +1,62 @@
+{100}{}{Você vê uma criança das flores.}
+{101}{}{Olá! Você gostaria... oh, com licença...}
+{102}{}{Você! Já ouvi falar de você! Você mata crianças e come elas! Madre Jain! Madre Jain! Socorro!}
+{103}{}{Quer uma flor, moço?}
+{104}{}{Quer uma flor, moça?}
+{105}{}{Vazio}
+{106}{}{Este lugar tem alguma coisa de especial?}
+{107}{}{O que essa flor tem de tão especial?}
+{108}{}{Quanto está cobrando, criança?}
+{109}{}{Claro, criança!}
+{110}{}{Não, valeu.}
+{111}{}{Claro. Eu ia adorar pisotear a flor até virar pó!}
+{112}{}{[fung, fung]. Cheira gostoso!}
+{113}{}{[fung, fung]. Cheira eca!}
+{114}{}{Que bobagem! Você já ganhou uma flor!}
+{115}{}{Você quer a flor ou não quer?!}
+{116}{}{Aceito a flor se você me contar um pouco sobre este lugar.}
+{117}{}{O que essa flor tem de tão especial?}
+{118}{}{Claro, criança!}
+{119}{}{Chega dessa droga de flor. Só responda à pergunta!}
+{121}{}{É uma Rosa da Unidade. Ela tem a cor da Chama Sagrada e representa a paz e a harmonia que vamos ter quando
+ os Filhos da Catedral ajudarem todo mundo no mundo inteiro a ficar amigo e forte! Ahn, você quer uma?}
+{122}{}{Vazio}
+{123}{}{E como é que uma rosa vai fazer tudo isso?}
+{124}{}{Fale da Chama Sagrada...}
+{125}{}{Quanto custa, criança?}
+{126}{}{Claro, criança!}
+{128}{}{Olha. Eu não quero a droga da sua flor.}
+{129}{}{É de graça. A gente não acredita em dinheiro. A Chama Sagrada cuida de tudo que a gente precisa! É
+ tão maravilhoso! Você devia vir com a gente para a nossa Catedral da Felicidade! Ahn, você quer uma?}
+{130}{}{Fale da Catedral...}
+{131}{}{Fale da Chama Sagrada...}
+{132}{}{Claro, criança!}
+{128}{}{Olha. Eu não quero a droga da sua flor.}
+{135}{}{Obrigado, ah, obrigado! Eu dei uma flor! Não é o máximo?...}
+{136}{}{Você é mau! Eu odeio você! Tomara que a Chama Sagrada coma você!}
+{137}{}{Cheiram mesmo! Tome uma! Eu dei uma flor! Não é o máximo?...}
+{138}{}{Você é burro! Tomara que a Chama Sagrada mate você antes que fale
+ mais alguma burrice. Madre Jain, cuidado com o homem burro!}
+{139}{}{Nós somos os Filhos da Catedral. A própria Chama Sagrada mandou a gente dar
+ comida a quem tem fome e curar os doentes. A gente vai espalhar a paz e a
+ unidade por toda parte... e tudo vai ficar tããão bom! Aqui, tome a sua flor!}
+{140}{}{Acho que você não quer flor nenhuma. Você está sendo mau comigo!}
+{141}{}{Rosas não fazem isso, que bobagem! Só as pessoas podem mudar o mundo. E, com a Chama Sagrada
+ como nossa mestra, com certeza vamos deixar tudo bonito e especial! Então, quer uma flor?...}
+{142}{}{Fale da Catedral...}
+{143}{}{Fale da Chama Sagrada...}
+{144}{}{Claro, criança!}
+{145}{}{Não, valeu.}
+{146}{}{Eu vou lhe mostrar o que é bobagem, seu pequeno...}
+{147}{}{É o fogo que purificou o mundo e, se a gente obedecer, ele nunca mais vai fazer isso!
+ Ele quer que a gente seja inteligente, pacífico, unido e tal! Então, quer uma flor?}
+{148}{}{Fale dessa unidade...}
+{149}{}{Claro, criança!}
+{150}{}{Não, valeu.}
+{151}{}{Chega dessa droga de flor!}
+{152}{}{É um lugar maravilhoso perto do mar, onde as pessoas passam o tempo todo louvando a Chama Sagrada
+ e sendo boas. E todo mundo lá é bonzinho, menos, talvez, o Padre Lasher. Ahn... quer uma flor?}
+{153}{}{Fale do Padre Lasher...}
+{154}{}{Claro, criança!}
+{155}{}{Não, valeu.}
+{151}{}{Chega dessa droga de flor!}

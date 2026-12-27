@@ -1,0 +1,20 @@
+{100}{}{Você vê Lou, dos Nightkin.}
+{101}{}{Você vê Sue, dos Nightkin.}
+{102}{}{Você vê Drew, dos Nightkin.}
+{103}{}{Você vê Kurt, dos Nightkin.}
+{104}{}{Você vê Bert, dos Nightkin.}
+{105}{}{Você vê Tyche, dos Nightkin.}
+{106}{}{Você vê Mike, dos Nightkin.}
+{107}{}{Você vê Char, dos Nightkin.}
+{108}{}{Você vê Reine, dos Nightkin.}
+{109}{}{Você vê Daggarth, dos Nightkin.}
+{110}{}{Mandaram mim levar você para fazer coisa.
+ Coisa sobre Normais. Mim não lembra o quê.}
+{111}{}{Mim acha Normais burros.}
+{112}{}{Todos Normais devia morrer!}
+{113}{}{Uthern ser esperto. Aham.}
+{114}{}{Chefe diz Normais ser nada.}
+{115}{}{Não sei por que chefe quer estes livros.}
+{116}{}{Mim feliz que aqueles Normais burros não estar aqui. Eles feios.}
+{117}{}{Mim é melhor que você! Mim é melhor que você!}
+{118}{}{Mim esmaga você agora!}

@@ -2,15 +2,15 @@
 {101}{}{Você quer negociar?}
 {102}{}{Clique em Barter -->}
 {103}{}{Não.}
-{104}{}{Nós fomos            por radscorpions por algum tempo
- agora. Todos que foram enviados para destruir estes
- monstros não retornaram. Eu darei a você armas
- e armadura se você seguir meu guia para o covil deles
- e matar todos eles.}
-{105}{}{Soa bom.}
-{106}{}{Não, obrigado.}
-{107}{}{Isso é uma vergonha. Por favor saia.}
-{108}{}{Excelente. O Sammy aqui guiara você para o covil.
- Leve estes itens, eles virão a ser uteis.}
-{109}{}{Por favor ajude-nos tão breve quanto possível. O tempo esta se esgotando.}
-{110}{}{Eu não falo com seu tipo, estranho.}
+{104}{}{Faz algum tempo que somos atormentados por
+ Radscorpions. Todos os que foram enviados para
+ destruir esses monstros não voltaram. Eu lhe
+ darei armas e armaduras se você seguir o meu
+ guia até o covil deles e matar todos.}
+{105}{}{Parece bom.}
+{106}{}{Não, valeu.}
+{107}{}{Que pena. Vá embora, por favor.}
+{108}{}{Excelente. O Sammy aqui vai guiar você até o
+ covil. Leve estes itens, eles serão úteis. }
+{109}{}{Por favor, ajude-nos o quanto antes. Estamos perdendo tempo.}
+{110}{}{Não falo com gente da sua laia, estranho.}

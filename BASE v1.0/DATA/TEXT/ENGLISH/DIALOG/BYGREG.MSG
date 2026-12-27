@@ -1,0 +1,21 @@
+{100}{}{Você vê um homem. Ele encara os seus olhos por um instante, com intensidade, e logo desvia o olhar.}
+{101}{}{Você vê Greg.}
+{102}{}{O quê? Por que você está falando comigo? Eles vão ouvir, sabia?}
+{103}{}{Oi, você voltou. Não fale tão alto, eles estão lá fora.}
+{104}{}{Tá, mas fale baixo, eles vão vir atrás de nós dois se você não parar de gritar.}
+{105}{}{Quem é você?}
+{106}{}{Por que você está tão nervoso?}
+{107}{}{Acho que precisam aumentar a dose do seu remédio.}
+{108}{}{Deixa pra lá.}
+{109}{}{Eu sou... o Greg... mas não conte a mais ninguém, ou eles vão vir me achar.}
+{110}{}{Nervoso, eu não estou nervoso. Só tomo cuidado. Todos dizem que sou paranoico, mas sou eu que ainda vou estar aqui quando eles vierem nos pegar.}
+{111}{}{Vierem pegar vocês? Quem está vindo pegar vocês?}
+{112}{}{Você é mesmo paranoico. Falo com você mais tarde.}
+{113}{}{Bom, eles estão... Você sabe, não sabe?... A doença foi só o começo. Agora eles vão vir e levar todos nós. Mas você é igualzinho aos outros. Não vai acreditar em mim e vai se dar mal. Guarde as minhas palavras. EU AINDA VOU ESTAR AQUI, e TUDO ISTO, INCLUSIVE VOCÊ, SERÁ LEVADO. LEVADO. [Greg agarra a cabeça e se encolhe feito uma bola, guinchando e se debatendo]}
+{114}{}{Remédio... Ah, então você é um deles, tentando me fazer tomar o remédio de novo... Pois não vai conseguir. NÃO VOU TOMAR, NÃO, NÃO VOU. AS VOZES, NÃO, NÃO VOU, VOCÊ NÃO PODE ME OBRIGAR. [Greg fecha os olhos com força e agarra a cabeça freneticamente, falando com as vozes que só ele consegue ouvir.]}
+{115}{}{VOCÊ NÃO PODE ME OBRIGAR!}
+{116}{}{NADA QUE VOCÊ FAÇA VAI ADIANTAR!}
+{117}{}{ACABOU TUDO!}
+{118}{}{ELES ESTÃO VINDO, E VOCÊ NÃO PODE IMPEDI-LOS!}
+{119}{}{ISSO VAI PEGAR TODOS VOCÊS!}
+

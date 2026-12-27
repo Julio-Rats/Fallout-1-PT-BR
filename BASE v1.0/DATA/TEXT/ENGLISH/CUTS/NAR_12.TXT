@@ -1,2 +1,2 @@
-1:Os ghouls de Necropolis aprendem em primeira mão o significado final de desidratação, conforme a cidade deles sucumbe as areais do deserto é a água se esgota.
-2:Sem o chip de controle da purificação da água deles, eles não sobrevivem.
+1:Os ghouls de Necrópolis aprendem na própria pele o significado final da desidratação, enquanto sua cidade sucumbe às areias do deserto e a água se esgota.
+2:Sem o chip de controle da purificação de água, eles não sobrevivem.

@@ -1,0 +1,16 @@
+{100}{}{Eu conseguiria fazer isso.}
+{101}{}{Isso é fácil.}
+{102}{}{Deixa eu mostrar como se faz.}
+{103}{}{Legal.}
+{104}{}{Ah, entendi.}
+{105}{}{Oh, nada mau esse golpe.}
+{106}{}{Então é assim que se faz.}
+{107}{}{Eu nunca conseguiria fazer isso.}
+{108}{}{Boa postura.}
+{109}{}{Bastante.}
+{110}{}{Preste atenção.}
+{111}{}{Não seja grosseiro.}
+{112}{}{Escute.}
+{113}{}{Psiuuu!}
+{114}{}{Por favor, saia da minha frente.}
+{115}{}{Obrigado(a).}

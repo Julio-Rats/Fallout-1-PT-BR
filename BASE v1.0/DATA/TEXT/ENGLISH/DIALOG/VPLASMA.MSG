@@ -1,0 +1,6 @@
+{100}{}{Plasma jorra da parede norte!}
+{101}{}{Você nota uma pequena placa de disparo aos seus pés.}
+{102}{}{ O seu conhecimento de armadilhas leva você
+ a crer que isto é algum tipo de gatilho.}
+{103}{}{Você corta com cuidado as molas de pressão da placa de disparo.}
+{104}{}{Você não sabe bem como impedir que a placa dispare.}

@@ -1,0 +1,44 @@
+{100}{}{Você vê um técnico dos Filhos da Catedral.}
+{101}{}{Largue as armas, e os Nightkin vão deixar você viver.}
+{102}{}{Junte-se a nós, não lute contra nós.}
+{103}{}{Você se tornará um com a Unidade!}
+{104}{}{Nightkin, prendam este tolo. O nosso Mestre ficará satisfeito.}
+{105}{}{Por favor, não me mate. Eu só trabalho aqui.}
+{106}{}{Você não mataria um homem desarmado, mataria? Mataria?!}
+{107}{}{Eu me rendo!}
+{108}{}{Você não tem o direito de estar aqui. O que você quer?}
+{109}{}{Hne.}
+{110}{}{Quem é você?}
+{111}{}{Seus cachorros doentes! Já me cansei da vida de vocês!}
+{112}{}{Que lugar é este?}
+{113}{}{Você já é quase um Nightkin. Espero que a imersão
+ não prejudique ainda mais a sua inteligência.}
+{114}{}{Eu sou parte da Unidade. Sou um glorioso servo do nosso
+ Mestre. Serei eu quem verá você se tornar parte da Unidade.}
+{115}{}{Logo você vai descobrir.}
+{116}{}{Este é o berço da raça superior! Este é o ventre de onde partirão
+ os exércitos de deus! Da carne dos fracos vem a próxima raça do
+ homem. Aqueles que sobreviverem à imersão se tornarão os soldados
+ de deus, e com as mãos deles moldaremos a Unidade.}
+{117}{}{Você é louco! Você é completamente maluco! Morra!}
+{118}{}{Como funciona?}
+{119}{}{Você será preso com as amarras sagradas. Vamos baixar você em um tanque
+ com o sangue de deus, o mais sagrado dos sagrados. O VEF vai moldar e
+ transformar você. Você ficará forte. Vai se tornar um Nightkin, se tiver
+ sorte e for digno da honra; senão, terá a morte mais dolorosa possível.
+ Em breve, serei honrado. Ficarei forte. Então não temerei homem algum.}
+{120}{}{Você passou tempo demais perto dos Nightkin. Adeus.}
+{121}{}{Por que você está me contando isso?}
+{122}{}{Onde vocês conseguiram o VEF?}
+{123}{}{Você só sairá daqui como parte da Unidade, ou como uma alma
+ perdida no Inferno! [pausa] Além disso, vivo sentado aqui
+ embaixo com um bando de convertidos. Foi bom desabafar.}
+{124}{}{Onde vocês conseguiram o VEF?}
+{125}{}{Você matou a Mão Direita de deus. O Mestre ficará muito
+ aborrecido. Agora chegou a hora de nos juntarmos à chama sagrada!}
+{126}{}{Você matou o Mestre. A morte da Unidade é culpa sua. Você causou
+ a morte da raça humana. Espero que se sinta bem consigo mesmo.}
+{127}{}{Hnnn.}
+{128}{}{Para falar a verdade, eu me sinto, sim.}
+{129}{}{Você vai se juntar a ele daqui a pouco. Reze para qualquer deus que tenha tomado o lugar dele.}
+{130}{}{Vou me juntar a ele agora, nas chamas sagradas!}

@@ -1,0 +1,38 @@
+{100}{}{Você vê Slappy.}
+{101}{}{Boogie, Boogie, Boogie.}
+{102}{}{É uma aranhinha pequenininha, esmaga, esmaga.}
+{103}{}{Vamos jogar Guerra Termonuclear Global.}
+{104}{}{Cadê o meu cobertorzinho!?!}
+{105}{}{Dá... Dá... Dá...}
+{106}{}{A Lua está lá fora.}
+{107}{}{Me dá o Docinho.}
+{108}{}{Oooh, coisa bonita, bonita. Por que a lua?}
+{109}{}{Ahn, conversei com o Harold. O Deathclaw parece bem perigoso. O que você pode me contar sobre ele?}
+{110}{}{A Beth me disse para falar com você sobre o Deathclaw.}
+{111}{}{O que você faz por aqui?}
+{112}{}{Qual é o seu problema?}
+{113}{}{Lua Grande, mim gosta de Lua!}
+{114}{}{Tudo claro, está tudo claro, o clarão desce, e aí é o nosso fim.}
+{115}{}{Ahh.}
+{116}{}{Deathclaw, Deathclaw, Dá Dá Deathclaw.}
+{117}{}{Vamos lá, o que você sabe sobre o Deathclaw?}
+{118}{}{Qual é o seu problema?}
+{119}{}{Não me faça arrancar isso de você na pancada!}
+{120}{}{Faço, eu, faço, aí você faz, aí todo mundo faz.}
+{121}{}{Não, sério, o que você faz?}
+{122}{}{Você é maluco.}
+{123}{}{Os problemas são como Pratos de Sopa, largos e rasos.}
+{124}{}{Isso parece mais a sua mente.}
+{125}{}{Deathclaw dá medo, muito medo. Mas é bonito. Quer ver?}
+{126}{}{Você pode me levar até o Deathclaw?}
+{127}{}{Nem a pau!}
+{128}{}{É, Deathclaw, Deathclaw, vamos ver o Deathclaw.}
+{129}{}{Cale a boca e me leve até lá.}
+{130}{}{Ah, deixa pra lá. Se cuida, tá?}
+{131}{}{Faço isto, depois faço aquilo. Você vê o Harold? O Harold é divertido,
+ o cabelo dele cai, cai no vento. Lá vai ele... vento, vento.}
+{132}{}{Que seja.}
+{133}{}{Pancada e Pancada, e Pancada e Pancada.}
+{134}{}{Por que o vento? Por que por que por que por que por que.}
+{135}{}{Beth, Beth, xô xá Beth. Gosta do Harold, fala com Harold. Harold conta história. Aí Slappy ajuda.}
+{136}{}{Tá, vou falar com o Harold primeiro.}

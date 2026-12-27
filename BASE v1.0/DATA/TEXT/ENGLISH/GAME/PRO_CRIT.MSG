@@ -1,20 +1,20 @@
-{100}{}{Morador do Vault}
+{100}{}{Morador da Vault}
 {101}{}{}
 {200}{}{Homem da Cidade}
 {201}{}{Homem humano vestido com roupa de couro protetora}
 {300}{}{Homem da Cidade}
-{301}{}{Homem humano usando armadura de aco pesada.}
+{301}{}{Homem humano usando armadura pesada de aço.}
 {400}{}{Perdedor}
 {401}{}{Um perdedor patético.}
 {500}{}{Camponês}
 {501}{}{}
 {600}{}{Morador da Vault}
 {601}{}{}
-{700}{}{Armadura Fortalecida}
+{700}{}{Power Armor}
 {800}{}{Supervisor da Vault}
-{900}{}{Super Mutante}
+{900}{}{Supermutante}
 {901}{}{}
-{1000}{}{Rato Toupeira Grande}
+{1000}{}{Rato-toupeira Maior}
 {1001}{}{}
 {1100}{}{Radscorpion}
 {1101}{}{Radscorpion}
@@ -30,10 +30,10 @@
 {1800}{}{Camponês}
 {1900}{}{Mulher com Jaqueta de Couro}
 {2000}{}{Camponês}
-{2100}{}{Armadura de Combate Masculina}
+{2100}{}{Homem com Armadura de Combate}
 {2200}{}{Mulher da Cidade}
-{2201}{}{Mulher humana usando armadura de aco atraente.}
-{2300}{}{Tenente Super Mutante}
+{2201}{}{Mulher humana usando armadura de aço atraente.}
+{2300}{}{Tenente Supermutante}
 {2301}{}{}
 {2400}{}{Mulher da Cidade}
 {2401}{}{Mulher humana usando armadura de couro protetora.}
@@ -41,12 +41,12 @@
 {2501}{}{}
 {2600}{}{Morador da Vault}
 {2601}{}{}
-{2700}{}{Guarda Masculino}
+{2700}{}{Guarda Homem}
 {2800}{}{Brahma}
 {2801}{}{Uma vaca mutante de duas cabeças.}
 {2900}{}{Camponês}
 {3000}{}{Camponês}
-{3100}{}{Homem em Armadura de Couro}
+{3100}{}{Homem com Armadura de Couro}
 {3200}{}{Camponês}
 {3201}{}{}
 {3300}{}{Cidadão}
@@ -54,8 +54,8 @@
 {3400}{}{Morador da Vault}
 {3500}{}{Morador da Vault}
 {3501}{}{}
-{3600}{}{Cao}
-{3601}{}{Um canino, provavelmente de uma criação mista.}
+{3600}{}{Cão}
+{3601}{}{Um canino, provavelmente vira-lata.}
 {3700}{}{Mulher}
 {3800}{}{Homem}
 {3900}{}{Camponês}
@@ -65,14 +65,14 @@
 {4100}{}{Pessoa com Power Armor}
 {4200}{}{Garoto}
 {4201}{}{}
-{4300}{}{Centauro Inferior}
+{4300}{}{Centauro Menor}
 {4301}{}{}
 {4400}{}{Mr. Handy}
 {4500}{}{Flutuador}
 {4501}{}{}
 {4600}{}{Escriba}
 {4700}{}{Supervisor}
-{4800}{}{Rato}
+{4800}{}{Rato de Caverna}
 {4801}{}{}
 {4900}{}{Gizmo}
 {5000}{}{Mestre}
@@ -93,7 +93,7 @@
 {5801}{}{}
 {5900}{}{Cidadão}
 {5901}{}{}
-{6000}{}{Bum}
+{6000}{}{Mendigo}
 {6001}{}{}
 {6100}{}{Trabalhador}
 {6101}{}{}
@@ -120,7 +120,7 @@
 {7500}{}{Saqueador}
 {7600}{}{Ian}
 {7700}{}{Olho Flutuante}
-{7800}{}{Rato Porco}
+{7800}{}{Rato-porco}
 {7801}{}{}
 {7900}{}{Killian Darkwater}
 {8000}{}{Lars}
@@ -161,7 +161,7 @@
 {9901}{}{}
 {10000}{}{Estranho}
 {10001}{}{}
-{10100}{}{Criança da Catedral}
+{10100}{}{Filho da Catedral}
 {10200}{}{Vinnie}
 {10201}{}{}
 {10300}{}{Viajante}
@@ -172,15 +172,15 @@
 {10601}{}{}
 {10700}{}{Guarda Nightkin}
 {10701}{}{}
-{10800}{}{Super Mutante Resistente}
+{10800}{}{Supermutante Resistente}
 {10801}{}{}
 {10900}{}{Guarda Ghoul}
 {10901}{}{}
-{11000}{}{Morador do Subsolo}
+{11000}{}{Membro do Submundo}
 {11001}{}{}
 {11100}{}{Dan}
 {11200}{}{Xerife Greene}
-{11300}{}{Agente Fry}
+{11300}{}{Delegado Fry}
 {11400}{}{Kane}
 {11500}{}{Demetre}
 {11600}{}{Keri}
@@ -206,17 +206,17 @@
 {13600}{}{Lasher}
 {13700}{}{Barracus}
 {13800}{}{Jeremiah}
-{13900}{}{Medico Super Mutante}
+{13900}{}{Médico Supermutante}
 {14000}{}{Gideon}
 {14001}{}{Suas mãos estão brilhando com uma estranha energia.}
 {14100}{}{Dominic}
-{14101}{}{Uma estranha energia brilha dos seus olhos.}
+{14101}{}{Uma estranha energia brilha nos olhos dele.}
 {14200}{}{Lucy}
 {14201}{}{A cabeça dela brilha com uma estranha energia.}
 {14300}{}{Wiggup}
 {14301}{}{Pequenas faíscas de energia fluem pelo seu corpo.}
-{14400}{}{Cruel}
-{14500}{}{Tenente Super Mutante}
+{14400}{}{Viscious}
+{14500}{}{Tenente Supermutante}
 {14600}{}{Laura}
 {14700}{}{Morpheus}
 {14800}{}{Nicole}
@@ -236,19 +236,19 @@
 {16001}{}{}
 {16100}{}{Rato Irradiado Resistente}
 {16101}{}{}
-{16200}{}{Rato Toupeira Inferior}
+{16200}{}{Rato-toupeira Menor}
 {16201}{}{}
 {16300}{}{Coiote}
 {16301}{}{}
 {16400}{}{Grande Brahmin}
 {16401}{}{}
-{16500}{}{Ninho de Deathclaw}
+{16500}{}{Cria de Deathclaw}
 {16501}{}{}
-{16600}{}{Radscorpion Vil}
+{16600}{}{Radscorpion Feroz}
 {16601}{}{}
 {16700}{}{Flutuador Sangrento}
 {16701}{}{}
-{16800}{}{Centauro Mais Grande}
+{16800}{}{Centauro Maior}
 {16801}{}{}
 {16900}{}{Camponês Humilde}
 {16901}{}{}
@@ -266,7 +266,7 @@
 {17501}{}{}
 {17600}{}{Grande Mantis}
 {17601}{}{}
-{17700}{}{Rato Porco Malvado}
+{17700}{}{Rato-porco Malvado}
 {17701}{}{}
 {17800}{}{Fazendeiro}
 {17801}{}{}
@@ -276,7 +276,7 @@
 {18001}{}{}
 {18100}{}{Guarda}
 {18101}{}{}
-{18200}{}{Viado}
+{18200}{}{Brilhante}
 {18201}{}{}
 {18300}{}{Brilhante Louco}
 {18301}{}{}
@@ -284,18 +284,18 @@
 {18401}{}{}
 {18500}{}{Guarda}
 {18501}{}{}
-{18600}{}{Guarda Super Mutante}
+{18600}{}{Guarda Supermutante}
 {18601}{}{}
-{18700}{}{Super Mutante Malvado}
+{18700}{}{Supermutante Malvado}
 {18701}{}{}
-{18800}{}{Super Mutante Louco}
-{18900}{}{Super Mutante Mortal}
+{18800}{}{Supermutante Louco}
+{18900}{}{Supermutante Mortal}
 {19000}{}{Nightkin Resistente}
 {19001}{}{}
 {19100}{}{Nightkin Mortal}
 {19101}{}{}
 {19200}{}{Super Nightkin}
-{19300}{}{Mestre Nighkin}
+{19300}{}{Mestre Nightkin}
 {19301}{}{}
 {19400}{}{Guarda}
 {19401}{}{}
@@ -378,37 +378,37 @@
 {26100}{}{Facínora}
 {26200}{}{Mercenário}
 {26300}{}{Guarda}
-{26400}{}{Cavaleiro Iniciante}
-{26500}{}{Cavaleiro Iniciante Senior}
+{26400}{}{Iniciado Cavaleiro}
+{26500}{}{Iniciado Cavaleiro Veterano}
 {26600}{}{Cavaleiro Aprendiz}
-{26700}{}{Oficial Cavaleiro}
-{26800}{}{Cavaleiro Senior}
-{26900}{}{Cavaleiro Iniciante}
-{27000}{}{Cavaleiro Iniciante Senior} 
+{26700}{}{Cavaleiro Oficial}
+{26800}{}{Cavaleiro Veterano}
+{26900}{}{Iniciado Cavaleiro}
+{27000}{}{Iniciado Cavaleiro Veterano} 
 {27100}{}{Cavaleiro Aprendiz}
-{27200}{}{Oficial Cavaleiro}
-{27300}{}{Cavaleiro Senior}
-{27400}{}{Paladino Junior}
+{27200}{}{Cavaleiro Oficial}
+{27300}{}{Cavaleiro Veterano}
+{27400}{}{Paladino Júnior}
 {27500}{}{Paladino}
-{27600}{}{Paladino Senior}
-{27700}{}{Paladino Junior}
+{27600}{}{Paladino Veterano}
+{27700}{}{Paladino Júnior}
 {27800}{}{Paladino}
-{27900}{}{Paladino Senior}
-{28000}{}{Escriba Iniciante}
-{28100}{}{Escriba Iniciante Senior}
+{27900}{}{Paladino Veterano}
+{28000}{}{Iniciado Escriba}
+{28100}{}{Iniciado Escriba Veterano}
 {28200}{}{Escriba Aprendiz}
-{28300}{}{Oficial Escriba}
-{28400}{}{Escriba Senior}
-{28500}{}{Escriba Iniciante}
-{28600}{}{Escriba Iniciante Senior}
+{28300}{}{Escriba Oficial}
+{28400}{}{Escriba Veterano}
+{28500}{}{Iniciado Escriba}
+{28600}{}{Iniciado Escriba Veterano}
 {28700}{}{Escriba Aprendiz}
-{28800}{}{Oficial Escriba}
-{28900}{}{Escriba Senior}
+{28800}{}{Escriba Oficial}
+{28900}{}{Escriba Veterano}
 {29000}{}{Homem com Manto}
-{29100}{}{Criança do Mestre}
+{29100}{}{Filho do Mestre}
 {29200}{}{Estudante da Catedral}
 {29300}{}{Mulher com Manto}
-{29400}{}{Criança do Mestre}
+{29400}{}{Filho do Mestre}
 {29500}{}{Animal de Estimação do Mestre}
 {29600}{}{Facínora do Mestre}
 {29700}{}{Guarda do Mestre}
@@ -418,9 +418,9 @@
 {30100}{}{Doutor}
 {30200}{}{Katja}
 {30300}{}{Sasha}
-{30301}{}{Você vê uma Husky Siberiana esperando pacientemente pelo mestre dela.}
+{30301}{}{Você vê uma Husky Siberiana esperando pacientemente pelo dono.}
 {30400}{}{Estranho Misterioso}
-{30500}{}{Ghoul Estupido}
+{30500}{}{Ghoul Irracional}
 {30600}{}{Globo Ocular, Mk II}
 {30700}{}{Ovo}
 {30701}{}{Ovo de Deathclaw}

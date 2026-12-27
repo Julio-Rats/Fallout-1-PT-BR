@@ -1,0 +1,43 @@
+{100}{}{Você vê um membro de uma gangue de ghouls.}
+{101}{}{O que cê tá fazendo aqui? Pense bem na
+ resposta... pode ser a sua única chance...}
+{102}{}{Estou procurando o chefe.}
+{103}{}{Este prédio está condenado... vim dar o aviso final.}
+{104}{}{Desculpe, só estou dando uma olhada.}
+{105}{}{Dã.}
+{106}{}{O Set não tá aqui, então vaza.}
+{107}{}{Ah, tá. Tchau.}
+{108}{}{Bom, quando eu achar aquele filho da mãe,
+ vou garantir que ninguém mais ache.}
+{109}{}{Bom, então você vai ter que ser o meu saco de pancadas.}
+{110}{}{Cê tem uns problemas mentais pra resolver. O Set
+ não vai deixar um fracassado que nem você acabar
+ com ele. Ele tem os guardas e tem as armas.}
+{111}{}{Quantos guardas?}
+{112}{}{O que você está fazendo aqui?}
+{113}{}{O Set mantém pelo menos dois guardas em volta
+ dele o tempo todo, mas pode chamar mais de dez
+ se precisar. E, quando ele tá na sala do trono,
+ esses dez guardas ficam a segundos dali.}
+{114}{}{E o que você está fazendo aqui?}
+{115}{}{Isso eu não conto. Cê acha que eu
+ sou o quê, burro? Agora vaza...}
+{116}{}{Tenho que garantir que ninguém passe. Aqui é a casa dos Zumbis.}
+{117}{}{O que é um Zumbi?}
+{118}{}{Bom, tenha um bom dia.}
+{119}{}{Não é o quê... É QUEM. Nós somos os Zumbis. Se a gente se sair bem, o
+ Set faz da gente guarda dele. Agora é só isso que eu vou te contar.}
+{120}{}{Por que você quer ser guarda dele?}
+{121}{}{Tchau.}
+{122}{}{Eu falei que é só isso que eu vou te contar. Agora vaza.}
+{123}{}{Cê é doido. Que lugar cê pensa que é este? Melhor ir embora.}
+{124}{}{Não, eu quero entrar.}
+{125}{}{Tá, vou dar o fora daqui.}
+{126}{}{Acho que não. Some antes que eu chame a
+ rapaziada pra dançar em cima da sua cara.}
+{127}{}{Isso é uma ameaça?}
+{128}{}{Tá.}
+{129}{}{Era. Agora é um fato. ZUMBIS!}
+{130}{}{Fique longe deste lugar se dá valor à vida.}
+{131}{}{EI, ZUMBIS, ARRUMAMOS UM SACO DE PANCADAS!}
+{132}{}{É melhor vazar.}

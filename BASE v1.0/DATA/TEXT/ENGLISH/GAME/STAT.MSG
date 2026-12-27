@@ -11,7 +11,7 @@
 {104}{}{Inteligência}
 {105}{}{Agilidade}
 {106}{}{Sorte}
-{107}{}{Máximo de Pontos de Dano}
+{107}{}{Máximo de Pontos de Vida}
 {108}{}{Máximo de Pontos de Ação}
 {109}{}{Classe de Armadura}
 {110}{}{Dano Desarmado}
@@ -35,7 +35,7 @@
 {128}{}{Resistência ao Dano por Eletricidade}
 {129}{}{Resistência ao Dano por PEM}
 {130}{}{Resistência ao Dano por Explosão}
-{131}{}{Resistência a Radiação}
+{131}{}{Resistência à Radiação}
 {132}{}{Resistência a Veneno}
 {133}{}{Idade}
 {134}{}{Gênero}
@@ -52,7 +52,7 @@
 # Perception
 {201}{}{A capacidade de ver, ouvir, saborear e notar coisas incomuns. Uma alta Percepção é importante para atiradores de precisão. Modifica: Sequência de ação e modificadores de combate à distância.}
 # Endurance
-{202}{}{Resistência e robustez. Uma alta resistência ajudará a sobreviver em locais inapropriados. Modifica: Pontos de Vida, Resistência a Veneno e Rad., Taxa de Cura e pts. de vida adicionais por nível.}
+{202}{}{Resistência e robustez. Uma alta Resistência ajudará a sobreviver em locais inapropriados. Modifica: Pontos de Vida, Resistência a Veneno e Rad., Taxa de Cura e pts. de vida adicionais por nível.}
 # Charisma
 {203}{}{Uma combinação de aparência e charme. Um alto Carisma é importante para personagens que desejam influenciar pessoas com palavras. Modifica: Reações de NPCs e preços de negociações.}
 # Intelligence
@@ -60,7 +60,7 @@
 # Agility
 {205}{}{Coordenação e capacidade de se mover bem. Alta Agilidade é importante para qualquer personagem ativo. Modifica: Pontos de Ação, Classe de Armadura, Sequência e muitas outras perícias.}
 # Luck
-{206}{}{Destino. Karma. Uma sorte extremamente alta ou baixa afetará o(a) personagem - de alguma forma. Eventos e situações serão alterados pela sorte (ou azar) do seu/sua personagem.}
+{206}{}{Destino. Karma. Uma Sorte extremamente alta ou baixa afetará o(a) personagem - de alguma forma. Eventos e situações serão alterados pela sorte (ou azar) do seu/sua personagem.}
 #
 # Derived/Non Derived stats
 #
@@ -90,7 +90,7 @@
 {222}{}{Começo do Dano por PEM}
 {223}{}{Começo do Dano por Explosão}
 # Damage Resistance
-{224}{}{Qualquer dano recebido é reduzido por este valor. A Resistência a Dano pode ser aumentada ao usar armaduras.}
+{224}{}{Qualquer dano recebido é reduzido por este valor. A Resistência ao Dano pode ser aumentada ao usar armaduras.}
 {225}{}{Resistência ao Dano por Laser}
 {226}{}{Resistência ao Dano por Fogo}
 {227}{}{Resistência ao Dano por Plasma}
@@ -98,7 +98,7 @@
 {229}{}{Resistência ao Dano por PEM}
 {230}{}{Resistência ao Dano por Explosão}
 # Radiation Resistance
-{231}{}{A quantidade de radiação à qual você está exposto é reduzida por essa porcentagem. A Resistência à Radiação pode ser modificada pelo tipo de armadura usada e por químicos anti-radiação.}
+{231}{}{A quantidade de radiação à qual você está exposto é reduzida por essa porcentagem. A Resistência à Radiação pode ser modificada pelo tipo de armadura usada e por químicos antirradiação.}
 # Poison Resistance
 {232}{}{Reduz o dano de veneno por esta quantia.}
 {233}{}{Idade}

@@ -1,0 +1,6 @@
+{100}{}{Você destranca a porta.}
+{101}{}{Você emperra a fechadura da porta sem querer.}
+{102}{}{Você não consegue abrir esta fechadura.}
+{103}{}{Você não conseguiu arrombar a fechadura.}
+{104}{}{A porta está trancada.}
+{105}{}{A porta está destrancada.}

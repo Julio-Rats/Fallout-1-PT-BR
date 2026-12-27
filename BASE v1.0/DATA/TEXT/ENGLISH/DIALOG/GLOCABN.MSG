@@ -1,0 +1,7 @@
+{100}{}{Você vê um armário.}
+{101}{}{Parece haver uma fechadura eletrônica neste armário.}
+{102}{}{Você destranca o armário com facilidade.}
+{103}{}{Esta fechadura parece mais complicada do que você pensou no início.}
+{104}{}{Você contorna a fechadura do armário com facilidade.}
+{105}{}{Esta fechadura parece mais complicada do que você pensou no início.}
+{106}{}{Essa habilidade não afeta o armário.}

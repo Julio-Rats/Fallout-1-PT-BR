@@ -1,0 +1,34 @@
+{100}{}{Você vê Julianna.}
+{101}{}{Você vê uma simples moradora de Adytum.}
+{102}{}{Olá.}
+{103}{}{Erf.}
+{104}{}{Olá.}
+{105}{}{Tenho uma mensagem do Romero.}
+{106}{}{Posso saber o seu nome, moça?}
+{107}{}{Sou Julianna.}
+{108}{}{Você trabalha aqui?}
+{109}{}{Posso perguntar um pouco sobre a sua cidade?}
+{110}{}{Faço o que o Caleb pede. Mas, na verdade, só consigo trabalhar um
+ pouco na roça. Não tenho habilidade para ajudar o Smitty ou o Miles.}
+{111}{}{Fale um pouco dessas pessoas que você mencionou.}
+{112}{}{Nós sobrevivemos, e os Reguladores garantem que nada de mau
+ nos aconteça. Na maior parte, não nos deixando sair daqui.}
+{113}{}{Bom, o Miles trabalha com química e faz balas e outras coisas.
+ O Smitty é um artesão que faz coisas como panelas e facas.}
+{114}{}{Você tem uma mensagem do Romero? O que é?}
+{115}{}{Ele diz que terminou com você.}
+{116}{}{Ele diz que a ama.}
+{117}{}{Ele mandou este medalhão como lembrança.}
+{118}{}{Não... não pode ser verdade... eu...}
+{119}{}{Ele não fez mais nada?}
+{120}{}{Não, desculpe.}
+{121}{}{Ah, é, ele mandou este medalhão.}
+{122}{}{Que romântico! Ah, preciso vê-lo de algum jeito! Se ao menos... quem
+ sabe... talvez a Lorraine possa levar uma mensagem para ele...}
+{123}{}{Ah! Muito obrigada pela sua ajuda! Decidimos
+ morar aqui agora, com os Seguidores, em
+ paz. Obrigada por apoiar o nosso amor.}
+{124}{}{Não posso viver sem ele!}
+{125}{}{Julianna saca uma faca e a crava em si mesma!}
+{126}{}{Você ganha 250 por ajudar os amantes desafortunados
+ com a entrega do medalhão de Romero a Julianna.}

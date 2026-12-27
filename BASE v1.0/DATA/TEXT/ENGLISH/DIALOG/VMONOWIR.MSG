@@ -1,0 +1,11 @@
+{100}{}{Você nota um fio monofilamento esticado de um
+ lado a outro do corredor e consegue evitá-lo.}
+{101}{}{Você sente uma dor intensa nas pernas. Um fio
+ monofilamento abriu um corte profundo em você.}
+{102}{}{Ele danifica gravemente a sua perna direita.}
+{103}{}{Ele danifica gravemente a sua perna esquerda.}
+{104}{}{Você desarma a armadilha de fio monofilamento e se
+ livra do fio com segurança, sem cortar as mãos.}
+{105}{}{Você tenta desarmar o fio, mas não consegue
+ segurá-lo bem. Recua antes que ele corte você.}
+{106}{}{Você tenta desarmar o fio, mas escorrega e se corta com ele.}

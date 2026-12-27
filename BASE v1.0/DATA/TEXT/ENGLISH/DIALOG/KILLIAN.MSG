@@ -1,0 +1,363 @@
+{100}{}{Você vê Killian.}
+{101}{}{Quem é você?}
+{102}{}{Que tal me falar um pouco desta cidade?}
+{103}{}{Esta loja é sua?}
+{104}{}{Quero comprar uma coisa.}
+{105}{}{O que há para fazer por aqui?}
+{106}{}{O que eu preciso fazer para ajudar você a se livrar do Gizmo?}
+{107}{}{É melhor eu ir.}
+{108}{}{Nã-ãh?}
+{109}{Kill0a}{Quer comprar alguma coisa?}
+{110}{}{Uh-hum.}
+{111}{}{Nuh-uh.}
+{112}{Kill1m}{Boas-vindas a Junktown, estranho. Em que posso ajudar?}
+{113}{Kill1f}{Olá, querida. O que posso arranjar para você?}
+{114}{Kill1b}{O que você quer?}
+{115}{Kill1g}{Posso ajudar?}
+{116}{}{Que tal me falar um pouco desta cidade?}
+{117}{}{Esta loja é sua?}
+{118}{}{Quero comprar uma coisa.}
+{119}{}{O que há para fazer por aqui?}
+{120}{}{O que eu preciso fazer para ajudar você a se livrar do Gizmo?}
+{121}{}{É melhor eu ir.}
+{122}{}{Nã-ãh?}
+{123}{Kill02}{Meu nome é Killian. Killian Darkwater. Sou o
+ prefeito desta bela cidade. E você, quem seria?}
+{124}{}{Eu sou }
+{125}{}{.}
+{126}{}{Meu nome é }
+{127}{}{. Venho lá do norte.}
+{128}{}{O que você tem com isso?}
+{129}{Kill03}{Não tem muita coisa para aqueles lados, fora o deserto e Shady Sands. Você é de lá?}
+{130}{}{Não. Venho de uma Vault, a oeste.}
+{131}{}{Não. A minha... hum... aldeia fica um pouco a oeste, nas montanhas.}
+{132}{}{Na verdade, não. Tem mais alguma coisa lá para cima?}
+{133}{}{Claro que sou de lá, seu idiota.}
+{134}{Kill03a}{Ei, pelo jeito, você está torcendo para eu preencher umas lacunas.}
+{135}{Kill04}{É, se você diz. Então, do que precisa?}
+{136}{Kill05}{Ah, tá, claro que vem. E, quando era bebê, o seu berço era um cofre.}
+{137}{}{Não, não. O nome é Vault. Ela nos protegeu
+ da guerra. Está cheia de gente há 80 anos!}
+{138}{}{Heh, você entendeu a minha piada. Na verdade, venho
+ de uma aldeia não muito longe de Shady Sands.}
+{139}{Kill06}{Não fique mal, não é a pior história que já me
+ contaram. Então... o que posso fazer por você?}
+{140}{Kill08}{Bom, os viajantes me contam que tem um bando de malucos lá
+ no norte, chamado Vipers. E outro grupo de brutamontes a
+ leste, chamado Khans. Nenhum deles convidaria você para o
+ jantar, a não ser como prato principal, se é que me entende.}
+{141}{}{O que mais há fora de Junktown?}
+{142}{}{Obrigado(a).}
+{143}{Kill09}{Bom, tem o Hub, a sudoeste. Mas não vá para o sul. Lá
+ fica Necrópolis; o, ahn... clima é ruim por lá, faça
+ chuva ou faça sol. Se é que está me entendendo.}
+{144}{}{Bom, obrigado(a) pelas informações. Posso fazer mais algumas perguntas?}
+{145}{}{Você sabe mesmo de tudo, não é?}
+{146}{}{É melhor eu ir andando.}
+{147}{Kill10a}{Ora, por que não? Pode perguntar.}
+{148}{Kill10b}{Tá, tudo bem. Mas seja breve, tenho trabalho a fazer.}
+{149}{Kill11}{Bom, Junktown não é grande coisa, mas é o nosso lar. Na maior parte
+ do tempo, negociamos com as pessoas ou deixamos que elas esqueçam os
+ problemas por um tempo. Claro que temos a nossa cota de problemas.}
+{150}{}{Problemas?}
+{151}{}{O que há para fazer nesta cidade?}
+{152}{}{Que outras cidades existem por aqui?}
+{153}{}{Obrigado(a).}
+{154}{Kill12}{De fora, já tivemos umas confusões com os Khans. Mas eles andam
+ bem quietos. Aqui dentro, o problema são os Skulz. E ouço falar
+ de umas coisas estranhas acontecendo lá pelo Hub, mas ainda não
+ nos afetaram, e bato três vezes na cabeça da minha sogra.}
+{155}{Kill13b}{Ah, tem um monte de coisas. O Skum Pitt fica no lado leste,
+ perto da entrada. Ótimo lugar para beber. O Gizmo's fica ali
+ perto. E, se você se machucar, o Doc Morbid é o cara.}
+{156}{}{Obrigado(a).}
+{157}{}{É só isso que há para fazer por aqui?}
+{158}{Kill14}{Bom, se somos agitados demais para você, siga
+ viagem, parceiro. É parceiro mesmo, não é?}
+{159}{}{Melhor do que nada, eu acho.}
+{160}{}{Então não vai ter nada de emocionante na cidade.}
+{161}{Kill15}{Mas nem de longe.}
+{162}{Kill16}{Ah, está na cara que você me confundiu com alguém que é obrigado a aturar o
+ seu desaforo. Por que não volta quando a sua mãe lhe ensinar bons modos?}
+{163}{Kill21}{Ora, mas que bela coincidência! É para isso que
+ esta loja existe! Temos quase tudo de que você possa
+ precisar. Deixe-me mostrar umas coisas aqui...}
+{164}{Kill22}{Pode apostar. Talvez não seja tão grande quanto algumas do Hub,
+ mas as pessoas costumam achar o que procuram. Dê uma olhada...}
+{165}{Kill23}{Você tem que levar um gravador e gravar a confissão do Gizmo, ou então plantar
+ esta escuta no escritório dele. De um jeito ou de outro, nós o pegamos.}
+{166}{Kill24}{Ora, olá! O que posso fazer por você hoje?}
+{167}{Kill26}{Você de novo. O que quer agora?}
+{168}{Kill27}{A não ser que vá pagar por isso, é melhor pôr de volta no lugar.}
+{169}{Kill28}{Você não é muito inteligente, não é? Rapazes...}
+{170}{Kill29}{Está na cara que a sua mãe não lhe ensinou bons modos. Será que eu vou ter que ensinar?}
+{171}{Kill30}{Bom, parabéns. Você acaba de ganhar
+ uma noite na cela. Rapazes...}
+{172}{Kill31}{Mas que diabos do Tio Sam você pensa que está fazendo aqui?}
+{173}{}{Ahn... eu me perdi?}
+{174}{}{Ah, esta é a sua casa?}
+{175}{}{Bom... eu arrombei a porta.}
+{176}{Kill32}{Pode apostar que esta é a minha casa! Agora dê o fora
+ antes que eu use a sua cabeça para enfeitar a parede!}
+{177}{}{Tá, tá, já vou.}
+{178}{}{Você? Acorde, parceiro, você ainda está sonhando.}
+{179}{Kill34}{Ahn, não. Você ficou burro. Saia daqui!}
+{180}{}{Tá. Desculpe o incômodo.}
+{181}{}{Quem vai me obrigar? Você? Não me faça rir...}
+{182}{Kill35}{Um ladrão honesto. Hmpf. Bom, ainda assim vou ter que
+ prender você. Venha sem resistir, e não vai se machucar.}
+{183}{}{Tudo bem, eu vou sem resistir.}
+{184}{}{Claro... Acho que não.}
+{185}{Kill36}{Como eu falei...}
+{186}{Kill37}{Já disse a você...}
+{187}{Kill38}{Já disse a você...}
+{188}{Kill39}{Está ouvindo bem? Eu disse...}
+{189}{Kill40}{Olha, se você não lembra, azar o seu.}
+{190}{Kill41}{Escute, já lhe disse isso inúmeras vezes.}
+{191}{Kill42}{Já vai embora? É melhor pagar antes.}
+{192}{Kill43}{Isso não é coisa que eu leve na brincadeira. Vamos. Pague.}
+{193}{Kill44}{Muito bem. Certo. Vamos ver se uma
+ noite no xadrez acalma você um pouco.}
+{194}{Kill45}{Mais alguma pergunta?}
+{195}{}{Pode apostar.}
+{196}{}{Não. É só isso, valeu.}
+{197}{Kill46}{Então a gente se vê pela cidade. Cuidado para não se meter em muita encrenca.}
+{198}{Kill47}{Escute. Obrigado por salvar a minha vida. Foi um ato muito corajoso.
+ Parece que temos um problema aqui. Sei que o Gizmo está por trás
+ disso, mas preciso de provas. Tem interesse em ajudar?}
+{199}{}{Eu? Para que você precisa de mim?}
+{200}{}{Não pode chamar outra pessoa? Ando com muito o que fazer...}
+{201}{}{Pode contar comigo.}
+{202}{Kill48}{Olha, se eu conseguir provas, o povo de Junktown vai expulsar o Gizmo.
+ Pelos meus cálculos, você precisa plantar uma escuta na casa dele ou levar
+ um gravador escondido e fazer com que ele confesse. Você dá conta?}
+{203}{}{Opa. Parece meio perigoso...}
+{204}{}{O que eu ganho em troca?}
+{205}{}{Hum... não. Se envolver nos problemas
+ dos outros nunca dá certo.}
+{206}{Kill49}{Não vou mentir, vai ser perigoso. Mas vou ficar lhe devendo
+ uma, e Killian Darkwater sempre paga as suas dívidas.}
+{207}{}{Tem certeza de que não consegue achar outra pessoa?}
+{208}{}{Como assim, 'paga as suas dívidas'?}
+{209}{}{Acho que não. Parece perigoso demais para mim.}
+{210}{Kill50}{Vai funcionar melhor se for você. O Gizmo não conhece você,
+ então talvez confie. Ou, pelo menos, vai ser difícil ele me
+ culpar. De todo modo, você é a melhor pessoa para o serviço.}
+{211}{}{É justo, eu faço.}
+{212}{}{Passo. Morrer não me parece muito divertido.}
+{213}{}{O que eu ganho com isso?}
+{214}{Kill51}{Vamos fazer assim: qualquer coisa da loja, até a mais
+ cara, é sua. De graça. Se for uma arma, eu lhe dou toda
+ a munição que você conseguir carregar. Parece justo?}
+{215}{}{Tá. Eu faço.}
+{216}{}{Nem de longe. Não vou arriscar o meu pescoço por isso.}
+{217}{Kill52}{Bom, droga. Que pena. Mas, sabe, vou ter que trancar você até
+ isto acabar. Não posso arriscar que o Gizmo descubra. Desculpe.}
+{218}{Kill53}{Muito bem, fico lhe devendo uma. Aqui estão a escuta e o
+ gravador. Me avise quando tiver acabado. E boa sorte.}
+{219}{Kill54}{E então, conseguiu a prova?}
+{220}{}{Ainda não. Mas vou conseguir, pode acreditar!}
+{221}{}{Consegui, sim.}
+{222}{Kill55}{Bom, ele não vai vir aqui confessar! Você nem
+ devia ser visto comigo até isto acabar. Agora vá.}
+{223}{Kill56}{Qual, a escuta ou a gravação?}
+{224}{}{A escuta.}
+{225}{}{A confissão.}
+{226}{Kill57}{Ótimo! Deixe-me ver se está funcionando.}
+{227}{Kill57a}{Alto e claro. Nós vamos pegá-lo. Enquanto
+ isso, temos um assunto a tratar...}
+{228}{Kill58}{Vamos ouvir.}
+{229}{Kill58b}{É a primeira vez que fico feliz de ouvir a voz dele. Obrigado.
+ Agora está na hora de você e eu cuidarmos do outro assunto.}
+{230}{Kill59}{Bom, obrigado de novo. Ah, escute, vou juntar os guardas
+ e expulsar o Gizmo e os comparsas dele da cidade. Mais uma
+ arma seria útil. Você topa? Pode render umas risadas.}
+{231}{}{Claro. Já vai valer a pena só de ver ele tentar andar mais de três metros.}
+{232}{}{Depende um pouco do que você está disposto a me dar.}
+{233}{}{De novo? Acho que não. Já tenho coisas demais para fazer.}
+{234}{Kill60}{Procure o Lars no posto da guarda. Ele vai lhe explicar
+ tudo. E escute: esta cidade lhe deve... muito.}
+{235}{Kill61b}{Bom, posso pagar o valor normal
+ de um mercenário, 500 tampinhas.}
+{236}{}{Fechado.}
+{237}{}{Desculpe, não é o bastante.}
+{238}{Kill62}{Está ótimo. Procure o Lars, ele vai lhe dar os detalhes.}
+{239}{Kill63}{Escute, é só isso que eu ofereço. Obrigado por conseguir
+ a prova, mas não vou implorar pelos seus serviços.}
+{240}{}{Tudo bem, faço por esse valor.}
+{241}{}{Que pena. A gente se vê por aí.}
+{242}{Kill64}{Boa sorte nas suas viagens. Agora, se me dá
+ licença, tenho um traseiro gordo para tirar daqui.}
+{243}{Kill65}{O Gizmo é o dono do cassino. Deu a ele o
+ próprio nome. Tenha muito cuidado perto dele.}
+{244}{Kill66}{Bom, esse sou eu. Por onde você andou?}
+{245}{Kill67}{Ah, o Lars chefia os guardas daqui.
+ É um cara legal. Bem confiável.}
+{246}{Kill68}{Bom, o Vinnie é uma das crianças-problema. Ele lidera
+ um grupo de marginais chamado Skulz. Mas eles pagam
+ o aluguel e não têm incomodado muito ninguém.}
+{247}{Kill69}{Bom, o Doc tem um lugarzinho no meio da cidade. Faz uns
+ bons remendos, se você precisar. Preços bem razoáveis.}
+{248}{Kill70}{Os Skulz são um bando de marginais que trabalha para o Gizmo. Não
+ causam tanto problema, mas o Lars e eu ficamos de olho neles.}
+{249}{Kill71}{Bom, os Khans são um bando de valentões que vive lá
+ fora, a leste. Eles tentam tomar Junktown desde que
+ me entendo por gente, mas nunca passam dos portões.}
+{250}{Kill72}{Os Vipers são um bando de malucos do
+ norte. Adoram cobras ou coisa assim.}
+{251}{Kill73}{Essa é a minha loja. Se você precisa, eu tenho.}
+{252}{Kill74}{Ótimo lugar para conseguir um quarto barato. E nem é
+ tão sujo. Mas não mexa com a dona, a Marcelles, ela
+ arranca os seus braços se você bancar o engraçadinho.}
+{253}{Kill75}{Ah, o Gizmo's é o cassino perto da entrada. Me surpreende
+ você não ter reparado quando chegou. Dá para sentir o
+ cheiro a quilômetros. Mas, ei, ele atrai os turistas.}
+{254}{Kill76}{É o bar da cidade. A comida é razoável, mas a cerveja é ótima. O dono, o
+ Neal, não atura desaforo, nem mesmo de alguns Saqueadores que aparecem.}
+{255}{Kill76a}{Não há muito o que dizer. O Doc Morbid está bem irritado porque os
+ preços deles para coisas médicas são mais baixos. Ficam no lado oeste.}
+{256}{Kill77}{O Deathclaw? Ah, isso é história para criança dormir.
+ Bebe sangue e uiva para a lua cheia. É, tá bom.}
+{257}{Kill78}{Bom, o Hub é o principal lugar de comércio. O que você não achar
+ aqui provavelmente vai achar no Hub. Só não sei se é seguro hoje
+ em dia, com todas aquelas coisas estranhas acontecendo.}
+{258}{Kill79}{Shady Sands? É um lugarzinho lá para o norte.
+ Eu gostaria de negociar mais com eles.}
+{259}{Kill80}{Aquela cidade é a morte. Mandei duas
+ patrulhas para lá, e nenhuma delas voltou.}
+{260}{Kill81}{Bom, há dois tipos, os Khans e os Vipers. Não costumamos
+ ter problemas com os Vipers, e alguns deles até passam
+ pela cidade. Já os Khans são um bando cruel. Acham que
+ podem conquistar o mundo ou alguma bobagem dessas.}
+{261}{Kill82}{Onde você andou nos últimos 100 anos? Dentro de um
+ armário? O meu pai me contava histórias da Guerra.
+ O pai dele foi soldado antes de fundar Junktown.}
+{262}{Kill83}{Bom, tem uns boatos vindo do Hub. Caravanas que somem, gente
+ massacrada, até uma conversa sobre monstros verdes enormes
+ que comem carne humana. Todo tipo de coisa esquisita.}
+{263}{Kill84}{Não, nunca ouvi falar de nada assim.}
+{264}{Kill85}{Nem ideia.}
+{265}{Kill86}{Ohhh... Eu realmente não saberia dizer.}
+{266}{Kill87}{Fale com o Lars. Ele vai lhe contar mais.}
+{267}{}{[Concluído]}
+{268}{}{[Mais]}
+{269}{}{Você ganha 600 pontos de experiência pela sua participação
+ na derrota de Killian. Junktown nunca mais será a mesma.}
+{270}{}{Você ganha 500 pontos de experiência por conseguir a confissão de Gizmo.}
+{271}{}{Vim prender você, Gizmo. Desta vez, tenho a prova de que preciso.}
+{272}{}{O que você sabe sobre esse tal de Gizmo?}
+{273}{}{Certo.}
+{274}{}{É, ele é perigoso. Vim matar você a mando dele.}
+{275}{}{E como... aquele gordo porco acabou de tentar me contratar
+ para matar você. Por que você não faz algo a respeito?}
+{276}{}{Vou levar uma escopeta e cartuchos.}
+{277}{}{Vou levar uma armadura de couro.}
+{278}{}{Vou levar uma maleta médica.}
+{279}{}{Vou levar todos os stimpaks que você puder dar.}
+{280}{}{Não, obrigado(a). Saber que o Gizmo vai ter o que merece já é agradecimento suficiente.}
+{281}{}{Eu gostaria de ver o equipamento de viagem.}
+{282}{}{Vou olhar por conta própria, valeu.}
+{283}{}{Deixa pra lá. Valeu.}
+{284}{}{Você atacou o Gizmo sem provas. Sabe, ele não era flor
+ que se cheire, mas você também não é. Procure o Lars.}
+
+
+# Killian Tell-Me-Abouts generic responses
+{980}{Kill84}{Não, nunca ouvi falar de nada assim.}
+{981}{Kill85}{Nem ideia.}
+{982}{Kill86}{Ohhh... Eu realmente não saberia dizer.}
+{983}{Kill87}{Fale com o Lars. Ele vai lhe contar mais.}
+
+#
+# Killian Tell-Me-Abouts
+#
+
+
+{1000}{}{Gizmo}
+{1001}{}{Killian}
+{1002}{}{Lars}
+{1003}{}{Vinnie}
+{1004}{}{Doc}
+{1005}{}{Skulz}
+{1006}{}{Khans}
+{1007}{}{Vipers}
+{1008}{}{Darkwater's}
+{1009}{}{Crash}
+{1010}{}{Gizmo's}
+{1011}{}{Skum}
+{1012}{}{Catedral}
+{1013}{}{Garra}
+{1014}{}{Hub}
+{1015}{}{Shady}
+{1016}{}{Necropolis}
+{1017}{}{Saqueadores}
+{1018}{}{Guerra}
+{1019}{}{Estranhas}
+{1020}{}{Darkwater}
+{1021}{}{Morbid}
+{1022}{}{Darkwaters}
+{1023}{}{Gizmos}
+{1024}{}{Pitt}
+{1025}{}{Sands}
+{1026}{}{Pit}
+
+{1100}{Kill65}{O Gizmo é o dono do cassino lá no lado leste. Deu a
+ ele o próprio nome. Tenha muito cuidado perto dele.}
+{1101}{Kill66}{Bom, esse sou eu. Por onde você andou?}
+{1102}{Kill67}{Ah, o Lars chefia os guardas daqui.
+ É um cara legal. Bem confiável.}
+{1103}{Kill68}{Bom, o Vinnie é uma das crianças-problema. Ele lidera
+ um grupo de marginais chamado Skulz. Mas eles pagam
+ o aluguel e não têm incomodado muito ninguém.}
+{1104}{Kill69}{Bom, o Doc tem um lugarzinho no meio da cidade. Faz uns
+ bons remendos, se você precisar. Preços bem razoáveis.}
+{1105}{Kill70}{Os Skulz são um bando de marginais que trabalha para o Gizmo. Não
+ causam tanto problema, mas o Lars e eu ficamos de olho neles.}
+{1106}{Kill71}{Bom, os Khans são um bando de valentões que vive lá
+ fora, a leste. Eles tentam tomar Junktown desde que
+ me entendo por gente, mas nunca passam dos portões.}
+{1107}{Kill72}{Os Vipers são um bando de malucos do
+ norte. Adoram cobras ou coisa assim.}
+{1108}{Kill73}{Essa é a minha loja. Se você precisa, eu tenho.}
+{1109}{Kill74}{Ótimo lugar para conseguir um quarto barato. E nem é
+ tão sujo. Mas não mexa com a dona, a Marcelles, ela
+ arranca os seus braços se você bancar o engraçadinho.}
+{1110}{Kill75}{Ah, o Gizmo's é o cassino perto da entrada. Me surpreende
+ você não ter reparado quando chegou. Dá para sentir o
+ cheiro a quilômetros. Mas, ei, ele atrai os turistas.}
+{1111}{Kill76}{É o bar da cidade. A comida é razoável, mas a cerveja é ótima. O dono, o
+ Neal, não atura desaforo, nem mesmo de alguns Saqueadores que aparecem.}
+{1112}{Kill76a}{Não há muito o que dizer. O Doc Morbid está bem irritado porque os
+ preços deles para coisas médicas são mais baixos. Ficam no lado oeste.}
+{1113}{Kill77}{O Deathclaw? Ah, isso é história para criança dormir.
+ Bebe sangue e uiva para a lua cheia. É, tá bom.}
+{1114}{Kill78}{Bom, o Hub é o principal lugar de comércio. O que você não achar
+ aqui provavelmente vai achar no Hub. Só não sei se é seguro hoje
+ em dia, com todas aquelas coisas estranhas acontecendo.}
+{1115}{Kill79}{Shady Sands? É um lugarzinho lá para o norte.
+ Eu gostaria de negociar mais com eles.}
+{1116}{Kill80}{Aquela cidade é a morte. Mandei duas
+ patrulhas para lá, e nenhuma delas voltou.}
+{1117}{Kill81}{Bom, há dois tipos, os Khans e os Vipers. Não costumamos
+ ter problemas com os Vipers, e alguns deles até passam
+ pela cidade. Já os Khans são um bando cruel. Acham que
+ podem conquistar o mundo ou alguma bobagem dessas.}
+{1118}{Kill82}{Onde você andou nos últimos 100 anos? Dentro de um
+ armário? O meu pai me contava histórias da Guerra.
+ O pai dele foi soldado antes de fundar Junktown.}
+{1119}{Kill83}{Bom, tem uns boatos vindo do Hub. Caravanas que somem, gente
+ massacrada, até uma conversa sobre monstros verdes enormes
+ que comem carne humana. Todo tipo de coisa esquisita.}
+{1120}{Kill66}{Bom, esse sou eu. Por onde você andou?}
+{1121}{Kill69}{Bom, o Doc tem um lugarzinho no meio da cidade. Faz uns
+ bons remendos, se você precisar. Preços bem razoáveis.}
+{1122}{Kill73}{Essa é a minha loja. Se você precisa, eu tenho.}
+{1123}{Kill75}{Ah, o Gizmo's é o cassino perto da entrada. Me surpreende
+ você não ter reparado quando chegou. Dá para sentir o
+ cheiro a quilômetros. Mas, ei, ele atrai os turistas.}
+{1124}{Kill76}{É o bar da cidade. A comida é razoável, mas a cerveja é ótima. O dono, o
+ Neal, não atura desaforo, nem mesmo de alguns Saqueadores que aparecem.}
+{1125}{Kill79}{Shady Sands? É um lugarzinho lá para o norte.
+ Eu gostaria de negociar mais com eles.}
+{1126}{Kill76}{É o bar da cidade. A comida é razoável, mas a cerveja é ótima. O dono, o
+ Neal, não atura desaforo, nem mesmo de alguns Saqueadores que aparecem.}

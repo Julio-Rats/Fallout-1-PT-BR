@@ -1,0 +1,172 @@
+{100}{}{Você vê à sua frente Garl, líder dos Saqueadores.}
+{101}{}{Você acha que pode vir aqui sem ser desafiado?
+ Aqui, o lar dos seus piores inimigos?
+ Queremos ver você morto. Eu mesmo vou
+ arrancar o seu coração do peito e comê-lo
+ diante dos meus orgulhosos guerreiros!}
+{102}{}{Eu matei você!}
+{103}{}{Não entendi.}
+{104}{}{Matou, sim. Voltei para assombrar você.}
+{105}{}{Você não devia ter feito isso.}
+{106}{}{Eu matei você!}
+{107}{}{Não entendi.}
+{108}{}{Matou, sim. Voltei para assombrar você.}
+{109}{}{Você não devia ter feito isso.}
+{110}{}{Entenderia se fosse o meu pai, mas não é.
+ Você se parece com ele, mas age diferente.
+ Nenhuma imagem dele restou até hoje. Você
+ simplesmente terá que ser eliminado.}
+{111}{}{Não acredito! Não posso acreditar!}
+{112}{}{Pois acredite, camarada, e você já vai se juntar a mim no Inferno!}
+{113}{}{Não me diga o que eu devia ter feito, pai. Agora eu
+ comando os Khans, e você não passa de comida de vermes.}
+{114}{}{Eu ainda vivo.}
+{115}{}{Eu devia ter matado você quando era criança.}
+{116}{}{Não me diga o que eu devia ter feito, pai. Agora eu
+ comando os Khans, e você não passa de comida de vermes.}
+{117}{}{Eu ainda vivo.}
+{118}{}{Eu devia ter matado você quando era criança.}
+{119}{}{Devia mesmo. Agora é tarde demais. Eu sou Garl
+ Mão da Morte. Eu comando os Khans. Você devia
+ estar morto na sua cova, e vai estar de novo!}
+{120}{}{Vejo você diante de mim, mas
+ não acredito. O que você quer?}
+{121}{}{Quero que a garota seja solta. Agora.}
+{122}{}{Quero que você entregue o comando.}
+{123}{}{Quero riquezas para comprar a minha entrada no Paraíso.}
+{124}{}{Prometa que voltará para
+ a cova, e assim será.}
+{125}{}{Juro que vou embora.}
+{126}{}{Que assim seja. Soltem a mulher de Shady
+ Sands e levem este aqui para fora...}
+{127}{}{Você não manda aqui. Aqui não é o
+ seu lugar. Morte aos mortos-vivos!}
+{128}{}{Nunca!}
+{129}{}{É disso que eu gosto. Iniciativa. Mas você
+ não devia tê-los matado sem as minhas
+ ordens. Não gosto de iniciativa demais.}
+{130}{}{O que você quer?}
+{131}{}{Quero que você solte a garota.}
+{132}{}{Quero que você morra.}
+{133}{}{Vim em paz negociar a libertação de Tandi.}
+{134}{}{Hngh!}
+{135}{}{O que faz você pensar que ela está comigo?}
+{136}{}{Eu sei que está. Segui você até aqui.}
+{137}{}{Um dos seus seguidores me contou.}
+{138}{}{Eu sei.}
+{139}{}{Odeio quando eles fazem isso. Vou ter que fazer aquele
+ linguarudo pagar pelos seus crimes. Depois de acabar com você.}
+{140}{}{Hmmm. Pois bem. O que você oferece pela libertação dela?}
+{141}{}{Represento uma ameaça que você nem entende. Quer
+ mesmo correr o risco de provocar a nossa ira?}
+{142}{}{Vou lhe dar algo de igual valor.}
+{143}{}{Faria bem à sua alma eterna.}
+{144}{}{O seu sangue, derramado no chão.}
+{145}{}{Hmmm. Por algum motivo, acredito em você. Pode levar a
+ garota, mas não volte, a menos que busque a nossa ira.}
+{146}{}{Ha! Você não devia ameaçar quem é superior a você.}
+{147}{}{Deve ser mesmo valioso. Mostre-me.}
+{148}{}{Isto me agrada. Pode levar a garota, mas não volte.}
+{149}{}{O seu suborno não vale o meu tempo. Matem ele.}
+{150}{}{Você acha que um homem como eu acredita na vida
+ após a morte? Este mundo está morrendo, e vou tomar
+ o que eu quiser! Você nunca vai compreender a força
+ necessária para tomar uma decisão dessas!}
+{151}{}{O que você quer agora?}
+{152}{}{Nada.}
+{153}{}{Quero a garota.}
+{154}{}{Lorrk.}
+{155}{}{Então está me incomodando. Saia.}
+{156}{}{Nós mal toleramos você. Por que lhe daríamos
+ um dos nossos bens mais preciosos?}
+{157}{}{É a coisa certa.}
+{158}{}{Tenho algo de igual valor.}
+{159}{}{Você vai poder continuar vivo.}
+{160}{}{Certa?! Quem decide o que é certo por aqui sou
+ eu. Você está pisando em terreno perigoso.}
+{161}{}{Desculpe.}
+{162}{}{E daí? Vou levar a garota.}
+{163}{}{É o que vamos ver. Não tolero cães
+ medrosos e sem fibra. E o que não
+ toleramos, destruímos. Matem ele.}
+{164}{}{Você toparia lutar comigo por ela?}
+{165}{}{Não, sou do amor, não da guerra.}
+{166}{}{Claro. Agora mesmo, só você e eu.}
+{167}{}{Eu encaro você e a sua gangue inteira.}
+{168}{}{Muito bem. Vamos resolver isso sem armas. Se me
+ nocautear, deixo você levar a mulher e ir embora.
+ Se eu nocautear você, vai embora sem ela.}
+{169}{}{Tudo bem.}
+{170}{}{Vai ser interessante, mas nada
+ esportivo. Muito bem, vamos lá.}
+{171}{}{Tá.}
+{172}{}{Hmm, você luta melhor do que eu esperava. Não levava
+ uma boa surra desde que meu pai me jogava pelos
+ cantos da sala. Você merece a mulher de Shady Sands.
+ Leve-a e vá embora. Eu não voltaria aqui.}
+{173}{}{Pegue essa sua carcaça miserável e suma.
+ Se um dia voltar, não serei tão gentil.}
+{174}{}{O que você quer?}
+{175}{}{Eu exploro o deserto.}
+{176}{}{Quero me juntar a vocês.}
+{177}{}{Não gostamos desse tipo de gente. Não
+ podemos permitir isso aqui. Matem ele.}
+{178}{}{Você? Se juntar a nós? Para quê?}
+{179}{}{Para arrebentar umas caras de verdade.}
+{180}{}{Gosto de vocês. Quero criar laços.}
+{181}{}{Os Saqueadores só aceitam os filhos da mãe mais cruéis
+ e durões que existem. É preciso ser sanguinário, violento,
+ extremo. Acho que você não aguenta. Aguenta?}
+{182}{}{Sim.}
+{183}{}{Não.}
+{184}{}{Então é melhor ir embora. Eu não voltaria.}
+{185}{}{Já me cansei destas mulheres. Mate-as.}
+{186}{}{Não!}
+{187}{}{Tá.}
+{188}{}{Você provou o que eu disse. Só os Saqueadores têm
+ a vontade de sobreviver! Você não tem. Matem ele.}
+{189}{}{Você provou o que eu disse. Só os Saqueadores têm
+ a vontade de sobreviver! Você não tem. Matem ela.}
+{190}{}{Escória! Você vai pagar por isso!}
+{191}{}{Ha! Gosto do seu estilo. Um pouco descuidado,
+ mas funciona. Considere-se amigo dos
+ Saqueadores. Agora saia da minha vista.}
+{192}{}{O que você quer agora?}
+{193}{}{Nada.}
+{194}{}{Quero umas armas e armaduras.}
+{195}{}{Grawp.}
+{196}{}{Você tem que se virar.}
+{197}{}{Como ousa voltar à minha presença? Matem ele!}
+{198}{}{Como ousa voltar à minha presença? Matem ela!}
+{200}{}{Vim festejar com vocês!}
+{201}{}{Então vá buscar mais bebida e mulheres para a nossa festa.}
+{203}{}{Eu luto com você, um contra um, por Tandi.}
+{204}{}{Você não é um Saqueador, não merece honra nenhuma.}
+{205}{}{O seu suborno não vale o meu tempo. Matem ela.}
+{206}{}{Não gostamos desse tipo de gente. Não
+ podemos permitir isso aqui. Matem ela.}
+{207}{}{Uaaaug!}
+{208}{}{Tá, você venceu. Leve a garota e dê o fora daqui.}
+
+{1000}{}{Khans}
+{1001}{}{Garl}
+{1002}{}{Junktown}
+{1003}{}{Shady}
+{1004}{}{Hub}
+{1005}{}{Agua}
+{1006}{}{Tandi}
+{1007}{}{Sands}
+{1008}{}{Chip}
+
+{1000}{}{Somos nós, seu lacaio.}
+{1101}{}{Eu sou o líder dos Khans. Sou o homem
+ mais temido da terra devastada.}
+{1102}{}{Fica a sudoeste. Às vezes vamos lá relaxar
+ depois de um dia duro de pilhagem.}
+{1103}{}{Uma comunidadezinha miserável e insignificante. Eu podia esmagá-la.}
+{1104}{}{Fica ao sul. Negociamos com eles. Mais por
+ água e munição, mas às vezes por armas.}
+{1105}{}{E eu com isso?}
+{1106}{}{Não conheço ninguém com esse nome.}
+{1107}{}{Uma comunidadezinha miserável e insignificante. Eu podia esmagá-la.}
+{1108}{}{Um o quê?}

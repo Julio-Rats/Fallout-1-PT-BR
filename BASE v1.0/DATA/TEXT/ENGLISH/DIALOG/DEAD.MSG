@@ -1,0 +1,5 @@
+{100}{}{Cadáveres...}
+{101}{}{Foram mortos há pouco tempo por algum tipo de animal.}
+{102}{}{Foram mortos há pouco tempo.}
+{103}{}{Talvez estejam dormindo.}
+{104}{}{Estão mortos.}

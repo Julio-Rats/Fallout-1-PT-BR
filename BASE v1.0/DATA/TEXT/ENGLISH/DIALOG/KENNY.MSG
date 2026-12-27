@@ -1,0 +1,10 @@
+{100}{}{Você vê o Delegado Kenny.}
+{101}{}{Se tem assuntos com a polícia do Hub, por favor, fale com o Xerife
+ Greene. Só cuido dos deveres dele quando o Xerife não está disponível.}
+{102}{}{Não acredito que o Xerife morreu mesmo.}
+{103}{}{Aí está você. Eu estava esperando a sua volta. Soubemos que o Xerife foi morto
+  na batalha. É difícil acreditar que ele se foi mesmo. Era como um pai para mim.}
+{104}{}{O Xerife me deixou instruções para o caso de não voltar da missão. Ele me pediu para lhe entregar o
+ restante da sua recompensa. Acho que eram 1000 tampinhas. [O Delegado lhe entrega 1000 tampinhas]}
+{105}{}{Esta cidade tem uma dívida de gratidão com você. Só queria que o Xerife estivesse aqui para agradecer pessoalmente. Adeus.}
+{106}{}{Ai, meu Deus! Mataram o Kenny! Filhos da mãe!}

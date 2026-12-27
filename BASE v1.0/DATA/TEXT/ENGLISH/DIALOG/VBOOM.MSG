@@ -1,0 +1,10 @@
+{100}{}{Há uma granada armada como armadilha embaixo deste painel do piso.}
+{101}{}{ Ela não está ativada.}
+{102}{}{Você desarma a armadilha e retira a granada de plasma.}
+{103}{}{Você está tirando o fio de disparo do interruptor
+ quando deixa cair o pino e detona a granada!}
+{104}{}{Você tenta erguer um pouco o painel e retirar a armadilha, mas
+ está com dificuldade de levantá-lo sem puxar o fio de disparo.}
+{105}{}{Você ergue a placa, mas não consegue segurar bem a granada.}
+{106}{}{Você levanta a placa, mas o fio de disparo escapa
+ dos seus dedos antes que consiga removê-lo.}

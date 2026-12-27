@@ -1,0 +1,21 @@
+{100}{}{Você vê o Erudito Theslin, dos Filhos da Catedral.}
+{101}{}{Você vê o Erudito Slater, dos Filhos da Catedral.}
+{102}{}{Você vê o Erudito Aunanut, dos Filhos da Catedral.}
+{103}{}{Você vê o Erudito Eikenkoff, dos Filhos da Catedral.}
+{104}{}{Você vê o Erudito Spikavar, dos Filhos da Catedral.}
+{105}{}{Você vê o Erudito Varalone, dos Filhos da Catedral.}
+{106}{}{Você vê o Erudito Quinonos, dos Filhos da Catedral.}
+{107}{}{Você vê o Erudito Ziegliff, dos Filhos da Catedral.}
+{108}{}{Você vê o Erudito Jones, dos Filhos da Catedral.}
+{109}{}{Você vê o Erudito Smithe, dos Filhos da Catedral.}
+{110}{}{Os planos dos Seguidores estão em algum lugar por aqui.}
+{111}{}{Tenho certeza de que os Seguidores tinham uma lista de todos os seus aliados.}
+{112}{}{Aqueles tolos deviam saber que não se mexe com o nosso deus!}
+{113}{}{Vá embora, ou vai acabar como aqueles Seguidores tolos.}
+{114}{}{Ninguém impedirá a purificação do deserto.}
+{115}{}{Nós lhes oferecemos paz. Eles buscaram a guerra.}
+{116}{}{De onde veio aquele ghoul tolo?}
+{117}{}{Em algum lugar tem que haver uma lista de todos os Seguidores.}
+{118}{}{Infelizmente, só podemos vasculhar este lugar durante o dia.}
+{119}{}{Precisamos tomar cuidado com os Nightkin, pois eles fazem buscas durante as horas escuras.}
+{120}{}{Que você viva em tempos interessantes!}

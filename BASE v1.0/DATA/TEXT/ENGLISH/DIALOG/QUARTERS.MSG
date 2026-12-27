@@ -1,0 +1,7 @@
+{100}{}{Ei, você não devia estar aqui dentro, Iniciado.}
+{101}{}{O que você está fazendo aqui dentro?}
+{102}{}{Estes são os aposentos dos Paladinos, saia.}
+{103}{}{Por favor, saia, você não devia estar aqui.}
+{104}{}{Ei, Iniciados não podem entrar aqui.}
+{105}{}{Não há treinamento à noite.}
+{105}{}{Ei, estes não são os aposentos dos Iniciados.}

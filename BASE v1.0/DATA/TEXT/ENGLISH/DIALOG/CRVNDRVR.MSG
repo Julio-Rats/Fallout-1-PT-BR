@@ -1,0 +1,176 @@
+{100}{}{Você vê um Condutor de Caravana.}
+{101}{}{Desculpe, não conheço você. Se quer um trabalho, precisa falar com o Rutger.}
+{102}{}{Não fale de trabalho comigo, fale com o Rutger.}
+{103}{}{O quê, gastou todo o seu dinheiro em drogas? Se continuar assim,
+ a sua nova casa vai ser na Cidade Velha, no meio da ralé.}
+{104}{}{É melhor ficar sóbrio. Volte quando estiver em condições de trabalhar.}
+{105}{}{Procurando outro trabalho?}
+{106}{}{Claro.}
+{107}{}{Não, talvez mais tarde.}
+{108}{}{Lug.}
+{109}{}{Rok!}
+{110}{}{Pronto para ir? Partimos hoje.}
+{111}{}{É!}
+{112}{}{Não.}
+{113}{}{Hrurra?}
+{114}{}{Desculpe, não vamos mais negociar com você. Tente a
+ sorte com outra caravana; talvez eles aturem você.}
+{115}{}{Desculpe, não estamos contratando.}
+{116}{}{Você tem muita cara de pau de aparecer aqui de novo. Acho que devia ir embora.}
+{117}{}{Eu disse para dar o fora!}
+{118}{}{O que você quer? Contratar você foi um desastre.}
+{119}{}{Por favor, me dê outra chance! Eu não tive escolha!}
+{120}{}{Ah, é? Estou pouco me lixando.}
+{121}{}{Nada. Tchau.}
+{122}{}{Kah.}
+{123}{}{Muu.}
+{124}{}{Olha, não sei o que aconteceu lá fora, mas perdemos a caravana
+ inteira! Você nem devia ter voltado, se não conseguiu protegê-la.}
+{125}{}{De jeito nenhum, cai fora!}
+{126}{}{Eu disse cai fora!}
+{127}{}{O que você quer?}
+{128}{}{Ah, cale a boca e saia da minha frente!}
+{129}{}{Quero outro trabalho.}
+{130}{}{Nada.}
+{131}{}{Zug.}
+{132}{}{Ug.}
+{133}{}{O quê? Depois de abandonar o último trabalho? Você tem sorte de eles terem sobrevivido.}
+{134}{}{Eu tenho sorte? Você tem sorte de eu não arrebentar a sua cara!}
+{135}{}{Ei! Eu tinha lugares para ir e gente para ver.}
+{136}{}{Eu não sabia que não podia sair. Tudo parecia bem.}
+{137}{}{Fale direito ou saia.}
+{138}{}{Ralé.}
+{139}{}{Não contratamos bêbados.}
+{140}{}{Não contratamos drogados.}
+{141}{}{(Você é ignorado)}
+{142}{}{Volte quando passar o efeito.}
+{143}{}{Seu doente. Volte para os currais.}
+{144}{}{Parecia bem? Nunca se abandona uma caravana, nem que falte só uma milha para o destino. Você
+ foi contratado para protegê-la a viagem inteira; se não, teríamos arranjado outra pessoa.}
+{145}{}{Bom, ninguém me disse que eu não podia sair!}
+{146}{}{Desculpe, isso não vai acontecer nunca mais.}
+{147}{}{Vá se ferrar.}
+{148}{}{O quê? É a sua primeira caravana? Como foi que contrataram você? Este é um trabalho muito delicado e
+ importante; tem que ser levado a sério. Há vidas em jogo, as da caravana e as das cidades que abastecemos.}
+{149}{}{E você deve ter muito orgulho de si mesmo.}
+{150}{}{O quê? Quer uma medalha ou coisa assim?}
+{151}{}{Me deixe salvar vidas, por favor! Eu quero ajudar!}
+{152}{}{Assim espero! Este é um trabalho muito delicado e importante; tem que ser levado a
+ sério. Há vidas em jogo! As caravanas e as cidades que abastecemos dependem de nós!}
+{153}{}{Você deve ter muito orgulho de si mesmo.}
+{154}{}{O quê? Quer uma medalha ou coisa assim?}
+{155}{}{Me deixe salvar vidas, por favor! Eu quero ajudar!}
+{156}{}{Claro que tenho.}
+{157}{}{Então, posso ter outro trabalho?}
+{158}{}{Você é um idiota!}
+{159}{}{Tenho que ir. Tchau.}
+{160}{}{Ahn, é. É um trabalho duro e sujo! Arriscamos a vida por quem está em lugares menos afortunados.}
+{161}{}{Vá arranjar o que fazer! }
+{162}{}{Ah, é? E todos os menos afortunados bem debaixo do seu nariz?}
+{163}{}{Você tem razão. Posso ter outro trabalho ou não?}
+{164}{}{O quê? Não sei do que você está falando! Ah, você quer
+ dizer a ralé? Eles não contam. Escolheram viver assim.}
+{165}{}{Acho que você tem razão.}
+{166}{}{Você me dá nojo.}
+{167}{}{Tenho que ir.}
+{168}{}{O quê? O que foi que eu disse?}
+{169}{}{Claro que sou. No fundo, sou uma boa pessoa... na maior parte do tempo.}
+{170}{}{Claro que é. Posso ter outro trabalho ou não?}
+{171}{}{Vou dar o fora daqui.}
+{172}{}{É essa a atitude! Pena que não posso dar outro trabalho a você.}
+{173}{}{O quê? Depois de tudo isso? Ah, qual é! Por favor, posso ter outro trabalho?}
+{174}{}{Bom, então de volta a salvar o mundo.}
+{175}{}{Tudo bem. Mas nunca mais espere trabalhar para nós!}
+{176}{}{Ah, por favor! Isso não vai acontecer nunca mais!}
+{177}{}{Como se eu quisesse!}
+{178}{}{Tá bom, mais uma chance. A nossa próxima caravana parte }
+{179}{}{hoje}
+{180}{}{amanhã}
+{181}{}{no dia}
+{182}{}{8}
+{183}{}{18}
+{184}{}{28}
+{185}{}{. Avise quando estiver pronto para partir. O pagamento é o de sempre, 400 tampinhas.}
+{186}{}{Desculpe, mas já cometi o erro de dar uma chance a você da última vez que pisou na bola.}
+{187}{}{Ótimo, qual rota você quer pegar?}
+{188}{}{Oi. A caravana só parte amanhã. Volte
+ amanhã, se ainda quiser o trabalho.}
+{189}{}{Não quero o trabalho.}
+{190}{}{Vou tentar vir.}
+{191}{}{Certo, até lá.}
+{192}{}{Da.}
+{193}{}{Oi. Você chegou cedo. Bem cedo. A próxima caravana só parte no dia }
+{194}{}{8}
+{195}{}{18}
+{196}{}{28}
+{197}{}{. Volte nesse dia, se ainda tiver interesse.}
+{198}{}{Não quero o trabalho.}
+{199}{}{Vou tentar vir.}
+{200}{}{Certo. Tchau.}
+{201}{}{Da.}
+{202}{}{Tá. Para mim tanto faz.}
+{203}{}{Ora, para mim tanto faz se você vier ou não. Todo dia
+ tem gente procurando trabalho. Se não vier, tudo bem.}
+{204}{}{Já falei. Não se preocupe com isso. Se você não puder vir, eu me viro.}
+{205}{}{Irmandade do Aço}
+{206}{}{Boneyard }
+{207}{}{Junktown}
+{208}{}{Deixa pra lá. Não quero mais o trabalho.}
+{209}{}{Na hora certa, nossas caravanas partem hoje. O pagamento é o de
+ sempre, 400 tampinhas. Qual rota de caravana você quer pegar?}
+{210}{}{Ótimo. A nossa próxima caravana sai no dia }
+{211}{}{8}
+{212}{}{18}
+{213}{}{28}
+{214}{}{. Volte nesse dia, e nós colocamos você em uma caravana. O pagamento é o de sempre, 400 tampinhas.}
+{215}{}{Certo.}
+{216}{}{Desculpe, não posso esperar tanto tempo.}
+{217}{}{Ótimo. Vou chamar o seu condutor e o resto da equipe. Tome
+ cuidado lá fora, as coisas andam meio difíceis ultimamente.}
+{218}{}{A equipe está pronta. Partimos agora mesmo.}
+{219}{}{Tudo bem, só preciso de alguns minutos para reunir a equipe.}
+{220}{}{Tudo bem. Partimos para a Irmandade assim que eu reunir o resto da equipe.}
+{221}{}{Certo, você parte para a Irmandade assim que eu montar a equipe.}
+{222}{}{Tudo pronto! Fique longe das montanhas.}
+{223}{}{O Boneyard é barra-pesada... tome cuidado. Garanta que todos cumpram os seus turnos.}
+{224}{}{A equipe está quase pronta. Ouvi dizer que houve problemas perto do Boneyard há pouco tempo... fique de olho.}
+{225}{}{Certo, a equipe da caravana para o Boneyard está pronta e esperando.}
+{226}{}{Junktown costuma ser uma viagem curta e fácil... você não deve ter problemas.}
+{227}{}{Ótimo, a equipe da caravana de Junktown está pronta.}
+{228}{}{Muito bem. Junktown está esperando, vamos lá.}
+{229}{}{Ora, olá. Soube que você está procurando trabalho. Fico surpreso que o Rutger tenha contratado você,
+ mas ele deve ter os motivos dele. As nossas caravanas saem daqui três vezes por mês: nos dias 8, 18 e
+ 28. Vamos regularmente a três lugares: a Irmandade do Aço, Junktown e o Boneyard. O pagamento é sempre
+ de 400 tampinhas, e isso só pela ida. Você pode voltar com a caravana por mais 400 tampinhas.}
+{230}{}{Você chegou na hora certa, porque todas partem hoje.}
+{231}{}{Todas partem amanhã.}
+{232}{}{Elas só partem daqui a }
+{233}{}{ dias.}
+{234}{}{Tem interesse?}
+{235}{}{Então, quer o trabalho? }
+{236}{}{Todas partem hoje.}
+{237}{}{Todas partem amanhã.}
+{238}{}{Elas só partem daqui a }
+{239}{}{ dias.}
+{240}{}{Suponho que você queira um trabalho. Talvez eu tenha um. Tem interesse?}
+{241}{}{Claro.}
+{242}{}{Não.}
+{243}{}{Você sabe onde pode enfiar a sua caravana.}
+{244}{}{Não sei. Depois eu respondo.}
+{245}{}{Ug.}
+{246}{}{Qual rota você quer pegar?}
+{247}{}{Irmandade do Aço.}
+{248}{}{Boneyard.}
+{249}{}{Junktown.}
+{250}{}{Desculpe, mudei de ideia.}
+{251}{}{Bom, volte no dia }
+{252}{}{8}
+{253}{}{18}
+{254}{}{28}
+{255}{}{ e nós reunimos a equipe.}
+{256}{}{Qual é o seu problema?}
+{257}{}{O problema é você, e o meu punho é a solução. }
+{258}{}{É melhor você se cuidar.}
+{260}{}{Você.}
+{261}{}{Problema nenhum.}
+{262}{}{É, tá bom. Volte se mudar de ideia.}

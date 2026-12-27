@@ -1,19 +1,19 @@
-{100}{}{Você vê Andrew, o guarda da prisão.}
-{101}{}{Certo, você pode ir agora.}
+{100}{}{Você vê Andrew, o guarda da cadeia.}
+{101}{}{Certo, você já pode ir.}
 {102}{}{Ei! Você! Pare!}
-{103}{}{Eu posso ajudar você?}
+{103}{}{Posso ajudar?}
 {104}{}{Quem é você?}
-{105}{}{O que você esta fazendo?}
-{106}{}{Não, obrigado(a).}
-{107}{}{Eu sou Andrew. Meu trabalho é guardar a prisão.}
-{108}{}{Estou guardando a prisão. Garanto que os malfeitores não
- entrem nem saiam.}
-{109}{}{Por que você impediria as pessoas de entrarem na cela?}
+{105}{}{O que você está fazendo?}
+{106}{}{Não, valeu.}
+{107}{}{Eu sou o Andrew. Meu trabalho é vigiar a cadeia.}
+{108}{}{Estou vigiando a cadeia. Cuido para que
+ os delinquentes não entrem nem saiam.}
+{109}{}{Por que você impediria alguém de entrar na cadeia?}
 {110}{}{Ah.}
-{111}{}{Tenha você um bom dia. É fique longe de problemas.}
-{112}{}{Alguém poderia deixar algo para ajudar um prisoneiro a escapar. Ou
- alguém poderia ficar trancado dentro e preso até que pudéssemos pegar as chaves.}
+{111}{}{Tenha um bom dia. E fique longe de encrenca.}
+{112}{}{Alguém poderia deixar algo para ajudar um preso a fugir. Ou
+ poderia ficar trancado lá dentro até conseguirmos as chaves.}
 {113}{}{Eergh!}
-{114}{}{Mova-se, camarada.}
-{115}{}{Mova-se, senhorita.}
+{114}{}{Circulando, amigo.}
+{115}{}{Circulando, moça.}
 {116}{}{Ei! Pare com isso!}

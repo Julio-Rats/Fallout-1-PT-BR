@@ -1,0 +1,64 @@
+{100}{}{Você vê um policial do Hub.}
+{101}{}{Eu queria trabalhar mais perto de casa.}
+{102}{}{O que será que aconteceu com aquelas caravanas?}
+{103}{}{Vá andando.}
+{104}{}{É melhor manter as armas no coldre, estranho.}
+{105}{}{Ande na linha.}
+{106}{}{Você tem alguma mercadoria a declarar?}
+{107}{}{Não fique balançando essa arma na minha cara.}
+{108}{}{Guarde isso, a não ser que queira passar um tempo na cadeia.}
+{109}{}{Você está apontando isso para mim?}
+{110}{}{Já ouvi falar de você. Cuidado.}
+{111}{}{Vamos ficar de olho em você.}
+{112}{}{Nada de brigas na nossa cidade, valentão.}
+{113}{}{Não gostamos de assassinos de crianças!}
+{114}{}{Encoste a mão numa criança, e nós caçamos você.}
+{115}{}{Odeio gente como você.}
+{116}{}{Não peça ajuda se estiver em apuros.}
+{117}{}{Ei, valeu por fazer o nosso trabalho.}
+{118}{}{Não permitimos matança aqui, nem quando é justificada.}
+{119}{}{Se foi você quem matou o Deathclaw... obrigado.}
+{120}{}{Ande na linha enquanto estiver na nossa cidade.}
+{121}{}{Eu ficaria longe do Decker se fosse você.}
+{122}{}{Aproveite a estadia.}
+{123}{}{Boas-vindas ao Hub!}
+{124}{}{Saudações, estranho.}
+{125}{}{Visite o Falcão Maltês para tomar uma bebida refrescante.}
+{126}{}{Siga a rua principal se estiver procurando o mercado.}
+{127}{}{Continue andando.}
+{128}{}{Circulando. Circulando.}
+{129}{}{Estamos aqui para Prevenir e Vigiar.}
+{130}{}{Mantenha essa arma sob controle enquanto estiver na nossa cidade.}
+{131}{}{Não vá se meter em brigas com isso.}
+{132}{}{Eu recomendaria guardar a arma.}
+{133}{}{Você devia guardar isso... a arma, quero dizer.}
+{134}{}{Boas-vindas, Paladino, faz tempo que não aparece.}
+{135}{}{É você, aquele encrenqueiro. Nada de brigas, tá?}
+{136}{}{É melhor não começar outra briga!}
+{137}{}{É você... controle esse seu gênio.}
+{138}{}{Acabaram com a Far Go Traders. Não acredito.}
+{139}{}{Os Mercadores de Água se foram. Que alívio.}
+{140}{}{A Caravana Carmesim foi destruída.}
+{141}{}{Você soube? O Submundo finalmente foi eliminado!}
+{142}{}{Decker morreu!}
+{143}{}{O problema do Decker finalmente foi resolvido.}
+{144}{}{Fique de olho... este lugar não é seguro.}
+{145}{}{Cuidado com o seu dinheiro, moço.}
+{146}{}{Cuidado com o seu dinheiro, moça.}
+{147}{}{O velho Harold é bom para contar histórias.}
+{148}{}{Você não devia estar aqui, não é seguro.}
+{149}{}{A Cidade Velha está caindo aos pedaços.}
+{150}{}{Este lugar fede.}
+{151}{}{A gente devia demolir esta área inteira.}
+{152}{}{Eu sei que aquele maldito círculo de ladrões fica por aqui em algum lugar.}
+{153}{}{Coitado do Harold... teve uma vida dura.}
+{154}{}{Ande na linha.}
+{155}{}{Ei. Eu conheço você. Nada de brigas, tá?}
+{156}{}{É melhor não estar pensando em começar outra briga!}
+{157}{}{Se pegarmos você brigando de novo, vai para a cadeia!}
+{158}{}{Você soube? Acabaram com a Far Go Traders.}
+{159}{}{Os Mercadores de Água já eram. É uma bênção.}
+{160}{}{Alguém acabou com a Caravana Carmesim.}
+{161}{}{Você soube? O Submundo finalmente foi eliminado!}
+{162}{}{Decker morreu!}
+{163}{}{Esta cidade seria mais segura com o Decker fora de cena.}

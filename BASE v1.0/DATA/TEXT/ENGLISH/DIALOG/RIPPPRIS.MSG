@@ -1,0 +1,7 @@
+{100}{}{Você vê um prisioneiro infeliz.}
+{101}{}{Essa gente daqui é louca. Me ajude a sair daqui!}
+{102}{}{De jeito nenhum!}
+{103}{}{Morra!}
+{104}{}{Certo.}
+{105}{}{Ah, obrigado. Obrigado. Adeus!}
+{106}{}{Mas...}

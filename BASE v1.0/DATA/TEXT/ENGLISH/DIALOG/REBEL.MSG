@@ -1,0 +1,64 @@
+{100}{}{Você vê: Morador da Vault.}
+{101}{}{Você vê: Morador da Vault Irritado.}
+{102}{}{}
+{103}{}{}
+{104}{}{}
+{105}{}{Obrigado(a) por nos salvar.}
+{106}{}{Eu não tinha muita certeza de que você
+ conseguiria, mas agora confio em você.}
+{107}{}{Obrigado(a)! Obrigado(a)!}
+{108}{}{Você é um herói. O meu pequeno Bobby quer ser igual
+ a você quando crescer. Não sei se gosto disso.}
+{109}{}{Você é uma heroína. O meu pequeno Bobby quer ser
+ igual a você quando crescer. Não sei se gosto disso.}
+{110}{}{Você é um cara bacana!}
+{111}{}{Você é uma garota bacana!}
+{112}{}{Tem certeza de que precisa disso aqui dentro?}
+{113}{}{Isso é uma arma!}
+{114}{}{Você já usou isso contra alguém de verdade?}
+{115}{}{Por que você acha necessário
+ andar com uma arma aqui dentro?}
+{116}{}{Olá! Como vai a busca?}
+{117}{}{Muito bem.}
+{118}{}{Não muito bem.}
+{119}{}{Ugh.}
+{120}{}{Bom, é bom ouvir isso. Continue assim, eu acho.}
+{121}{}{Problema nenhum.}
+{122}{}{Sabíamos que não havia esperança. Acho que não vamos
+ conseguir um chip novo a tempo. Acho que alguns de nós
+ deviam se mudar para fora antes que seja tarde demais.}
+{123}{}{Não acho que seja uma boa ideia.}
+{124}{}{Hmm. Talvez seja o melhor.}
+{125}{}{Por favor, depressa.}
+{126}{}{Não se preocupe, vou encontrar o chip.}
+{127}{}{Talvez você devesse ir a uma das nossas reuniões. A Theresa
+ tem umas boas ideias. Nós nos reunimos no quarto dela,
+ no segundo nível, às cinco horas, todas as tardes.}
+{128}{}{Vou pensar nisso.}
+{129}{}{Não, obrigado(a). Tenho trabalho a fazer.}
+{130}{}{É o que a Theresa acha. Ela já planejou tudo.
+ Estamos pensando em sair da Vault em breve.}
+{131}{}{Boa sorte.}
+{132}{}{Acho que vocês não deviam ir embora ainda.}
+{133}{}{Por que o Supervisor escolheu você? É óbvio que você não acharia nem
+ os próprios cadarços, muito menos um novo Chip de Água. Paciência.}
+{134}{}{Urgh.}
+{135}{}{Você não tem um trabalho a fazer? Ande logo e encontre o chip!}
+{136}{}{Não me diga o que fazer, seu fracassado!}
+{137}{}{Certo! Cada uma...}
+{138}{}{Gdorf!}
+{139}{}{Você selou o destino de todos nesta Vault, traidor.
+ Espero que esteja satisfeito consigo mesmo.}
+
+{1000}{}{Supervisor}
+{1001}{}{Vault13}
+{1002}{}{Vault-13}
+{1003}{}{Vault}
+{1100}{}{O Supervisor só quer manter todo mundo sob o controle dele
+ aqui dentro. Precisamos sair para o mundo por conta própria.}
+{1101}{}{A Vault tem sido o nosso lar, mas não vai durar
+ muito mais. Está na hora de construir um novo lar.}
+{1102}{}{A Vault tem sido o nosso lar, mas não vai durar
+ muito mais. Está na hora de construir um novo lar.}
+{1103}{}{A Vault tem sido o nosso lar, mas não vai durar
+ muito mais. Está na hora de construir um novo lar.}

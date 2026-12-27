@@ -1,0 +1,24 @@
+{100}{}{Você vê uma jovem muito bonita.}
+{101}{}{Você vê Christine, a esposa de Michael.}
+{102}{}{Olá? Posso ajudar?}
+{103}{}{Quem é você?}
+{104}{}{Quem manda por aqui?}
+{105}{}{Você pode me falar um pouco sobre a região?}
+{106}{}{Não, valeu.}
+{107}{}{Você minha mamãe?}
+{108}{}{Meu nome é Christine, moro aqui com meu marido, Michael.}
+{109}{}{A Razor cuida da maior parte das coisas dos Blades e nos ajuda a nos organizar.}
+{110}{}{Michael e eu acabamos de nos mudar para cá, então não vi muito da região. Ouvi falar de uma grande igreja ao sul, mas parece ser mais boato.}
+{111}{}{Há mais alguma coisa que eu deva saber?}
+
+#
+# TRANSLATION NOTE: Do NOT translate the next 4 lines.  They will NOT make any
+#					sense in any other language.
+#
+{112}{}{C D E D B D Ducks}
+{113}{}{M R Not Ducks}
+{114}{}{O S M R                                                                   C D E D B D Wings}
+{115}{}{Y I B M R Ducks}
+
+{116}{}{Em que mais posso ajudar?}
+{117}{}{Não, eu não sou a sua mamãe. Agora vá brincar.}

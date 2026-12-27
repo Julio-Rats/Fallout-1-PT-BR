@@ -1,0 +1,21 @@
+{100}{}{Você vê Victor.}
+{101}{}{Você vê um membro de gangue.}
+{102}{}{Aaaaggghhh...}
+{103}{}{Sangue novo. Heh. Heh heh.}
+{104}{}{Hum, é. Ahn, acho que já vou indo.}
+{105}{}{Você não é uma pessoa muito feliz, né?}
+{106}{}{Hã hã!}
+{107}{}{Não, na verdade, acho que vou manter você por perto um tempo.}
+{108}{}{Por que diz isso? Eu sou bem feliz. Sou muito
+ feliz porque há muitas coisas que sangram.}
+{109}{}{Você é um doente mental, sabia?}
+{110}{}{Hum, é. Tchau.}
+{111}{}{Ah, sim, apreciação de arte. Ahn, eu consigo entender isso. Acho.}
+{112}{}{Não diga isso! A minha mãe dizia isso! Vou fazer
+ você pagar! Eu sou um bom menino, né, mamãe?}
+{113}{}{Alguém que me entende! Enfim!}
+{114}{}{Olá de novo, meu amigo artístico.}
+{115}{}{Ha! Ha! Heh heh hee! Ho ho ha!}
+{116}{}{Zzzzz}
+{117}{}{Victor, eu já te disse que você é um doente mental?}
+{118}{}{Ahn, oi.}

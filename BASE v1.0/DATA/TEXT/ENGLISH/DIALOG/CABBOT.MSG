@@ -1,0 +1,258 @@
+{100}{}{Você vê Cabbot, um Iniciado da Irmandade do Aço.}
+{101}{Cab_1}{Olá e boas-vindas à Irmandade do Aço.
+ Posso perguntar o que traz você aqui?}
+{102}{}{Quem é você?}
+{103}{}{Posso fazer umas perguntas?}
+{104}{}{Uhhh?}
+{105}{}{Eu gostaria de entrar para a Irmandade.}
+{106}{}{O que você faz?}
+{107}{}{Deixa pra lá, valeu.}
+{108}{Cab_2}{Ahn, eu sou o Cabbot, mas, ahn, você não
+ me respondeu. O que posso fazer por você? }
+{109}{}{Posso fazer umas perguntas?}
+{110}{}{Ah, claro, como se eu fosse contar.}
+{111}{}{Eu gostaria de entrar para a Irmandade.}
+{112}{}{O que você faz?}
+{113}{}{Deixa pra lá, valeu.}
+{114}{Cab_4}{Que ótimo! Ahn, e-espere aqui um segundo que vou ver o que você precisa fazer!}
+{115}{Cab_5}{Ahn, bom, falei com o Ancião-Mor, e ele disse que não é qualquer um que pode
+ entrar. Ele, hum, ele disse que você tem que completar uma missão primeiro. }
+{116}{}{Que tipo de missão?}
+{117}{}{Deixa pra lá, até mais.}
+{118}{}{Você fez uma missão antes de entrar?}
+{119}{Cab_5a}{Ahn, não exatamente. Mas as coisas estão um pouco diferentes agora. }
+{120}{}{E qual é a missão?}
+{121}{}{E o que está diferente?}
+{122}{}{Então deixa pra lá, volto outra hora.}
+{123}{Cab_6}{Você tem que ir às ruínas da Ordem Antiga.
+ Ficam ao sul daqui. Ahn, você tem que entrar
+ lá e trazer algo que prove que esteve lá.}
+{124}{}{Como você vai saber se a coisa veio de dentro desse lugar?}
+{125}{}{Certo.}
+{126}{}{Nem a pau}
+{127}{Cab_7}{Aquele lugar é alta tecnologia. Tem coisas lá dentro que
+ você nunca viu na vida. Ah, ahn, também é radioativo. Aheh.}
+{128}{}{Tá, eu vou.}
+{129}{}{Parece assustador. Estou fora.}
+{130}{Cab_9}{Você vai? Vai mesmo? Ótimo! É só trazer a coisa para cá! Boa sorte.}
+{131}{Cab_10}{Ah... então tá. Adeus. }
+{132}{Cab_12}{Bom, ahn, eu sou um Iniciado. No momento, o meu trabalho é receber as pessoas na porta.}
+{133}{}{Não parece muito emocionante, mas
+ ainda quero entrar para a Irmandade.}
+{134}{}{Tá, valeu. A gente se vê.}
+{135}{}{Posso fazer umas perguntas?}
+{136}{Cab_16}{Bom, ahn, eu tenho que perguntar. É o meu trabalho.}
+{137}{}{Posso fazer umas perguntas?}
+{138}{}{Posso entrar para a Irmandade?}
+{139}{}{Não tenho que dizer nada a você. Vá chamar o seu comandante.}
+{140}{}{Bom, então já vou indo.}
+{141}{Cab_17}{Sinto muito, não posso mesmo. E-eles mandaram não fazer isso. Adeus!}
+{142}{Cab_18}{Não! Vá embora! }
+{143}{Cab_19g}{Bom, olá de novo. Já decidiu o que queria?}
+{144}{Cab_19n}{Olá. Do que você precisa agora?}
+{145}{}{Mudei de ideia. Quero entrar para a Irmandade.}
+{146}{}{Posso fazer umas perguntas?}
+{147}{}{Deixa pra lá. Adeus.}
+{148}{Cab_20}{Você está zombando de mim, não está? Adeus! }
+{149}{Cab_21}{Vá embora!}
+{150}{}{Por favor, desculpe por irritar você. Podemos tentar de novo?}
+{151}{}{Certo.}
+{152}{Cab_22}{Não! Acho que você só está mentindo para mim. Adeus!}
+{153}{Cab_23}{Hmmm. Tudo bem, vou acreditar em você por enquanto. Então, o que você quer?}
+{154}{}{Mudei de ideia. Quero entrar para a Irmandade.}
+{155}{}{Posso fazer umas perguntas?}
+{156}{}{Deixa pra lá. Adeus.}
+{157}{Cab_24}{Ei! Você voltou! Conseguiu alguma coisa?}
+{158}{}{Sim, consegui mesmo.}
+{159}{}{Não, ainda não.}
+{160}{Cab_25}{Ótimo! Mas... hum... o Ancião-Mor disse que você tem
+ que me entregar antes de poder entrar. Desculpe.}
+{161}{}{Certo.}
+{162}{}{Não, não quero.}
+{163}{Cab_27}{Que ótimo! Espere aí que vou abrir a porta.}
+{164}{}{Tá.}
+{165}{Cab_28}{Hmmm... Desculpe, mas, ahn, isto pode ter vindo de qualquer lugar.}
+{166}{}{Mas...}
+{167}{Cab_30}{Tudo certo, então vou deixar você entrar. Mas só depois vou explicar o que
+ está acontecendo. Tá bom? Vou estar na sala da guarda. Você pode sair por conta
+ própria, mas sou eu que tenho que abrir para você entrar de volta. Ah, e o
+ Ancião-Mor quer falar com você na sala de guerra. Fica no terceiro andar.}
+{168}{Cab_31}{Não precisa mentir. É só voltar quando tiver alguma coisa.}
+{169}{Cab_32}{Bom, me avise quando conseguir.}
+{170}{Cab_33g}{Olá! Quer entrar de volta?}
+{171}{Cab_33b}{Você vai entrar de volta?}
+{172}{Cab_33n}{Quer entrar de volta?}
+{173}{}{Sim, por favor.}
+{174}{}{Se você abrir o portão...}
+{175}{Cab_34g}{Ótimo! A gente se vê, né?}
+{176}{Cab_34b}{Tudo bem.}
+{177}{Cab_34n}{Certo.}
+{178}{}{O que você faz, exatamente?}
+{179}{}{Ouviu algum boato interessante ultimamente?}
+{180}{}{Adeus, Cabbot.}
+{181}{Cab_35a}{Pode perguntar.}
+{182}{Cab_36g}{Ora, olá! Em que posso ajudar?}
+{183}{Cab_36b}{Do que você precisa?}
+{184}{Cab_36n}{Posso ajudar em alguma coisa?}
+{185}{}{Posso fazer umas perguntas?}
+{186}{}{Deixa pra lá. Adeus.}
+{187}{Cab_37}{Adeus.}
+{188}{Cab_38}{Eu recebo as pessoas no portão e decido se elas podem entrar.
+ Você e os comerciantes são quase os únicos que entram agora,
+ porque os Anciões parecem estar se preparando para alguma coisa.}
+{189}{}{Você sabe o que pode ser?}
+{190}{}{Por que você deixa os comerciantes entrarem?}
+{191}{Cab_39}{Ahn... não sei, mas, ahn, já ouvi o
+ Ancião-Mor discutindo com os outros Anciões. }
+{192}{}{Posso fazer mais algumas perguntas?}
+{193}{}{Valeu. A gente se vê.}
+{194}{Cab_40}{Por que eu deixo eles entrarem? Bom... a gente precisa conseguir
+ comida e outras coisas. Trocamos as nossas armas por tudo isso.}
+{195}{}{Por que vocês não plantam a própria comida?}
+{196}{}{Posso fazer mais algumas perguntas?}
+{197}{}{Valeu. A gente se vê.}
+{198}{Cab_41}{Ahn, bom, o objetivo deste lugar é formar Escribas e
+ Cavaleiros. Quem quer ser outra coisa simplesmente vai embora.}
+{199}{}{Ah. Posso fazer mais algumas perguntas?}
+{200}{}{Valeu. A gente se vê.}
+{201}{Cab_42}{Bom, alguns dos Iniciados acham que estamos nos preparando para
+ a guerra. É por isso que quase ninguém entra agora. Fiquei
+ surpreso quando o Ancião-Mor me mandou deixar você entrar.}
+{202}{}{Por quê?}
+{203}{}{Valeu. Posso fazer mais algumas perguntas?}
+{204}{}{Valeu pela informação. A gente se vê.}
+{205}{Cab_43}{Acho que isso não é seu.}
+{206}{Cab_44}{Sinto muito, mas vou ter que ir avisar os guardas.}
+{207}{Cab_45}{Acho que você não devia estar fazendo isso.}
+{208}{Cab_46a}{Ah, tá. Que seja.}
+{209}{Cab_47}{Como eu disse...}
+{210}{Cab_48}{Bom, como eu disse...}
+{211}{Cab_49}{Como eu disse antes...}
+{212}{Cab_50}{Bom, é como eu disse...}
+{213}{Cab_51}{Olha, hum, eu de- eu detesto ser grosseiro,
+ mas não gosto de me repetir. Tá?}
+{214}{}{Hum, sabe, eu não tenho mesmo tempo para ficar
+ aqui me repetindo sem parar. Você entende, né?}
+{215}{Cab_53}{Bom, esse sou eu.}
+{216}{Cab_54}{Ela é a chefe dos Escribas. Costuma ficar na biblioteca.
+ Desça até o porão e, ahn, fica do lado direito.}
+{217}{Cab_55}{Os cavaleiros dizem que ele sabe ser bem exigente, mas eu não sei por experiência
+ própria, porque, ahn, estou estudando com a Vree para virar Escriba.}
+{218}{Cab_56}{O General Maxson era Mestre Cavaleiro. Acho
+  que ele não gosta muito de ser Ancião-Mor.}
+{219}{Cab_57}{São eles que tomam todas as decisões por aqui, do que a gente
+ come até quais são os nossos deveres. E, ahn, eles também
+ discutem muito. O Ancião-Mor parece ter que intervir bastante.}
+{220}{Cab_58}{Certo, bom, os escribas guardam todas as histórias e os
+ projetos das armas que fabricamos. Eu adoro livros; é
+ por isso que quero ser um... um Escriba, quer dizer.}
+{221}{Cab_59}{Bom, sabe, são eles que querem se tornar
+ protetores da Irmandade. Não há muitos, mas
+ eles treinam a vida inteira para virar Paladinos.}
+{222}{Cab_60}{É aquela cidade ao sul, né? Os comerciantes vêm aqui
+ o tempo todo, mas eu nunca fui lá. Puxa, eu não ia
+ saber o que fazer numa cidade grande daquelas.}
+{223}{Cab_61}{Acho que você devia falar com a Vree. Ela te conta sobre eles.}
+{224}{Cab_62}{Eles trocam comida e outras coisas com a gente. Nós damos armas a eles.
+ Já não aparecem com tanta frequência, mas, ahn, não sei por quê.}
+{225}{Cab_63}{Nossa, essa é uma longa história. Vá à biblioteca e fale com
+ a Vree. Ela pode mostrar onde ficam os CDs de história.}
+{226}{Cab_64}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que
+ se separou roubou algumas das armas dos outros e-e foi para o sul.
+ Aí, uns dez anos atrás, mandamos cavaleiros procurar por eles, e tudo
+ o que encontraram foram ruínas. Ninguém sabe o que aconteceu.}
+{227}{Cab_65}{A antiga Irmandade veio de algum lugar bem ao norte, há
+ muito, muito tempo. Nós chamamos isso de o grande Êxodo.
+ Você pode ler mais se pedir à Vree na biblioteca. }
+{228}{Cab_66}{Uhh... não sei nada sobre isso.}
+{229}{Cab_67}{Hmm... não sei. Talvez seja melhor perguntar
+ a alguém mais importante do que eu.}
+{230}{Cab_68}{Não sei o que é isso. Talvez seja melhor perguntar por aí.}
+{231}{}{Vá falar com a Mathia. Ela conta mais sobre isso.}
+{232}{}{Você ganha 2000 pontos de experiência por se tornar membro da Irmandade.}
+{233}{}{Não queremos gente da sua laia aqui. Vá embora!}
+
+
+# Cabbot Tell-Me-Abouts generic responses
+{980}{Cab_66}{Uhh... não sei nada sobre isso.}
+{981}{Cab_67}{Hmm... não sei. Talvez seja melhor perguntar
+ a alguém mais importante do que eu.}
+{982}{Cab_68}{Não sei o que é isso. Talvez seja melhor perguntar por aí.}
+
+#
+# Cabbot Tell-Me-Abouts
+#
+
+
+{1000}{}{Iniciado}
+{1001}{}{Vree}
+{1002}{}{Rhombus}
+{1003}{}{Anciao}
+{1004}{}{Ancioes}
+{1005}{}{Escribas}
+{1006}{}{Cavaleiros}
+{1007}{}{Hub}
+{1008}{}{Discos}
+{1009}{}{Mercadores}
+{1010}{}{Irmandade}
+{1011}{}{Antiga}
+{1012}{}{Exodo}
+{1013}{}{Cabbot}
+{1014}{}{Ordem}
+{1015}{}{Paladinos}
+{1016}{}{Mestre}
+{1017}{}{Guerra}
+{1018}{}{Exercito}
+{1019}{}{Caravanas}
+{1020}{}{Catedral}
+{1021}{}{Chip}
+
+{1100}{Cab_53}{Bom, esse sou eu.}
+{1101}{Cab_54}{Ela é a chefe dos Escribas. Costuma ficar na biblioteca.
+ Desça até o porão e, ahn, fica do lado direito.}
+{1102}{Cab_55}{Os cavaleiros dizem que ele sabe ser bem exigente, mas eu não sei por experiência
+ própria, porque, ahn, estou estudando com a Vree para virar Escriba.}
+{1103}{Cab_56}{O General Maxson era Mestre Cavaleiro. Acho
+  que ele não gosta muito de ser Ancião-Mor.}
+{1104}{Cab_57}{São eles que tomam todas as decisões por aqui, do que a gente
+ come até quais são os nossos deveres. E, ahn, eles também
+ discutem muito. O Ancião-Mor parece ter que intervir bastante.}
+{1105}{Cab_58}{Certo, bom, os escribas guardam todas as histórias e os
+ projetos das armas que fabricamos. Eu adoro livros; é
+ por isso que quero ser um... um Escriba, quer dizer.}
+{1106}{Cab_59}{Bom, sabe, são eles que querem se tornar
+ protetores da Irmandade. Não há muitos, mas
+ eles treinam a vida inteira para virar Paladinos.}
+{1107}{Cab_60}{É aquela cidade ao sul, né? Os comerciantes vêm aqui
+ o tempo todo, mas eu nunca fui lá. Puxa, eu não ia
+ saber o que fazer numa cidade grande daquelas.}
+{1108}{Cab_61}{Acho que você devia falar com a Vree. Ela te conta sobre eles.}
+{1109}{Cab_62}{Eles trocam comida e outras coisas com a gente. Nós damos armas a eles.
+ Já não aparecem com tanta frequência, mas, ahn, não sei por quê.}
+{1110}{Cab_63}{Nossa, essa é uma longa história. Vá à biblioteca e fale com
+ a Vree. Ela pode mostrar onde ficam os CDs de história.}
+{1111}{Cab_64}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos.
+ O grupo que se separou roubou algumas das armas dos outros
+ e-e foi para o sudoeste. Uns dez anos atrás, mandamos
+ cavaleiros procurar por eles, mas tudo o que encontraram
+ foram ruínas. Ninguém sabe o que aconteceu.}
+{1112}{Cab_65}{A antiga Irmandade veio de algum lugar bem ao norte, há
+ muito, muito tempo. Nós chamamos isso de o grande Êxodo.
+ Você pode ler mais se pedir à Vree na biblioteca. }
+{1113}{Cab_53}{Bom, esse sou eu.}
+{1114}{Cab_64}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos.
+ O grupo que se separou roubou algumas das armas dos outros
+ e-e foi para o sudoeste. Uns dez anos atrás, mandamos
+ cavaleiros procurar por eles, mas tudo o que encontraram
+ foram ruínas. Ninguém sabe o que aconteceu.}
+{1115}{Cab_20}{Você está zombando de mim, não está? Adeus! }
+{1116}{Cab_67}{Hmm... não sei. Talvez seja melhor perguntar
+ a alguém mais importante do que eu.}
+{1117}{Cab_63}{Nossa, essa é uma longa história. Vá à biblioteca e fale com
+ a Vree. Ela pode mostrar onde ficam os CDs de história.}
+{1118}{Cab_67}{Hmm... não sei. Talvez seja melhor perguntar
+ a alguém mais importante do que eu.}
+{1119}{Cab_62}{Eles trocam comida e outras coisas com a gente. Nós damos armas a eles.
+ Já não aparecem com tanta frequência, mas, ahn, não sei por quê.}
+{1120}{Cab_66}{Uhh... não sei nada sobre isso.}
+{1121}{Cab_61}{Acho que você devia falar com a Vree. Ela te conta sobre eles.}

@@ -1,0 +1,67 @@
+{100}{}{Este é Caleb, líder dos Reguladores.}
+{101}{}{Você vê um homem sério, na casa dos trinta anos.}
+{102}{}{Fique sabendo que não gostamos de estranhos aqui. O que você quer?}
+{103}{}{Bom dia. Posso ser útil em alguma coisa?}
+{104}{}{Eu sou}
+{105}{}{Você tem cara de gente importante.}
+{106}{}{Pode me falar um pouco sobre Adytum?}
+{107}{}{Pode me dizer o que está acontecendo aqui no Boneyard?}
+{108}{}{Qual é a história dos Reguladores?}
+{109}{}{Fale mais sobre os Filhos e os Seguidores.}
+{110}{}{Onde encontro o Zimmerman?}
+{111}{}{Tenha um bom dia. Obrigado(a).}
+{112}{}{É uma cidade bem agradável. Eu e os Reguladores damos duro
+ para manter assim. Quer saber de alguém em particular?}
+{113}{}{Quem manda em Adytum?}
+{114}{}{Quem faz comércio aqui?}
+{115}{}{Mais nada, obrigado(a).}
+{116}{}{Fique longe de encrenca, entendeu? Eu sou o
+ Caleb, e é bom lembrar desse nome, porque sou
+ eu que vou atrás de você se pisar na bola.}
+{117}{}{Eu sou o Caleb. Treino e organizo os Reguladores daqui.}
+{118}{}{É, acho que sim. Tem os Blades lá ao norte, um rebanho de
+ gente bem patético, e os Gun Runners, um pouco ao norte e
+ bem a leste, passando pelo Parquinho dos Deathclaws.}
+{119}{}{Também tem, bem ao sul daqui, os Filhos da Catedral, que cuidam de um
+ hospital e de uma igreja enorme. Um pouco ao norte e a leste ficam os
+ doidos dos Seguidores do Apocalipse, todos uns tipos pacifistas.}
+{120}{}{Fique longe de encrenca.}
+{121}{}{Tenha um bom dia você também.}
+{122}{}{Você de novo?}
+{123}{}{Em que posso te ajudar, filho?}
+{124}{}{O que posso fazer por você, moça?}
+{125}{}{É melhor manter as armas guardadas enquanto estiver na cidade.}
+{126}{}{Guga gu.}
+{127}{}{Desculpe, mas não tenho tempo para você. Vá andando.}
+{128}{}{Quem governa Adytum é o Jon Zimmerman. É um sujeito correto, cuida
+ bem da cidade. Você devia ir falar com ele. Mais alguma coisa?}
+{129}{}{O Tine tem uma loja perto dos portões. Fica embaixo do pequeno bunker. Ele faz
+ todo o comércio com o Hub e com gente de fora como você. Mais alguma coisa?}
+{130}{}{Nós somos a polícia de Adytum. A maioria das pessoas
+ daqui é esperta o bastante para não criar problemas.}
+{131}{}{Eu sou o responsável por treinar os Reguladores, por garantir que a ralé trabalhe o bastante e que ninguém venha tomar o nosso lugar. Mais alguma coisa?}
+{132}{}{Bom, os Filhos da Catedral vivem todos num prédio preto enorme,
+ tipo uma igreja. Eles têm algum tipo de deus poderoso e saem
+ por aí tentando converter as pessoas para o culto deles.}
+{133}{}{Você vai encontrá-lo no prédio grande a sudoeste.
+ Talvez ele consiga juntar frases suficientes para
+ explicar que estamos procurando ajuda com os Blades.}
+{134}{}{O que está acontecendo com os Blades?}
+{135}{}{Posso perguntar outra coisa?}
+{136}{}{Valeu pela informação. Adeus.}
+{137}{}{Claro. O que mais você quer saber?}
+{138}{}{Eles fizeram alguma coisa com o filho retardado do Zimmerman.
+ Mas, como eu disse, vá falar com o Zimmerman sobre isso.}
+{139}{}{Posso perguntar outra coisa?}
+{140}{}{Tá bom, já entendi. Vou falar com o Zimmerman.}
+{141}{}{Então o Zimmerman contou a história dos Blades. Que seja. Com
+ certeza ele vai querer saber quando você terminar o serviço.}
+{142}{}{Onde ficam os Blades?}
+{143}{}{Por que vocês mesmos não cuidaram disso?}
+{144}{}{É, volto quando o serviço estiver feito.}
+{145}{}{Ficam todos ao norte daqui. Pelo fedor,
+ não tem como errar. Mais alguma coisa?}
+{146}{}{Porque é perda de tempo. Tenho mais o que fazer do que
+ sair para matar um punhado de vadios. Demora mais tomar
+ banho depois do que lidar com eles. Mais alguma coisa?}
+{147}{}{Então você voltou. Vá falar com o Zimmerman}

@@ -1,0 +1,47 @@
+{100}{}{Pare!}
+{101}{}{Morra, humano!}
+{102}{}{Até a morte.}
+{103}{}{Você pagará pelos seus pecados!}
+{104}{}{Você não devia estar armado nesta
+ área, irmãozinho. Explique-se.}
+{105}{}{Você não devia estar armada nesta
+ área, irmãzinha. Explique-se.}
+{106}{}{Hngg.}
+{107}{}{Tudo bem, eu trabalho aqui.}
+{108}{}{Tudo bem, eu tenho um passe.}
+{109}{}{Estou com armas por permissão do Tenente.}
+{110}{}{Que tipo de traição é esta?!}
+{111}{}{Então mostre o passe.}
+{112}{}{Eu, ahn, deixei no meu outro manto.}
+{113}{}{Está bem aqui, grampeado na frente da minha arma.}
+{114}{}{Então apresse-se com a sua tarefa, mas fique avisado de que estou de olho em você.}
+{115}{}{Sim, irmãozinho. O que precisa de mim?}
+{116}{}{Sim, irmãzinha. O que precisa de mim?}
+{117}{}{Hng!}
+{118}{}{Hmm, onde fica esse tal de Mestre?}
+{119}{}{Louvada seja a Unidade, irmão.}
+{120}{}{Sinto muito, mas você terá que encontrar o caminho para a Unidade por conta própria.}
+{121}{}{Você é claramente um infiel! Pague pelos seus pecados!}
+{122}{}{Ele reside no Nível 3, como deve ser. Por que faz uma pergunta tão boba?}
+{123}{}{Ah, ahn, por nada.}
+{124}{}{Vou chutar o traseiro dele daqui até, ahn, algum lugar bem longe!}
+{125}{}{Que pergunta? Eu disse 'Salve o Mestre, adeus'.}
+{126}{}{Você me insulta! Morra!}
+{127}{}{Louvada seja a Unidade.}
+{128}{}{Você não parece acreditar no que diz. Será
+ verdade? Ou você abandonou o caminho da retidão?}
+{129}{}{Você confunde o tremor da minha voz com medo,
+ quando na verdade é algum tipo de resfriado.}
+{130}{}{Na verdade, acho que a sua espécie está condenada. Aqui,
+ deixe-me provar isso com a ajuda dos meus amigos...}
+{131}{}{Quando se tornar um de nós, você não
+ temerá coisas tão pequenas. Suma.}
+{132}{}{O que você quer desta vez? Tenho pouco tempo para a sua conversa.}
+{133}{}{Labbo!}
+{134}{}{Tenho pouco tempo para a sua vida... Morra!}
+{135}{}{Nada, desculpe.}
+{136}{}{Louvada seja a Unidade, irmão.}
+{137}{}{Quem é você, afinal? Deixe-me ver... Argh! Um intruso...}
+{138}{}{Circulando. Faça a sua parte pela Unidade e pare de me incomodar!}
+{139}{}{Vá andando.}
+{140}{}{Circulando. Faça a sua parte pela Unidade.}

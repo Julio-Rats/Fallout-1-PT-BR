@@ -1,0 +1,6 @@
+{100}{}{Você caiu numa emboscada de supermutantes!}
+{101}{}{Parece que você foi parar no meio de uma guerra de gangues!}
+{102}{}{Um grupo de saqueadores hostis surge de repente!}
+{103}{}{Um grande grupo de ratos vem correndo pelas ruas!}
+{104}{}{Um grupo de membros hostis de uma gangue surge de repente!}
+{105}{}{De repente, você é atacado por ratos!}

@@ -1,0 +1,4 @@
+{100}{}{Você vê um ghoul que brilha.}
+{101}{}{Quem fizer alterações vai dormir debaixo da
+ terra. O último que esteve aqui tentou.}
+{102}{}{O fluxo acaba. A sua vida também.}

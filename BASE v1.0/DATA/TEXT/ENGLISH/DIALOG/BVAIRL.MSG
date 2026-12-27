@@ -1,2 +1,2 @@
-{100}{}{Você percebe que há um armário embutido na parede leste,
- exatamente como no seu próprio cofre.}
+{100}{}{Você nota que há um armário na parede
+ leste, igual ao da sua própria Vault.}

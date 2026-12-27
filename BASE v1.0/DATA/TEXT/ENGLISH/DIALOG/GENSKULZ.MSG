@@ -1,0 +1,13 @@
+{100}{}{Você vê um membro da gangue Skulz.}
+{101}{}{Ei! O que cê pensa que tá fazendo?!}
+{102}{}{Você está no território dos Skulz, estranho. É melhor ir embora.}
+{103}{}{Tem umas tampinhas sobrando?}
+{104}{}{Tá olhando o quê?}
+{105}{}{Dá o fora daqui.}
+{106}{}{Zzzzz}
+{107}{}{Cara, que calor hoje.}
+{108}{}{Estou com fome.}
+{109}{}{Vamos fazer alguma coisa.}
+{110}{}{Por que a gente não dá uma surra em alguém?}
+{111}{}{Quero me divertir um pouco.}
+{112}{}{Uaaah...}

@@ -1,0 +1,7 @@
+{100}{}{Você não vê um painel de controle neste emissor. Talvez
+ haja outro jeito de desligar este campo de força.}
+{101}{}{O dano ao emissor desativa temporariamente o campo de força.}
+{102}{}{Você destrói por completo o emissor, e o campo de força se dissipa.}
+{103}{}{Você desativa temporariamente o emissor do campo de força.}
+{104}{}{Você não consegue fazer nada com o emissor do campo de força.}
+{105}{}{Você ativa o emissor do campo de força.}

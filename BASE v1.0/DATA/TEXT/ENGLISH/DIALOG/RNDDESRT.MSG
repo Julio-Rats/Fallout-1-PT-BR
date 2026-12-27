@@ -1,0 +1,106 @@
+{100}{}{Pelo jeito, eles não podem ter vindo de muito longe. Devem ter um covil por perto.}
+{101}{}{Parece que vieram de algum lugar aqui perto.}
+{102}{}{Parece que vieram de algum lugar bem ao norte daqui.}
+{103}{}{Aparentemente, só estavam vagando pelo deserto.}
+{104}{}{Você se depara com uma batalha feroz entre Radscorpions e Ratos-toupeira.}
+{105}{}{EMBOSCADA!!!}
+{106}{}{Você se depara com um grande bando de radscorpions!}
+{107}{}{Você se depara com um bando de Radscorpions.}
+{108}{}{Você se depara com uma família de Ratos-toupeira.}
+{109}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais uma hora.}
+{110}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais }
+{111}{}{ horas.}
+{112}{}{A sua água está acabando, e uma busca de uma hora não encontra
+ mais nada. Uma desidratação grave se instala e causa a você }
+{113}{}{ pontos de dano à saúde.}
+{114}{}{A sua água está acabando, e uma busca de }
+{115}{}{ horas não encontra mais nada. Uma desidratação grave se instala e causa a você }
+{116}{}{ pontos de dano à saúde.}
+{117}{}{Você procura água na paisagem do alto deserto por
+ uma hora, mas não encontra o suficiente para matar
+ a sede. Você sofreu um ponto de dano à saúde.}
+{118}{}{Você procura água na paisagem do alto deserto por uma hora,
+ mas não encontra o suficiente para matar a sede. Você sofreu }
+{119}{}{ pontos de dano à saúde.}
+{120}{}{Você procura água na paisagem do alto deserto por }
+{121}{}{ horas, mas não encontra o suficiente para matar
+ a sede. Você sofreu um ponto de dano à saúde.}
+{122}{}{Você procura água na paisagem do alto deserto por }
+{123}{}{ horas, mas não encontra o suficiente
+ para matar a sede. Você sofreu }
+{124}{}{ pontos de dano à saúde.}
+{125}{}{Você consegue evitar a desidratação graças à sua reserva de água.}
+#{12600}{}{Radscorpions caçam Ratos-toupeira entre as muralhas da cidade em ruínas.}
+{126}{}{Você deu de cara com uns Radscorpions caçando Ratos-toupeira.}
+{127}{}{Humanoides magros e hostis, de pele esverdeada, se aproximam.}
+{128}{}{Há tralhas e pedras espalhadas por toda parte.}
+{129}{}{Um radscorpion solitário armou uma emboscada para você!}
+{130}{}{Você nota um cadáver parcialmente devorado aqui.}
+{131}{}{ESTOURO DE MANADA!!!}
+{132}{}{Você se depara com um grande bando de Radscorpions!}
+{133}{}{Saqueadores armam uma emboscada para você!}
+{134}{}{Um bando de radscorpions ferozes ataca, vindo do deserto!}
+{135}{}{Você encontra um grupo de guardas em patrulha.}
+{136}{}{Você encontra um mercador com vários guardas.}
+{137}{}{Você vê um camponês tocando vários brahmins.}
+{143}{}{Saqueadores!!!}
+{144}{}{Você se depara com um grande grupo de Ratos-toupeira.}
+{145}{}{Você encontra um bando de radscorpions selvagens.}
+{146}{}{Você encontra alguns camponeses sob ataque.}
+{169}{}{Você dá de cara com uma família de Radscorpions.}
+{170}{}{Você encontra um mercador viajante e seus guardas.}
+{171}{}{Você encontra um viajante morto.}
+#{17100}{}{Você encontra um viajante.}
+#{17200}{}{Você se depara com um pequeno conjunto de prédios em ruínas e abandonados.}
+{172}{}{Você se depara com alguns itens caídos no chão.}
+{173}{}{Você avista os restos de uma caravana, que está sendo saqueada.}
+{196}{}{Radscorpions à vista!}
+{197}{}{Ih... um grupo de saqueadores!}
+{198}{}{Você vê um saqueador solitário ao longe.}
+{199}{}{Você encontra os restos de um campo de batalha, com corpos espalhados por toda parte.}
+{200}{}{Radscorpions à vista!}
+{223}{}{Você avista uma matilha errante de coiotes selvagens.}
+{224}{}{Você nota várias pessoas explorando os arredores.}
+{225}{}{Você encontra um pequeno grupo de mercadores e guardas.}
+{226}{}{Você vê uma pequena guerra em andamento... homens contra mutantes!}
+{227}{}{Uma tremenda horda de radscorpions vem na sua direção!}
+{250}{}{Vários homens de Power Armor se aproximam de você.}
+{251}{}{Você vê um grupo de mercadores e guardas.}
+{252}{}{Você vê uma batalha violenta entre vários saqueadores do deserto e um grupo de homens de Power Armor.}
+{253}{}{Você vê vários mutantes explorando um trecho de terreno hostil.}
+{254}{}{Você vê algumas criaturas estranhas à frente...}
+{25500}{}{Você avista as ruínas de uma pequena aldeia.}
+{255}{}{Você encontra alguns itens.}
+{256}{}{Uma patrulha de supermutantes está passando aqui perto!}
+{279}{}{À frente, você vê tralhas espalhadas pela areia.}
+{280}{}{Você se depara com um grupo de guerra de Supermutantes.}
+{281}{}{Você se depara com um bando de criaturas bizarras.}
+{282}{}{Você se depara com um bando de Radscorpions famintos.}
+{283}{}{Você sente náusea, e o ar parece tremular de calor.}
+{284}{}{Você se depara com uma bizarra criatura flutuante.}
+{285}{}{Você encontra algo saído de um velho filme de ficção científica.}
+{286}{}{O Deathclaw!!}
+{287}{}{Você se depara com um bando de Radscorpions em migração.}
+{288}{}{Você encontra uma criatura mutante do deserto.}
+{299}{}{Você vê vários radscorpions a certa distância.}
+{300}{}{Você cruza com um camponês maltrapilho.}
+{301}{}{Você encontra um Rato-toupeira.}
+{302}{}{O Deathclaw!!}
+{303}{}{Você se depara com um bando de Radscorpions em migração.}
+{304}{}{Scene_Type == }
+{305}{}{Você encontra o que resta dos guardas hostis do mercador Duc.}
+{306}{}{Uma patrulha de mutantes está passando aqui perto, e com ela vão algumas criaturas estranhas!}
+{307}{}{Você cai na emboscada de um pequeno grupo de guerra de Supermutantes.}
+{308}{}{Parece que você foi parar no meio de uma violenta guerra de gangues!}
+{309}{}{Um grupo de membros hostis de uma gangue surge de repente!}
+{310}{}{Um pequeno grupo de saqueadores ataca!}
+{311}{}{Um pequeno grupo de membros de uma gangue ataca!}
+{312}{}{De repente, você é atacado por ratos!}
+{313}{}{De repente, você é atacado por um enxame de Louva-a-deus!}
+# Some special encounter text
+{314}{}{Ei! Eles existem mesmo.}
+{315}{}{Você vê um caminhão capotado ao longe.}
+{316}{}{Você se depara com alguns carros destruídos no meio do deserto.}
+{317}{}{A nordeste, você avista uma cabine de polícia.}
+{318}{}{Você encontra uma manada de Brahmins selvagens. Você sente que há algo errado...}
+

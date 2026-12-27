@@ -1,0 +1,228 @@
+{100}{}{Você vê uma mulher.}
+{101}{}{Não quero morrer, senhor. Não sou soldado.}
+{102}{}{Não quero morrer, senhora. Não sou soldado.}
+{103}{}{Comece a falar, e eu deixo você viver.}
+{104}{}{Eu também não. Só mato quando preciso.}
+{105}{}{Não vai louvar o Mestre ou coisa assim?!}
+{106}{}{Troco a sua vida por uma boa bebida forte. Onde eles guardam o álcool?}
+{107}{}{Boa noite, vadia!}
+{108}{}{Mim Grande Soldado! Hah! Hah! Hah!}
+{109}{}{Que bom que você veio falar comigo. Ouvi o que disse à Laura. Você não deve fazer isso.}
+{110}{}{O que você acha que vou fazer?}
+{111}{}{Laura? Quem é Laura?}
+{112}{}{Ih...}
+{113}{}{Ah, isso foi um grande erro! E vai custar caro.}
+{114}{}{Que fala? Raar!}
+{115}{}{Acho que já dissemos tudo o que precisava ser dito. Adeus.}
+{116}{}{Não falo com pessoas sob a mira de uma arma. Abaixe-a, e talvez possamos conversar.}
+{117}{}{Olá de novo. Espero que tenha achado este lugar interessante.}
+{118}{}{Já vi formas melhores de diversão.}
+{119}{}{É claro, irmã. Louvado seja o Mestre! Louvada seja a Chama Sagrada!}
+{120}{}{Sabe, toda vez que falo com alguém, as pessoas ficam repetindo tudo o que dizem, sem parar.}
+{121}{}{Diversão? Cadê a bebida!}
+{122}{}{Este lugar é chato! Cadê o sangue? Cadê a morte?}
+{123}{}{Saudações, iniciado. Em que posso servir?}
+{124}{}{Eu estava com um pouco de receio dos nossos planos de longo prazo.}
+{125}{}{O que está acontecendo por aqui?}
+{126}{}{Onde está o Mestre?}
+{127}{}{Quem manda aqui?}
+{128}{}{Dá um tempo, irmã. Ninguém serve a outra pessoa sem uma arma apontada para a cabeça!}
+{129}{}{Olá, senhor. A sua reputação o precede! Posso ajudar em alguma coisa?}
+{130}{}{Olá, senhorita. A sua reputação a precede! Posso ajudar em alguma coisa?}
+{131}{}{Eu queria saber qual é a da Catedral.}
+{132}{}{Como alguém se torna iniciado?}
+{133}{}{Onde está o Mestre?}
+{134}{}{Quem manda aqui?}
+{135}{}{Dá um tempo, irmã. Ninguém serve a outra pessoa sem uma arma apontada para a cabeça!}
+{136}{}{Olá, senhor. A sua reputação o precede! Posso ajudar em alguma coisa?}
+{137}{}{Olá, senhorita. A sua reputação a precede! Posso ajudar em alguma coisa?}
+{138}{}{Eu queria saber qual é a da Catedral.}
+{139}{}{Como alguém se torna iniciado?}
+{140}{}{Onde está o Mestre?}
+{141}{}{Quem manda aqui?}
+{142}{}{Dá um tempo, irmã. Ninguém serve a outra pessoa sem uma arma apontada para a cabeça!}
+{143}{}{Eu sei quem você é. Perdoe a minha grosseria, mas não falo com assassinos psicóticos. Adeus.}
+{144}{}{A minha reputação foi muito exagerada. A Catedral julga as pessoas por boatos e insinuações?}
+{145}{}{Assassino psicótico? Quem, eu?!}
+{146}{}{Meu bem, não sou psicótico, sou só maluco, e, se você não responder às minhas perguntas, vou provar!}
+{147}{}{Não crio laços de lealdade facilmente. E também não os rompo facilmente. Não vou lhe contar nada.}
+{148}{}{Ótimo. Então podemos nos deixar em paz e ficar quites.}
+{149}{}{Louvar o Mestre não vai salvar a minha vida. Vá em frente, faça. Nada posso fazer para impedir você.}
+{150}{}{Há um alambique em algum lugar longe da Catedral. Não permitem drogas nem álcool por aqui.}
+{151}{}{Tentar tomar de Morpheus a chave da entrada secreta e matar o Mestre.}
+{152}{}{Por que eu não iria querer fazer isso?}
+{153}{}{Não sei do que você está falando.}
+{154}{}{Por que eu iria querer fazer isso?}
+{155}{}{Já ouviu falar em saber demais?}
+{156}{}{A espiã dos Seguidores do Apocalipse que está agora em uma das salas de meditação.}
+{157}{}{Há uma espiã aqui? Precisamos avisar os Sumos Sacerdotes imediatamente!}
+{158}{}{Não sei do que você está falando.}
+{159}{}{Por que eu estaria espionando vocês?}
+{160}{}{Já ouviu falar em saber demais?}
+{161}{}{Este lugar não existe para divertir, existe para iluminar. E, mais importante, para fazer as escolhas certas sobre o destino do mundo. A gente se vê por aí.}
+{162}{}{Ceeerto. Claro. É claro. Até mais tarde.}
+{163}{}{Eu sei. Também tenho essa mania, quando não tenho nada de original a dizer. Até mais tarde.}
+{164}{}{Quem tem o espírito da Chama Sagrada não precisa de outros espíritos. Ou é o que dizem. Você sabe como é_}
+{165}{}{Lá em cima. Peça aos Nightkin que derramem o seu sangue, eles farão isso com o maior prazer.}
+{166}{}{Porque o Mestre é um mal necessário. Porque alguém precisa unir o mundo, e ele é o único da região que tem chance de unificá-lo.}
+{167}{}{Alguém já lhe disse que a Unidade é superestimada?}
+{168}{}{Por quê?}
+{169}{}{Não acredito em males necessários.}
+{170}{}{Gosto deste mundo do jeito que ele é.}
+{171}{}{Acho que não estou gostando desta conversa.}
+{172}{}{Muito bem, se você não vai admitir o que disse, não vou ajudar. Adeus.}
+{173}{}{Porque você acha errado os Filhos invadirem os nossos vizinhos. Porque você acha que matar o Mestre vai impedir isso.}
+{174}{}{E, se eu acreditasse nisso, por que não teria razão?}
+{175}{}{Isso é blasfêmia!}
+{176}{}{Se você acha que acredito nisso, por que ainda não me entregou?}
+{177}{}{Tenho cara de quem se incomoda com uma boa matança?}
+{178}{}{Já ouviu falar em dar um passo maior que a perna? Ninguém, por mais armado ou treinado que esteja, consegue derrotar meia dúzia de Nightkin. Sou uma mulher de paz. Estou tentando salvar você.}
+{179}{}{Veja as pessoas que causaram o Apocalipse! Elas não acreditavam na paz e na unidade, e olhe o que fizeram conosco! A Unidade é a única maneira de evitar que isso aconteça de novo, e a Unidade precisa acontecer AGORA, antes que as outras Vaults ao redor do mundo tenham chance de reunir as suas forças.}
+{180}{}{Você parece um pouco inteligente demais para este bando de zumbis.}
+{181}{}{Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que morrer!}
+{182}{}{Você é louca! Isso só vai levar a outro Apocalipse.}
+{183}{}{E por que o Mestre é o melhor para nos liderar?}
+{184}{}{Você nunca tirou uma vida? Não carrega poder de fogo suficiente para matar a Irmandade do Aço de inveja? Deixe de ser hipócrita! Você acha justo se defender. O Mestre defende a humanidade de outro ataque de autodestruição. É tudo a mesma coisa!}
+{185}{}{Como você sabe que não há alguém melhor por aí?}
+{186}{}{Talvez eu devesse pensar nisso.}
+{187}{}{Então o massacre é aceitável se a intenção é salvar o mundo?}
+{188}{}{Isso é papo furado, moça!}
+{189}{}{Que diabo de mundo você acha que é este? Lá fora é um pesadelo!}
+{190}{}{Como você sabe que não há algo melhor por aí?}
+{191}{}{Talvez eu devesse pensar nisso.}
+{192}{}{Um mundo onde eu possa ter liberdade para viver a minha vida como quiser.}
+{193}{}{A vida não é bonita, irmã. Nunca foi, nunca será.}
+{194}{}{Azar o seu. Eu não gosto da radiação nem do vírus VEF, mas não tive escolha. Nem sempre se consegue o que se quer neste mundo. Às vezes é preciso ceder. E às vezes é preciso abrir a mente para ideias desagradáveis.}
+{195}{}{Engraçado. Não vejo o Mestre deixar o rebanho dele fazer isso.}
+{196}{}{Uma coisa é ceder, outra é o genocídio.}
+{197}{}{Saia da minha frente!}
+{198}{}{A única escolha que me interessa agora é quanto tempo você vai viver.}
+{199}{}{Talvez eu seja tão inteligente que, quando o Mestre tomar o poder, possa fazer algo para ajudar. Talvez você também possa! Junte-se a nós! Junte-se a nós e mude o mundo! Só pense nisso, é tudo o que peço!}
+{200}{}{Sempre houve zangões em qualquer sociedade. Esqueça-os! Precisamos de zangões, mas também de soldados e rainhas. E você parece pelo menos um bom soldado. Pense no que poderia fazer, seria muito útil à nossa causa. Ajude-nos. Pense no que eu disse, é tudo o que peço!}
+{201}{}{Ou talvez possamos vencer as defesas deles antes que tenham tempo de se reerguer. Talvez possamos unir as outras Vaults e cidades com um só golpe, rápido e limpo. Um mundo unido não será perfeito, mas terá mais chance de se manter de pé. Pense nisso!}
+{202}{}{Observei o pessoal da região. A Irmandade do Aço e os Filhos do Apocalipse só querem que os deixem em paz. O Hub acha que pode comprar o mundo... que bando de tolos! Só o Mestre tem força para fazer o que precisa ser feito. Pense nisso!}
+{203}{}{Fico feliz em ouvir isso. Espero que você tome a decisão certa.}
+{204}{}{Não. Não é aceitável. Mas é a única opção que tem chance de nos salvar a longo prazo, e é por isso que estou com essas pessoas. Não há caminho melhor! Pense nisso!}
+{205}{}{É mesmo? Pense nisso. Pense muito bem. Se continuar se opondo a nós, você vai morrer. Já viu as nossas forças, e sabe que há mais de onde elas vieram. Muito mais! Você não pode nos deter! Mas, se você se juntar a nós, pode salvar vidas. Só pense nisso!}
+{206}{}{Não sei. Mas, se eu vir outra pessoa de quem goste, estarei em posição de ajudá-la. Ninguém da região tem chance. Estão todos mortos, ou convertidos, se tiverem sorte. Você pode ser um dos que têm sorte. Junte-se a nós. Só pense nisso!}
+{207}{}{O mundo não vai ficar assim. Nunca fica. E, se tudo o que fizermos for criar enclaves poderosos, um dia um deles ficará poderoso o bastante para começar o Apocalipse outra vez. Junte-se a nós e una o mundo antes que isso aconteça! Pense nisso!}
+{208}{}{E isso é só uma desculpa covarde que não resolve nada. Se a vida é uma merda, devemos tentar mudá-la. Devemos isso a nós mesmos e aos nossos filhos. Acha que o mundo vai continuar o mesmo se nos dividirmos em pedaços em guerra? Pense nisso!}
+{209}{}{Ou talvez seja a salvação disfarçada de genocídio. Talvez o mundo não seja um lugar tão ruim se as pessoas trabalharem pela visão do Mestre. Quem sabe até possamos achar maneiras de fazer isso com menos derramamento de sangue. Pense nisso!}
+{210}{}{Certo. Mas, se continuar no caminho atual, você vai morrer. Achei que devia avisar.}
+{211}{}{Você pode me matar. Vai provar que tenho razão, claro, mas vou morrer mesmo assim. A escolha é sua.}
+{212}{}{Por causa do Apocalipse! Olhe o que ele fez conosco! A Unidade é a única maneira de evitar que isso aconteça de novo, e a Unidade precisa acontecer AGORA, antes que as outras Vaults ao redor do mundo tenham chance de reunir as suas forças.}
+{213}{}{Você parece um pouco inteligente demais para este bando de zumbis.}
+{214}{}{Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que morrer!}
+{215}{}{Vou pensar nisso.}
+{216}{}{Você é louca! Isso só vai levar a outro Apocalipse.}
+{217}{}{E por que o Mestre é o melhor para nos liderar?}
+{218}{}{Não sou filósofo, moça. Só sou alguém que é bom em matar.}
+{219}{}{Porque você é uma pessoa inteligente e corajosa, que poderia ser de grande ajuda para nós. Sim, algumas coisas que fazemos são horríveis. Mas o nosso objetivo geral não só é bom, como é necessário para a sobrevivência da raça humana. Não tenha tanta pressa de ajudar os Seguidores. Eles não têm todas as respostas!}
+{220}{}{Você parece um pouco inteligente demais para este bando de zumbis.}
+{221}{}{Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que morrer!}
+{222}{}{Vou pensar nisso.}
+{223}{}{Você é louca! Isso só vai levar a outro Apocalipse.}
+{224}{}{E por que o Mestre é o melhor para nos liderar?}
+{225}{}{Não sou filósofo, moça. Só sou alguém que é bom em matar.}
+{226}{}{Todos temos um papel a cumprir. Alguns de nós são zangões sem mente, que fazem o trabalho destinado aos burros. Alguns de nós são pensadores. Alguns de nós são assassinos. Há um lugar para você aqui, se quiser. Por favor, pense nisso!}
+{227}{}{Temos muitas coisas planejadas. A Chama Sagrada veio primeiro e expurgou o mal do mundo. Depois veio o Mestre. Agora estamos no tempo da Unidade, em que lutamos para vencer as divisões do mundo. Depois da Unidade virá a Paz. A Era da Paz é a razão de todas as nossas lutas.}
+{228}{}{Por que tanta gente precisa morrer para se alcançar a paz?}
+{229}{}{Parece maravilhoso. Louvado seja o Mestre!}
+{230}{}{Mas o fogo do Apocalipse não era mau?}
+{231}{}{Tudo isso me parece papo furado.}
+{232}{}{Tenho certeza de que sim. O receio é uma emoção sábia, impede que bisbilhotemos cantos desagradáveis e que façamos bobagens. Adeus.}
+{233}{}{Os iniciados buscam as respostas para as perguntas. E é o que você devia estar fazendo. Adeus.}
+{234}{}{Não sei. As pessoas acreditam que o espírito dele está dentro destas paredes. Com certeza é o que me parece.}
+{235}{}{O que as pessoas dizem sobre a forma física dele?}
+{236}{}{Ouvi um certo ceticismo?}
+{237}{}{Existe mesmo um Mestre, ou isto é um golpe?}
+{238}{}{Que resposta irritante de tão vaga.}
+{239}{}{Obrigado(a), irmã.}
+{240}{}{O sumo sacerdote da Catedral é Morpheus. Ele pode ser encontrado no Santuário Superior, mas não concede audiências particulares. Talvez você convença o Padre Lasher a interceder; ele pode ser encontrado aqui embaixo, na Reitoria.}
+{241}{}{Morpheus? Ele é um bom homem?}
+{242}{}{Por que o chamam de Lasher?}
+{243}{}{E quanto ao Mestre?}
+{244}{}{Há mais alguma coisa que eu deva saber?}
+{245}{}{Obrigado(a), irmã.}
+{246}{}{Talvez você mude de ideia. Ou talvez perca a vida. Tudo isso depende dos seus atos e do seu ponto de vista. Adeus.}
+{247}{}{Temos interesses muito parecidos. Você matou monstros e bandoleiros e tornou o mundo um lugar mais seguro. Planejamos fazer o mesmo, em escala maior.}
+{248}{}{Que tipo de escala?}
+{249}{}{Quem são os monstros e bandoleiros que vocês planejam matar?}
+{250}{}{Isso tem algo a ver com a Chama Sagrada de que tanto ouço falar?}
+{251}{}{Desculpe, moça, mas não acredito em uma palavra do que você diz.}
+{252}{}{Que maravilha. Louvado seja o Mestre! Louvada seja a Chama Sagrada!}
+{253}{}{Paz, amor e Unidade, é claro. O que mais poderia ser? Mas você pode descobrir essas coisas por conta própria. Adeus.}
+{254}{}{Você devia passar várias semanas de meditação e jejum aqui, e depois procurar um dos anciões. Ou podia se oferecer como voluntário.}
+{255}{}{Notei algumas pessoas do seu grupo em outras cidades...}
+{256}{}{Quem eu procuro para ser voluntário?}
+{257}{}{Semanas! É uma longa espera.}
+{258}{}{Qual é o melhor ancião para procurar?}
+{259}{}{Trabalho voluntário? Como matar os seus inimigos?}
+{260}{}{As minhas desculpas. No mínimo, talvez você esteja sinceramente em busca de redenção pelos seus crimes. Em que posso ajudar?}
+{261}{}{Eu queria saber qual é a da Catedral.}
+{262}{}{Como alguém se torna iniciado?}
+{263}{}{Onde está o Mestre?}
+{264}{}{Quem manda aqui?}
+{265}{}{Dá um tempo, irmã! Ninguém serve a outra pessoa sem uma arma apontada para a cabeça!}
+{266}{}{É perigoso deixar um cão raivoso entrar em casa só porque não se vê a saliva dele. Adeus.}
+{267}{}{Então você foi difamado, porque o Boneyard inteiro conta histórias de terror a seu respeito. E não tenho vontade nenhuma de descobrir se são verdadeiras. Adeus.}
+{268}{}{Nenhuma luta vem sem um preço, e a maior das lutas inevitavelmente cobra o maior custo. Esse é o paradoxo da paz, receio. São palavras para refletir, de qualquer modo. Adeus.}
+{269}{}{É um paradoxo. Claro que era, mas os maiores males podem levar ao maior bem. Basta que haja inteligência e coragem por parte de quem sobrevive. São palavras para refletir, de qualquer modo. Adeus.}
+{270}{}{Não devemos julgar as pessoas pela aparência física. O objetivo do Mestre é nobre, e é só isso que preciso saber. Quanto ao que os outros dizem, pergunte a eles.}
+{271}{}{Talvez um pouco. A visão do Mestre é tão ambiciosa e brilhante que imagino que possam me perdoar algumas dúvidas. Se desanimei você, peço desculpas. Sugiro que procure almas mais firmes do que a minha para instruí-lo. Adeus.}
+{272}{}{É claro que existe um Mestre! Por que não existiria? Fazemos muitas coisas, até algumas de que não me orgulho muito, mas enganar não é uma delas. A visão de Paz e Unidade do Mestre é verdadeira. Adeus.}
+{273}{}{Não há nada de vago em 'eu não sei'. Adeus, senhor.}
+{274}{}{Não há nada de vago em 'eu não sei'. Adeus, senhorita].}
+{275}{}{De nada, senhor. Que o Mestre o abençoe com sabedoria.}
+{276}{}{De nada, senhorita. Que o Mestre a abençoe com sabedoria.}
+{277}{}{É um homem inteligente e tem a confiança do Mestre. Isso devia bastar. Que o Mestre abençoe você com sabedoria. Adeus.}
+{278}{}{Ele educa as crianças, e com dureza. Mais alguma coisa?}
+{279}{}{Morpheus? Ele é um bom homem?}
+{280}{}{Por que deixam o Lasher machucar crianças?}
+{281}{}{E quanto ao Mestre?}
+{282}{}{Há mais alguma coisa que eu deva saber?}
+{283}{}{Obrigado(a), irmã.}
+{284}{}{Não posso contar nada que você já não saiba. Peço desculpas.}
+{285}{}{Muitas coisas, com certeza. Mas é melhor descobrirmos essas respostas por conta própria, não por meio de boatos e insinuações. Adeus.}
+{286}{}{De nada, senhor.}
+{287}{}{De nada, senhorita.}
+{288}{}{A maior possível. O mundo está em caos. Ele precisa de ordem, ou não vai sobreviver. Nós traremos a ordem e impediremos que os monstros o machuquem de novo, como fizeram no Apocalipse. São palavras para refletir, de qualquer modo. Adeus.}
+{289}{}{Aqueles que deixam os seus desejos egoístas se oporem ao bem da humanidade. O Apocalipse foi causado pelo egoísmo humano. Se o mundo quiser sobreviver, essa loucura precisa ser expurgada do coração humano. São palavras para refletir, de qualquer modo. Adeus.}
+{290}{}{}
+{291}{}{}
+{292}{}{}
+{293}{}{}
+{294}{}{Havia a Diácona Olivier; não, ela já se foi_ e o Padre Pinochet_ não, ele não está mais disponível. Hesito em mencionar o Lasher, mas ele é o único que restou. Bom, com certeza você vai achar um jeito. Boa sorte.}
+{295}{}{A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhor.}
+{296}{}{A morte nunca é um serviço, mesmo quando é uma necessidade. Adeus, senhorita.}
+{297}{}{É algo que eu mesma já me perguntei. Mas essa crítica não é
+ justa, tenho certeza. Talvez você devesse falar com as crianças.}
+{298}{}{[concluído]}
+{299}{}{Mim ir.}
+
+{300}{}{Já aceitamos iniciados mais cedo, mas a Igreja está conduzindo grandes
+ Cruzadas, e acho que estamos mais seletivos do que de costume com os recrutas.
+ Mas a fé perseverará, e a paciência é uma virtude. Boa sorte, meu amigo.}
+{301}{}{Já aceitamos iniciados mais cedo, mas a Igreja está conduzindo grandes
+ Cruzadas, e acho que estamos mais seletivos do que de costume com os recrutas.
+ Mas a fé perseverará, e a paciência é uma virtude. Boa sorte, meu amigo.}
+{302}{}{Não sei de nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado
+ só foi sagrado porque nos dá a chance de expurgar a imperfeição do mundo.
+ São os nossos atos que tornarão a chama Sagrada. Devemos pegar os males
+ do mundo e fazer deles instrumentos do Bem. Assim como as suas armas
+ defendem a sua vida, os nossos atos defendem o mundo. Adeus, amigo.}
+{303}{}{Não sei de nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado
+ só foi sagrado porque nos dá a chance de expurgar a imperfeição do mundo.
+ São os nossos atos que tornarão a chama Sagrada. Devemos pegar os males
+ do mundo e fazer deles instrumentos do Bem. Assim como as suas armas
+ defendem a sua vida, os nossos atos defendem o mundo. Adeus, amigo.}
+{304}{}{Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos,
+ ensinamos os jovens. Tenho muito orgulho deles. Se você abordar o Padre Morpheus,
+ ele talvez possa explicar como participar dos nossos abrigos. Adeus, amigo.}
+{305}{}{Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos,
+ ensinamos os jovens. Tenho muito orgulho deles. Se você abordar o Padre Morpheus,
+ ele talvez possa explicar como participar dos nossos abrigos. Adeus, amigo.}
+{306}{}{Se você abordar o Padre Morpheus, ele talvez possa explicar
+ como participar dos nossos abrigos. Adeus, amigo.}
+{307}{}{Se você abordar o Padre Morpheus, ele talvez possa explicar
+ como participar dos nossos abrigos. Adeus, amigo.}

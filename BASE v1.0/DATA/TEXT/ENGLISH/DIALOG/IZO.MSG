@@ -1,0 +1,4 @@
+{100}{}{Ele tem a postura e a musculatura de um mestre das artes marciais.}
+{101}{}{Izo não diz nada.}
+{102}{}{ Ele lhe dá o seu dinheiro.}
+{103}{}{Izo aponta para a porta.}

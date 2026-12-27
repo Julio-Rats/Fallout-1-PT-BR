@@ -1,0 +1,3 @@
+{100}{}{A estante está cheia de romances esfarrapados.}
+{101}{}{A estante está cheia de romances esfarrapados.}
+{102}{}{Infelizmente, você está com pressa demais para ler um desses romances.}

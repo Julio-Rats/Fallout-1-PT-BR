@@ -32,12 +32,12 @@
 {111}{}{DESTACAR ITEM}
 {112}{}{VELOCIDADE DO COMBATE}
 {113}{}{ATRASO DO TEXTO}
-{114}{}{VOLUME DO AUDIO MESTRE}
-{115}{}{VOLUME DA MUSICA/FILME}
+{114}{}{VOLUME DO ÁUDIO MESTRE}
+{115}{}{VOLUME DA MÚSICA/FILME}
 {116}{}{VOLUME DOS EFEITOS DE SOM}
 {117}{}{VOLUME DO DISCURSO}
 {118}{}{NÍVEL DO BRILHO}
-{119}{}{SENSITIVIDADE DO MOUSE}
+{119}{}{SENSIBILIDADE DO MOUSE}
 {120}{}{PADRÃO}
 {121}{}{VOLTAR}
 {122}{}{Afeta a velocidade do jogador}
@@ -79,5 +79,5 @@
 #
 # Demo versions only
 #
-{1000}{}{Lamento, o menu das preferências não esta}  # 1
+{1000}{}{Lamento, o menu das preferências não está}  # 1
 {1001}{}{disponível na versão demo.}                 # 2

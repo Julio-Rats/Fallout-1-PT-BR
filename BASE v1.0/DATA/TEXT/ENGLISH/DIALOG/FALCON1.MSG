@@ -1,0 +1,107 @@
+{100}{}{Você vê o Barman.}
+{101}{}{É, o que cê quer?}
+{102}{}{Água.}
+{103}{}{Cerveja.}
+{104}{}{Bebida forte.}
+{105}{}{O que me deixar de cara cheia mais rápido.}
+{106}{}{Nada.}
+{107}{}{Tuh?}
+{108}{}{Se cê não tem as tampinhas, dá o fora daqui!}
+{109}{}{Você que sabe.}
+{110}{}{Acho que você já bebeu demais, camarada.}
+{111}{}{Acho que você já bebeu demais, moça.}
+{112}{}{É... então cai fora.}
+{113}{}{São duas tampinhas.}
+{114}{}{Certo.}
+{115}{}{Não, obrigado(a).}
+{116}{}{São cinco tampinhas.}
+{117}{}{Claro.}
+{118}{}{São dez tampinhas.}
+{119}{}{Hmmm, para alguém do seu tamanho...}
+{120}{}{ }
+{121}{}{ dez}
+{122}{}{ vinte}
+{123}{}{ trinta}
+{124}{}{ quarenta}
+{125}{}{ cinquenta}
+{126}{}{ sessenta}
+{127}{}{ setenta}
+{128}{}{ oitenta}
+{129}{}{ noventa}
+{130}{}{ cem}
+{131}{}{ tampinhas devem bastar.}
+{132}{}{Ótimo! São }
+{133}{}{ tampinhas de novo.}
+{134}{}{Pode ir trazendo.}
+{135}{}{Deixa pra lá.}
+{136}{}{Aqui. (O barman desliza até você um copo de lata sujo, cheio de}
+{137}{}{ água turva. Depois de beber a água, você fica com um gosto}
+{138}{}{ estranho na boca.}
+{139}{}{Aqui. (O barman desliza até você outro copo cheio da mesma}
+{140}{}{ água turva e, ao beber, você se lembra de como o gosto}
+{141}{}{ era estranho da última vez...}
+{142}{}{Isto vai ser divertido... (O barman vai servindo sem parar, e}
+{143}{}{ você perde a conta. Depois de um tempo, ouve um baque abafado e}
+{144}{}{ percebe que está no chão, de cara para baixo...}
+{145}{}{Lá vamos nós de novo... (O barman enfileira os copos enquanto todos}
+{146}{}{ em volta do balcão cantam...}
+{147}{}{ ...}
+{148}{}{ ...}
+{149}{}{ ...}
+{150}{}{ (Logo tudo começa a desaparecer...)}
+{151}{}{Bem que você não tinha cara de quem aguenta}
+{152}{}{ bebida.}
+{153}{}{Que pena. Todos estávamos ansiosos para ver você}
+{154}{}{ se 'apresentar' de novo.}
+{155}{}{Ahh... não vai mostrar o seu 'número' de novo? Bom,}
+{156}{}{ tá, aqui está a sua cerveja. Mais alguma coisa?}
+{157}{}{Tem certeza de que resiste à tentação? Você deu um belo}
+{158}{}{ espetáculo da última vez. Bom, aqui está. (O barman lhe entrega}
+{159}{}{ uma garrafa de bebida.) Mais alguma coisa?}
+{160}{}{Aqui está. (O barman lhe entrega uma garrafa de cerveja.) Mais}
+{161}{}{ alguma coisa?}
+{162}{}{Encha a minha cara de novo!}
+{163}{}{Aqui está. (O barman lhe entrega uma garrafa de bebida.)}
+{164}{}{ Mais alguma coisa?}
+{165}{}{Você está com um gosto muito ruim na boca.}
+{166}{}{Você acha que a sua cabeça vai explodir.}
+{167}{}{Você vê um crupiê da mesa de dados.}
+{168}{}{Você vê um crupiê da roleta.}
+{169}{}{Você vê um caça-níqueis.}
+{170}{}{Você nota que as chances não parecem muito certas.}
+{171}{}{Você acha que os dados são viciados.}
+{172}{}{Você acha que a mesa é viciada.}
+{173}{}{Façam as suas apostas. }
+{174}{}{5 tampinhas.}
+{175}{}{15 tampinhas.}
+{176}{}{25 tampinhas.}
+{177}{}{50 tampinhas.}
+{178}{}{Não, valeu.}
+{179}{}{Rurh.}
+{180}{}{Desculpe, mas você não está em condições de apostar. (Você olha para}
+{181}{}{ o jogo e não entende absolutamente nada.}
+{182}{}{Desculpe, mais sorte da próxima vez.}
+{183}{}{Ganhou! (Você empata.)}
+{184}{}{Ganhou! (Você recebe o dobro do seu dinheiro.)}
+{185}{}{Ganhou! (Você recebe o triplo do seu dinheiro.)}
+{186}{}{Precisa ter dinheiro para jogar, camarada.}
+{187}{}{Precisa ter dinheiro para jogar, moça.}
+{188}{}{Você nota que as chances parecem mais ou menos certas.}
+{189}{}{(Quanto dinheiro você coloca?)}
+{190}{}{1 tampinha.}
+{191}{}{2 tampinhas.}
+{192}{}{3 tampinhas.}
+{193}{}{4 tampinhas.}
+{194}{}{5 tampinhas.}
+{195}{}{Nada.}
+{196}{}{(Você não sabe o que fazer com isso, mas que é bonito, é.)}
+{197}{}{(Você perdeu.)}
+{198}{}{(Você empata.)}
+{199}{}{(Você recebe o dobro do seu dinheiro.)}
+{200}{}{(Você recebe o triplo do seu dinheiro.)}
+{201}{}{(Você não tem dinheiro suficiente.)}
+{202}{}{No momento, você tem }
+{203}{}{ tampinhas. Quantas  
+quer apostar?}
+{204}{}{  Quer jogar de novo?}
+
