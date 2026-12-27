@@ -49,16 +49,16 @@ São mais de 35 mil trechos de texto. As vozes continuam em inglês, com legenda
 
 Você precisa ter o *Fallout 1* em inglês instalado. Este projeto traz só os textos, não o jogo.
 
-1. **Baixe** a tradução: botão verde **Code** → **Download ZIP**, e extraia.
-2. **Faça uma cópia** da pasta `data` do seu jogo, por segurança.
-3. **Copie** a pasta `DATA` de `BASE v1.0` para dentro da pasta do jogo e aceite juntar e substituir.
-4. **Tem um patch instalado?** Copie também a pasta `DATA` do seu patch, por cima da anterior:
+1. **Baixe** o ZIP da versão do seu jogo na [página de downloads](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases). Cada um já vem completo, então baixe só um:
 
-| Seu jogo | O que copiar, nesta ordem |
+| Seu jogo | Arquivo |
 |---|---|
-| Versão 1.0 | `BASE v1.0` |
-| Versão 1.1 | `BASE v1.0` → `PATCH v1.1` |
-| Versão 1.2 | `BASE v1.0` → `PATCH v1.2` |
+| Versão 1.0 | [`fallout1-ptbr-para-v1.0.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-v1.0) |
+| Versão 1.1 | [`fallout1-ptbr-para-v1.1.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-v1.1) |
+| Versão 1.2 | [`fallout1-ptbr-para-v1.2.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-v1.2) |
+
+2. **Faça uma cópia** da pasta `data` do seu jogo, por segurança.
+3. **Extraia** o ZIP dentro da pasta do *Fallout*, onde fica o `master.dat`, e aceite juntar e substituir.
 
 No fim, os textos ficam assim:
 
@@ -79,7 +79,7 @@ Fallout/
 > Ligue as **legendas** nas preferências do jogo para ler também as falas dos vídeos.
 
 > [!NOTE]
-> O `fallout.cfg` da pasta `BASE v1.0` é só um exemplo de configuração. Se o seu jogo já funciona, não precisa copiar.
+> O ZIP não mexe no seu `fallout.cfg`. O que está na pasta `BASE v1.0` do repositório é só um exemplo.
 
 ## 🔧 Problemas comuns
 
