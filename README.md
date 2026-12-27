@@ -1,81 +1,156 @@
-# Fallout 1 – Tradução PT‑BR
+<div align="center">
 
-## 📖 Visão Geral
+<img src=".github/img/banner.png" alt="Fallout 1 em português: diálogos, menus, Pip-Boy e finais, nas versões 1.0, 1.1 e 1.2" width="100%">
 
-Este repositório reúne a tradução para o português brasileiro de *Fallout 1* (versões 1.0, 1.1 e 1.2). Desenvolvida por fãs e sem auxílio de IA, busca oferecer uma experiência fiel ao clássico, respeitando contexto, nuances e humor originais.
+**Tradução de fã do *Fallout 1* para o português do Brasil**
 
-## ⭐ Destaques da Tradução
+![Versões 1.0, 1.1 e 1.2](https://img.shields.io/badge/vers%C3%B5es-1.0%20%7C%201.1%20%7C%201.2-f2c744?style=flat-square)
+![Diálogos: 621 arquivos](https://img.shields.io/badge/di%C3%A1logos-621%20arquivos-3fb950?style=flat-square)
+![Licença CC BY-NC-SA 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC--SA%204.0-1f6feb?style=flat-square)
 
-* **Diálogos e menus** totalmente revisados.
-* \*\*Arquivos \*\*\`\` ajustados para suportar todos os caracteres acentuados do português.
-* **Changelog** detalhando correções e melhorias por versão.
-* **Qualidade manual**: cada linha traduzida e revisada por entusiastas.
+[O que está traduzido](#-o-que-está-traduzido) •
+[Como instalar](#-como-instalar) •
+[Problemas comuns](#-problemas-comuns) •
+[Como ajudar](#-como-ajudar)
 
-## 📂 Estrutura do Repositório
-
-```text
-/
-├── README.md          # Este documento
-├── LICENSE            # Texto da licença CC BY-NC-SA 4.0
-├── Base v1.0/         # Tradução da versão 1.0
-│   ├── DATA/          # Arquivos traduzidos
-│   └── DATA_ENGLISH/  # Arquivos originais (backup de referência)
-├── Patch v1.1/        # Tradução do patch 1.1
-│   ├── DATA/          # Arquivos traduzidos
-│   └── DATA_ENGLISH/  # Arquivos originais (backup de referência)
-└── Patch v1.2/        # Tradução do patch 1.2
-    ├── DATA/          # Arquivos traduzidos
-    └── DATA_ENGLISH/  # Arquivos originais (backup de referência)
-```
-
-## 🚀 Como Instalar e Testar Tradução
-
-1. Selecione sua **versão** e **plataforma** (Template por enquanto, links não funcionais):
-
-   * **v1.0**
-
-     * [MS‑DOS](#) (`fallout1-ptbr-1.0-msdos.zip`)
-     * [Windows](#) (`fallout1-ptbr-1.0-windows.zip`)
-   * **v1.1**
-
-     * [MS‑DOS](#) (`fallout1-ptbr-1.1-msdos.zip`)
-     * [Windows](#) (`fallout1-ptbr-1.1-windows.zip`)
-   * **v1.2**
-
-     * [Windows](#) (`fallout1-ptbr-1.2-windows.zip`)
-
-2. Extraia o conteúdo do ZIP na pasta raiz de instalação do *Fallout 1*, sobrescrevendo os arquivos originais.
-
-3. Inicie o jogo e curta a tradução (e evite encontrar a água que brilha no escuro!).
-
-## ✍️ Guia de Contribuição
-
-Quer ajudar a melhorar a tradução? Siga estes passos:
-
-1. **Fork** este repositório.
-2. Crie uma branch com sua alteração: `git checkout -b minha-traducao`.
-3. Edite os arquivos em `.msg`, mantendo:
-
-   * **Nome** e **hierarquia** originais.
-   * **Tags** e **chaves** internas inalteradas (ex.: `{125}{}{Ola Mundo}`).
-4. Grave em **ISO‑8859‑1** (UTF‑8 somente para README e LICENSE).
-5. Abra um **Pull Request**, descrevendo suas mudanças e referenciando uma issue, se houver.
-
-> 💡 *Dica*: Use um editor que suporte conversão de encoding e realce de sintaxe para `.MSG`.
-
-## ⚠️ Nota sobre Encoding
-
-* `README.md` e `LICENSE`: **UTF-8**.
-* **Todos os demais arquivos** (pastas `DATA`, `DATA_ENGLISH`, etc.): **ISO‑8859‑1**.
-
-## 📄 Licença
-
-Este projeto está licenciado sob a [Creative Commons Attribution‑NonCommercial‑ShareAlike 4.0 International (CC BY‑NC‑SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt).
-
-* **Uso não comercial**.
-* **Atribuição obrigatória**.
-* **Compartilha igual**: trabalhos derivados devem manter a mesma licença.
+</div>
 
 ---
 
-> *Traduzir um clássico é um ato de amor ao jogo. Obrigado por ajudar a manter o legado de **Fallout** vivo em português!*
+> *"Olha, sei que deve ser difícil. Mas contamos com você. E o nosso tempo está acabando. Por favor! Continue tentando!"*
+>
+> **O Supervisor**, Vault 13
+
+O chip de água quebrou, a Vault 13 tem poucos meses de vida e alguém precisa sair para o deserto. Agora dá para viver essa história inteira em português, com acentos e com o humor do original.
+
+## 📟 O que está traduzido
+
+<img src=".github/img/menu.png" alt="Menu inicial do jogo com os botões em português" width="360" align="right">
+
+- **Diálogos:** os 621 arquivos de conversa do jogo.
+- **Telas:** menus, ficha, perícias, traços, benefícios, itens e mensagens de combate.
+- **Pip-Boy:** holodiscos, missões e registros.
+- **Vídeos e finais:** legendas e narrações.
+- **Extras:** personagens prontos, citações e créditos.
+
+São mais de 35 mil trechos de texto. As vozes continuam em inglês, com legendas em português.
+
+<br clear="right">
+
+### Uma amostra
+
+| Quem fala | Inglês | Português |
+|---|---|---|
+| **Harold** | Didn't. Got killed. *[Laughing cough]* Love that joke. | Não sobrevivi. Me mataram. *[Ri e tosse]* Adoro essa piada. |
+| **Tycho** | They treat beer here like it's a potted plant. | Eles tratam a cerveja daqui como se fosse planta de vaso. |
+| **Loxley** | Sightseeing? The ambiance? My handsome face? | Turismo? O ambiente? O meu belo rosto? |
+
+## 🚀 Como instalar
+
+Você precisa ter o *Fallout 1* em inglês instalado. Este projeto traz só os textos, não o jogo.
+
+1. **Baixe** a tradução: botão verde **Code** → **Download ZIP**, e extraia.
+2. **Faça uma cópia** da pasta `data` do seu jogo, por segurança.
+3. **Copie** a pasta `DATA` de `BASE v1.0` para dentro da pasta do jogo e aceite juntar e substituir.
+4. **Tem um patch instalado?** Copie também a pasta `DATA` do seu patch, por cima da anterior:
+
+| Seu jogo | O que copiar, nesta ordem |
+|---|---|
+| Versão 1.0 | `BASE v1.0` |
+| Versão 1.1 | `BASE v1.0` → `PATCH v1.1` |
+| Versão 1.2 | `BASE v1.0` → `PATCH v1.2` |
+
+No fim, os textos ficam assim:
+
+```text
+Fallout/
+├── falloutw.exe
+├── master.dat
+├── critter.dat
+└── data/
+    └── TEXT/
+        └── ENGLISH/      ← a tradução fica aqui, o nome não muda
+            ├── CUTS/
+            ├── DIALOG/
+            └── GAME/
+```
+
+> [!TIP]
+> Ligue as **legendas** nas preferências do jogo para ler também as falas dos vídeos.
+
+> [!NOTE]
+> O `fallout.cfg` da pasta `BASE v1.0` é só um exemplo de configuração. Se o seu jogo já funciona, não precisa copiar.
+
+## 🔧 Problemas comuns
+
+<details>
+<summary><b>O jogo continua em inglês</b></summary>
+<br>
+
+Confira se os arquivos estão em `data\TEXT\ENGLISH`, e não em `data\DATA\TEXT\ENGLISH`. Depois abra o `fallout.cfg` e veja se `master_patches` aponta para a pasta `data` do jogo.
+
+</details>
+
+<details>
+<summary><b>Mudei o <code>fallout.cfg</code> e nada aconteceu</b></summary>
+<br>
+
+Se o jogo está em `C:\Program Files`, o Windows pode estar usando outra cópia do arquivo, em:
+
+```text
+%LOCALAPPDATA%\VirtualStore\Program Files\Fallout
+```
+
+Edite essa cópia ou instale o jogo fora de `Program Files`.
+
+</details>
+
+<details>
+<summary><b>Um texto passou do espaço da tela</b></summary>
+<br>
+
+Abra uma [issue](https://github.com/Julio-Rats/Fallout-1-PT-BR/issues) dizendo em qual tela foi e, se puder, mande uma imagem.
+
+</details>
+
+## 🤝 Como ajudar
+
+Achou um erro, uma frase estranha ou uma piada que se perdeu? Abra uma [issue](https://github.com/Julio-Rats/Fallout-1-PT-BR/issues) ou mande um *pull request*.
+
+Antes de editar um arquivo:
+
+- **Consulte o [`NOMES.md`](NOMES.md).** Ele define como traduzir lugares, personagens, itens e termos.
+- **Não mexa nas chaves.** Em `{125}{}{Olá, mundo}`, mude só o texto do último campo.
+- **Salve em ISO-8859-1.** Em UTF-8 os acentos aparecem errados no jogo. Só os arquivos `.md` e o `LICENSE` usam UTF-8.
+- **Cuidado com o tamanho na pasta `GAME`.** Esses textos aparecem em botões e janelas pequenas.
+- **Não altere `DATA_ENGLISH`.** É o original em inglês, para comparar.
+
+<details>
+<summary><b>Como o repositório está organizado</b></summary>
+<br>
+
+```text
+├── BASE v1.0/
+│   ├── DATA/            tradução completa
+│   ├── DATA_ENGLISH/    original em inglês
+│   └── fallout.cfg      exemplo de configuração
+├── PATCH v1.1/          só os arquivos que mudam no patch 1.1
+├── PATCH v1.2/          só os arquivos que mudam no patch 1.2
+├── NOMES.md             nomes, termos e regras da tradução
+└── LICENSE
+```
+
+</details>
+
+## 📄 Licença e créditos
+
+A tradução está sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br): pode usar e adaptar, sem fins comerciais, dando crédito e mantendo a mesma licença.
+
+*Fallout*, seus textos originais e as imagens desta página pertencem aos seus donos e não fazem parte dessa licença. Este é um projeto de fã, sem vínculo com a Bethesda ou a Interplay.
+
+<div align="center">
+<br>
+
+***Guerra. A guerra nunca muda.***
+
+</div>
