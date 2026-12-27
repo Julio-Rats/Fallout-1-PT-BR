@@ -632,7 +632,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Crippled | incapacitado; na ficha: Ferido | T | `COMBAT`, `SKILL`, `EDITOR` |
 | Chem | droga | T | `TRAIT`, `PERK`, `EDITOR`, `PRO_ITEM` |
 | Small Frame | Porte Pequeno | T | `TRAIT` |
-| One Hander | Uma Mão Só | T | `TRAIT` |
+| One Hander | Mão Única | T | `TRAIT` |
 | Finesse | Precisão | T | `TRAIT` |
 | Bloody Mess | Carnificina | T | `TRAIT`; "Banho de Sangue" não cabe na tela |
 | Good Natured | Boa Índole | T | `TRAIT` |
@@ -641,10 +641,10 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Scout (benefício) | Batedor | T | `PERK` |
 | Weapon Knockback | Arma de Impacto | T | `PERK` |
 | Bruiser | Brutamontes | T | `TRAIT` |
-| Jinxed | Pé-Frio | T | `TRAIT`; dá azar também a quem está por perto |
+| Jinxed | Azarado | T | `TRAIT`; dá azar também a quem está por perto |
 | Chem Reliant | Vício Fácil | T | `TRAIT` |
 | Chem Resistant | Vício Difícil | T | `TRAIT` |
-| Night Person | Notívago | T | `TRAIT` |
+| Night Person | Pessoa Noturna | T | `TRAIT` |
 | Gifted | Talentoso | T | `TRAIT` |
 | Bonus HtH Attacks | Mais Ataques Corpo a Corpo | T | `PERK` |
 | Bonus HtH Damage | Mais Dano Corpo a Corpo | T | `PERK` |

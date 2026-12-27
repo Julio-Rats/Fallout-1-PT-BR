@@ -7,17 +7,17 @@
 {100}{}{Metabolismo Rápido}
 {101}{}{Brutamontes}
 {102}{}{Porte Pequeno}
-{103}{}{Uma Mão Só}
+{103}{}{Mão Única}
 {104}{}{Precisão}
 {105}{}{Kamikaze}
 {106}{}{Mão Pesada}
 {107}{}{Tiro Rápido}
 {108}{}{Carnificina}
-{109}{}{Pé-Frio}
+{109}{}{Azarado}
 {110}{}{Boa Índole}
 {111}{}{Vício Fácil}
 {112}{}{Vício Difícil}
-{113}{}{Notívago}
+{113}{}{Pessoa Noturna}
 {114}{}{Hábil}
 {115}{}{Talentoso}
 #
