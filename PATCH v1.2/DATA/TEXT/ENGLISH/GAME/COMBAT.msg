@@ -231,11 +231,11 @@
 # regular humans
 #
 {1110}{}{na cabeça}
-{1111}{}{no braço esquerdo}
-{1112}{}{no braço direito}
+{1111}{}{no braço esq.}
+{1112}{}{no braço dir.}
 {1113}{}{no torso}
-{1114}{}{na perna direita}
-{1115}{}{na perna esquerda}
+{1114}{}{na perna dir.}
+{1115}{}{na perna esq.}
 {1116}{}{nos olhos}
 {1117}{}{na virilha}
 {1118}{}{no corpo}
@@ -243,11 +243,11 @@
 # Brahmin (Mutant 2-Headed Cows)
 #
 {1150}{}{na cabeça}
-{1151}{}{na perna traseira esquerda}
-{1152}{}{na perna traseira direita}
+{1151}{}{na tras. esq.}
+{1152}{}{na tras. dir.}
 {1153}{}{no torso}
-{1154}{}{na perna dianteira direita}
-{1155}{}{na perna dianteira esquerda}
+{1154}{}{na diant. dir.}
+{1155}{}{na diant. esq.}
 {1156}{}{nos olhos}
 {1157}{}{no úbere}
 {1158}{}{no corpo}
@@ -255,11 +255,11 @@
 # dogs
 #
 {1160}{}{na cabeça}
-{1161}{}{na pata traseira}
-{1162}{}{na pata traseira}
+{1161}{}{na pata tras.}
+{1162}{}{na pata tras.}
 {1163}{}{no corpo}
-{1164}{}{na pata dianteira}
-{1165}{}{na pata dianteira}
+{1164}{}{na pata diant.}
+{1165}{}{na pata diant.}
 {1166}{}{nos olhos}
 {1167}{}{na virilha}
 {1168}{}{no corpo}
@@ -279,11 +279,11 @@
 # Super Mutants
 #
 {1180}{}{na cabeça}
-{1181}{}{no braço esquerdo}
-{1182}{}{no braço direito}
+{1181}{}{no braço esq.}
+{1182}{}{no braço dir.}
 {1183}{}{no torso}
-{1184}{}{na perna direita}
-{1185}{}{na perna esquerda}
+{1184}{}{na perna dir.}
+{1185}{}{na perna esq.}
 {1186}{}{nos olhos}
 {1187}{}{na virilha}
 {1188}{}{no corpo}
@@ -291,11 +291,11 @@
 # Mole-Rat
 #
 {1190}{}{na cabeça}
-{1191}{}{na pata esquerda}
-{1192}{}{na pata direita}
+{1191}{}{na pata esq.}
+{1192}{}{na pata dir.}
 {1193}{}{no corpo}
-{1194}{}{na perna direita}
-{1195}{}{na perna esquerda}
+{1194}{}{na perna dir.}
+{1195}{}{na perna esq.}
 {1196}{}{nos olhos}
 {1197}{}{na virilha}
 {1198}{}{no corpo}
@@ -303,11 +303,11 @@
 # big humans and mutants
 #
 {1210}{}{na cabeça}
-{1211}{}{no braço esquerdo}
-{1212}{}{no braço direito}
+{1211}{}{no braço esq.}
+{1212}{}{no braço dir.}
 {1213}{}{no torso}
-{1214}{}{na perna direita}
-{1215}{}{na perna esquerda}
+{1214}{}{na perna dir.}
+{1215}{}{na perna esq.}
 {1216}{}{nos olhos}
 {1217}{}{na virilha}
 {1218}{}{no corpo}
@@ -318,8 +318,8 @@
 {1221}{}{no ferrão}
 {1222}{}{na garra}
 {1223}{}{na carapaça}
-{1224}{}{nas patas dianteiras}
-{1225}{}{nas patas traseiras}
+{1224}{}{nas dianteiras}
+{1225}{}{nas traseiras}
 {1226}{}{nos olhos}
 {1227}{}{no cérebro}
 {1228}{}{no corpo}
@@ -328,9 +328,9 @@
 #
 {1230}{}{na cabeça}
 {1231}{}{na boca}
-{1232}{}{na boca dianteira}
+{1232}{}{na boca diant.}
 {1233}{}{no corpo}
-{1234}{}{na bolsa de flutuação}
+{1234}{}{na bolsa de ar}
 {1235}{}{na cauda}
 {1236}{}{no gânglio}
 {1237}{}{no ovipositor}
@@ -339,11 +339,11 @@
 # masrat? a rat perhaps?
 #
 {1240}{}{na cabeça}
-{1241}{}{na pata esquerda}
-{1242}{}{na pata direita}
+{1241}{}{na pata esq.}
+{1242}{}{na pata dir.}
 {1243}{}{no corpo}
-{1244}{}{na perna direita}
-{1245}{}{na perna esquerda}
+{1244}{}{na perna dir.}
+{1245}{}{na perna esq.}
 {1246}{}{nos olhos}
 {1247}{}{na virilha}
 {1248}{}{no corpo}
@@ -351,11 +351,11 @@
 # Centaur
 #
 {1250}{}{na cabeça}
-{1251}{}{no braço esquerdo}
-{1252}{}{no braço direito}
+{1251}{}{no braço esq.}
+{1252}{}{no braço dir.}
 {1253}{}{no corpo}
-{1254}{}{na perna direita}
-{1255}{}{na perna esquerda}
+{1254}{}{na perna dir.}
+{1255}{}{na perna esq.}
 {1256}{}{nos olhos}
 {1257}{}{na virilha}
 {1258}{}{no corpo}
@@ -363,11 +363,11 @@
 # human midgets and children
 #
 {1270}{}{na cabeça}
-{1271}{}{no braço esquerdo}
-{1272}{}{no braço direito}
+{1271}{}{no braço esq.}
+{1272}{}{no braço dir.}
 {1273}{}{no torso}
-{1274}{}{na perna direita}
-{1275}{}{na perna esquerda}
+{1274}{}{na perna dir.}
+{1275}{}{na perna esq.}
 {1276}{}{nos olhos}
 {1277}{}{na virilha}
 {1278}{}{no corpo}
@@ -375,11 +375,11 @@
 # Overseer
 #
 {1460}{}{na cabeça}
-{1461}{}{no braço esquerdo}
-{1462}{}{no braço direito}
+{1461}{}{no braço esq.}
+{1462}{}{no braço dir.}
 {1463}{}{no torso}
-{1464}{}{na perna direita}
-{1465}{}{na perna esquerda}
+{1464}{}{na perna dir.}
+{1465}{}{na perna esq.}
 {1466}{}{nos olhos}
 {1467}{}{na virilha}
 {1468}{}{no corpo}
@@ -387,11 +387,11 @@
 # Gizmo
 #
 {1490}{}{na cabeça}
-{1491}{}{no braço esquerdo}
-{1492}{}{no braço direito}
+{1491}{}{no braço esq.}
+{1492}{}{no braço dir.}
 {1493}{}{no torso}
-{1494}{}{na perna direita}
-{1495}{}{na perna esquerda}
+{1494}{}{na perna dir.}
+{1495}{}{na perna esq.}
 {1496}{}{nos olhos}
 {1497}{}{na virilha}
 {1498}{}{no corpo}
@@ -411,11 +411,11 @@
 # Death Claw
 #
 {1510}{}{na cabeça}
-{1511}{}{no braço esquerdo}
-{1512}{}{no braço direito}
+{1511}{}{no braço esq.}
+{1512}{}{no braço dir.}
 {1513}{}{no torso}
-{1514}{}{na perna direita}
-{1515}{}{na perna esquerda}
+{1514}{}{na perna dir.}
+{1515}{}{na perna esq.}
 {1516}{}{nos olhos}
 {1517}{}{na virilha}
 {1518}{}{no corpo}
@@ -423,8 +423,8 @@
 # Mantis
 #
 {1520}{}{na cabeça}
-{1521}{}{na perna raptorial}
-{1522}{}{na perna raptorial}
+{1521}{}{na garra}
+{1522}{}{na garra}
 {1523}{}{no abdome}
 {1524}{}{nas pernas}
 {1525}{}{nas asas}
@@ -459,11 +459,11 @@
 # Mutant Pig Rat (small Mole-Rat)
 #
 {1550}{}{na cabeça}
-{1551}{}{na pata esquerda}
-{1552}{}{na pata direita}
+{1551}{}{na pata esq.}
+{1552}{}{na pata dir.}
 {1553}{}{no corpo}
-{1554}{}{na perna direita}
-{1555}{}{na perna esquerda}
+{1554}{}{na perna dir.}
+{1555}{}{na perna esq.}
 {1556}{}{nos olhos}
 {1557}{}{na virilha}
 {1558}{}{no corpo}

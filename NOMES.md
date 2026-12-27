@@ -655,4 +655,4 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Water Flask | Cantil | T | `PRO_ITEM` |
 | Workbench | Bancada | T | `PRO_ITEM` |
 | Mat | Tatame | T | `PRO_SCEN` |
-| partes do corpo (head, eyes...) | na cabeça, nos olhos... | T | `COMBAT` 1110 a 1588; já vêm com "no/na/nos/nas", e as frases usam só `%s` |
+| partes do corpo (head, eyes...) | na cabeça, nos olhos, na perna esq., no braço dir... | T | `COMBAT` 1110 a 1588; já vêm com "no/na/nos/nas", e as frases usam só `%s`; aparecem também na tela de mira, por isso são curtos |

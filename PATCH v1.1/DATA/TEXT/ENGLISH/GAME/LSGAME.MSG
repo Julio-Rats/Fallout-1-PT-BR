@@ -14,7 +14,7 @@
 {103}{}{ESCOLHA UM SLOT}
 {104}{}{FEITO}
 {105}{}{VOLTAR}
-{106}{}{Erro ao carregar a lista de jogos salvos!}  # Line 1
+{106}{}{Erro ao listar os jogos salvos!}  # Line 1
 {107}{}{Diretório dos jogos salvos:}                # Line 2
 {108}{}{Não existe ou está corrompido.}             # Line 3
 {109}{}{SALVAR JOGO}
@@ -44,7 +44,7 @@
 {133}{}{Não foi possível salvar.}          # Line 2
 {134}{}{Erro ao carregar o jogo!}           # Line 1
 {135}{}{Não foi possível carregar.}        # Line 2
-{136}{}{O arquivo do jogo está numa versão diferente.}
+{136}{}{O jogo salvo é de outra versão.}
 {137}{}{Mapa}
 
 {140}{}{Jogo Salvo.}
