@@ -36,7 +36,7 @@
 {136}{}{Que maldade! Eu odeio você! Tomara que a Chama Sagrada coma você!}
 {137}{}{Cheiram mesmo! Tome uma! Eu dei uma flor! Não é o máximo?...}
 {138}{}{Você é burro! Tomara que a Chama Sagrada mate você antes que fale
- mais alguma burrice. Madre Jain, cuidado com o homem burro!}
+ mais alguma burrice. Madre Jain, cuidado com essa gente burra!}
 {139}{}{Nós somos os Filhos da Catedral. A própria Chama Sagrada mandou a gente dar
  comida a quem tem fome e curar os doentes. A gente vai espalhar a paz e a
  unidade por toda parte... e tudo vai ficar tããão bom! Aqui, tome a sua flor!}

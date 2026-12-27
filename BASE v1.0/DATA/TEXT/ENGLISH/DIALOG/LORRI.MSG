@@ -64,7 +64,7 @@
 {148}{}{Hmpf. Isso mostra o quanto você sabe. Diga
  isso ao Sammael. Se conseguir achá-lo.}
 {149}{}{Sim, mas pode ser duro. É muito
- perigoso, ainda mais se você for pego.}
+ perigoso, ainda mais se pegarem você.}
 {150}{}{Sem dúvida. Posso perguntar sobre outra coisa?}
 {151}{}{Valeu pela informação.}
 {152}{}{Uau, acho que o seu caso está um pouco além da minha ajuda.}

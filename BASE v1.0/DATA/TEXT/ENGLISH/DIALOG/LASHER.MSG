@@ -1,8 +1,8 @@
 {100}{}{Você vê Lasher, dos Filhos da Catedral.}
 {101}{}{Sei quem você é. Você é um homem perverso e mau, e deve ser punido.}
 {102}{}{Sei quem você é. Você é o diabo em forma de mulher, mas a sua aparência não vai salvá-la.}
-{103}{}{Sei quem você é. A sua perversidade o precede. Você manda as almas das crianças para o Hades antes que
- possam ser purificadas da sua perfídia. É um mal sombrio o que você faz, e deve ser punido por isso.}
+{103}{}{Sei quem você é. A sua perversidade chega antes de você. Você manda as almas das crianças para o Hades antes que
+ possam ser purificadas da sua perfídia. É um mal sombrio o que você faz, e o castigo virá por isso.}
 {104}{}{Sei quem você é. Você é a morte que caminha, uma praga em forma humana. Onde você
  pisa, o sangue corre como um rio. Mas uma alma justa pode pôr fim a tais iniquidades!}
 {105}{}{Como ousa me incomodar?! Não sabe como o meu cargo é importante? Saia!}
@@ -45,7 +45,7 @@
 {140}{}{Suponho que você ensine as crianças e as prepare para o batismo.}
 {141}{}{Pode me ajudar a receber o batismo?}
 {142}{}{Uau! Você deve ser especial!}
-{143}{}{Pena que privilégios não valem o traseiro de um radscorpion quando se está morto.}
+{143}{}{Pena que privilégios não valem o traseiro de um Radscorpion quando se está morto.}
 {144}{}{Não vejo motivo para conversar com um tolo. Fora daqui.}
 {145}{}{Você devia falar com o Padre Morpheus. Ele está na torre,
  mas é improvável que os Nightkin deixem você passar.}
@@ -118,9 +118,9 @@
 {197}{}{Eles servem ao Mestre. Trazem ao mundo a dor da cura. Anjos na Noite, que redimem o mundo
  pelo derramamento de sangue. A curiosidade é uma emoção imprudente, ainda mais quando se
  trata dos Nightkin. Esse é o seu único aviso. Tenho muito a fazer agora. Fora daqui.}
-{198}{}{A sua cortesia lhe faz jus. Talvez você seja digno de falar com Morpheus.
- Se os Nightkin o detiverem, mostre-lhes este símbolo. Agora, fora daqui!}
-{199}{}{Você é um tolo se acha que um truque mesquinho vai derrotar os Nightkin. Saia daqui!}
+{198}{}{A sua cortesia lhe faz jus. Talvez você mereça falar com Morpheus.
+ Se os Nightkin detiverem você, mostre-lhes este símbolo. Agora, fora daqui!}
+{199}{}{É tolice achar que um truque mesquinho vai derrotar os Nightkin. Saia daqui!}
 {200}{}{A decadência e o conforto impedem a evolução, a evolução necessária para sobreviver
  num mundo cruel. Felizmente, sou um homem duro, que não liga para prazeres sedutores.
  Vejo que você discorda de mim. Não me importo com a sua opinião. Saia daqui!}

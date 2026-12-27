@@ -26,13 +26,13 @@
 {114}{}{Obrigado(a), tchau.}
 {115}{}{Você está bem? Talvez precise ver o médico, ou talvez só precise
  dormir um pouco. Bom, é melhor eu voltar aos estudos. Tchau.}
-{116}{}{Ah, a propósito, fico feliz que você seja o meu novo colega de
- quarto. O último vivia de tampões nos ouvidos, não sei por quê.
+{116}{}{Ah, a propósito, fico feliz de dividir o quarto com
+ você. O último vivia de tampões nos ouvidos, não sei por quê.
  Enfim, fique à vontade para deixar o que quiser aqui, eu não
  ocupo muito espaço. Quer a cama de cima? Eu troco se você
  quiser... você não ronca, né? Ah, não importa. Até mais.}
-{117}{}{É, foi o que pensei. Bom, fico feliz que você seja o meu novo
- colega de quarto. O último vivia de tampões nos ouvidos, não sei
+{117}{}{É, foi o que pensei. Bom, fico feliz de dividir o
+ quarto com você. O último vivia de tampões nos ouvidos, não sei
  por quê. Enfim, fique à vontade para deixar o que quiser aqui,
  eu não ocupo muito espaço. Quer a cama de cima? Eu troco se você
  quiser... você não ronca, né? Ah, não importa. Até mais.}

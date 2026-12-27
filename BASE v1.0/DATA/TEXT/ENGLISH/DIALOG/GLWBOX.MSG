@@ -5,4 +5,4 @@
 {104}{}{A caixa está trancada.}
 {105}{}{Você arromba a fechadura da caixa.}
 {106}{}{Você não consegue arrombar a fechadura da caixa.}
-{107}{}{Esta habilidade é inútil na caixa.}
+{107}{}{Esta perícia é inútil na caixa.}

@@ -5,8 +5,8 @@
 {104}{}{Ouvi dizer que você luta bem. Vamos descobrir.}
 {105}{}{Ouvi dizer que você precisa de ajuda. Qual é o problema?}
 {106}{}{O que você pode me dizer sobre os Seguidores?}
-{107}{}{Você quer ajudar. Acho que você não é bom o
- bastante para isso. Vá falar com o Neil.}
+{107}{}{Você quer ajudar. Acho que você ainda não
+ dá conta disso. Vá falar com o Neil.}
 {108}{}{Eu adoraria lutar com você, mas estou
  ocupado demais ajudando Nicole agora.}
 {109}{}{Já imaginava. Você me pareceu um frouxo mesmo.}

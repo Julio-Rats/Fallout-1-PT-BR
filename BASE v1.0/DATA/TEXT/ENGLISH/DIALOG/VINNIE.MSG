@@ -43,7 +43,7 @@
 {130}{}{A gente já passou por isso antes. Você não teve
  colhões daquela vez, então dá o fora daqui!}
 {131}{}{Quer se juntar a nós, é? Como a gente vai saber
- se você é durão o bastante pra ser um Skul?}
+ se você aguenta o tranco pra ser um Skul?}
 {132}{}{Vou te mostrar quem é durão, seu filho da puta!}
 {133}{}{Deixe eu provar para vocês.}
 {134}{}{Pode confiar, eu aguento o tranco.}
@@ -82,7 +82,7 @@
 {163}{}{Você ganha 400 pontos de experiência por roubar a
  urna do Neal. Os mortos nunca descansarão em paz.}
 {164}{}{Você ganha 300 pontos de experiência por meter uma bala no Neal, seu Skul.}
-{165}{}{Pronto pra acabar com o Neal?}
+{165}{}{E aí, vamos acabar com o Neal?}
 {166}{}{É, vamos apagar o desgraçado.}
 {167}{}{Nah, tenho mais umas coisas para fazer.}
 {168}{}{De jeito nenhum. Quero sair.}

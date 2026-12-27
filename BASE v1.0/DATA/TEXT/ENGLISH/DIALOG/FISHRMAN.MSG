@@ -20,7 +20,7 @@
 {113}{}{Meus suprimentos estão acabando...}
 {114}{}{Homem nenhum nunca me chamou de mal-educado, e não quero repetir do que
  as mulheres me chamam, mas estou tentando pescar e preciso de silêncio
- absoluto para pegar esses danados, então, por favor, tente ficar quieto.}
+ absoluto para pegar esses danados, então, por favor, tente fazer silêncio.}
 {115}{}{Alguém já disse que você fala demais?}
 {116}{}{Certo.}
 {117}{}{Estou procurando informações.}
@@ -30,8 +30,8 @@
  pode acabar morto com todas essas pragas correndo por aí.}
 {120}{}{Uns oito anos atrás, vendi uns chips em Junktown. Não sei para que
  serviam. Um deles podia ser um Chip de Água, mas eu não apostaria nisso.}
-{121}{}{De todo jeito, preciso de silêncio para pescar, então eu agradeceria se ficasse
- quieto e me deixasse voltar ao trabalho antes que eu e meu garoto morramos de fome.}
+{121}{}{De todo jeito, preciso de silêncio para pescar, então eu agradeceria se fizesse
+ silêncio e me deixasse voltar ao trabalho antes que eu e meu garoto morramos de fome.}
 {122}{}{Exércitos mutantes? Não neste canto. Exércitos
  normais já seriam ruins o bastante, heh heh.}
 {123}{}{Sabe, tem política demais neste mundo. Vivo dizendo ao meu garoto que
@@ -39,7 +39,7 @@
  que vivo da terra, para evitar os políticos! É o único jeito de viver.}
 {124}{}{Olha, essa é uma informação bem pessoal. Já matei homens por
  perguntarem menos, é só perguntar ao garoto. Mas acho que
- você parece honesto, então desta vez vou deixar passar.}
+ você parece gente honesta, então desta vez vou deixar passar.}
 {125}{}{Bom, eu pesco neste lugar há cinco anos, e só vem
  piorando. Acho que é o Gambá, o bagre gigante de
  três olhos, que fica espantando tudo do meu canto.}
@@ -61,7 +61,7 @@
  uma Vault secreta em algum lugar ao sul. E pode haver
  uns chips em Junktown e no Hub. Espero ter ajudado.}
 {136}{}{Detesto ser mal-educado, mas preciso de silêncio para pescar, então eu
- agradeceria se ficasse quieto e me deixasse voltar ao trabalho antes que
+ agradeceria se fizesse silêncio e me deixasse voltar ao trabalho antes que
  eu e meu garoto morramos de fome. E boa sorte matando aquelas pragas.}
 {137}{}{Exércitos mutantes? Exércitos comuns já seriam ruins
  o bastante. Ouvi dizer que alguém andava incomodando

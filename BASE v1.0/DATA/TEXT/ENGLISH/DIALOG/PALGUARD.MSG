@@ -5,7 +5,7 @@
 {104}{}{Alguns desses mercadores das Caravanas são meio estranhos.}
 {105}{}{Bom dia.}
 {106}{}{Oi, que beleza, hein?}
-{107}{}{Saudações, iniciado.}
+{107}{}{Saudações, Iniciado.}
 {108}{}{Se tiver perguntas sobre a nossa ordem,
  fale com o Cabbot, ali perto da porta.}
 {109}{}{É com o Cabbot que você quer falar;

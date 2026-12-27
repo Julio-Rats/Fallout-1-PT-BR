@@ -1,5 +1,5 @@
 {100}{}{Você vê Orfeo, um Membro Veterano dos Filhos da Catedral.}
-{101}{}{Ah. Um novo convertido. Boas-vindas.}
+{101}{}{Ah. Mais uma alma convertida. Boas-vindas.}
 {102}{}{Mim matar!!!}
 {103}{}{Eu não me converti!}
 {104}{}{Obrigado(a), Irmão.}

@@ -27,7 +27,7 @@
  Vou registrar uma autorização para uma armadura de combate e três
  requisições de munição, com as balas que você escolher. É só
  procurar o Michael na sala ao lado para pegar os suprimentos.}
-{117}{}{Fico muito grato, mas por acaso você teria uma arma sobrando
+{117}{}{Agradeço muito, mas por acaso você teria uma arma sobrando
  que ajudasse as minhas chances de sobreviver lá fora?}
 {118}{}{Valeu, e umas armas de alta tecnologia?}
 {119}{}{É só isso? Só pode estar brincando!}

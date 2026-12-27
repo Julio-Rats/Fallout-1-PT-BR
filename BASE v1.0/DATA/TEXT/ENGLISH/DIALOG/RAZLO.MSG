@@ -2,7 +2,7 @@
 {101}{}{Desculpe, mas não posso ajudar.}
 {102}{}{Não pode ou não quer?}
 {103}{}{Razlo olha para você por um momento e depois se vira.}
-{104}{}{Você parece muito aflito. Precisa de ajuda?}
+{104}{}{Vejo aflição no seu rosto. Precisa de ajuda?}
 {105}{}{Tandi foi sequestrada.}
 {106}{}{Hng, Tanny buá.}
 {107}{}{Tandi sumiu? Que coisa terrível. Espero que a encontrem.}
@@ -86,11 +86,11 @@
  posso fazer algo com isto.}
 {162}{}{Tome, leve isto como amostra grátis.
  Parece funcionar bem contra ferroadas de
- radscorpion, claro, mas tem muito potencial
+ Radscorpion, claro, mas tem muito potencial
  como antídoto geral para venenos.}
 {163}{}{É tarde. Volte de manhã.}
 {164}{}{Mas preciso da sua ajuda.}
-{165}{}{Estou tentando matar uns radscorpions.
+{165}{}{Estou tentando matar uns Radscorpions.
  Você tem algo que ajude?}
 {166}{}{Estou procurando Tandi. Você pode ajudar?}
 {167}{}{Hnn.}
@@ -99,7 +99,7 @@
 {169}{}{Você se feriu?}
 {170}{}{Sim.}
 {171}{}{Não.}
-{172}{}{Vai estar, se continuar me impedindo
+{172}{}{Vai se ferir, se continuar me impedindo
  de dormir. Agora, volte de manhã.}
 {173}{}{Grande Brahmin! Por que não disse logo?}
 {174}{}{Ahnn. Eu disse...}
@@ -124,7 +124,7 @@
 {187}{}{Você aceita alguma coisa em troca?}
 {188}{}{Obrigado(a) por nada.}
 {189}{}{Desculpe, hoje não.}
-{190}{}{Por que eu poderia ajudar você a matar radscorpions?
+{190}{}{Por que eu poderia ajudar você a matar Radscorpions?
  Sou médico, não guerreiro. Para isso você devia
  falar com Aradesh, ou mesmo com Tandi ou o
  namorado dela, Seth. Deixe-me em paz.}

@@ -12,7 +12,7 @@
 {112}{}{Prontinho. Espero que melhore.}
 {113}{}{Pronto, mas pare de se meter em brigas.}
 {114}{}{Isso deve ter resolvido.}
-{115}{}{Novinho em folha.}
+{115}{}{Tudo novo em folha.}
 {116}{}{Tudo curado.}
 {117}{}{Radiação é muito perigosa; você devia tomar mais cuidado.}
 {118}{}{Não tenho tempo para brincadeiras.}

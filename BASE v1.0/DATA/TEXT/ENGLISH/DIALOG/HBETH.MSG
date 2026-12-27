@@ -262,7 +262,7 @@
 {284}{}{A gente nunca sabe como uma pessoa é de verdade entre quatro paredes.
  É preciso ter cuidado com quem se anda. Precisa de mais alguma coisa?}
 # Not believing the player for a moment, then getting nervous
-{285}{}{Você é um...? Quer dizer. Eu não quis...
+{285}{}{Você é...? Quer dizer. Eu não quis...
  Hum... Que dia lindo, não acha? Então,
  posso fazer mais alguma coisa por você?}
 {286}{}{Outra pergunta sobre as caravanas desaparecidas...}
@@ -301,7 +301,7 @@
 {319}{}{Faz tempo, espero que tenha passado bem.}
 {320}{}{Vejo que você sobreviveu. Eu já estava ficando preocupada. O que vai querer hoje?}
 {321}{}{Aí está você! Faz mais de uma semana desde a sua última
- visita. Não suma, você É o meu cliente preferido!}
+ visita. Não suma, adoro atender VOCÊ!}
 {322}{}{Sim?}
 {323}{}{O quê?}
 {324}{}{Você veio comprar alguma coisa ou não?}

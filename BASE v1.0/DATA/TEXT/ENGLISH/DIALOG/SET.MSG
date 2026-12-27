@@ -87,7 +87,7 @@
  debaixo da terra. Se fizer, continua andarilho. Se não, você descansa.}
 {162}{}{Parece que você tem um pouco de medo
  desses caras, quer falar sobre isso?}
-{163}{}{Sou fácil. Fechado.}
+{163}{}{Por mim, beleza. Fechado.}
 {164}{}{Você ter cara engraçada, e falar engraçado.}
 {165}{Set18}{Muito bem. Você ganhou o meu olhar, andarilho. Siga o
  Garret pra pegar a sua recompensa. Agora. Tô ocupado.}
@@ -190,8 +190,8 @@
 {232}{}{Por que você precisava de mim para matar os
  mutantes? Por que não usar os seus ghouls?}
 {233}{}{Como diabos você chama toda essa porcaria de recompensa?}
-{234}{Set44}{Eu não tremo. Uso as ferramentas da hora. Você
- foi usado, foi recompensado, tá andando.}
+{234}{Set44}{Eu não tremo. Uso as ferramentas da hora. Te
+ usei, te recompensei, agora ande.}
 {235}{}{Você está blefando.}
 {236}{}{Se você diz...}
 {237}{}{Acho que isso é uma ameaça!}

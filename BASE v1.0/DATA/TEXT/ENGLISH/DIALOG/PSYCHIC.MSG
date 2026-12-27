@@ -96,7 +96,7 @@
 {400}{}{Você vê Wiggum, um completo fracassado. Ele está usando uma coroa.}
 {401}{}{Você vê o que parece ser um completo fracassado.}
 {402}{}{Estou cansado.}
-{403}{}{Minha vida é um Inferno.}
+{403}{}{A minha vida é um inferno.}
 {404}{}{Estou cansado de viver.}
 {405}{}{A escuridão vem.}
 {406}{}{Que seja.}

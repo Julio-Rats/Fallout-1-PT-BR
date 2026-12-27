@@ -3,14 +3,14 @@
 {102}{}{Não fale de trabalho comigo, fale com o Rutger.}
 {103}{}{O quê, gastou todo o seu dinheiro em drogas? Se continuar assim,
  a sua nova casa vai ser na Cidade Velha, no meio da ralé.}
-{104}{}{É melhor ficar sóbrio. Volte quando estiver em condições de trabalhar.}
+{104}{}{É melhor esperar o efeito passar. Volte quando estiver em condições de trabalhar.}
 {105}{}{Procurando outro trabalho?}
 {106}{}{Claro.}
 {107}{}{Não, talvez mais tarde.}
 {108}{}{Lug.}
 {109}{}{Rok!}
-{110}{}{Pronto para ir? Partimos hoje.}
-{111}{}{É!}
+{110}{}{Vamos indo? Partimos hoje.}
+{111}{}{Sim!}
 {112}{}{Não.}
 {113}{}{Hrurra?}
 {114}{}{Desculpe, não vamos mais negociar com você. Tente a

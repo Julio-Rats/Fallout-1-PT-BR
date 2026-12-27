@@ -99,7 +99,7 @@
 {192}{}{Mim quer outra iguana!}
 {193}{}{Mim cheio! URRRP!}
 {194}{}{Obrigado. Volte sempre!}
-{195}{}{Você deve ser novo na cidade para me perguntar sobre os Mercadores de
+{195}{}{Você deve ter acabado de chegar, para me perguntar sobre os Mercadores de
  Água. Água é vida. E não há poder muito maior do que o de vida e morte.}
 {196}{}{Me vê uma iguana no espeto.}
 {197}{}{Acho que precisamos conversar sobre o Doc Morbid e alguns dos seus ingredientes secretos.}

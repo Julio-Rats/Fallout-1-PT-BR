@@ -15,17 +15,17 @@
 {112}{}{Não, obrigado(a).}
 {113}{}{Pronto. Isso deve deixar você em forma.
  Por favor, tome mais cuidado lá fora.}
-{114}{}{Você é bom nisso. Pode me ensinar a tratar ferimentos?}
+{114}{}{Você leva jeito para isso. Pode me ensinar a tratar ferimentos?}
 {115}{}{Tá. Obrigado(a).}
 {116}{}{Posso ensinar um pouco. Mas vai levar
- várias horas. Está disposto a ficar?}
+ várias horas. Quer ficar?}
 {117}{}{Sim.}
 {118}{}{Desculpe, estou sem tempo.}
 {119}{}{Você aprende muito bem. Espero que
  continue do nosso lado. Adeus.}
 {120}{}{Como quiser. Boa sorte lá fora.}
 {121}{}{Posso ensinar um pouco, mas não muito. Vai
- levar algum tempo. Está disposto a ficar?}
+ levar algum tempo. Quer ficar?}
 {122}{}{Sim.}
 {123}{}{Lamento, mas não tenho tempo sobrando.}
 {124}{}{Você aprende com excelência. Desejo-lhe boa sorte.}

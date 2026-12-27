@@ -12,5 +12,5 @@
  que impede que a bomba seja armada sem a chave certa.}
 {109}{}{É impossível abrir com gazua esta fechadura tão segura.}
 {110}{}{Este computador não pode ser consertado.}
-{111}{}{Você não pode usar a habilidade Armadilhas neste computador.}
+{111}{}{Você não pode usar a perícia Armadilhas neste computador.}
 {112}{}{Você não tem habilidade suficiente para vencer o mecanismo de segurança.}

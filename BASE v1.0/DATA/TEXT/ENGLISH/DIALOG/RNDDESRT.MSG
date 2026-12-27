@@ -4,7 +4,7 @@
 {103}{}{Aparentemente, só estavam vagando pelo deserto.}
 {104}{}{Você se depara com uma batalha feroz entre Radscorpions e Ratos-toupeira.}
 {105}{}{EMBOSCADA!!!}
-{106}{}{Você se depara com um grande bando de radscorpions!}
+{106}{}{Você se depara com um grande bando de Radscorpions!}
 {107}{}{Você se depara com um bando de Radscorpions.}
 {108}{}{Você se depara com uma família de Ratos-toupeira.}
 {109}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais uma hora.}
@@ -34,18 +34,18 @@
 {126}{}{Você deu de cara com uns Radscorpions caçando Ratos-toupeira.}
 {127}{}{Humanoides magros e hostis, de pele esverdeada, se aproximam.}
 {128}{}{Há tralhas e pedras espalhadas por toda parte.}
-{129}{}{Um radscorpion solitário armou uma emboscada para você!}
+{129}{}{Um Radscorpion solitário armou uma emboscada para você!}
 {130}{}{Você nota um cadáver parcialmente devorado aqui.}
 {131}{}{ESTOURO DE MANADA!!!}
 {132}{}{Você se depara com um grande bando de Radscorpions!}
 {133}{}{Saqueadores armam uma emboscada para você!}
-{134}{}{Um bando de radscorpions ferozes ataca, vindo do deserto!}
+{134}{}{Um bando de Radscorpions ferozes ataca, vindo do deserto!}
 {135}{}{Você encontra um grupo de guardas em patrulha.}
 {136}{}{Você encontra um mercador com vários guardas.}
 {137}{}{Você vê um camponês tocando vários brahmins.}
 {143}{}{Saqueadores!!!}
 {144}{}{Você se depara com um grande grupo de Ratos-toupeira.}
-{145}{}{Você encontra um bando de radscorpions selvagens.}
+{145}{}{Você encontra um bando de Radscorpions selvagens.}
 {146}{}{Você encontra alguns camponeses sob ataque.}
 {169}{}{Você dá de cara com uma família de Radscorpions.}
 {170}{}{Você encontra um mercador viajante e seus guardas.}
@@ -63,7 +63,7 @@
 {224}{}{Você nota várias pessoas explorando os arredores.}
 {225}{}{Você encontra um pequeno grupo de mercadores e guardas.}
 {226}{}{Você vê uma pequena guerra em andamento... homens contra mutantes!}
-{227}{}{Uma tremenda horda de radscorpions vem na sua direção!}
+{227}{}{Uma tremenda horda de Radscorpions vem na sua direção!}
 {250}{}{Vários homens de Power Armor se aproximam de você.}
 {251}{}{Você vê um grupo de mercadores e guardas.}
 {252}{}{Você vê uma batalha violenta entre vários saqueadores do deserto e um grupo de homens de Power Armor.}
@@ -82,7 +82,7 @@
 {286}{}{O Deathclaw!!}
 {287}{}{Você se depara com um bando de Radscorpions em migração.}
 {288}{}{Você encontra uma criatura mutante do deserto.}
-{299}{}{Você vê vários radscorpions a certa distância.}
+{299}{}{Você vê vários Radscorpions a certa distância.}
 {300}{}{Você cruza com um camponês maltrapilho.}
 {301}{}{Você encontra um Rato-toupeira.}
 {302}{}{O Deathclaw!!}
@@ -102,5 +102,5 @@
 {315}{}{Você vê um caminhão capotado ao longe.}
 {316}{}{Você se depara com alguns carros destruídos no meio do deserto.}
 {317}{}{A nordeste, você avista uma cabine de polícia.}
-{318}{}{Você encontra uma manada de Brahmins selvagens. Você sente que há algo errado...}
+{318}{}{Você encontra uma manada de brahmins selvagens. Você sente que há algo errado...}
 

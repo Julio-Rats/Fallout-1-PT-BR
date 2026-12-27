@@ -53,10 +53,10 @@
  ninguém lhe fará mal, mas ande com cuidado.}
 {138}{}{Depende de você nos considerar pragas ou não. Se atacar
  os nossos inimigos, poderá viajar pelo nosso território.
- Se nos ofender, morrerá. Considere-se avisado.}
+ Se nos ofender, morrerá. O aviso está dado.}
 {139}{}{É um pedido razoável. Entre em forma.}
 {140}{}{Chip de Água? Espero que não esteja falando sério! Seria melhor lutar para
- viver na superfície do que virar escravo de uma única peça de maquinaria.}
+ viver na superfície do que se escravizar a uma única peça de maquinaria.}
 {141}{}{Nós também. A teoria mais comum é que eles vêm do
  Glow, mas duvido que até mesmo mutantes sobrevivam
  lá por muito tempo. Se descobrir algo, avise.}

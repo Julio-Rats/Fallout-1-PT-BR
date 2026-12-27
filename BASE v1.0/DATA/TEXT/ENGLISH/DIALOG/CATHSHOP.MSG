@@ -20,7 +20,7 @@
 {115}{}{Seu fascista maluco do desarmamento!}
 {116}{}{Deixe-me guardar isto e podemos negociar em paz.}
 {117}{}{Ótimo, eu gostaria disso. Terei prazer em fazer negócio com você.}
-{118}{}{Saudações, também Filho da Catedral. Como posso ajudar?}
+{118}{}{Saudações, vejo que é dos nossos. Como posso ajudar?}
 {119}{}{Lugga!?}
 {120}{}{O que você tem para negociar?}
 {121}{}{Obrigado(a). Até logo, jacaré.}

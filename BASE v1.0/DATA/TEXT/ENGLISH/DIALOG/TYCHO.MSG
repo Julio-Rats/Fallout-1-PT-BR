@@ -46,7 +46,7 @@
 {129}{}{.}
 {130}{}{Não é da sua conta, seu maluco.}
 {131}{}{Prazer em conhecer você. Ande com cuidado, amigo.}
-{132}{}{Ora, ora, não precisa ser mal-educado. Mas, com
+{132}{}{Ora, ora, não precisa de grosseria. Mas, com
  essa atitude, é melhor seguir o seu caminho.}
 {133}{}{Vá se catar.}
 {134}{}{Tanto faz. Até mais.}
@@ -94,7 +94,7 @@
 {161}{}{Fique perto.}
 {162}{}{Mantenha uma distância moderada.}
 {163}{}{Afaste-se mais.}
-{164}{}{Que tipos de habilidades com armas você aprendeu?}
+{164}{}{Que tipos de perícias com armas você aprendeu?}
 {165}{}{Um treinamento de ranger muito bom: sei usar uma lança, claro, em
  caso de aperto; também sou hábil com pistolas pequenas e rifles.}
 {166}{}{Ahn, deixa pra lá.}

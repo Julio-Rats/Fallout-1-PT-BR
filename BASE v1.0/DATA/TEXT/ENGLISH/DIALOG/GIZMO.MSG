@@ -31,7 +31,7 @@
 {122}{}{Tudo bem, eu faço.}
 {123}{}{Que covarde. Tem medo de que as pessoas não gostem de você? Tarde demais.}
 {124}{}{Quanto você está disposto a pagar?}
-{125}{}{Nem a pau}
+{125}{}{Nem a pau.}
 {126}{}{Acho que não. Obrigado(a) mesmo assim.}
 {127}{gizmo_7}{[Gizmo ofega.] Eu sabia que você ia concordar comigo. Como prova,
  quero as plaquinhas de identificação que Killian usa no pescoço.
@@ -49,7 +49,7 @@
 {134}{}{Agora estamos falando a mesma língua.}
 {135}{}{Isso dá o quê, uma tampinha por quilo seu? Esqueça.}
 {136}{}{Obrigado(a), mas prefiro não fazer isso.}
-{137}{}{Nem a pau}
+{137}{}{Nem a pau.}
 {138}{gizmo_10}{Que pena que você pensa assim. Mas não tanta pena quanto você
  vai sentir. Não posso deixar essa história vazar. Izo, mostre
  ao nosso novo amigo o que fazemos com quem me diz não.}
@@ -152,7 +152,7 @@
 {212}{gizmo_44}{[Gizmo funga.] Eu, ahn... não estou com vontade de falar disso agora.}
 {213}{gizmo45m}{Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dele!}
 {214}{gizmo45f}{Ei, que diabos você pensa que está fazendo? Izo, arranque os braços dela!}
-{215}{gizmo_47}{Qual é, ficou surdo? Eu disse...}
+{215}{gizmo_47}{Qual é, não escuta? Eu disse...}
 {216}{gizmo_48}{Ei, não vou repetir de novo!}
 {217}{}{Você ganha 600 pontos de experiência por ajudar a
  derrotar Gizmo. Que o desgraçado descanse aos pedaços.}

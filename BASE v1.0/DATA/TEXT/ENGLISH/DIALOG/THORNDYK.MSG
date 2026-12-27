@@ -1,6 +1,6 @@
 {100}{}{Você vê Thorndyke.}
 {101}{}{Não uso as minhas habilidades para curar os meus inimigos. Saia daqui.}
-{102}{}{Ouvi falar de você. É um assassino impiedoso. Não
+{102}{}{Ouvi falar de você. Você mata sem piedade. Não
  vou curar quem fez mal a tanta gente. Saia daqui.}
 {103}{}{Senhor, eu sou um curandeiro. O senhor não precisa dos meus serviços.}
 {104}{}{Senhora, eu sou um curandeiro. A senhora não precisa dos meus serviços.}
@@ -63,7 +63,7 @@
  algo de que eu me gabaria. Agora, por favor, com licença.}
 {151}{}{Infelizmente, os seus ferimentos talvez estejam além da minha capacidade de cura. Dizem que a
  Chama Sagrada pode guiar os amaldiçoados pela idiotice e levá-los à redenção; rezarei por você.}
-{152}{}{Você tem ferimentos. Deixe a conversa para depois... Por favor, deixe-me curá-lo...}
+{152}{}{Você tem ferimentos. Deixe a conversa para depois... Por favor, deixe-me curar você...}
 {153}{}{Não é muito gentil com os pacientes, hein, Doutor?}
 {154}{}{Eu gostaria muito de saber sobre isso.}
 {155}{}{Quanto você cobra?}
@@ -102,7 +102,7 @@
 {181}{}{Eu odeio médicos!}
 {182}{}{É mesmo, mas há outros aqui que podem discorrer sobre as
  suas glórias com muito mais eloquência do que eu. Adeus.}
-{183}{}{Você está atrapalhando a minha concentração! Quer ser curado ou não?}
+{183}{}{Você está atrapalhando a minha concentração! Quer tratamento ou não?}
 {184}{}{Por que você está tão irritado?}
 {185}{}{Você não parece ter muita concentração, para começo de conversa!}
 {186}{}{Pode perguntar.}

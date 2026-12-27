@@ -30,7 +30,7 @@
 {120}{}{Só estou dando uma olhada.}
 {121}{MORP06}{ Desconfio que você esteja espionando
  para os Seguidores. Posso estar enganado, mas
- não corro riscos. Você deve ser eliminado. }
+ não corro riscos. É preciso eliminar você. }
 {122}{MORP07}{ O que você poderia ter para me oferecer? }
 {123}{}{Sou de uma Vault. Você sabe o que é isso, certo?}
 {124}{}{Eu gostaria de oferecer informações sobre os seus inimigos.}
@@ -76,12 +76,12 @@
 {156}{}{Acha que o Mestre ficaria feliz se você matasse um morador da Vault?}
 {157}{}{Só falo com o Mestre.}
 {158}{MORP19}{ Ahh... Então é você o morador da Vault de quem tenho ouvido
- falar. Surpreso? Tenho as minhas fontes. Agora vou levar você
+ falar. Que surpresa, não? Tenho as minhas fontes. Agora vou levar você
  como presente ao Mestre. Ele vai ficar muito satisfeito. }
 {159}{}{Que tal nós tirarmos você daqui dentro de um saco, em vez disso?}
 {160}{}{E eu também.}
 {161}{MORP20}{ Um espião? Que tolice a sua. Vai ser difícil fazer
- o relatório a ele depois de morto, não vai? }
+ o relatório a ele depois da sua morte, não vai? }
 {162}{MORP21}{ Você mente mal. Agora,
  diga-me o que quer. }
 {163}{}{Sou de uma Vault. Você sabe o que é isso, certo?}
@@ -138,7 +138,7 @@
 {203}{}{Na verdade, tenho mais algumas.}
 {204}{}{Não, obrigado(a).}
 {205}{MORP36}{ É claro. Por favor. Continue.}
-{206}{MORP37}{ Sim, mas está... perdoado.
+{206}{MORP37}{ Sim, mas eu... perdoo você.
  Vá em paz, criança. }
 {207}{MORP38}{ Não, mas, com fé e esperança, temos certeza
  de que vamos encontrá-lo. Mas você já

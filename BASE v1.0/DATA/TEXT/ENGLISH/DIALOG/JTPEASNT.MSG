@@ -3,4 +3,4 @@
 {102}{}{Ouvi coisas ruins sobre você. São verdade?}
 {103}{}{Oi.}
 {104}{}{Este é o nosso canto. Quer ficar um pouco com a gente?}
-{105}{}{Hmmm, você parece suculento...}
+{105}{}{Hmmm, você parece uma delícia...}

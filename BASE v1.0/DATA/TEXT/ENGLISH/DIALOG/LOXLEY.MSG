@@ -25,11 +25,11 @@
 {121}{}{Vou levar vocês todos para a cadeia.}
 {122}{LOX_3}{Ah, que beleza. Um voluntário. Bom, você se esforçou o bastante para dar uma olhada. Mas, se quer mesmo entrar, vai ter que fazer o Segundo Teste.}
 {123}{}{O que é isso?}
-{124}{}{Parece assustador... Que tal se eu passar?}
+{124}{}{Parece assustador... Que tal eu pular essa?}
 {125}{}{Ahn... qual foi o primeiro teste?}
 {126}{LOX_4}{É bem simples, na verdade. Você prova que é ladrão. Se conseguir, o mundo é seu! Se não, nunca mais vai nos ver. A não ser que venha procurar. E, caso não tenha entendido, essa última parte é uma ameaça.}
 {127}{}{Qual é o teste?}
-{128}{}{Quer dizer que vocês vão mudar este lugar todo se eu falhar, ou tentar me matar?}
+{128}{}{Quer dizer que vocês vão mudar este lugar todo se eu falhar, ou que vão tentar me matar?}
 {129}{}{Você está me ameaçando?}
 {130}{LOX_5}{É tão, tão simples. Nos Montes, você vai encontrar a casa de Daren Hightower, madurinha, no ponto para a colheita. Quer viver de verdade?! Aceita o desafio?}
 {131}{}{Vamos nessa!}
@@ -67,7 +67,7 @@
 {163}{}{Tá. Meu nome é }
 {164}{}{.}
 {165}{}{Que tal eu mostrar a minha bota?}
-{166}{LOX_22}{Este é o famoso Círculo dos Ladrões! Achei que você soubesse, já que passou por todas as defesas e tudo mais. Mas não importa. Você é bem promissor, e o Círculo precisa de alguém assim.}
+{166}{LOX_22}{Este é o famoso Círculo dos Ladrões! Achei que você soubesse, já que passou por todas as defesas e tudo mais. Mas não importa. Você tem muito futuro, e o Círculo precisa de alguém assim.}
 {167}{}{Tá, o que eu tenho que fazer?}
 {168}{}{Não, obrigado(a). Mas eu gostaria de fazer umas perguntas.}
 {169}{}{Sem chance.}
@@ -86,7 +86,7 @@
 {179}{}{Ficar longe de você.}
 
 # TRANSLATION NOTE: The following line is the player addressing Loxley (who is male).
-{180}{}{Ei, estou do seu lado. Vim como amigo.}
+{180}{}{Ei, estou do seu lado. Vim em paz.}
 
 {181}{LOX_25}{Não gosto de você. Não sei por quê, e não me importa.}
 {182}{}{Me dê uma chance!}

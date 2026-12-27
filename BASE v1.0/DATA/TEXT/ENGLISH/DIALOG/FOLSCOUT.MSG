@@ -15,7 +15,7 @@
 {114}{}{Eu sou }
 {115}{}{. Quem vai destruir você.}
 {116}{}{Quem são os Seguidores?}
-{117}{}{Certo. Vejo que você é um pouco lento. Quem você?}
+{117}{}{Certo. Vejo que você tem a cabeça meio lenta. Quem você?}
 {118}{}{Mim }
 {119}{}{. Você morto.}
 {120}{}{Mim }
@@ -70,8 +70,8 @@
 {157}{}{Então boa sorte para vocês.}
 {158}{}{Acho que você tem razão. Deixe-me abrir um pouco mais a sua mente com isto.}
 {159}{}{Seja como for, ninguém pediu a sua opinião. Adeus.}
-{160}{}{Um cínico entre nós. Tenho certeza de que você tem os seus motivos. Mesmo
- assim, estou certo de que podemos chegar a algum tipo de entendimento.}
+{160}{}{Cinismo entre nós. Tenho certeza de que você tem os seus motivos. Mesmo
+ assim, acredito que podemos chegar a algum tipo de entendimento.}
 {161}{}{Então boa sorte para vocês. Adeus.}
 {162}{}{Ouvi dizer que os Filhos conseguiram alguns dos nossos
  segredos. Como será que isso está acontecendo?}

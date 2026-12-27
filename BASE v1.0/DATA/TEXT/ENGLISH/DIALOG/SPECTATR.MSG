@@ -9,7 +9,7 @@
 {108}{}{Boa postura.}
 {109}{}{Bastante.}
 {110}{}{Preste atenção.}
-{111}{}{Não seja grosseiro.}
+{111}{}{Tenha educação.}
 {112}{}{Escute.}
 {113}{}{Psiuuu!}
 {114}{}{Por favor, saia da minha frente.}

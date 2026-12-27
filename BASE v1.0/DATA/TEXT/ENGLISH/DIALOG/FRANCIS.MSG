@@ -49,7 +49,7 @@
  discutem lá em cima, no Santuário Interior. Ainda não tive
  o privilégio dessa revelação, mas estou me esforçando!}
 {136}{}{Agora, se me dá licença, preciso voltar a meditar.}
-{137}{}{Minha nossa! Álcool e drogas aqui! Você deve estar enganado.
+{137}{}{Minha nossa! Álcool e drogas aqui! Deve haver algum engano.
  O Mestre jamais toleraria isso. Ele quer que todos os
  seus seguidores mantenham a mente saudável e pura.}
 {138}{}{Agora, se me dá licença, preciso voltar a meditar.}

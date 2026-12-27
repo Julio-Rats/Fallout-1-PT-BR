@@ -116,14 +116,14 @@
 {215}{}{Vou pensar nisso.}
 {216}{}{Você é louca! Isso só vai levar a outro Apocalipse.}
 {217}{}{E por que o Mestre é o melhor para nos liderar?}
-{218}{}{Não sou filósofo, moça. Só sou alguém que é bom em matar.}
+{218}{}{Não entendo de filosofia, moça. Só levo jeito para matar.}
 {219}{}{Porque você é uma pessoa inteligente e corajosa, que poderia ser de grande ajuda para nós. Sim, algumas coisas que fazemos são horríveis. Mas o nosso objetivo geral não só é bom, como é necessário para a sobrevivência da raça humana. Não tenha tanta pressa de ajudar os Seguidores. Eles não têm todas as respostas!}
 {220}{}{Você parece um pouco inteligente demais para este bando de zumbis.}
 {221}{}{Você quer que todo mundo aja como as pessoas desta sala? Isso é pior do que morrer!}
 {222}{}{Vou pensar nisso.}
 {223}{}{Você é louca! Isso só vai levar a outro Apocalipse.}
 {224}{}{E por que o Mestre é o melhor para nos liderar?}
-{225}{}{Não sou filósofo, moça. Só sou alguém que é bom em matar.}
+{225}{}{Não entendo de filosofia, moça. Só levo jeito para matar.}
 {226}{}{Todos temos um papel a cumprir. Alguns de nós são zangões sem mente, que fazem o trabalho destinado aos burros. Alguns de nós são pensadores. Alguns de nós são assassinos. Há um lugar para você aqui, se quiser. Por favor, pense nisso!}
 {227}{}{Temos muitas coisas planejadas. A Chama Sagrada veio primeiro e expurgou o mal do mundo. Depois veio o Mestre. Agora estamos no tempo da Unidade, em que lutamos para vencer as divisões do mundo. Depois da Unidade virá a Paz. A Era da Paz é a razão de todas as nossas lutas.}
 {228}{}{Por que tanta gente precisa morrer para se alcançar a paz?}
@@ -154,7 +154,7 @@
 {253}{}{Paz, amor e Unidade, é claro. O que mais poderia ser? Mas você pode descobrir essas coisas por conta própria. Adeus.}
 {254}{}{Você devia passar várias semanas de meditação e jejum aqui, e depois procurar um dos anciões. Ou podia se oferecer como voluntário.}
 {255}{}{Notei algumas pessoas do seu grupo em outras cidades...}
-{256}{}{Quem eu procuro para ser voluntário?}
+{256}{}{Quem eu procuro para fazer trabalho voluntário?}
 {257}{}{Semanas! É uma longa espera.}
 {258}{}{Qual é o melhor ancião para procurar?}
 {259}{}{Trabalho voluntário? Como matar os seus inimigos?}
@@ -169,7 +169,7 @@
 {268}{}{Nenhuma luta vem sem um preço, e a maior das lutas inevitavelmente cobra o maior custo. Esse é o paradoxo da paz, receio. São palavras para refletir, de qualquer modo. Adeus.}
 {269}{}{É um paradoxo. Claro que era, mas os maiores males podem levar ao maior bem. Basta que haja inteligência e coragem por parte de quem sobrevive. São palavras para refletir, de qualquer modo. Adeus.}
 {270}{}{Não devemos julgar as pessoas pela aparência física. O objetivo do Mestre é nobre, e é só isso que preciso saber. Quanto ao que os outros dizem, pergunte a eles.}
-{271}{}{Talvez um pouco. A visão do Mestre é tão ambiciosa e brilhante que imagino que possam me perdoar algumas dúvidas. Se desanimei você, peço desculpas. Sugiro que procure almas mais firmes do que a minha para instruí-lo. Adeus.}
+{271}{}{Talvez um pouco. A visão do Mestre é tão ambiciosa e brilhante que imagino que possam me perdoar algumas dúvidas. Se desanimei você, peço desculpas. Sugiro que procure almas mais firmes do que a minha para instruir você. Adeus.}
 {272}{}{É claro que existe um Mestre! Por que não existiria? Fazemos muitas coisas, até algumas de que não me orgulho muito, mas enganar não é uma delas. A visão de Paz e Unidade do Mestre é verdadeira. Adeus.}
 {273}{}{Não há nada de vago em 'eu não sei'. Adeus, senhor.}
 {274}{}{Não há nada de vago em 'eu não sei'. Adeus, senhorita.}

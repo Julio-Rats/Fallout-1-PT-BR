@@ -5,4 +5,4 @@
 {104}{}{A porta está trancada.}
 {105}{}{Você arromba a fechadura da porta.}
 {106}{}{Você não consegue arrombar a fechadura da porta.}
-{107}{}{Esta habilidade é inútil na porta.}
+{107}{}{Esta perícia é inútil na porta.}

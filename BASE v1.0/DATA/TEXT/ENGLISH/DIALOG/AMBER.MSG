@@ -17,7 +17,7 @@
 {113}{}{Tudo bem, só me ensine.}
 {114}{}{Por favor, ensine o que puder.}
 {115}{}{Desculpe, não tenho mesmo tempo para plantas. Adeus.}
-{116}{}{Não precisa ser grosseiro. Peça desculpas agora, ou não ensinarei nada.}
+{116}{}{Não precisa dessa grosseria. Peça desculpas agora, ou não ensinarei nada.}
 {117}{}{Peço desculpas. Você me ensina, por favor?}
 {118}{}{Esqueça.}
 {119}{}{Assim está melhor. Vamos começar os seus estudos.}

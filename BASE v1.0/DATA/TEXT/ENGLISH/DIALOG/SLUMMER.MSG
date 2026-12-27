@@ -1,6 +1,6 @@
 {100}{}{Você vê um zumbi. }
 {101}{}{Você cometeu muitos pecados. Vou rezar pela sua redenção. }
-{102}{}{Salve o Mestre! Salve a Chama Sagrada! Salvem a Paz e a Unidade! }
+{102}{}{Salve o Mestre! Salve a Chama Sagrada! Salve a Paz e a Unidade! }
 {103}{}{Olá, minha criança. Por que você empunha uma arma? Talvez precise de instrução nos caminhos da paz. }
 {104}{}{Louvado seja o Mestre, pois enfim encontrei um lugar onde posso depor as minhas armas e abraçar a paz! }
 {105}{}{Parece bom. Quem me instruiria? }
@@ -74,7 +74,7 @@
 {174}{}{Com certeza. [Gemido]. }
 {175}{}{Que tipo de Catedral não tem nem vinho sagrado? }
 {176}{}{Certo, então vou ter que matar você sem beber nada. Tipo agora. Morra, filho da puta! }
-{177}{}{Muitos tentaram matar o Mestre, e todos fracassaram. No entanto, se você tentar esse ato vil, talvez o Mestre o perdoe e encontre um bom uso para você. Rezarei por você. }
+{177}{}{Muitos tentaram matar o Mestre, e todos fracassaram. No entanto, se você tentar esse ato vil, talvez o Mestre perdoe você e encontre um bom uso para você. Rezarei por você. }
 {178}{}{Eu só estava brincando. Quem passa muito tempo no Deserto fica com um senso de humor esquisito, sabe. Então, o que está acontecendo por aqui? }
 {179}{}{É o que vamos ver... }
 {180}{}{Ninguém reza pela minha alma. Mas é melhor alguém começar a rezar por você, porque vou matar você agora mesmo! }
@@ -218,9 +218,9 @@
 {318}{}{Prefiro abrir uma garrafa de vinho. Onde fica a bebida por aqui? }
 {319}{}{Vocês, zumbis, me dão nojo! Quero matar todos vocês, um por um! }
 {320}{}{Que triste. Rezarei por você. }
-{321}{}{Infelizmente, nunca tive o privilégio de ver a pia batismal. Talvez, se eu louvar bastante o Mestre, receba uma bênção. Salve o Mestre! Salve a Chama Sagrada! Salvem a Paz e a Unidade! }
+{321}{}{Infelizmente, nunca tive o privilégio de ver a pia batismal. Talvez, se eu louvar bastante o Mestre, receba uma bênção. Salve o Mestre! Salve a Chama Sagrada! Salve a Paz e a Unidade! }
 {322}{}{É claro que não. Ele é o Mestre. Nunca faria isso com os seus discípulos. É o seu poder sagrado, por meio do batismo e da Chama Sagrada, que vai nos transformar. O vírus é um mal dos velhos tempos, que com certeza será purificado. }
-{323}{}{Não desejamos causar aflição a você. Se não podemos confortá-lo, por favor, encontre outro lugar onde possa lidar com o seu tormento. Este é um lugar de paz. }
+{323}{}{Não desejamos causar aflição a você. Se não podemos confortar você, por favor, encontre outro lugar onde possa lidar com o seu tormento. Este é um lugar de paz. }
 {324}{}{Tô fora! }
 {325}{}{Eu mandei você calar a boca. Por que não me ouve? }
 {326}{}{Acho que o único jeito de ter paz e sossego é matar todos vocês! Morram!! }

@@ -2,7 +2,7 @@
 {101}{}{O guarda se assusta com o seu poder.}
 {102}{}{Só Shadow Sword consegue intimidar este guarda com a simples presença. Você precisa fazer isso com palavras.}
 {103}{}{Você consegue furtar algo do guarda.}
-{104}{}{Você foi visto.}
+{104}{}{Viram você.}
 {105}{}{O guarda não tem mais nada consigo.}
 {106}{}{O guarda não se abala.}
 {107}{}{Um guarda do portão de Junktown.}

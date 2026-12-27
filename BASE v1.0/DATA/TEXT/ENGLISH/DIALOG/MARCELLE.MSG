@@ -18,7 +18,7 @@
 {114}{}{Sem problema. Quarto 1. Venha comigo.}
 {115}{}{Aproveite a estadia. Não dê trabalho.}
 {116}{}{Você devia ter salvado a Sinthia. A culpa da
- morte dela é sua. Espero que esteja satisfeito.}
+ morte dela é sua. Espero que isso deixe você feliz.}
 {117}{}{É, tanto faz.}
 {118}{}{Hnnn.}
 {119}{}{Boas-vindas à Crash House. Em que posso ajudar, estranho?}

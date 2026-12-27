@@ -93,7 +93,7 @@
 {188}{}{Oi, garoto. O que você está fazendo neste lugar?}
 {189}{}{Oi, garoto. Como vai?}
 {190}{}{Sai da minha frente, pirralho, ou eu transformo você em um cinto!}
-{191}{}{Olá? Rima com panela! Engraçado!}
+{191}{}{Olá? Rima com sofá! Engraçado!}
 {192}{}{Esta é a Catedral dos Filhos da Catedral. Não
  sei por que dizem Catedral duas vezes. A gente
  adora o Mestre e grita um monte sobre Paz e

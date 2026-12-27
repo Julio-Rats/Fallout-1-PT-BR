@@ -80,7 +80,7 @@
 {165}{}{Quero o meu dinheiro. Quero $200.}
 {166}{}{Não tenho dinheiro suficiente.}
 {167}{}{Aqui está.}
-{168}{}{Para mim, você parece um mentiroso e um trapaceiro.}
+{168}{}{Para mim, você só sabe mentir e trapacear.}
 {169}{}{O sentimento é mútuo, parceiro. Solte a moça.}
 {170}{}{homem}
 {171}{}{mulher}

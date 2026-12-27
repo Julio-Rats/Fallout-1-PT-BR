@@ -1,4 +1,4 @@
-{100}{}{Essa habilidade não vai ajudar aqui.}
+{100}{}{Essa perícia não vai ajudar aqui.}
 {101}{}{Você encontra um explosivo rudimentar ligado ao baú.}
 {102}{}{Você disparou uma armadilha explosiva!}
 {103}{}{Você desarma a armadilha.}

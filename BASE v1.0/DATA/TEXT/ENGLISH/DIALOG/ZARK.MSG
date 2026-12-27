@@ -110,7 +110,7 @@
 {206}{}{Onde ficam todas as tampinhas daqui?}
 {207}{}{O que ele anda pregando?}
 {208}{}{Que venham! Um pouco de ação me faria bem!}
-{209}{}{Tem o Lasher. Cara, fica longe dele! Ele é completamente.. nem sei se dá pra descrever. Imagina a pessoa que você menos queria conhecer na Terra. O Lasher é pior.}
+{209}{}{Tem o Lasher. Cara, fica longe dele! Ele é completamente... nem sei se dá pra descrever. Imagina a pessoa que você menos queria conhecer na Terra. O Lasher é pior.}
 {210}{}{Ele e o Morpheus se dão bem?}
 {211}{}{Qual é o papel dele nisso tudo?}
 {212}{}{E o que ele fez? O que o torna tão ruim?}
@@ -138,7 +138,7 @@
 {234}{}{O que está acontecendo por aqui?}
 {235}{}{Onde está o Mestre?}
 {236}{}{Só estou procurando um amigo.}
-{237}{}{Só quero um pouco de bebida. Quem sabe um suco de radscorpion?}
+{237}{}{Só quero um pouco de bebida. Quem sabe um suco de Radscorpion?}
 {238}{}{Quero que algum moleque metido a marginal me
  irrite o bastante para eu arrancar a língua
  dele, conservá-la e usá-la num colar, como
@@ -164,7 +164,7 @@
 {257}{}{Acha? Quem precisa achar? Vou mostrar do que sou capaz. Morra, babaca!}
 {258}{}{Não ouvi nada de você, amigo, então para com essa merda e sai da minha frente.}
 {259}{}{Foi o que pensei. Por que não volta pros seus cânticos de zumbi e deixa o trabalho de verdade pra caras como eu?}
-{260}{}{É. Ouvi isso de você. Pode ter matado a sua cota de radscorpions, mas eu sou mais durão! Qual é a sua? Por que tá aqui?}
+{260}{}{É. Ouvi isso de você. Pode ter matado a sua cota de Radscorpions, mas eu sou mais durão! Qual é a sua? Por que tá aqui?}
 {261}{}{Você notou algo fora do comum por aqui?}
 {262}{}{O que está acontecendo por aqui?}
 {263}{}{Onde está o Mestre?}

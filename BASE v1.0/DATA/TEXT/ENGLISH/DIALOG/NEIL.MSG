@@ -66,7 +66,7 @@
 {152}{}{Alguma pista?}
 {153}{}{Acho que o vazamento é você. Morra!!}
 {154}{}{Esqueça. Não sou lacaio de ninguém.}
-{155}{}{Quanto você está disposto a oferecer?}
+{155}{}{Quanto você oferece?}
 {156}{}{Não tenho muito dinheiro. Que tal 200 tampinhas?}
 {157}{}{Desculpe, estou sem um tostão.}
 {158}{}{A sua vida.}
@@ -103,7 +103,7 @@
 {186}{}{O Jake me mandou.}
 {187}{}{Eu me mandei.}
 {188}{}{Deixa pra lá. Adeus.}
-{189}{}{Um tanto cheio de si. Não preciso de você. Fale com a
+{189}{}{Que autoconfiança a sua. Não preciso de você. Fale com a
  Nicole se quiser oferecer os seus serviços. Boa noite.}
 {190}{}{Então é melhor procurar a Nicole. Ela
  pode ajudar mais com isso. Boa noite.}

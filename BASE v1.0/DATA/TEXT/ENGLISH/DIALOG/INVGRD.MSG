@@ -11,7 +11,7 @@
 {108}{}{Fique de olho, estranho, vem encrenca por aí.}
 {109}{}{Saia.}
 {110}{}{Não me distraia, estamos em alerta.}
-{111}{}{Fique quieto.}
+{111}{}{Silêncio.}
 {112}{}{Pare de me fazer perder tempo, Iniciado.}
 {113}{}{Feche essa matraca, estranho.}
 {114}{}{Cai fora, estranho, antes que haja mais derramamento de sangue.}

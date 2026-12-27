@@ -126,7 +126,7 @@
 {376}{}{Não quero saber dessa porcaria. Obrigado(a) por nada.}
 {377}{}{Não gosto da sua atitude, e prefiro não falar com você.}
 {378}{}{Que seja. Adeus!}
-{379}{}{Desculpe, fui muito mal-educado e peço perdão.}
+{379}{}{Desculpe, foi muita falta de educação minha, e peço perdão.}
 {380}{}{Aceito as suas desculpas. Agora, em que posso ajudar? }
 {381}{}{O que você faz aqui?}
 {382}{}{Pode me contar sobre a história da Irmandade?}

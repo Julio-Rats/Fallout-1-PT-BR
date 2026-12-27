@@ -59,14 +59,14 @@
 {141}{}{Desculpe, eu não quis enganar você. O que
  há de errado em levar o Chip de Água?}
 {142}{}{Bom, eu não me importo. Se você não sair da
- minha frente, eu mesmo tiro você do caminho.}
+ minha frente, eu tiro você do caminho.}
 {143}{}{Talvez seja difícil. As peças necessárias para consertar a
  bomba se perderam nos esgotos debaixo da Casa das Águas.}
 {144}{}{Por que isso é tão difícil?}
 {145}{}{Você se refere a estas peças? (Você mostra
  as peças que encontrou ao Líder dos Ghouls)}
 {146}{}{Os esgotos de lá estão cheios de monstros, e ninguém do meu
- povo que mandei buscá-las voltou. Você está disposto a recuperar
+ povo que mandei buscá-las voltou. Você aceita recuperar
  as peças, para que a Bomba de Água possa ser consertada?}
 {147}{}{Parece trabalho demais, acho que
  vou só levar o Chip de Água.}

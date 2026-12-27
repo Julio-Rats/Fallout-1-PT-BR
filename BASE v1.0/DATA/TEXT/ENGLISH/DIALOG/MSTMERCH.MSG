@@ -34,8 +34,8 @@
 {129}{}{Ainda estou procurando um Chip de Água.}
 {130}{}{Quero um trabalho.}
 {131}{}{Tchau.}
-{132}{}{Claro, ótimo. Está contratado. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir.}
-{133}{}{Já falamos sobre isso. Está disposto a pagar o preço para as caravanas de água começarem?}
+{132}{}{Claro, ótimo. O trabalho é seu. Espere. Para que cargo? Ah, guarda de caravana, certo? É, claro. Pode trabalhar para nós. Você parece servir.}
+{133}{}{Já falamos sobre isso. Você aceita pagar o preço para as caravanas de água começarem?}
 {134}{}{Antes você comentou que Necrópolis talvez tivesse um Chip de Água. Por que precisariam de um?}
 {135}{}{De quanto estamos falando?}
 {136}{}{Não, ainda não.}

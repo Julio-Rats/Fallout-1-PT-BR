@@ -43,7 +43,7 @@
 {132}{}{Então, quem é que manda?}
 {133}{LIEUT8}{No momento, há um pequeno... problema no processo reprodutivo. Já estão
  cuidando disso. Por ora, precisamos usar os Tanques para transformar humanos
- em Supermutantes. Você mesmo vai experimentar essa glória daqui a pouco.}
+ em Supermutantes. Daqui a pouco, você também vai experimentar essa glória.}
 {134}{}{Ah, que bom. Mais umas perguntas antes que eu... brilhe?}
 {135}{lieut8a}{Como eu poderia recusar um pedido feito dessa forma?}
 {136}{LIEUT9}{Certamente. Temos todo o tempo do mundo... Confie em mim.}
@@ -129,7 +129,7 @@
 {188}{}{Por que eu sou um humano puro?}
 {189}{LIEUT28}{Vá em frente, faça as suas perguntas. Não temos pressa.}
 {190}{LIEUT29}{Ele foi o nosso guia até o vírus que dá a vida e é o Pai de todos
- nós. E ele quer tanto conhecer você. Espero que se sinta honrado.}
+ nós. E ele quer tanto conhecer você. Espero que entenda a honra que é isso.}
 {191}{}{Ahn... tá. E esse vírus? O que é?}
 {192}{}{Antes de conceder essa honra, que tal responder a mais perguntas?}
 {193}{}{Onde ele está?}

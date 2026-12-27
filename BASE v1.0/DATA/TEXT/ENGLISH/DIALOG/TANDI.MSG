@@ -30,7 +30,7 @@
  um ataque do coração se acontecesse alguma coisa comigo! }
 {123}{}{Situação difícil. Mas posso fazer umas perguntas?}
 {124}{}{Droga, tenho que ir. Boa sorte.}
-{125}{TAND_6}{Ahn... Preciso ficar parado ali agora. }
+{125}{TAND_6}{Ahn... Preciso ficar ali agora. }
 {126}{TAND_12}{Experimente morar aqui a vida toda e veja
  se gosta! Quer saber mais alguma coisa?}
 {127}{TAND_13}{É, bem seguro... e tão chato que acho que o meu
@@ -167,7 +167,7 @@
 {300}{}{Uau! Isto não se parece nada com Shady Sands.}
 {301}{}{Ei, o que é aquilo ali?}
 {302}{}{Mal posso esperar para contar ao pessoal de Shady Sands sobre o mundo lá fora.}
-{303}{}{Viu mais algum radscorpion?}
+{303}{}{Viu mais algum Radscorpion?}
 {304}{}{Para onde vamos agora?}
 {305}{}{Quando vamos chegar lá?}
 

@@ -34,7 +34,7 @@
  Saímos nos dias 3 e 17, pode simplesmente aparecer nesse dia, se quiser. Mais armas são sempre bem-vindas.}
 {125}{}{Você adora me fazer perder tempo, não é?}
 {126}{}{Tanto faz. Se bater vontade de um pouco de ação, volte aqui, e eu arrumo um lugar para você na próxima caravana.}
-{127}{}{Ei! Sei que dá para arranjar umas drogas boas aqui, mas só posso contratar você sóbrio.}
+{127}{}{Ei! Sei que dá para arranjar umas drogas boas aqui, mas só posso contratar gente sóbria.}
 {128}{}{Eu disse para largar as drogas, cara!}
 {129}{}{Eu disse para largar as drogas, vadia!}
 {130}{}{Ora, ora... Detesto admitir, mas... já ouvi falar de você. Você é tão durão entre quatro
@@ -123,7 +123,7 @@
 {202}{}{Ug.}
 {203}{}{Lug.}
 {204}{}{Vamos? Saímos hoje.}
-{205}{}{É!}
+{205}{}{Sim!}
 {206}{}{Não.}
 {207}{}{Hrurra?}
 {208}{}{Você veio um dia antes. Volte amanhã se ainda quiser o

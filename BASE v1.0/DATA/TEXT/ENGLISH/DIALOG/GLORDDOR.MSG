@@ -11,7 +11,7 @@
 {109}{}{Você arromba a fechadura da porta de segurança.}
 {110}{}{Parece haver algum tipo de medida de segurança nesta porta.}
 {111}{}{Você não consegue arrombar a fechadura da porta.}
-{112}{}{Esta habilidade não tem efeito na porta.}
+{112}{}{Esta perícia não tem efeito na porta.}
 
 {113}{}{Você desarma o campo elétrico da porta.}
 {114}{}{Você aumentou a potência do campo elétrico.}

@@ -101,7 +101,7 @@
  antes que eu use a sua cabeça para enfeitar a parede!}
 {177}{}{Tá, tá, já vou.}
 {178}{}{Você? Acorde, parceiro, você ainda está sonhando.}
-{179}{Kill34}{Ahn, não. Você ficou burro. Saia daqui!}
+{179}{Kill34}{Ahn, não. Você perdeu o juízo. Saia daqui!}
 {180}{}{Tá. Desculpe o incômodo.}
 {181}{}{Quem vai me obrigar? Você? Não me faça rir...}
 {182}{Kill35}{Um ladrão honesto. Hmpf. Bom, ainda assim vou ter que
@@ -158,8 +158,8 @@
 {219}{Kill54}{E então, conseguiu a prova?}
 {220}{}{Ainda não. Mas vou conseguir, pode acreditar!}
 {221}{}{Consegui, sim.}
-{222}{Kill55}{Bom, ele não vai vir aqui confessar! Você nem
- devia ser visto comigo até isto acabar. Agora vá.}
+{222}{Kill55}{Bom, ele não vai vir aqui confessar! Ninguém
+ devia ver você comigo até isto acabar. Agora vá.}
 {223}{Kill56}{Qual, a escuta ou a gravação?}
 {224}{}{A escuta.}
 {225}{}{A confissão.}
@@ -208,7 +208,7 @@
 {251}{Kill73}{Essa é a minha loja. Se você precisa, eu tenho.}
 {252}{Kill74}{Ótimo lugar para conseguir um quarto barato. E nem é
  tão sujo. Mas não mexa com a dona, a Marcelles, ela
- arranca os seus braços se você bancar o engraçadinho.}
+ arranca os seus braços se você vier com gracinha.}
 {253}{Kill75}{Ah, o Gizmo's é o cassino perto da entrada. Me surpreende
  você não ter reparado quando chegou. Dá para sentir o
  cheiro a quilômetros. Mas, ei, ele atrai os turistas.}
@@ -321,7 +321,7 @@
 {1108}{Kill73}{Essa é a minha loja. Se você precisa, eu tenho.}
 {1109}{Kill74}{Ótimo lugar para conseguir um quarto barato. E nem é
  tão sujo. Mas não mexa com a dona, a Marcelles, ela
- arranca os seus braços se você bancar o engraçadinho.}
+ arranca os seus braços se você vier com gracinha.}
 {1110}{Kill75}{Ah, o Gizmo's é o cassino perto da entrada. Me surpreende
  você não ter reparado quando chegou. Dá para sentir o
  cheiro a quilômetros. Mas, ei, ele atrai os turistas.}

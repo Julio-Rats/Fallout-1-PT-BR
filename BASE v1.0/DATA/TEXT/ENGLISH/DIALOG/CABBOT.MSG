@@ -29,7 +29,7 @@
  lá e trazer algo que prove que esteve lá.}
 {124}{}{Como você vai saber se a coisa veio de dentro desse lugar?}
 {125}{}{Certo.}
-{126}{}{Nem a pau}
+{126}{}{Nem a pau.}
 {127}{Cab_7}{Aquele lugar é alta tecnologia. Tem coisas lá dentro que
  você nunca viu na vida. Ah, ahn, também é radioativo. Aheh.}
 {128}{}{Tá, eu vou.}

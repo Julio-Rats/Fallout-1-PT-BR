@@ -57,7 +57,7 @@
  que você não me crie problema. Quer entrar para a turma?}
 {141}{}{O que aconteceu com paz e amor?}
 {142}{}{O que eu teria que fazer?}
-{143}{}{Nem morto, parceiro.}
+{143}{}{De jeito nenhum, parceiro.}
 {144}{}{Eu crio o problema que quiser, onde quiser. Então vamos começar logo essa bagunça!}
 {145}{}{Ver você sofrer. Vamos lá, hombre, me dê o que eu quero.}
 {146}{}{Cuidado com o que deseja. Você pode não gostar do que vai receber.}
@@ -166,8 +166,8 @@
 {219}{}{Infelizmente, este é o pior lugar do mundo para conhecer o
  que Ton faz de melhor. Zumbis demais cortam o meu barato.
  Aviso quando eu pensar em um lugar mais conveniente...}
-{220}{}{Logo você vai descobrir o que acontece lá em cima. Se é durão,
- passa por isso numa boa. Aconteceu com Ton, e Ton está muito bem!}
+{220}{}{Logo você vai descobrir o que acontece lá em cima. Se aguenta o
+ tranco, passa por isso numa boa. Aconteceu com Ton, e Ton está muito bem!}
 {221}{}{Ahn... Eu não disse nada. Esqueça o que Ton contou,
  ou Ton vai fazer você esquecer para sempre!}
 {222}{}{Eles eram uns chorões. Mas Ton

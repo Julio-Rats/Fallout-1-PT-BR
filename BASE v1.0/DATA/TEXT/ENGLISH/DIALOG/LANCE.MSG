@@ -4,7 +4,7 @@
  Shady Sands e não queremos nada com você.}
 {103}{}{A única coisa que eu quero de você é o que está carregando. Tire tudo.}
 {104}{}{Eu sou da paz, amigo.}
-{105}{}{Ei, eu não salvei a Tandi e matei os seus radscorpions?}
+{105}{}{Ei, eu não salvei a Tandi e matei os seus Radscorpions?}
 {106}{}{Nada contra Shady Sands. Até que gosto do lugar.}
 {107}{}{Herung?}
 {108}{}{Ouvi falar de você, e não vou deixar que me mate.}
@@ -56,7 +56,7 @@
 {141}{}{Cara, você deve ter passado tempo demais no Glow!}
 {142}{}{Não sei o que é um chip de água. Desculpe.}
 {143}{}{É um dispositivo eletrônico usado em sistemas de purificação de água.}
-{144}{}{Como vai o problema dos radscorpions?}
+{144}{}{Como vai o problema dos Radscorpions?}
 {145}{}{Os saqueadores a pegaram. Faço parte de um dos grupos de busca.
  Acho que ela está no acampamento dos saqueadores ao sul de Shady
  Sands, mas os Khans fecharam o lugar feito uma fortaleza.}
@@ -97,7 +97,7 @@
  que você mata qualquer um que cruze o seu caminho. É verdade?}
 {174}{}{Tá, eu levo. Mas, se continuar agindo como
  saqueador, vai morrer como saqueador.}
-{175}{}{Vou lhe dar o benefício da dúvida, por enquanto. Mas um homem
+{175}{}{Vou lhe dar o benefício da dúvida, por enquanto. Mas uma pessoa
  vale tanto quanto a sua reputação, e a sua precisa melhorar.
  Espero que faça algo a respeito antes de nos encontrarmos de novo.}
 {176}{}{Só estou voltando para a cidade. Quer vir junto? Uma companhia me faria bem.}
@@ -144,6 +144,6 @@
  Acho que é só questão de tempo até pegarem o resto.}
 {207}{}{Não me importa o que você diz, o que você pergunta. Estamos
  todos mortos! Todos nós! E eu achava que os saqueadores e os
- radscorpions eram ruins... eles não eram nada! Ha! Ha ha ha!}
+ Radscorpions eram ruins... eles não eram nada! Ha! Ha ha ha!}
 {208}{}{Cale a boca! Não estou a fim de conversa! Conversar
  não leva a nada! Conversar só me mata de tédio...}

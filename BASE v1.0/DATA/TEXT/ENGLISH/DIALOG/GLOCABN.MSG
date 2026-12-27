@@ -4,4 +4,4 @@
 {103}{}{Esta fechadura parece mais complicada do que você pensou no início.}
 {104}{}{Você contorna a fechadura do armário com facilidade.}
 {105}{}{Esta fechadura parece mais complicada do que você pensou no início.}
-{106}{}{Essa habilidade não afeta o armário.}
+{106}{}{Essa perícia não afeta o armário.}

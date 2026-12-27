@@ -48,7 +48,7 @@
 {137}{}{Certo! Cada uma...}
 {138}{}{Gdorf!}
 {139}{}{Você selou o destino de todos nesta Vault, traidor.
- Espero que esteja satisfeito consigo mesmo.}
+ Espero que isso lhe dê muito orgulho.}
 
 {1000}{}{Supervisor}
 {1001}{}{Vault13}

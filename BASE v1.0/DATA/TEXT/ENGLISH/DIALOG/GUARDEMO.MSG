@@ -29,6 +29,6 @@
  uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
 {120}{}{Valeu... você também.}
 {121}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
- você cair de cabeça quando era pequeno. Nada de armas.}
+ você cair de cabeça na infância. Nada de armas.}
 {122}{}{Dorf!}
 {123}{}{Você ganha 150 pontos de experiência por matar o guarda.}

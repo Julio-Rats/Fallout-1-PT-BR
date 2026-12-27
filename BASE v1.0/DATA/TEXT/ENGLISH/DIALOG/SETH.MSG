@@ -3,7 +3,7 @@
  aldeia. Eu mesmo vou matar você!}
 {102}{}{Da sua laia não vem nada de bom. Vou matar você e
  livrar as terras devastadas de mais um monstro.}
-{103}{}{Não é muito esperto, hein? Bom, cuidado com
+{103}{}{A esperteza passou longe, hein? Bom, cuidado com
  os Radscorpions, e não se meta em encrenca.}
 {104}{}{Scorpin!}
 {105}{}{Tchauzinho.}
@@ -24,7 +24,7 @@
 {119}{}{Caverna!}
 {120}{}{Mais nada, obrigado(a).}
 {121}{}{O que você quer agora?}
-{122}{}{Aqueles malditos Radscorpions vivem atrás dos nossos Brahmins desde que nos
+{122}{}{Aqueles malditos Radscorpions vivem atrás dos nossos brahmins desde que nos
  mudamos para cá. Não passa uma semana sem que alguém seja envenenado tentando
  mantê-los longe dos currais. Na semana passada, pegaram o meu irmão Jarvis.
  Razlo, o nosso médico, está procurando um antídoto o mais rápido que pode. Ei,
@@ -43,7 +43,7 @@
 {131}{}{Nã-hã.}
 
 {200}{}{A nossa cidade inteira é grata a você
- por destruir os radscorpions. Obrigado.}
+ por destruir os Radscorpions. Obrigado.}
 {201}{}{Graças a você, agora estamos a salvo deles.}
 {202}{}{Tem certeza de que quer voltar lá? É uma longa
  jornada, e você já nos livrou da ameaça deles.}
@@ -61,19 +61,19 @@
 {302}{}{Uau. Que azar. Bom, até mais tarde.}
 {303}{}{Desculpe, eu queria poder ajudar.}
 {304}{}{Que horror, mas primeiro tenho que cuidar daqueles
- radscorpions. Eles são um perigo para a sua cidade inteira.}
+ Radscorpions. Eles são um perigo para a sua cidade inteira.}
 {305}{}{Onde está Tandi? Por que você não a resgatou?}
 {306}{}{Preciso de mais suprimentos antes de enfrentar aqueles caras.}
 {307}{}{Decidi que a vagabundinha não valia o risco.}
 {308}{}{Estou cuidando disso.}
-{309}{}{Achei melhor cuidar primeiro do seu problema com os radscorpions.}
+{309}{}{Achei melhor cuidar primeiro do seu problema com os Radscorpions.}
 {310}{}{Achei que você fosse uma boa pessoa. Que seja.}
 {311}{}{Eles ficam a sudeste. Por favor, depressa. Não sei o que vão fazer com ela.}
 {312}{}{Tá, vou trazê-la de volta para você.}
 {313}{}{Eu não disse que ajudaria, tenho os meus próprios problemas.}
 {314}{}{Quanto esse trabalho vale para você?}
 {315}{}{Preciso ajudar o meu próprio povo. Desculpe.}
-{316}{}{Eu sabia que você era um mercenário sem coração.
+{316}{}{Eu sabia que você não tinha coração e só pensava em dinheiro.
  Vamos pagar bem se você a salvar, pode ter certeza.}
 {317}{}{Se você não vai me dizer quanto vai
  pagar, não vou aceitar o trabalho.}
@@ -81,9 +81,9 @@
 {319}{}{Desculpe, tenho que ir.}
 {320}{}{Seu canalha!}
 {321}{}{Por favor, depressa. Só os deuses sabem o que estão fazendo com ela.}
-{322}{}{Eu queria que você salvasse Tandi primeiro, estranho, mas, se está disposto
- a nos ajudar com os radscorpions, acho que vou mostrar o caminho.}
-{323}{}{Tá, me leve até os radscorpions.}
+{322}{}{Eu queria que você salvasse Tandi primeiro, estranho, mas, se quer nos
+ ajudar com os Radscorpions, acho que vou mostrar o caminho.}
+{323}{}{Tá, me leve até os Radscorpions.}
 {324}{}{Mudei de ideia. Adeus.}
 {325}{}{Ótimo. Volto daqui a pouco, e aí você pode me levar.}
 

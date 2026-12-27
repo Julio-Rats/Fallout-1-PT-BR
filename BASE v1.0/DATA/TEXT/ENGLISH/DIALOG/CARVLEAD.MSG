@@ -30,7 +30,7 @@
 {127}{}{Não tenho muito a contar sobre eles. A Irmandade quase não se mistura com os outros. Muita gente fala mal, mas, pelo que vejo, são boas pessoas. Um pouco fanáticos, talvez, mas gente boa.}
 {128}{}{Quanto tempo até a caravana partir?}
 {129}{}{Acho que vou dar uma olhada por aí antes de partirmos. Até mais.}
-{130}{}{Pronto para partir?}
+{130}{}{Vamos partir?}
 {131}{}{ir!}
 {132}{}{Não. Ainda estou olhando por aí.}
 {133}{}{Sim. Podemos ir.}

@@ -1,5 +1,5 @@
 {100}{}{Você vê uma porta que parece muito segura.}
-{101}{}{A habilidade não tem efeito na porta.}
+{101}{}{A perícia não tem efeito na porta.}
 {102}{}{Você leva um choque do sistema de segurança e sofre }
 {103}{}{ pontos de dano.}
 {104}{}{Você destranca a porta com a Chave de Acesso Vermelha.}

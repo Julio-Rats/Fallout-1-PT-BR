@@ -31,7 +31,7 @@
  é sua. Fora isso, é seu direito andar armado. Só não puxe
  uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
 {123}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
- você cair de cabeça quando era pequeno. Nada de armas.}
+ você cair de cabeça na infância. Nada de armas.}
 {124}{}{Ei! Você! O que está fazendo andando escondido por aí?}
 {125}{}{Nada.}
 {126}{}{Não estou me escondendo. Só gosto de andar com cautela.}
@@ -41,8 +41,8 @@
  dele um ar de reconhecimento, e então ele saca a arma.}
 {130}{}{Bom, ahn, tá. Que seja. Só não saia da linha.}
 {131}{}{Obrigado(a), tchau.}
-{132}{}{Certamente. Vou jogar a cautela ao vento, senhor.}
-{133}{}{Certamente. Vou jogar a cautela ao vento, senhora.}
+{132}{}{Certamente. Vou mandar a cautela às favas, senhor.}
+{133}{}{Certamente. Vou mandar a cautela às favas, senhora.}
 {134}{}{Guarde essa arma, ou enfrente as consequências!}
 {135}{}{Tá, chega de avisos. Saia da cidade agora e
  nunca mais volte, ou enfrente as consequências!}

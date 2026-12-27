@@ -1,2 +1,2 @@
 {100}{}{Você vê Sammy.}
-{101}{}{Não podemos ir embora até que todos os radscorpions estejam mortos.}
+{101}{}{Não podemos ir embora até que todos os Radscorpions estejam mortos.}

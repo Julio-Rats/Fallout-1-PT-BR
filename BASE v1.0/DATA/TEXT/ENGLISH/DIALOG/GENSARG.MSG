@@ -24,7 +24,7 @@
 {121}{}{Hmm, onde fica esse tal de Mestre?}
 {122}{}{Louvada seja a Unidade, irmão.}
 {123}{}{Não cabe a mim guiar você no caminho da Unidade. Saia!}
-{124}{}{Você é claramente um infiel! Pague pelos seus pecados!}
+{124}{}{É claro que você é infiel! Pague pelos seus pecados!}
 {125}{}{Aqui é aqui. Por que a pergunta?}
 {126}{}{Ah, ahn, por nada.}
 {127}{}{Vou chutar o traseiro dele daqui até, ahn, algum lugar bem longe!}
@@ -44,7 +44,7 @@
 {137}{}{Tenho pouco tempo para a sua vida... Morra!}
 {138}{}{Nada, desculpe.}
 {139}{}{Louvada seja a Unidade, irmão.}
-{140}{}{Você é claramente um intruso!}
+{140}{}{É claro que você não é dos nossos!}
 {141}{}{Sai da minha frente.}
 {142}{}{Não tenho tempo para você. Pare de me incomodar.}
 {200}{}{Você vê um Sargento Supermutante.}
@@ -55,7 +55,7 @@
  Mestre quer liberar de novo o terrível poder do átomo!}
 {203}{}{Tá, obrigado(a).}
 {204}{}{Ela funciona?}
-{205}{}{De nada. Agora fique quieto, preciso me
+{205}{}{De nada. Agora silêncio, preciso me
  concentrar em vigiar este dispositivo.}
 {206}{}{Ah, funciona, sim. Nós a mantemos em perfeito
  estado, pronta para ser detonada a qualquer

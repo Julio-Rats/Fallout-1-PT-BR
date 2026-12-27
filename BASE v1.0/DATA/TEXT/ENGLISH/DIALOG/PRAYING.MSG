@@ -1,4 +1,4 @@
-{100}{}{Você vê alguns mutantes e filhos ajoelhados diante de uma tela de vídeo.}
+{100}{}{Você vê alguns mutantes e Filhos da Catedral ajoelhados diante de uma tela de vídeo.}
 {101}{}{Reze conosco pela paz, criança.}
 {102}{}{A Unidade prevalecerá se formos fortes.
  Medite sobre a virtude da força.}

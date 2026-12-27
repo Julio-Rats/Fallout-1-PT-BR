@@ -1,7 +1,7 @@
 {100}{}{Você vê Demetre.}
 {101}{}{E aí! Como vai? Meu nome é Demetre, Demetre Romara, chefe da melhor caravana deste deserto. Tá procurando trabalho?}
-{102}{}{Hmmm, você não parece nada forte, mas... você DEVE ser
- muito bom com armas para ter sobrevivido lá fora! Ora,
+{102}{}{Hmmm, você não parece nada forte, mas... você DEVE ter
+ muito jeito com armas para ter sobrevivido lá fora! Ora,
  aposto que luta feito um demônio quando chega a hora!}
 {103}{}{Você parece em boa forma.}
 {104}{}{Você parece bem forte.}
@@ -86,7 +86,7 @@
 {168}{}{Por favor, pare de me incomodar!}
 {169}{}{Cai fora.}
 {170}{}{Demetre ignora você.}
-{171}{}{Ora, eu não contrato drogados! Se quer um trabalho, é melhor ficar sóbrio!}
+{171}{}{Ora, eu não contrato drogados! Se quer um trabalho, é melhor largar isso!}
 {172}{}{Eu não sou drog... quer dizer... Arg!}
 {173}{}{Blá!}
 {174}{}{Se drogando, é? Ainda bem que não vamos contratar você de novo!}
@@ -99,7 +99,7 @@
 {178}{}{Ei! O que você pensa que está fazendo?}
 {179}{}{Isso leva ao nosso armazém.}
 {180}{}{Só pode ser aberta pelo outro lado.}
-{181}{}{Você é meio estranho.}
+{181}{}{Que pessoa estranha.}
 {182}{}{Você está perdendo tempo.}
 {183}{}{Ele ignora você.}
 {184}{}{E então? Quer um trabalho ou não? Estou oferecendo uma ótima

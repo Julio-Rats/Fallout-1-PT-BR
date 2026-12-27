@@ -3,7 +3,7 @@
 {102}{}{Sim. Pode me dizer onde estou?}
 {103}{}{Adeus.}
 {104}{}{Uhhhhhhh. Rã, rã. Uhhhhh. Rã.}
-{105}{}{Cara, você é burro feito uma porta, hein? Saia daqui}
+{105}{}{Cara, que burrice a sua, hein? Saia daqui}
 {106}{}{Você está no lado sul do Hub. Se olhar em volta, vai encontrar os Mercadores de Água e um pequeno hospital.}
 {107}{}{Quem são os Mercadores de Água?}
 {108}{}{Um hospital?}

@@ -1,4 +1,4 @@
-{100}{}{Você parece muito aflito. Precisa de ajuda?}
+{100}{}{Vejo aflição no seu rosto. Precisa de ajuda?}
 {101}{}{Preciso de cura.}
 {102}{}{Urrr.}
 {103}{}{O meu marido, Razlo, pode ajudar você... peça a ele.}

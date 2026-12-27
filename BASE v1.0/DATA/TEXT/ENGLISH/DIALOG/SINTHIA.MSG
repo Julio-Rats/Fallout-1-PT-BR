@@ -54,7 +54,7 @@
 {136}{}{O Giz quer dar um jeito no Killian, se é que você me entende.}
 {137}{}{Ora, querido, eu cuido dos homens, e eles cuidam de mim
  em troca. O Gizmo fica com 25%, e eu, em tese, fico com a
- proteção dele. Você viu como isso funcionou bem, né?"}
+ proteção dele. Você viu como isso funcionou bem, né?}
 {138}{}{O que mais o Gizmo controla?}
 {139}{}{Você sente vontade de fazer outra visita à Sinthia.}
 {140}{}{Talvez a Sinthia queira companhia...}

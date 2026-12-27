@@ -88,7 +88,7 @@
 {156}{}{Pode apostar. Vamos pegar aquela banheira de banha.}
 {157}{}{Não, mudei de ideia.}
 {158}{}{Muito bem, vamos lá.}
-{159}{}{Bom, é melhor você esperar aqui para não ser pego no fogo cruzado.}
+{159}{}{Bom, é melhor você esperar aqui para não ficar no meio do fogo cruzado.}
 {160}{}{O Killian me mandou para ajudar a expulsar o Gizmo da cidade.}
 {161}{}{O Killian me mandou. Vamos derrubar o Gizmo.}
 {162}{}{Obrigado por toda a ajuda. Aqui estão 500

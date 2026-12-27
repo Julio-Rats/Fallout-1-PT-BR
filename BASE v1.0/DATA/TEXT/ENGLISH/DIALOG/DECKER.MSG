@@ -178,11 +178,11 @@ Que pena. Tem certeza de que não quer nem ouvir qual é o trabalho?}
  trabalho para você. Tem interesse?}
 
 {234}{DECK_34}{E eu tinha tantas esperanças em você! Mas não posso
- permitir que avise os Filhos. Kane, retire nosso amigo
- daqui e passe a ele algumas instruções sobre o silêncio.}
+ permitir que avise os Filhos. Kane, retire nossa visita
+ daqui e passe a ela algumas instruções sobre o silêncio.}
 {235}{DECK_34}{E eu tinha tantas esperanças em você! Mas não posso
- permitir que avise os Filhos. Kane, retire nosso amigo
- daqui e passe a ele algumas instruções sobre o silêncio.}
+ permitir que avise os Filhos. Kane, retire nossa visita
+ daqui e passe a ela algumas instruções sobre o silêncio.}
 
 # Decker Tell-Me-Abouts generic responses
 {980}{DECK_73}{Isso não é importante.}

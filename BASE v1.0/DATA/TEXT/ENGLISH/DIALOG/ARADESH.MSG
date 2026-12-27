@@ -232,7 +232,7 @@
 {258}{Ara_56}{Umm, sim, sim. Os Khans são piores
  do que os Vipers, isso eu garanto.
  Esses bárbaros atacam pelo sudeste.}
-{259}{Ara_57}{São criaturas cruéis, elas são. Cuidado com a cauda.
+{259}{Ara_57}{São criaturas cruéis, essas. Cuidado com a cauda.
  O veneno delas pode ser mortal se não for tratado.}
 {260}{Ara_58}{Sim, sim, sim. É um boato sobre um
  monstro criado durante a Guerra.}
@@ -297,7 +297,7 @@
 {1106}{Ara_56}{Umm, sim, sim. Os Khans são piores
  do que os Vipers, isso eu garanto.
  Esses bárbaros atacam pelo sudeste.}
-{1107}{Ara_57}{São criaturas cruéis, elas são. Cuidado com a cauda.
+{1107}{Ara_57}{São criaturas cruéis, essas. Cuidado com a cauda.
  O veneno delas pode ser mortal se não for tratado.}
 {1108}{Ara_58}{Sim, sim, sim. É um boato sobre um
  monstro criado durante a Guerra.}
@@ -308,7 +308,7 @@
 {1111}{Ara_62}{Fica na frente da cidade. Seth deve estar lá.}
 {1112}{Ara_63}{Ninguém sabe ao certo, mas os
  bandos parecem vir do nordeste.}
-{1113}{Ara_57}{São criaturas cruéis, elas são. Cuidado com a cauda.
+{1113}{Ara_57}{São criaturas cruéis, essas. Cuidado com a cauda.
  O veneno delas pode ser mortal se não for tratado.}
 {1114}{Ara_62}{Fica na frente da cidade. Seth deve estar lá.}
 {1115}{Ara_52}{Um ótimo rapaz, o Seth. Capitão dos nossos

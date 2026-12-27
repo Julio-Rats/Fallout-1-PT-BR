@@ -50,7 +50,7 @@
 {135}{}{Posso perguntar outra coisa?}
 {136}{}{Valeu pela informação. Adeus.}
 {137}{}{Claro. O que mais você quer saber?}
-{138}{}{Eles fizeram alguma coisa com o filho retardado do Zimmerman.
+{138}{}{Eles fizeram alguma coisa com o filho meio abobalhado do Zimmerman.
  Mas, como eu disse, vá falar com o Zimmerman sobre isso.}
 {139}{}{Posso perguntar outra coisa?}
 {140}{}{Tá bom, já entendi. Vou falar com o Zimmerman.}

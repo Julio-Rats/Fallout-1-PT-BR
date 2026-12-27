@@ -58,16 +58,16 @@
 {157}{}{Ótimo. Espero que não.}
 {158}{}{É, sei. Tanto faz.}
 {159}{}{Certo. Tchau.}
-{160}{JAIN26}{Blasfemo! Esta é uma Casa Sagrada! Como pôde pensar uma coisa dessas?}
+{160}{JAIN26}{Blasfêmia! Esta é uma Casa Sagrada! Como pôde pensar uma coisa dessas?}
 {161}{}{Calma, não falei sério!}
 {162}{}{Fácil. Deixe-me mostrar.}
-{163}{JAIN27}{Que a Chama Sagrada o abençoe, meu Filho.}
+{163}{JAIN27}{Que a Chama Sagrada abençoe você, meu Filho.}
 {164}{}{Quem é a Chama Sagrada?}
 {165}{}{Este lugar é uma farsa.}
 {166}{}{E a senhora também, Sacerdotisa Jain. Adeus.}
 {167}{}{Ug luk to ruk?}
 {168}{}{Uuuk!}
-{169}{JAIN28}{Você já teve potencial. Não é mais bem-vindo aqui.}
+{169}{JAIN28}{Você já teve potencial. A sua presença não é mais bem-vinda aqui.}
 {170}{JAIN29}{A sua presença não é bem-vinda aqui. Por favor, saia.}
 {171}{JAIN30}{O que traz você aqui?}
 {172}{}{Matei o Mestre, e acredito que ele se fazia passar pela Chama Sagrada.}
@@ -84,7 +84,7 @@
 {183}{JAIN202}{Não há ninguém maior do que a Chama Sagrada, e nós somos Seus servos.}
 {184}{}{É mesmo? Uau. E qual seria o motivo para alguém entrar na sua ordem?}
 {185}{}{Ahn, tá. Tchau.}
-{186}{JAIN27}{Que a Chama Sagrada o abençoe, meu Filho.}
+{186}{JAIN27}{Que a Chama Sagrada abençoe você, meu Filho.}
 {187}{JAIN22}{Com perseverança, os Filhos podem realizar qualquer coisa. Nós não falharemos.}
 {188}{JAIN201}{Essa não é uma pergunta apropriada.}
 

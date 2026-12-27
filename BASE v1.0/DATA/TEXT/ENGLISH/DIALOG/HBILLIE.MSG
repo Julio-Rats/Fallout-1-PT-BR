@@ -11,7 +11,7 @@
 {109}{}{Por quê?}
 {110}{}{Eu só estava brincando.}
 {111}{}{Por causa de todas as caravanas desaparecidas. Ele não tem nenhum sobrando, as
- caravanas usam a maioria. Os outros são vendidos para comida. Bom, é melhor eu
+ caravanas usam a maioria. Os outros são vendidos como comida. Bom, é melhor eu
  parar de falar; o Dan vai ficar bravo se me vir conversando com um estranho.}
 {112}{}{Ah, tá.}
 {113}{}{Nada... quer dizer, estou cuidando dos brahmins.}

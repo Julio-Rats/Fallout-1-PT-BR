@@ -27,7 +27,7 @@
  pequena, meio industrial. Não gostei muito de lá. O que mais você quer?}
 {123}{}{Ei, valeu. É duro ser um artista faminto. Se
  precisar saber de alguma coisa, é só perguntar.}
-{124}{}{Agradeço a intenção e tal, mas você está mais duro do que eu.}
+{124}{}{Agradeço a intenção e tal, mas você tem menos grana do que eu.}
 {125}{}{Ah, fui aprendendo aqui e ali. Aprendi um pouco com um velho
  cantor do Hub e peguei umas músicas dos Scavs em Adytum, no
  Boneyard. Sabe como é. Só precisa de um pouco de prática.}

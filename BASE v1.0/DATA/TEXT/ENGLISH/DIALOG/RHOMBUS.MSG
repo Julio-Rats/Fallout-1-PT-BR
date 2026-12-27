@@ -40,7 +40,7 @@
 {139}{}{Acha que eu poderia virar Paladino?}
 {140}{}{Ser cavaleiro parece uma idiotice.}
 {141}{}{É, acho que não. Posso fazer mais algumas perguntas?}
-{142}{Rhom14}{Possivelmente. Quando o exército invasor for derrotado, volte para ser treinado.}
+{142}{Rhom14}{Possivelmente. Quando o exército invasor for derrotado, volte para receber treinamento.}
 {143}{}{Acho que vou fazer isso, valeu.}
 {144}{}{Por você? Eu limparia o chão com você!}
 {145}{Rhom15}{Havia mais alguma coisa?}
@@ -99,7 +99,7 @@
 {202}{}{Obrigado(a). Tchau.}
 {203}{}{Vá para o inferno.}
 {204}{}{A porta range quando você tenta abri-la.}
-{205}{}{A sua habilidade permite roubar em silêncio.
+{205}{}{A sua perícia permite roubar em silêncio.
  Você não faz nenhum barulho ao abrir o armário.}
 {206}{}{Quem está aí?}
 {207}{}{Você se assustou e deixou cair o que ia roubar.}

@@ -96,7 +96,7 @@
 {179}{}{Bom, talvez você pudesse ser só um pouco mais legal com ele. Acho que ele está se esforçando.}
 {180}{}{Você devia dar uma boa surra nele!}
 {181}{}{Cê acha que matar gente resolve o problema de verdade?}
-{182}{}{É!}
+{182}{}{Sim!}
 {183}{}{Para mim tem funcionado até agora!}
 {184}{}{Hmmm, talvez não.}
 {185}{}{Não sei.}

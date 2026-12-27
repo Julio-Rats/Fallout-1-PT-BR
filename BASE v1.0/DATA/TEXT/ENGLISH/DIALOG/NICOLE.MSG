@@ -59,7 +59,7 @@
 {158}{}{Isso me parece contraditório.}
 {159}{}{Isso é meio hipócrita, não é?}
 {160}{}{Certo. Posso fazer mais algumas perguntas?}
-{161}{Nic_21}{Na verdade, não. Viemos ensinar a paz, mas vamos nos defender, se necessário. Isso inclui as nossas crenças}
+{161}{Nic_21}{Na verdade, não. Viemos ensinar a paz, mas vamos nos defender, se necessário. Isso inclui as nossas crenças.}
 {162}{Nic_21b}{Você não entenderia.}
 {163}{}{Hum, tá. Posso fazer mais algumas perguntas?}
 {164}{}{Tudo bem. Acho que está na hora de eu ir.}
@@ -145,7 +145,7 @@
 {244}{}{Vou falar com o Mestre.}
 {245}{}{Vou acabar com a Catedral agora mesmo.}
 {246}{}{Destruí o lugar onde eles fazem mais Supermutantes, mas preciso de ajuda para acabar com a Catedral.}
-{247}{Nic_50}{Não podemos deixar passar esta oportunidade. Você faz o reconhecimento da Catedral. Nós o encontramos lá e ajudamos a invadir o lugar.}
+{247}{Nic_50}{Não podemos deixar passar esta oportunidade. Você faz o reconhecimento da Catedral. Encontramos você lá e ajudamos a invadir o lugar.}
 {248}{}{Não, isso não. Você sabe se há uma entrada secreta?}
 {249}{}{Tá. Encontre-me lá.}
 {250}{}{Não! Não quero que mais ninguém se machuque.}
@@ -165,7 +165,7 @@
 {264}{Nic_61a}{É óbvio que você já se decidiu. Isto pode ajudar. Vá à Catedral e encontre uma mulher chamada Laura. Diga a frase 'Cavaleiro Vermelho'. E, por favor... volte em segurança.}
 {265}{Nic_63}{Você tem um senso de humor estranho. Por que não volta quando tiver algo sério a dizer?}
 {266}{}{Desculpe, foi só uma piada. Tem a ver com os Nightkin.}
-{267}{Nic_65a}{Então você é um mercenário. Certo, eu lhe dou 100 tampinhas.}
+{267}{Nic_65a}{Então o seu negócio é dinheiro. Certo, eu lhe dou 100 tampinhas.}
 {268}{Nic_66b}{Agora, o que você tem para mim?}
 {269}{}{Sei que alguém está planejando passar a perna em vocês e levar o seu dinheiro. Valeu.}
 {270}{}{O Morpheus não é o líder dos Filhos. Quem manda de verdade é o Mestre.}
@@ -180,7 +180,7 @@
 {279}{Nic_70}{O que você quer agora?}
 {280}{}{Eu queria pedir desculpas.}
 {281}{}{Eu só queria ver você de novo.}
-{282}{Nic_70a}{Apenas saia}
+{282}{Nic_70a}{Só vá embora.}
 {283}{Nic_71}{Desculpas aceitas. Em que posso ajudar?}
 {284}{}{Posso fazer mais algumas perguntas?}
 {285}{}{Era só isso por enquanto. Tenho que ir.}
@@ -199,7 +199,7 @@
 {298}{Nic_85}{Já lhe disse isso inúmeras vezes. Talvez devesse trabalhar a sua memória.}
 {299}{Nic_86}{Morpheus é o líder dos Filhos da Catedral. Ele é mau, e isso precisa ser revelado a todos.}
 {300}{Nic_87}{Não há muito o que contar.}
-{301}{Nic_87a}{Laura é uma das nossas infiltradas na Catedral. Ela é extremamente leal à nossa causa}
+{301}{Nic_87a}{Laura é uma das nossas infiltradas na Catedral. Ela é extremamente leal à nossa causa.}
 {302}{Nic_87b}{O Jake é o segundo no comando.}
 {303}{Nic_88}{Aqui você vai encontrar textos históricos e filosóficos... quase tudo. Fique à vontade para olhar.}
 {304}{Nic_89}{Os Filhos da Catedral o adoram. Dizem que ele só quer curar a humanidade, mas é mentira.}

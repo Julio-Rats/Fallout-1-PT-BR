@@ -33,7 +33,7 @@
 {132}{}{Eu recomendaria guardar a arma.}
 {133}{}{Você devia guardar isso... a arma, quero dizer.}
 {134}{}{Boas-vindas, Paladino, faz tempo que não aparece.}
-{135}{}{É você, aquele encrenqueiro. Nada de brigas, tá?}
+{135}{}{É você que vive arrumando encrenca. Nada de brigas, tá?}
 {136}{}{É melhor não começar outra briga!}
 {137}{}{É você... controle esse seu gênio.}
 {138}{}{Acabaram com a Far Go Traders. Não acredito.}

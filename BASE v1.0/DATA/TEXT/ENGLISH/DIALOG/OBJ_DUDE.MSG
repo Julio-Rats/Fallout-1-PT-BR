@@ -1,6 +1,6 @@
 {500}{}{Depois de destruir o Mestre e o laboratório onde ele criava o seu
- exército de supermutantes, você volta para casa e descobre que foi expulso
- da Vault por ser destrutivo demais. Obrigado por jogar Fallout.}
+ exército de supermutantes, você volta para casa e descobre que a Vault expulsou
+ você por causar destruição demais. Obrigado por jogar Fallout.}
 
 #                      #
 #                      #
@@ -703,7 +703,7 @@
 {18809}{}{Nicole}
 {18810}{}{Boneyard}
 {18900}{}{Uma cidade pequena ao sul. São boas pessoas, ainda que um pouco
- paranoicas. Alguns deles trabalham conosco de vez em quando.}
+ paranoicas. Algumas delas trabalham conosco de vez em quando.}
 {18901}{}{Nós somos os Seguidores do Apocalipse. É nosso dever trazer de
  volta ao mundo a paz e o saber, e garantir que as armas de guerra nunca mais
  deixem cicatrizes na terra.}

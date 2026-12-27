@@ -1,5 +1,5 @@
-{100}{}{Você fugiu da cadeia. Agora é, sem
- dúvida, um fugitivo em Junktown!}
+{100}{}{Você fugiu da cadeia. Agora, sem dúvida,
+ Junktown inteira está atrás de você!}
 {101}{}{A porta parece sólida e tem uma fechadura resistente. Mesmo assim,
  fechaduras podem ser arrombadas, e portas podem ser destruídas.}
 {102}{}{A porta está trancada.}

@@ -6,7 +6,7 @@
 {105}{}{Talvez sim, talvez não.}
 {106}{}{Vou entender isso como um sim.}
 {107}{}{Normalmente, eu concordaria com você. É muito perigoso
- viajar desarmado. Mas aqui é Shady Sands, e somos um
+ viajar sem armas. Mas aqui é Shady Sands, e somos um
  povo pacífico. Não há necessidade de armas aqui.}
 {108}{}{Tá. Valeu.}
 {109}{}{Se você não guardar a sua arma, não vou
@@ -21,7 +21,7 @@
 {114}{}{Por favor, me ajude...}
 {115}{}{Estou procurando um Chip de Água. Viu algum?}
 {116}{}{Preciso de ajuda para encontrar Tandi.}
-{117}{}{Estou cuidando do seu problema com os radscorpions. Alguma pista?}
+{117}{}{Estou cuidando do seu problema com os Radscorpions. Alguma pista?}
 {118}{}{Valeu, talvez mais tarde.}
 {119}{}{É uma pena que você tenha a mente tão limitada. Vamos ter dificuldade para
  nos entender. Espero que os outros da sua Vault não sejam como você.}
@@ -47,9 +47,9 @@
 {132}{}{Bom, se não conseguir chegar a um médico, você vai precisar se curar por conta própria.
  Os Stimpaks são um item de cura comum. Use-os em si mesmo para curar ferimentos leves.
  Primeiros Socorros é um método mais lento, mas está sempre disponível. Para ferimentos
- graves, como uma perna quebrada, você vai precisar usar a habilidade Medicina.}
-{133}{}{Você vai ter que fazer como nós. Catar por aí ou trocar. E, se for atacado,
- os seus inimigos talvez forneçam equipamento, se você viver o bastante
+ graves, como uma perna quebrada, você vai precisar usar a perícia Medicina.}
+{133}{}{Você vai ter que fazer como nós. Catar por aí ou trocar. E, se você sofrer um
+ ataque, os seus inimigos talvez forneçam equipamento, se você viver o bastante
  para saqueá-los. Somos uma comunidade pacífica, então na maioria das vezes
  trocamos ou negociamos os itens que não conseguimos produzir.}
 {134}{}{Fale mais sobre as trocas.}
@@ -86,7 +86,7 @@
  que foi um dos grupos de saqueadores que a levou. Descubra o máximo
  que puder sobre eles e se equipe antes de ir atrás deles. Mas não
  tenha tanta pressa de lutar, até eles às vezes ouvem a razão...}
-{142}{}{Seth tem tentado seguir os radscorpions. Ele diz que até
+{142}{}{Seth tem tentado seguir os Radscorpions. Ele diz que até
  sabe o caminho do covil deles, mas acho que está com um
  pouco de medo de ir até lá. O irmão dele foi gravemente
  ferido por um dos mutantes, e Seth não sabe bem o que fazer.}

@@ -42,7 +42,7 @@
 {136}{}{Ah. Tá. Tchautchau.}
 {137}{}{Diga logo quem você é antes que eu estoure a sua cabeça.}
 {138}{}{Sou dos Seguidores. Aonde foi todo mundo?}
-{139}{}{Sou um de vocês. Agora me deixe passar.}
+{139}{}{Estou com vocês. Agora me deixe passar.}
 {140}{}{Eu sou }
 {141}{}{. Não esqueça!}
 {142}{}{Não sou obrigado(a).}
@@ -75,7 +75,7 @@
 {167}{}{Então não preciso deixar você vivo. Boa noite.}
 {168}{}{E quem é você?}
 {169}{}{Sou dos Seguidores. Aonde foi todo mundo?}
-{170}{}{Sou um de vocês. Agora me deixe passar.}
+{170}{}{Estou com vocês. Agora me deixe passar.}
 {171}{}{Eu sou }
 {172}{}{. Não esqueça!}
 {173}{}{Não sou obrigado(a)!}

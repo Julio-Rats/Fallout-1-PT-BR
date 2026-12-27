@@ -1,7 +1,7 @@
 {100}{}{Você vê um mexicano de aparência suspeita e cabelo lambido.}
 {101}{}{Você vê Hernandez, o jogador malandro.}
 {102}{}{Oye, muchacho, permita que eu me apresente. Sou Hernandez,
- um homem de mucho gusto! Você parece novo por aqui. Por
+ um homem de mucho gusto! Você parece não ser daqui. Por
  favor, deixe-me ser o seu informante no cassino.}
 {103}{}{Pode me falar sobre o cassino?}
 {104}{}{Não, obrigado(a).}

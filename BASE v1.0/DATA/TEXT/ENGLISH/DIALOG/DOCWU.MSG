@@ -62,7 +62,7 @@
 {154}{}{Você é um idiota! Qualidade, não quantidade! Acha que os
  Nightkin ligam se estão em menor número? Vá chorar para a
  sua mãe, seu bebezinho! Agora, quer melhorar ou não?}
-{155}{}{Fique quieto, ou eu arranco as suas cordas vocais! Tiro o latido
+{155}{}{Silêncio, ou eu arranco as suas cordas vocais! Tiro o latido
  de você, feito cachorro! Ha ha ha! Agora, quer sarar ou não?}
 {156}{}{Sou médico, não animador de torcida! Precisa de cura ou não?}
 {157}{}{Estou tremendo, babaca! Agora, quer sarar ou não?}
@@ -84,7 +84,7 @@
 {170}{}{Você está saudável como um brahmin, mas não tão
  inteligente! Fora daqui, seu hipocondríaco babaca!}
 {171}{}{Você levou uns ferimentos. Posso consertar
- isso, imbecil, se ficar bem quieto!}
+ isso, imbecil, se não se mexer!}
 {172}{}{Você trata o seu corpo feito merda. Deve ser um idiota de verdade.
  Eu podia acabar com o seu sofrimento ou podia consertar você.}
 {173}{}{Agora não.}
@@ -95,9 +95,9 @@
 {178}{}{Isso deve consertar você direitinho!}
 {179}{}{Então saia, babaca! Logo vou estar rindo do seu cadáver.}
 {180}{}{Seu babaquinha! Quem você pensa que é para
- incomodar o Dr. Wu? Cabeça de merda burro!}
+ incomodar o Dr. Wu? Que cabeça de merda!}
 {181}{}{Você levou uns ferimentos. Posso consertar
- isso, imbecil, se ficar bem quieto!}
+ isso, imbecil, se não se mexer!}
 {182}{}{Cinco ossos quebrados, no mínimo, e você perdeu muito
  sangue. Ser idiota faz mal à saúde! Quer se consertar?}
 {183}{}{Depende do que é "consertar". Pode me tratar, doutor.}

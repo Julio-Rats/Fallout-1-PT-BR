@@ -69,7 +69,7 @@
 {165}{}{Bom, a única novidade é que os Filhos da Catedral assumiram
  o Hospital. Anda bem parado por aqui ultimamente.}
 {166}{}{Mais alguma coisa?}
-{167}{}{Cara, vou falir em uma semana. Mais alguma coisa, ó todo-poderoso?}
+{167}{}{Cara, vou falir em uma semana. Mais alguma coisa, ó majestade?}
 {168}{}{Não gosto da sua atitude.}
 {169}{}{Desculpe, você não tem dinheiro para isso.}
 {170}{}{Uma iguana inteira saindo! Mais alguma coisa?}
@@ -82,7 +82,7 @@
 {177}{}{Claro que estou...}
 {178}{}{Não estou, não. Vou fazer você pagar pelo seu crime.}
 {179}{}{Não estou, não. E quero a minha parte nisso.}
-{180}{}{Você deve ser novo na cidade para me perguntar sobre os Mercadores de
+{180}{}{Você deve ter acabado de chegar, para me perguntar sobre os Mercadores de
  Água. Água é vida, e não há poder muito maior do que o de vida e morte.}
 {181}{}{Quem comanda os Mercadores de Água?}
 {182}{}{Se há algo que envolva miséria e sofrimento no Hub, ou o

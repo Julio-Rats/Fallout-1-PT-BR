@@ -82,7 +82,7 @@ Talus. Talvez também queira ver com a Mathia, ela pode ajudar também.}
 {156}{}{Ótimo. Agora, poderia também me dizer onde encontro a Mathia?}
 {157}{}{E a Mathia?}
 {158}{}{Valeu. Falo com você mais tarde.}
-{159}{}{Sim, durante o dia ele costuma ficar nos Aposentos dos Anciões, no quarto andar.}
+{159}{}{Sim, durante o dia ela costuma ficar nos Aposentos dos Anciões, no quarto andar.}
 {160}{}{Obrigado(a). Você ajudou muito.}
 {161}{}{Bom, aqui está a droga para a qual você tinha autorização. Tome cuidado com isso. Pode viciar 
 se for usada com muita frequência. Desintoxicação e abstinência não são nada divertidas, mas 

@@ -87,7 +87,7 @@
 {179}{}{Porque, se não der, vou abrir um buraco na sua cabeça.}
 {180}{}{Eu tinha mais o que fazer do que ficar com uma caravana idiota.}
 {181}{}{Eu não sabia que não podia sair. Tudo parecia bem.}
-{182}{}{Entendi... cê estava drogado. Bom, leve essa vida, se é o que quer.}
+{182}{}{Entendi... cê tinha usado drogas. Bom, leve essa vida, se é o que quer.}
 {183}{}{Lamento que você pense assim.}
 {184}{}{Me surpreende que cê não tenha feito isso antes. Já que é
  assim, não vai fazer mal a ninguém se eu der outra chance.}

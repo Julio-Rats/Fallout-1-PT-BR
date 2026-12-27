@@ -128,7 +128,7 @@
 # under a bit of stress.
 
 {153}{}{Sim! Agora você vai morrer!}
-{154}{}{Então vá ser curioso em outro lugar. Preciso voltar ao trabalho.}
+{154}{}{Então vá ter curiosidade em outro lugar. Preciso voltar ao trabalho.}
 # then think about it somewhere else
 
 {155}{}{Acho que ele pensa que eu sou a espiã. Mas não sou.}

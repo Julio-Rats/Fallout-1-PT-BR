@@ -33,4 +33,4 @@
 {130}{}{nÃo. mIm fIcA.}
 {131}{}{Não vou a lugar nenhum.}
 {132}{}{Desculpe, já vou indo.}
-{133}{}{Cara, você é burro feito uma porta, hein? Vá passear!}
+{133}{}{Cara, que burrice a sua, hein? Vá passear!}

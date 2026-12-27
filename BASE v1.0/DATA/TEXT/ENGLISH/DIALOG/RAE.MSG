@@ -4,7 +4,7 @@
 {103}{}{(parece confusa e triste) Acredito que é, mas... por que você está aqui?}
 {104}{}{Nem o seu.}
 {105}{}{Ahn... é, sim. O Mestre mandou que eu andasse
- disfarçado por aí para verificar a nossa segurança.}
+ sob disfarce por aí para verificar a nossa segurança.}
 {106}{}{É, sim, vim aqui para matar você.}
 {107}{}{Tá, estou indo embora.}
 {108}{}{Hã.}
@@ -89,6 +89,6 @@
 {172}{}{Vou arrancar o olho dele!! Vou arrancar aquela cabecinha gosmenta
  dos cabos!!!! Você, ...saia daqui... Eu cuido do Mestre.}
 {173}{}{Ótimo!!}
-{174}{}{Obrigado(a) pela oferta, mas eu mesmo
- gostaria de fazer o serviço. Quer ajudar?}
+{174}{}{Obrigado(a) pela oferta, mas eu gostaria
+ de fazer o serviço pessoalmente. Quer ajudar?}
 {175}{}{Vou ficar aqui. Tenho uns assuntos pendentes.}

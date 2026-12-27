@@ -21,7 +21,7 @@
 {118}{}{Hmm, onde fica esse tal de Mestre?}
 {119}{}{Louvada seja a Unidade, irmão.}
 {120}{}{Sinto muito, mas você terá que encontrar o caminho para a Unidade por conta própria.}
-{121}{}{Você é claramente um infiel! Pague pelos seus pecados!}
+{121}{}{É claro que você é infiel! Pague pelos seus pecados!}
 {122}{}{Ele reside no Nível 3, como deve ser. Por que faz uma pergunta tão boba?}
 {123}{}{Ah, ahn, por nada.}
 {124}{}{Vou chutar o traseiro dele daqui até, ahn, algum lugar bem longe!}

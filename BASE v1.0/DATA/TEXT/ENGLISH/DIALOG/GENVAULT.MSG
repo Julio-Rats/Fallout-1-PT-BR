@@ -47,7 +47,7 @@
 {132}{}{As rações de água estão chegando ao fim.}
 {133}{}{O setor de hidroponia já fechou. Isso quer
  dizer que a nossa comida está acabando.}
-{134}{}{Hmm. Para mim, você ainda parece humano.
+{134}{}{Hmm. Para mim, você ainda parece gente.
  Não deve ser tão ruim assim lá fora.}
 {135}{}{Oi }
 {136}{}{.}
@@ -79,7 +79,7 @@
 {157}{}{A água está podre, mas a sua companhia é pior.}
 {158}{}{Vá embora. Só vá. Você pode se redimir
  encontrando aquele Chip de Água.}
-{159}{}{Espero que esteja satisfeito.}
+{159}{}{Espero que esteja feliz agora.}
 {160}{}{O morador da Vault se recusa a falar com você.}
 {161}{}{Você causou isto! Aposto que também
  foi você quem quebrou o Chip de Água!}

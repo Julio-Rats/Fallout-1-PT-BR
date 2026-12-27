@@ -62,7 +62,7 @@
 {143}{Mast13}{Isto não prova nada! Você vai pagar pela sua insolência. Pagar!}
 {144}{}{Preciso assimilar esta informação. Um momento.}
 {145}{Mast14}{Preciso assimilar esta informação. Um momento... Agora entendo. Você fez
- uma falsificação engenhosa. Inventou isto para me enganar. Enganar! Me!}
+ uma falsificação engenhosa. Inventou isto para me enganar. Enganar! A mim!}
 {146}{}{O quê!? Não entendo, eu achava que estava correto!}
 {147}{}{Você está mentindo! Está negando os fatos que tem à sua frente!}
 {148}{Mast16}{Você vai pagar pelo que fez! Pagar! Fez.}
@@ -103,7 +103,7 @@
 {170}{}{Tá, é melhor do que morrer...}
 {171}{Mast28}{A radiação não tem efeito sobre nós. O vírus VEF nos
  torna imunes. O seu argumento é fraco, e você também.}
-{172}{Mast29}{Ah, acho que você está errado. Mas, só para ter certeza, vou mandar
+{172}{Mast29}{Ah, acho que você se engana. Mas, só para ter certeza, vou mandar
  pesquisar esse assunto. Depois de cuidar de você. Cuidar. Cuidar!}
 {173}{Mast30}{O meu único problema é você. Agora, vai trabalhar para a Unidade ou não?}
 {174}{}{Não.}
@@ -157,7 +157,7 @@
 {206}{}{Não.}
 {207}{Mast45}{Certo. Então pode morrer aqui e agora!}
 {208}{Mast46}{Você desarmou o dispositivo. Excelente. Diga-me,
- há algo que queira dizer antes que eu o mate?}
+ há algo que queira dizer antes que eu mate você?}
 {209}{}{Sim, posso me juntar a vocês agora?}
 {210}{}{Mesmo depois de morrer, ainda vou estar com a cara melhor do que a sua.}
 {211}{Mast47}{Não. Não. Não. Não.}
@@ -165,7 +165,7 @@
 {213}{Mast201}{Não estou aqui para responder às suas perguntas. Você está aqui para responder às minhas.}
 {214}{Mast202}{Assim que eu tiver a localização da sua Vault,
  cumprirei o meu destino! Destino! Destino! Destino!}
-{215}{Mast203}{Acha que pode me destruir!? Destruir! Me?}
+{215}{Mast203}{Acha que pode me destruir!? Destruir! A mim?}
 {300}{}{Dã!}
 
 

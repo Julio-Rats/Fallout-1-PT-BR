@@ -91,10 +91,10 @@
 {164}{}{Claro. Eu a fiz sofrer como um favor pessoal a você.}
 {165}{}{Sim.}
 {166}{}{Graças aos deuses!!! Aqui está o seu dinheiro.
- Você sempre será bem-vindo em Adytum, meu filho.}
-{167}{}{Finalmente ela conhece o gosto do fogo do inferno! Deus o abençoe,
+ Adytum estará sempre de portas abertas para você, meu filho.}
+{167}{}{Finalmente ela conhece o gosto do fogo do inferno! Deus abençoe você,
  meu filho. [Ele enxuga uma lágrima]. Aqui estão mais 500 tampinhas
- pelo esforço a mais. Você sempre será bem-vindo aqui.}
+ pelo esforço a mais. Estaremos sempre de portas abertas para você.}
 {168}{}{Já fez?!? Ela morreu? Ela morreu?}
 {169}{}{Limpe a baba da boca e sente-se, velho.
  Precisamos conversar sobre uma coisa.}

@@ -12,7 +12,7 @@
  tenha provas absolutas de que esse "exército" existe.}
 {107}{}{ Preciso de alguém que não seja amigo do velho.
  Alguém que me traga um relatório honesto. Você
- está disposto a verificar a região norte?}
+ aceita verificar a região norte?}
 {108}{}{Eu faço isso.}
 {109}{}{Não posso agora. Tenho outras coisas para resolver.}
 {110}{}{Já vi uma base ao norte comandada por um exército de mutantes.}

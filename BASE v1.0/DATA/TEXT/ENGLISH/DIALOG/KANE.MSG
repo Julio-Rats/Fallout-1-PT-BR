@@ -8,7 +8,7 @@
 {107}{}{Acho que os relatos deviam estar errados, cai fora. Não contratamos vadios.}
 {108}{}{Não é trabalho de vadio. Você vai precisar fazer 'aquilo' de forma rápida e limpa. O chefe
  dá os detalhes, mas é mais dinheiro do que você ganharia num mês trabalhando para as caravanas,
- e só se você for bom o bastante. Não aceitamos bem os fracassos, se é que me entende.}
+ e só se você der conta. Não aceitamos bem os fracassos, se é que me entende.}
 {109}{}{Parece bom.}
 {110}{}{Agora não posso. Depois eu falo com você.}
 {111}{}{Quem eu tenho que matar?}
@@ -80,7 +80,7 @@
 {166}{}{Acha que consegue me vencer? Você pode até ser forte, mas isso não vai ajudar a desviar de uma bala.}
 {167}{}{Você tem razão, sinto muito. Por favor, não atire em mim.}
 {168}{}{Entendi. Você precisa se esconder atrás de uma arma, não é?}
-{169}{}{Você é patético. Talvez eu deva meter uma bala na sua cabeça agora mesmo e acabar
+{169}{}{Que coisa patética. Talvez eu deva meter uma bala na sua cabeça agora mesmo e acabar
  com o seu sofrimento. O que me diz, quer um buraco novo nessa sua cabeça oca?}
 {170}{}{Desculpe. Eu não falei sério. Por favor, não atire em mim.}
 {171}{}{Você só me vence com uma arma? Tem medo de apanhar de mim sem ela?}
@@ -92,7 +92,7 @@
 {177}{}{Mantenha os seus amigos fora disto, ou eles morrem. }
 {178}{}{Para trás, rapazes, ele é meu.}
 {179}{}{Para trás, rapazes, ela é minha.}
-{180}{}{Você me decepcionou, achei que fosse mais durão.}
+{180}{}{Você me decepcionou, achei que aguentasse mais.}
 {181}{}{Esconder? Não preciso me esconder atrás de nada e NÃO preciso de arma para cuidar de você. }
 {182}{}{Mantenha esse vira-lata sob controle, ou ele morre. }
 {183}{}{Mantenha o seu amigo fora disto. }
@@ -212,7 +212,7 @@
 {276}{}{Bom, me avise se mudar de ideia. Eu detestaria ver tanto talento desperdiçado protegendo caravanas.}
 {277}{}{Ótimo, acho que vai dar tudo certo. Só lembre que o que
  você ouvir lá embaixo fica lá embaixo. Muito bem, vamos.}
-{278}{}{Soube que você é o responsável pela morte de um mercador e da esposa
+{278}{}{Soube que você é responsável pela morte de um mercador e da esposa
  dele. Não sei que desavenças você tinha com eles, e não me importa.}
 {279}{}{Quem contou isso?}
 {280}{}{Não sei do que você está falando.}
@@ -232,7 +232,7 @@
  para você, devia sair desta cidade enquanto ainda pode.}
 {292}{}{Você disse que não queria o trabalho. Me surpreende que tenha voltado aqui. Foi um erro
  grave fazer isso por conta própria. Sugiro que saia da cidade enquanto ainda pode.}
-{293}{}{Soube que você é o responsável pela morte de Jain, a Suma Sacerdotisa.
+{293}{}{Soube que você é responsável pela morte de Jain, a Suma Sacerdotisa.
  Não sei que desavenças você tinha com ela, e não me importa, mas ainda
  assim ficamos muito gratos. (Kane lhe dá 1000 em grana do Hub)}
 {294}{}{Quem contou isso?}
@@ -247,7 +247,7 @@
 {300}{}{Não toque nessa porta se quiser viver. Só eu posso abrir essa porta.}
 {301}{}{O mercador e a esposa moram a oeste daqui. Ficam na esquina da Rua do Escambo com a
  Avenida Trovão, nos Montes, e ele deve ter guardas. Tente ser discreto e cuide para
- não ser visto, mas, se alguém por acaso vir você, garanta que não viva para contar.
+ que ninguém veja você, mas, se alguém por acaso vir, garanta que não viva para contar.
  Quando terminar a sua tarefinha, volte aqui. Mais uma coisa. Nem pense em ir à
  polícia, seria o pior erro da sua vida. Se puder, tente não chamar a atenção dela
  enquanto trabalha, às vezes ela incomoda bastante. [Kane lhe dá 500 tampinhas]}
@@ -392,7 +392,7 @@
 {419}{}{Chega. Você estragou tudo. Agora vai ter que pagar pelos seus
  erros. Espero que não esteja planejando passar a noite aqui.}
 {420}{}{Você não terminou o seu servicinho. (sussurrando) Você sabe o que está em jogo aqui. Se
- fizer, você fica rico, e todos ficamos felizes. Se falhar, ninguém vai ficar feliz.}
+ fizer, você enriquece, e todos ficamos felizes. Se falhar, ninguém vai ficar feliz.}
 {421}{}{Se está com dificuldade no serviço, tente esperar até ela ficar sozinha.}
 {422}{}{O seu tempo está acabando, e a minha paciência também.}
 {423}{}{Não vou fazer isso.}
@@ -403,7 +403,7 @@
 {427}{}{Tá! Eu faço essa droga de serviço. Mas é melhor ter o dinheiro quando eu terminar.}
 {428}{}{Obrigado(a).}
 {429}{}{Ah, eu vou ter. Não se preocupe.}
-{430}{}{Ainda vivo, pelo que vejo! Bom, não deve ter feito novos
+{430}{}{Vejo que ainda respira! Bom, não deve ter feito novos
  amigos ultimamente. Espero que fique de olho neles.}
 {431}{}{(Kane parece bem satisfeito consigo mesmo. Ele só fica ali parado com um sorriso maligno.)}
 {432}{}{Ora! Estou muito surpreso de ver você de volta. Sobreviveu, isso é impressionante.
@@ -414,7 +414,7 @@
 {436}{}{Acho que você não quer me testar.}
 {437}{}{"Espero que não esteja planejando usar isso, para o seu próprio bem.}
 {438}{}{É melhor sair.}
-{439}{}{Não seja burro.}
+{439}{}{Deixe de burrice.}
 {440}{}{Você vai se arrepender.}
 {441}{}{Ou você tem coragem ou 'muita' burrice para dar as caras aqui,
  mas não se preocupe, uma hora a gente passa para dar um 'oi'.}
@@ -437,7 +437,7 @@
 {456}{}{(Kane encara você por alguns segundos) Tudo bem. Vou lhe dar uma última chance de falar com ele. Venha comigo.}
 {457}{}{(Kane encara você por alguns segundos) Você perdeu a sua chance. Cai fora.}
 {458}{}{Que diabos você está fazendo aqui de novo?!?! Deve ser ainda mais idiota do que
- eu pensava. Eu sabia que o Decker não devia ter contratado um desconhecido.}
+ eu pensava. Eu sabia que o Decker não devia ter contratado gente desconhecida.}
 {459}{}{Do que você está falando?}
 {460}{}{Hã?}
 {461}{}{[Kane baixa a voz] Você estragou a missão, seu imbecil! Era para matar os dois Hightower, não
@@ -446,5 +446,5 @@
 {462}{}{Bom, o que posso dizer? Desculpe.}
 {463}{}{Ug. dEscuLpa.}
 {464}{}{Desculpa não resolve. Você expôs o Decker a um risco inaceitável. De agora em
- diante, considere-se inimigo do Submundo. Nunca mais quero ver a sua cara aqui.}
+ diante, o Submundo é seu inimigo. Nunca mais quero ver a sua cara aqui.}
 {465}{}{Você não pode passar pela porta com Kane aqui.}

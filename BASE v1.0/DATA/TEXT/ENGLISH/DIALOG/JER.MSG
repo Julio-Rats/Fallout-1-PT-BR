@@ -84,7 +84,7 @@
 {168}{}{Hum... eu... eu... Você não acha mesmo que
  seja e... eu? Que ridículo. Eu nunca!}
 {169}{}{Tá. Então vou embora, mas me avise se vir alguma coisa...}
-{170}{}{Sim! Acho que era você, sim! Deite no chão e abra as pernas!}
+{170}{}{Sim! Acho que era você, sim! Já para o chão, braços e pernas abertos!}
 {171}{}{Não, não acredito que fosse você, mas posso fazer umas perguntas?}
 {172}{}{Sim, meu irmão. Como posso ser útil?}
 {173}{}{Sim, minha irmã. Como posso ser útil?}

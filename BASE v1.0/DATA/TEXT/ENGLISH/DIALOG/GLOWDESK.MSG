@@ -1,4 +1,4 @@
 {100}{}{A gaveta da mesa está emperrada.}
 {101}{}{Você força a gaveta e ela se abre.}
 {102}{}{A gaveta continua bem emperrada.}
-{103}{}{A habilidade não tem efeito na mesa.}
+{103}{}{A perícia não tem efeito na mesa.}

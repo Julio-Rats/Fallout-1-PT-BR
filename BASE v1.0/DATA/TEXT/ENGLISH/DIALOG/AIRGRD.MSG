@@ -26,7 +26,7 @@
 {122}{}{E qual é?}
 {123}{}{Bênçãos para você, irmão.}
 {124}{}{Um verdadeiro seguidor do Mestre
- saberia disso. Você é um intruso!}
+ saberia disso. Você não é dos nossos!}
 {125}{}{Vá andando. Não tenho tempo para as suas perguntas.}
 {126}{}{Você está me irritando.}
 {127}{}{Tenho trabalho a fazer. E você?}

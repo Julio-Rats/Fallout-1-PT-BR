@@ -8,7 +8,7 @@
 {107}{}{Luggi!}
 {108}{}{Morra, cria do inferno!}
 {109}{}{Vim falar com o seu mestre.}
-{110}{}{Sou um mutante especial em missão para o seu mestre.
+{110}{}{Sou mutante especial em missão para o seu mestre.
  Deixe-me passar ou enfrente as consequências.}
 {111}{}{Sou da Catedral. Deixe-me passar.}
 {112}{}{Morra!}

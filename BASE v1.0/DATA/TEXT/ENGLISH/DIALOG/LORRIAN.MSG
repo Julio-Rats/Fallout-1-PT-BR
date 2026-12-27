@@ -20,7 +20,7 @@
 {118}{}{Quantos Scavs existem?}
 {119}{}{Posso perguntar sobre outra coisa?}
 {120}{}{Foi bom conversar com você.}
-{121}{}{Pode ser, se você for pego. Os Rippers são especialmente duros com
+{121}{}{Pode ser, se pegarem você. Os Rippers são especialmente duros com
  invasores. É por isso que nos esforçamos para não sermos pegos!}
 {122}{}{Pode me falar um pouco das gangues?}
 {123}{}{Como você evita que peguem você?}
@@ -64,7 +64,7 @@
 {149}{}{Hmpf. Isso mostra o quanto você sabe. Diga
  isso ao Sammael. Se conseguir achá-lo.}
 {150}{}{Sim, mas pode ser duro. É muito
- perigoso, ainda mais se você for pego.}
+ perigoso, ainda mais se pegarem você.}
 {151}{}{Sem dúvida. Posso perguntar sobre outra coisa?}
 {152}{}{Valeu pela informação.}
 {153}{}{Uau, acho que o seu caso está um pouco além da minha ajuda.}

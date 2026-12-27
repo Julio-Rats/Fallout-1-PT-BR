@@ -11,7 +11,7 @@
 {108}{}{Ei, isso é muito legal da sua parte. Com certeza o Garl está satisfeito com você.}
 {109}{}{Em que lugares você já esteve?}
 {110}{}{Ora, vamos, o Garl me diz para nunca falar com estranhos.
- Você devia ao menos estar disposto a dizer o seu nome.}
+ Você podia ao menos me dizer o seu nome.}
 {111}{}{Você tem razão. Eu sou }
 {112}{}{. Pode me contar algo
  sobre o seu bando?}

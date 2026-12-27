@@ -129,7 +129,7 @@
  a vontade de sobreviver! Você não tem. Matem ela.}
 {190}{}{Escória! Você vai pagar por isso!}
 {191}{}{Ha! Gosto do seu estilo. Um pouco descuidado,
- mas funciona. Considere-se amigo dos
+ mas funciona. Você tem a amizade dos
  Saqueadores. Agora saia da minha vista.}
 {192}{}{O que você quer agora?}
 {193}{}{Nada.}

@@ -18,8 +18,8 @@
  tentando, mas ainda não conseguiu quebrar a proteção.}
 {109}{}{Você quebra a banca em uma partida de 21 e entra
  no sistema principal pela tela de fim de jogo.}
-{110}{}{Você joga uma partida de 21, mas não é
- bom o bastante para quebrar a banca.}
+{110}{}{Você joga uma partida de 21, mas não joga
+ bem o bastante para quebrar a banca.}
 {111}{}{A única pasta sem proteção é a de Jogos
  Recreativos, que pode servir de porta dos fundos.}
 {112}{}{A única pasta sem proteção

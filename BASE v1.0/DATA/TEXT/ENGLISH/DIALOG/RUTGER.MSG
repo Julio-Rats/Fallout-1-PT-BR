@@ -13,7 +13,7 @@
 {111}{}{Preciso do suficiente para abastecer uma Vault. Fica lá no norte, depois de Junktown, nas montanhas.}
 {112}{}{Preciso do suficiente para abastecer uma Vault. Fica lá no norte, nas montanhas.}
 {113}{}{Preciso dela toda! Um dia, vou transformar a face do planeta. Você vai ver!}
-{114}{}{Uma Vault inteira? Ficou maluco? Não temos acesso a tanta água assim. Além disso, eu
+{114}{}{Uma Vault inteira? Enlouqueceu? Não temos acesso a tanta água assim. Além disso, eu
  não ia querer entrar naquelas montanhas. Já temos caravanas desaparecidas demais.}
 {115}{}{Não têm? Há mais alguém que tenha?}
 {116}{}{Bom, e o trabalho anunciado?}
@@ -41,7 +41,7 @@
 {136}{}{Obrigado(a), tchau.}
 {137}{}{Pode me falar do trabalho que foi anunciado?}
 {138}{}{Você tem algum trabalho?}
-{139}{}{Ouvi dizer que você é meio louco, mas talvez seja disso que precisamos agora. Você vai ter que falar com o Butch. Ele gosta de conhecer todos os novos recrutas. Está na sala bem atrás de mim. Pode entrar.}
+{139}{}{Ouvi dizer que você tem um parafuso a menos, mas talvez seja disso que precisamos agora. Você vai ter que falar com o Butch. Ele gosta de conhecer todos os novos recrutas. Está na sala bem atrás de mim. Pode entrar.}
 {140}{}{Acho que não quero um assassino de crianças numa das minhas caravanas.}
 {141}{}{Assassino de crianças? Mas foi um acidente.}
 {142}{}{Ei, eu não discrimino. Se entrar no meu caminho, não importa a idade, vai virar uma mancha úmida na parede.}
@@ -67,7 +67,7 @@
 {162}{}{Vocês têm algum trabalho de caravana?}
 {163}{}{Desculpe, tenho que ir.}
 {164}{}{Rhoo?}
-{165}{}{Bom, eu não disse que ia ser fácil. Se fosse, teríamos resolvido o problema há muito tempo. Pergunte por aí. Seja duro, se precisar, mas não derrame sangue. Pelo menos, não em público.}
+{165}{}{Bom, eu não disse que ia ser fácil. Se fosse, teríamos resolvido o problema há muito tempo. Pergunte por aí. Pegue pesado, se precisar, mas não derrame sangue. Pelo menos, não em público.}
 {166}{}{Estou dizendo, largue as drogas. Elas acabam com você.}
 {167}{}{O trabalho paga 500 em grana do Hub quando você puder contar ao Butch exatamente o que vem acontecendo com todas as caravanas que desapareceram
  nos últimos tempos. Então, recolha qualquer prova que encontrar. Eu, pessoalmente, acho que são aqueles malditos Mercadores de Água ou aqueles
@@ -76,7 +76,7 @@
 {169}{}{Eu tinha certeza de que você era de lá. Só estava testando. Se não é de lá, como diabos conseguiu essa roupa de aço que todos eles usam para desfilar por aí?}
 {170}{}{Ah, isto? Eu 'achei', se é que você me entende.}
 {171}{}{Não tenho permissão para dizer.}
-{172}{}{Caramba, você deve ser bom. Ainda bem que está do nosso lado. Não sei como você pode não saber, mas a Irmandade é um grupo esquisito que adora a tecnologia, ou coisa parecida. Ficam logo a noroeste daqui.}
+{172}{}{Caramba, você deve mandar bem. Ainda bem que está do nosso lado. Não sei como você pode não saber, mas a Irmandade é um grupo esquisito que adora a tecnologia, ou coisa parecida. Ficam logo a noroeste daqui.}
 {173}{}{O que é a Irmandade do Aço?}
 {174}{}{Posso garantir que não foi a Irmandade.}
 {175}{}{O que você sabe sobre o Deathclaw?}
@@ -84,7 +84,7 @@
 {177}{}{Obrigado(a), tchau.}
 {178}{}{Bom, tanto faz. Com certeza você já os encontrou antes. São um grupo esquisito que adora a tecnologia ou coisa parecida. Ficam a noroeste daqui.}
 {179}{}{Eles são muito esquisitos. Adoram a tecnologia ou coisa parecida. Têm um poder de fogo danado. Poderiam facilmente acabar com uma caravana. Ficam a noroeste.}
-{180}{}{Eu sabia que você tinha que ser um deles. Só podia ser, com essa roupa de aço. Espero que tenha razão, e espero que contratar você não seja um erro, mas você não é o único que contratamos, então tudo bem.}
+{180}{}{Eu sabia que você tinha que ser um deles. Só podia ser, com essa roupa de aço. Espero que tenha razão, e espero que contratar você não seja um erro, mas você não é a única pessoa que contratamos, então tudo bem.}
 {181}{}{Por que você diz isso?}
 {182}{}{Porque acabei de entrar para a ordem deles, e investiguei todos a fundo. São só muito calados e reservados, mas não há nada a temer ali.}
 {183}{}{Já estive dentro daquele bunker deles. Não são eles que você procura.}
@@ -122,7 +122,7 @@
 {215}{}{É verdade, eu estava lá e vi. Vou trazer provas.}
 {216}{}{Certo, não acredite em mim.}
 {217}{}{Tenho que ir.}
-{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver....... Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão os seus 500 em grana do Hub. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, a porta está sempre aberta.}
+{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver... Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão os seus 500 em grana do Hub. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, a porta está sempre aberta.}
 {219}{}{Por favor, não alimente a paranoia do Butch. Ele é meio sensível quando o assunto é o Deathclaw. Agora me diga, você descobriu mesmo alguma coisa? Foram os Mercadores de Água?}
 {220}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
 {221}{}{Na verdade, foi um grupo de mutantes ENORMES.}

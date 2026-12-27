@@ -191,7 +191,7 @@
 {263}{Gen_79}{Ah, não sei nada sobre isso.}
 {264}{Gen_80}{O que foi que você disse? Não. Acho que nunca ouvi falar.}
 {265}{Gen_81a}{Sei lá eu.}
-{266}{}{Surpreso em me ver? E deixar toda a diversão para você?}
+{266}{}{Que surpresa me ver, hein? E deixar toda a diversão para você?}
 {267}{}{Como você convenceu os Anciões?}
 {268}{Gen_82a}{Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente, meu amigo.}
 {269}{Gen_83}{O que você está fazendo aqui dentro? Isto é só para Anciões.}

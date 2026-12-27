@@ -13,7 +13,7 @@
 {112}{}{Hum... tá.}
 {113}{}{O que você está fazendo?}
 {114}{}{Tá? Quer dizer que você está quase terminando?}
-{115}{}{Você é meio lerdo, não é?}
+{115}{}{Você é meio devagar, não é?}
 {116}{}{Sim, sim, quase pronto.}
 {117}{}{Com o quê?}
 {118}{}{Já não era sem tempo.}
@@ -33,7 +33,7 @@
 {132}{}{Mim também tem dificuldade pra pensar... de que a gente falava?}
 {133}{}{Não lembro. Adeus.}
 {134}{}{Você estava me contando o que está fazendo.}
-{135}{}{A gente falava de como você é burro.}
+{135}{}{A gente falava da sua burrice.}
 {136}{}{Num sei.}
 {137}{}{Eu não fala mais com você.}
 {138}{}{Sim... Doc Morbid tem os melhores corpos humanos daqui. Nenhum melhor.}

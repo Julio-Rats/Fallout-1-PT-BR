@@ -62,7 +62,7 @@
 {149}{}{Então matar você agora vai lhe poupar muitos anos de sofrimento.}
 {150}{}{Então inspecione isto!}
 {151}{}{Cai fora se quer viver.}
-{152}{}{Quieto. Estamos tentando pegar os Rippers de surpresa.}
+{152}{}{Silêncio. Estamos tentando pegar os Rippers de surpresa.}
 {153}{}{Se cê tem a cabeça, leve para a Razor. Ela
  ainda quer jogar futebol. Senão, fora!}
 {154}{}{E aí, mano!}

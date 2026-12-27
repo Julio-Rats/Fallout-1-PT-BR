@@ -10,7 +10,7 @@
 {109}{}{Oi. Não é você que anda por aí ajudando as pessoas? Deve
  ter um monte de histórias interessantes para contar!}
 {110}{}{De onde você vem?}
-{111}{}{Oi. Pelo visto, você não é burro a ponto de pescar aqui. E aí?}
+{111}{}{Oi. Pelo visto, você não faria a burrice de pescar aqui. E aí?}
 {112}{}{Não sei direito. Meu pai e eu andamos pelo deserto há tanto
  tempo. A gente tinha um amigo, um caçador de escorpiões, mas
  ele ficou doido e tivemos que matar ele, e aí a gente...}

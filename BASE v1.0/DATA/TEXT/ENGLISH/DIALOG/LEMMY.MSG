@@ -78,7 +78,7 @@
  que deve conseguir umas coisas assim pra você. Mas quer saber? Ele
  precisa saber quem você é antes que você apareça na porta dele.}
 {166}{}{Deixe-me adivinhar. Esse "convite" vai "custar" alguma coisa?}
-{167}{}{Já entendi aonde isso vai dar. Eu mesmo acho o cara.}
+{167}{}{Já entendi aonde isso vai dar. Eu acho o cara sem ajuda.}
 {168}{}{Exatamente. Então, estou pensando... só porque é você, claro... 1000 tampinhas
  pra cê falar com esse cara sem que ele estoure os seus miolos antes.}
 {169}{}{Tudo bem, eu pago o seu preço.}

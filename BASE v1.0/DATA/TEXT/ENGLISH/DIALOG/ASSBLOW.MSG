@@ -31,7 +31,7 @@
  é sua. Fora isso, é seu direito andar armado. Só não puxe
  uma faca ou uma arma sem um bom motivo. Tenha um bom dia.}
 {123}{}{Ei, você, nada de armas! E não me importa se a sua mãe deixou
- você cair de cabeça quando era pequeno. Nada de armas.}
+ você cair de cabeça na infância. Nada de armas.}
 {124}{}{Ei! Você! O que está fazendo andando escondido por aí?}
 {125}{}{Nada.}
 {126}{}{Não estou me escondendo. Só gosto de andar com cautela.}
@@ -40,8 +40,8 @@
 {129}{}{Ei! Nada de gente suspeita na cidade! Saia daqui antes que a gente ponha você para fora!}
 {130}{}{Bom, ahn, tá. Que seja. Só não saia da linha.}
 {131}{}{Obrigado(a), tchau.}
-{132}{}{Certamente. Vou jogar a cautela ao vento, senhor.}
-{133}{}{Certamente. Vou jogar a cautela ao vento, senhora.}
+{132}{}{Certamente. Vou mandar a cautela às favas, senhor.}
+{133}{}{Certamente. Vou mandar a cautela às favas, senhora.}
 {134}{}{É melhor olhar por onde anda, porque vamos estar de olho em você.}
 {135}{}{Boas-vindas a Junktown. O que posso fazer por você?}
 {136}{}{Nada, obrigado(a).}

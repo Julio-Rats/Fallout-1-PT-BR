@@ -115,7 +115,7 @@
 {174}{Over_41a}{Ah, sim. Você foi bem, e com certeza tem muito para contar.}
 {175}{Over_42}{Eu, ahn, só queria avisar que o fornecimento de água se
  estabilizou. Aliás, estamos refazendo as nossas reservas.
- Você foi ótimo... Mas eu, ahn, estou um pouco preocupado.}
+ Você se saiu muito bem... Mas eu, ahn, estou um pouco preocupado.}
 {176}{}{Sobre o quê?}
 {177}{}{Hã?}
 {178}{Over_43}{Eu... eu não gosto dos seus relatórios. Do que havia nos relatórios,

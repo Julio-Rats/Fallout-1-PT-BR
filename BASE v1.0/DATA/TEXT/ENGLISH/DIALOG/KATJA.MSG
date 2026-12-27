@@ -34,7 +34,7 @@
 {124}{}{Você tem razão. Estou procurando um chip de purificação de água.}
 {125}{}{Não preciso contar nada a você.}
 {126}{}{Pode apostar. Mas isso vale para os dois lados.}
-{127}{}{Talvez. Você com certeza não é um daqueles
+{127}{}{Talvez. Você com certeza não é daqueles
  esfaqueadores das gangues. O que você quer?}
 {128}{}{Estou procurando um chip de purificação de água.}
 {129}{}{Preciso de mais informações sobre o Boneyard.}

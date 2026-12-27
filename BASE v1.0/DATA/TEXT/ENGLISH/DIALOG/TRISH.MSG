@@ -85,7 +85,7 @@
 {169}{}{Não, mas você não pode mudá-lo, e ele não pode mudar você. Se
  não gosta do que ele faz, então devia procurar outra pessoa.}
 {170}{}{Hnnngh! Hoo!}
-{171}{}{Desculpe, parece que você já está meio alto.}
+{171}{}{Desculpe, parece que você já bebeu um pouco demais.}
 {172}{}{Você ganha 300 pontos de experiência por
  ajudar a derrotar os Skulz na briga do bar.}
 {173}{}{Você ganha 250 pontos de experiência por salvar o relacionamento de Saul e Trish.}

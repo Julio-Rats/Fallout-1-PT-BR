@@ -94,5 +94,5 @@
  assim não duram. Ninguém por aqui é inteligente o bastante para assumir as rédeas.}
 {173}{}{Bom, aqui está o resto da sua recompensa. Obrigado mais uma vez pela ajuda. Esta
   cidade tem uma dívida de gratidão com você. [O Xerife lhe entrega 1000 tampinhas]}
-{174}{}{Podemos partir assim que você estiver pronto.}
-{175}{}{Avise quando estiver pronto. Vamos esperar, mas não demore demais.}
+{174}{}{Podemos partir assim que você quiser.}
+{175}{}{Avise quando puder ir. Vamos esperar, mas não demore demais.}

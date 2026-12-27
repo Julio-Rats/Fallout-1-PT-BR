@@ -8,4 +8,4 @@
 {106}{}{Você soube o que o Radscorpion fez com o
  Bill? Ainda estão procurando as pernas dele.}
 {107}{}{Então você acha que dá conta de um Radscorpion, é?}
-{108}{}{Você não me parece muito durão.}
+{108}{}{Você não me parece lá muito forte.}

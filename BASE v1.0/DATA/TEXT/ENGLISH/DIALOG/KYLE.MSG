@@ -33,7 +33,7 @@
  de novo no lugar, e acho que não ficou
  tão bonito quanto a inspeção exige.}
 {126}{}{Tem razão. Está uma porcaria. Eu não
- usaria essa Power Armor nem morto.}
+ usaria essa Power Armor nem no meu enterro.}
 {127}{}{Dê o fora daqui, parceiro.}
 {128}{}{Opa, espere aí, isso levaria umas boas horas.
  Eu empresto um manual e as minhas ferramentas,
@@ -66,7 +66,7 @@
 {147}{}{É, uns desgraçados. Não acredito que
  mandaram você para lá daquele jeito.}
 {148}{}{E tudo o que me deram pelo trabalho foi um punhado de munição!}
-{149}{}{Ei, novato, trouxe alguma coisa para mim?}
+{149}{}{Ei, Iniciado, trouxe alguma coisa para mim?}
 {150}{}{Não, eu disse que você me mandou, e ele não quis me dar a peça.}
 {151}{}{Não, ainda nem fui atrás disso.}
 {152}{}{Ainda não tive sorte.}

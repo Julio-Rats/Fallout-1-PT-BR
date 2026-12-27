@@ -20,7 +20,7 @@
  forças. Vou tentar mandar um recado à Irmandade para avisar que estou a salvo, graças a você. Tchau}
 {115}{}{Como... Ah, desculpe. Você deve ter passado naquele "teste" que os Anciões inventaram. Eu tinha me esquecido completamente disso. Bom, então a minha gratidão é ainda maior. Que bom
  que você não desistiu. A minha vida podia estar em perigo a qualquer momento. Deve ter demorado para me achar. Esta cidade é enorme. Quantos obstáculos você deve ter superado.}
-{116}{}{Bom, sabe como é... Eu sou bom assim mesmo.}
+{116}{}{Bom, sabe como é... Eu mando bem mesmo.}
 {117}{}{Na verdade, foi bem fácil. O Talus sabia para onde você tinha ido.}
 {118}{}{Acho que foi só sorte.}
 {119}{}{Bom, de nada. Só fico feliz por ter achado você.}
@@ -34,7 +34,7 @@
  assim. Talvez por isso eles falassem em se mudar para outro lugar. Tchau.}
 {125}{}{Bom, que bom que a sua sorte durou. Já ouvi coisas ruins sobre a
  Cidade Velha. Os vadios são assustadores, acho que é outra coisa.}
-{126}{}{Se você diz. Só estou grato por ser livre de novo. Não me dou bem com tortura.}
+{126}{}{Se você diz. Só estou grato por estar livre de novo. Não me dou bem com tortura.}
 {127}{}{Não, é sério, o Talus me mandou.}
 {128}{}{Bom, que bom que pude ajudar.}
 {129}{}{Você vai ficar bem?}
