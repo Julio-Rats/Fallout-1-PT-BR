@@ -1,10 +1,10 @@
 {100}{}{Você vê Jerry, um jovem Iniciado.}
-{101}{}{Você vê um Iniciado Cavaleiro.}
-{102}{}{Você vê um Iniciado Escriba.}
+{101}{}{Você vê um Cavaleiro Iniciado.}
+{102}{}{Você vê um Escriba Iniciado.}
 {103}{}{Oi! Você deve ser o Irmão }
 {104}{}{, o novo iniciado que veio de fora. O meu nome é Jerry, sou
  o seu novo colega de quarto. Eu também sou iniciado! Tenho
- estudado tanto. Você é Iniciado Cavaleiro ou Escriba?}
+ estudado tanto. Você é Cavaleiro ou Escriba Iniciado?}
 {105}{}{Ainda não decidi.}
 {106}{}{Cavaleiro.}
 {107}{}{Escriba.}

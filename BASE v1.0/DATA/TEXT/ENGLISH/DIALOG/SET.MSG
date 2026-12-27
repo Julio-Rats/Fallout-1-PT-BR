@@ -29,7 +29,7 @@
 {120}{}{Num é?}
 {121}{Set05}{Bom. Vejo algum potencial aqui... heh... Tenho uns coleguinhas
  pra você, meu normalzinho reluzente. Castigue por mim os
- mutantes da Bacia Hidrográfica. É, é, dá pra fazer... sim?}
+ mutantes da Casa das Águas. É, é, dá pra fazer... sim?}
 {122}{}{Ahn, tá.}
 {123}{}{Nuh-uh.}
 {124}{Set06}{Excelente. Dê a última lição àqueles mutantes, depois volte
@@ -59,13 +59,13 @@
  só plantar uns mutunas e ficar de olho.}
 {141}{}{O que eu posso fazer, e o que você vai fazer por mim?}
 {142}{}{Isso parece demais para mim. Tô fora.}
-{143}{Set12}{Os Mutantes da Bacia Hidrográfica precisam de um cochilo
+{143}{Set12}{Os Mutantes da Casa das Águas precisam de um cochilo
  debaixo da terra. Faz a minha sombra crescer. Você fatia
  eles, e as recompensas correm pra você. Informação também.}
 {144}{}{Fechado.}
 {145}{}{Dá trabalho demais. A gente se vê por aí.}
 {146}{Set13}{Quer emprego, andarilho? Me mostra que sabe brigar.
- Derrube os mutantes da Bacia Hidrográfica. Faça
+ Derrube os mutantes da Casa das Águas. Faça
  eles passarem um mau bocado, e tá feito.}
 {147}{}{É pra já.}
 {148}{}{De jeito nenhum, cara de espaguete.}
@@ -83,7 +83,7 @@
 {158}{}{Nah. Pode mandar os capangas.}
 {159}{}{Uh-hum.}
 {160}{}{Nã-hã!}
-{161}{Set17}{Vá até a Bacia Hidrográfica e ponha os mutantes de lá pra dormir
+{161}{Set17}{Vá até a Casa das Águas e ponha os mutantes de lá pra dormir
  debaixo da terra. Se fizer, continua andarilho. Se não, você descansa.}
 {162}{}{Parece que você tem um pouco de medo
  desses caras, quer falar sobre isso?}
@@ -121,7 +121,7 @@
 {186}{}{Se é assim que você quer.}
 {187}{}{Vai se ferrar.}
 {188}{Set25}{Nenhuma palavra chegou ao meu ouvido sobre os mutantes
- da Bacia Hidrográfica pararem de respirar. É vital pros
+ da Casa das Águas pararem de respirar. É vital pros
  meus planos. Me diga que é um problema enterrado.}
 {189}{}{Ah, é. Nada de mais, já cuidei
  de tudo. Pode confiar.}
@@ -148,7 +148,7 @@
  matei coisas que você nem consegue
  imaginar. Ninguém fica no meu caminho.}
 {204}{}{Que tal uma plástica no rosto... Vai ficar bonito na minha parede.}
-{205}{Set32}{Você apagou os da Bacia Hidrográfica.
+{205}{Set32}{Você apagou os da Casa das Águas.
  Isso me sacia. Por isso, eu te dou palavras.
  Depois andamos pra lados opostos.}
 {206}{}{Por que não 'andamos pra lados opostos' agora mesmo?}
@@ -156,9 +156,9 @@
 {208}{Set33}{Um aviso. O Sul faz cachorro grande ganir e enfiar o rabo
  entre as pernas. Se houver ideias dançando no seu crânio, eu
  faço cachorro grande se fingir de morto. Por outro lado, você
- limpou a Bacia. O Garret vai te levar até a gratidão.}
+ limpou a Casa das Águas. O Garret vai te levar até a gratidão.}
 {209}{Set34}{O riso custa a sair aqui.
- Você limpou a Bacia?}
+ Você limpou a Casa das Águas?}
 {210}{}{É fato.}
 {211}{}{Ah, não. Não fui eu.}
 {212}{Set35}{Erro meu, perda sua. O trabalho
@@ -176,7 +176,7 @@
 {220}{}{Desculpe, foi uma piada ruim.}
 {221}{}{Já era hora. Já estava ficando chato esperar a sua cara sarar.}
 {222}{Set41}{Ahh, o normalzinho pensador. Você matou
- os da Bacia, sim? Veio pela recompensa?}
+ os da Casa das Águas, sim? Veio pela recompensa?}
 {223}{}{Ahã}
 {224}{}{Nã-hã, mim veio chutar traseiro feio.}
 {225}{Set42a}{Agora é ruim. Ande. }
@@ -316,7 +316,7 @@
 {1005}{}{Unidade}
 {1006}{}{Hub}
 {1007}{}{Irmandade}
-{1008}{}{Bacia}
+{1008}{}{Casa}
 {1009}{}{Catedral}
 {1010}{}{Chip}
 {1011}{}{Salao}
@@ -325,10 +325,10 @@
 {1014}{}{Set}
 {1015}{}{Mutunas}
 {1016}{}{Irmandade do Aço}
-{1017}{}{Bacia Hidrografica}
+{1017}{}{Casa das Aguas}
 {1018}{}{Filhos da Catedral}
 {1019}{}{Filhos}
-{1020}{}{Bacia}
+{1020}{}{Casa}
 {1021}{}{Agua}
 
 {1100}{Set300}{O significado dele não tem lugar aqui. Nenhum.}

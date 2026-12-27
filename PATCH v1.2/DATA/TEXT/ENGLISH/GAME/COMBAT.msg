@@ -129,18 +129,18 @@
 #          where the second %s is the name of another creature
 {506}{}{Você}
 {509}{}{Ops! %s foi atingido em vez de %s!}
-{511}{}{%s foi atingido criticamente no(a) %s com %d pontos de dano}
-{512}{}{%s foi atingido no(a) %s com %d pontos de dano}
+{511}{}{%s foi atingido criticamente %s com %d pontos de dano}
+{512}{}{%s foi atingido %s com %d pontos de dano}
 {513}{}{%s foi atingido com %d pontos de dano}
 {514}{}{%s errou criticamente}
 {515}{}{%s errou}
 {520}{}{%s foi atingido criticamente com %d pontos de dano}
-{521}{}{%s foi atingido criticamente no(a) %s com 1 ponto de dano}
-{522}{}{%s foi atingido no(a) %s com 1 ponto de dano}
+{521}{}{%s foi atingido criticamente %s com 1 ponto de dano}
+{522}{}{%s foi atingido %s com 1 ponto de dano}
 {523}{}{%s foi atingido com 1 ponto de dano}
 {524}{}{%s foi atingido criticamente com 1 ponto de dano}
-{525}{}{%s foi atingido criticamente no(a) %s sem nenhum dano}
-{526}{}{%s foi atingido no(a) %s sem nenhum dano}
+{525}{}{%s foi atingido criticamente %s sem nenhum dano}
+{526}{}{%s foi atingido %s sem nenhum dano}
 {527}{}{%s foi atingido sem nenhum dano}
 {528}{}{%s foi atingido criticamente sem nenhum dano}
 {533}{}{%s errou criticamente e sofreu 1 ponto de dano}
@@ -157,18 +157,18 @@
 #          where the second %s is the name of another creature
 {556}{}{Você}
 {559}{}{Ops! %s foi atingida em vez de %s!}
-{561}{}{%s foi atingida criticamente no(a) %s com %d pontos de dano}
-{562}{}{%s foi atingida no(a) %s com %d pontos de dano}
+{561}{}{%s foi atingida criticamente %s com %d pontos de dano}
+{562}{}{%s foi atingida %s com %d pontos de dano}
 {563}{}{%s foi atingida com %d pontos de dano}
 {564}{}{%s errou criticamente}
 {565}{}{%s errou}
 {570}{}{%s foi atingida criticamente com %d pontos de dano}
-{571}{}{%s foi atingida criticamente no(a) %s com 1 ponto de dano}
-{572}{}{%s foi atingida no(a) %s com 1 ponto de dano}
+{571}{}{%s foi atingida criticamente %s com 1 ponto de dano}
+{572}{}{%s foi atingida %s com 1 ponto de dano}
 {573}{}{%s foi atingida com 1 ponto de dano}
 {574}{}{%s foi atingida criticamente com 1 ponto de dano}
-{575}{}{%s foi atingida criticamente no(a) %s sem nenhum dano}
-{576}{}{%s foi atingida no(a) %s sem nenhum dano}
+{575}{}{%s foi atingida criticamente %s sem nenhum dano}
+{576}{}{%s foi atingida %s sem nenhum dano}
 {577}{}{%s foi atingida sem nenhum dano}
 {578}{}{%s foi atingida criticamente sem nenhum dano}
 {583}{}{%s errou criticamente e sofreu 1 ponto de dano}
@@ -183,18 +183,18 @@
 #
 {608}{}{Ops! %s foi atingido em vez de você!}
 {609}{}{Ops! %s foi atingido em vez de %s!}
-{611}{}{%s foi atingido criticamente no(a) %s com %d pontos de dano}
-{612}{}{%s foi atingido no(a) %s com %d pontos de dano}
+{611}{}{%s foi atingido criticamente %s com %d pontos de dano}
+{612}{}{%s foi atingido %s com %d pontos de dano}
 {613}{}{%s foi atingido com %d pontos de dano}
 {614}{}{%s errou criticamente}
 {615}{}{%s errou}
 {620}{}{%s foi atingido criticamente com %d pontos de dano}
-{621}{}{%s foi atingido criticamente no(a) %s com 1 ponto de dano}
-{622}{}{%s foi atingido no(a) %s com 1 ponto de dano}
+{621}{}{%s foi atingido criticamente %s com 1 ponto de dano}
+{622}{}{%s foi atingido %s com 1 ponto de dano}
 {623}{}{%s foi atingido com 1 ponto de dano}
 {624}{}{%s foi atingido criticamente com 1 ponto de dano}
-{625}{}{%s foi atingido criticamente no(a) %s sem nenhum dano}
-{626}{}{%s foi atingido no(a) %s sem nenhum dano}
+{625}{}{%s foi atingido criticamente %s sem nenhum dano}
+{626}{}{%s foi atingido %s sem nenhum dano}
 {627}{}{%s foi atingido sem nenhum dano}
 {628}{}{%s foi atingido criticamente sem nenhum dano}
 {633}{}{%s errou criticamente e sofreu 1 ponto de dano}
@@ -209,18 +209,18 @@
 #
 {708}{}{Ops! %s foi atingida em vez de você!}
 {709}{}{Ops! %s foi atingida em vez de %s!}
-{711}{}{%s foi atingida criticamente no(a) %s com %d pontos de dano}
-{712}{}{%s foi atingida no(a) %s com %d pontos de dano}
+{711}{}{%s foi atingida criticamente %s com %d pontos de dano}
+{712}{}{%s foi atingida %s com %d pontos de dano}
 {713}{}{%s foi atingida com %d pontos de dano}
 {714}{}{%s errou criticamente}
 {715}{}{%s errou}
 {720}{}{%s foi atingida criticamente com %d pontos de dano}
-{721}{}{%s foi atingida criticamente no(a) %s com 1 ponto de dano}
-{722}{}{%s foi atingida no(a) %s com 1 ponto de dano}
+{721}{}{%s foi atingida criticamente %s com 1 ponto de dano}
+{722}{}{%s foi atingida %s com 1 ponto de dano}
 {723}{}{%s foi atingida com 1 ponto de dano}
 {724}{}{%s foi atingida criticamente com 1 ponto de dano}
-{725}{}{%s foi atingida criticamente no(a) %s sem nenhum dano}
-{726}{}{%s foi atingida no(a) %s sem nenhum dano}
+{725}{}{%s foi atingida criticamente %s sem nenhum dano}
+{726}{}{%s foi atingida %s sem nenhum dano}
 {727}{}{%s foi atingida sem nenhum dano}
 {728}{}{%s foi atingida criticamente sem nenhum dano}
 {733}{}{%s errou criticamente e sofreu 1 ponto de dano}
@@ -230,255 +230,255 @@
 #
 # regular humans
 #
-{1110}{}{cabeça}
-{1111}{}{braço esquerdo}
-{1112}{}{braço direito}
-{1113}{}{torso}
-{1114}{}{perna direita}
-{1115}{}{perna esquerda}
-{1116}{}{olhos}
-{1117}{}{virilha}
-{1118}{}{não nomeado}
+{1110}{}{na cabeça}
+{1111}{}{no braço esquerdo}
+{1112}{}{no braço direito}
+{1113}{}{no torso}
+{1114}{}{na perna direita}
+{1115}{}{na perna esquerda}
+{1116}{}{nos olhos}
+{1117}{}{na virilha}
+{1118}{}{no corpo}
 #
 # Brahmin (Mutant 2-Headed Cows)
 #
-{1150}{}{cabeça}
-{1151}{}{perna traseira esquerda}
-{1152}{}{perna traseira direita}
-{1153}{}{torso}
-{1154}{}{perna dianteira direita}
-{1155}{}{perna dianteira esquerda}
-{1156}{}{olhos}
-{1157}{}{úbere}
-{1158}{}{não nomeado}
+{1150}{}{na cabeça}
+{1151}{}{na perna traseira esquerda}
+{1152}{}{na perna traseira direita}
+{1153}{}{no torso}
+{1154}{}{na perna dianteira direita}
+{1155}{}{na perna dianteira esquerda}
+{1156}{}{nos olhos}
+{1157}{}{no úbere}
+{1158}{}{no corpo}
 #
 # dogs
 #
-{1160}{}{cabeça}
-{1161}{}{pata traseira}
-{1162}{}{pata traseira}
-{1163}{}{corpo}
-{1164}{}{pata dianteira}
-{1165}{}{pata dianteira}
-{1166}{}{olhos}
-{1167}{}{virilha}
-{1168}{}{não nomeado}
+{1160}{}{na cabeça}
+{1161}{}{na pata traseira}
+{1162}{}{na pata traseira}
+{1163}{}{no corpo}
+{1164}{}{na pata dianteira}
+{1165}{}{na pata dianteira}
+{1166}{}{nos olhos}
+{1167}{}{na virilha}
+{1168}{}{no corpo}
 #
 # Mr. Handy
 #
-{1170}{}{CPU}
-{1171}{}{manipulador}
-{1172}{}{manipulador}
-{1173}{}{estrutura}
-{1174}{}{motivador}
-{1175}{}{motivador}
-{1176}{}{sensores}
-{1177}{}{regulador}
-{1178}{}{não nomeado}
+{1170}{}{na CPU}
+{1171}{}{no manipulador}
+{1172}{}{no manipulador}
+{1173}{}{na estrutura}
+{1174}{}{no motivador}
+{1175}{}{no motivador}
+{1176}{}{nos sensores}
+{1177}{}{no regulador}
+{1178}{}{no corpo}
 #
 # Super Mutants
 #
-{1180}{}{cabeça}
-{1181}{}{braço esquerdo}
-{1182}{}{braço direito}
-{1183}{}{torso}
-{1184}{}{perna direita}
-{1185}{}{perna esquerda}
-{1186}{}{olhos}
-{1187}{}{virilha}
-{1188}{}{não nomeado}
+{1180}{}{na cabeça}
+{1181}{}{no braço esquerdo}
+{1182}{}{no braço direito}
+{1183}{}{no torso}
+{1184}{}{na perna direita}
+{1185}{}{na perna esquerda}
+{1186}{}{nos olhos}
+{1187}{}{na virilha}
+{1188}{}{no corpo}
 #
 # Mole-Rat
 #
-{1190}{}{cabeça}
-{1191}{}{pata esquerda}
-{1192}{}{pata direita}
-{1193}{}{corpo}
-{1194}{}{perna direita}
-{1195}{}{perna esquerda}
-{1196}{}{olhos}
-{1197}{}{virilha}
-{1198}{}{não nomeado}
+{1190}{}{na cabeça}
+{1191}{}{na pata esquerda}
+{1192}{}{na pata direita}
+{1193}{}{no corpo}
+{1194}{}{na perna direita}
+{1195}{}{na perna esquerda}
+{1196}{}{nos olhos}
+{1197}{}{na virilha}
+{1198}{}{no corpo}
 #
 # big humans and mutants
 #
-{1210}{}{cabeça}
-{1211}{}{braço esquerdo}
-{1212}{}{braço direito}
-{1213}{}{torso}
-{1214}{}{perna direita}
-{1215}{}{perna esquerda}
-{1216}{}{olhos}
-{1217}{}{virilha}
-{1218}{}{não nomeado}
+{1210}{}{na cabeça}
+{1211}{}{no braço esquerdo}
+{1212}{}{no braço direito}
+{1213}{}{no torso}
+{1214}{}{na perna direita}
+{1215}{}{na perna esquerda}
+{1216}{}{nos olhos}
+{1217}{}{na virilha}
+{1218}{}{no corpo}
 #
 # Radscorpion
 #
-{1220}{}{cabeça}
-{1221}{}{ferrão}
-{1222}{}{garra}
-{1223}{}{carapaça}
-{1224}{}{patas dianteiras}
-{1225}{}{patas traseiras}
-{1226}{}{olhos}
-{1227}{}{cérebro}
-{1228}{}{não nomeado}
+{1220}{}{na cabeça}
+{1221}{}{no ferrão}
+{1222}{}{na garra}
+{1223}{}{na carapaça}
+{1224}{}{nas patas dianteiras}
+{1225}{}{nas patas traseiras}
+{1226}{}{nos olhos}
+{1227}{}{no cérebro}
+{1228}{}{no corpo}
 #
 # Floater
 #
-{1230}{}{cabeça}
-{1231}{}{boca}
-{1232}{}{boca dianteira}
-{1233}{}{corpo}
-{1234}{}{bolsa de flutuação}
-{1235}{}{cauda}
-{1236}{}{gânglio}
-{1237}{}{ovipositor}
-{1238}{}{não nomeado}
+{1230}{}{na cabeça}
+{1231}{}{na boca}
+{1232}{}{na boca dianteira}
+{1233}{}{no corpo}
+{1234}{}{na bolsa de flutuação}
+{1235}{}{na cauda}
+{1236}{}{no gânglio}
+{1237}{}{no ovipositor}
+{1238}{}{no corpo}
 #
 # masrat? a rat perhaps?
 #
-{1240}{}{cabeça}
-{1241}{}{pata esquerda}
-{1242}{}{pata direita}
-{1243}{}{corpo}
-{1244}{}{perna direita}
-{1245}{}{perna esquerda}
-{1246}{}{olhos}
-{1247}{}{virilha}
-{1248}{}{não nomeado}
+{1240}{}{na cabeça}
+{1241}{}{na pata esquerda}
+{1242}{}{na pata direita}
+{1243}{}{no corpo}
+{1244}{}{na perna direita}
+{1245}{}{na perna esquerda}
+{1246}{}{nos olhos}
+{1247}{}{na virilha}
+{1248}{}{no corpo}
 #
 # Centaur
 #
-{1250}{}{cabeça}
-{1251}{}{braço esquerdo}
-{1252}{}{braço direito}
-{1253}{}{corpo}
-{1254}{}{perna direita}
-{1255}{}{perna esquerda}
-{1256}{}{olhos}
-{1257}{}{virilha}
-{1258}{}{não nomeado}
+{1250}{}{na cabeça}
+{1251}{}{no braço esquerdo}
+{1252}{}{no braço direito}
+{1253}{}{no corpo}
+{1254}{}{na perna direita}
+{1255}{}{na perna esquerda}
+{1256}{}{nos olhos}
+{1257}{}{na virilha}
+{1258}{}{no corpo}
 #
 # human midgets and children
 #
-{1270}{}{cabeça}
-{1271}{}{braço esquerdo}
-{1272}{}{braço direito}
-{1273}{}{torso}
-{1274}{}{perna direita}
-{1275}{}{perna esquerda}
-{1276}{}{olhos}
-{1277}{}{virilha}
-{1278}{}{não nomeado}
+{1270}{}{na cabeça}
+{1271}{}{no braço esquerdo}
+{1272}{}{no braço direito}
+{1273}{}{no torso}
+{1274}{}{na perna direita}
+{1275}{}{na perna esquerda}
+{1276}{}{nos olhos}
+{1277}{}{na virilha}
+{1278}{}{no corpo}
 #
 # Overseer
 #
-{1460}{}{cabeça}
-{1461}{}{braço esquerdo}
-{1462}{}{braço direito}
-{1463}{}{torso}
-{1464}{}{perna direita}
-{1465}{}{perna esquerda}
-{1466}{}{olhos}
-{1467}{}{virilha}
-{1468}{}{não nomeado}
+{1460}{}{na cabeça}
+{1461}{}{no braço esquerdo}
+{1462}{}{no braço direito}
+{1463}{}{no torso}
+{1464}{}{na perna direita}
+{1465}{}{na perna esquerda}
+{1466}{}{nos olhos}
+{1467}{}{na virilha}
+{1468}{}{no corpo}
 #
 # Gizmo
 #
-{1490}{}{cabeça}
-{1491}{}{braço esquerdo}
-{1492}{}{braço direito}
-{1493}{}{torso}
-{1494}{}{perna direita}
-{1495}{}{perna esquerda}
-{1496}{}{olhos}
-{1497}{}{virilha}
-{1498}{}{não nomeado}
+{1490}{}{na cabeça}
+{1491}{}{no braço esquerdo}
+{1492}{}{no braço direito}
+{1493}{}{no torso}
+{1494}{}{na perna direita}
+{1495}{}{na perna esquerda}
+{1496}{}{nos olhos}
+{1497}{}{na virilha}
+{1498}{}{no corpo}
 #
 # The Master!
 #
-{1500}{}{cabeça}
+{1500}{}{na cabeça}
 {1501}{}{???}
 {1502}{}{???}
-{1503}{}{estrutura}
+{1503}{}{na estrutura}
 {1504}{}{???}
 {1505}{}{???}
-{1506}{}{olhos}
-{1507}{}{CPU}
-{1508}{}{não nomeado}
+{1506}{}{nos olhos}
+{1507}{}{na CPU}
+{1508}{}{no corpo}
 #
 # Death Claw
 #
-{1510}{}{cabeça}
-{1511}{}{braço esquerdo}
-{1512}{}{braço direito}
-{1513}{}{torso}
-{1514}{}{perna direita}
-{1515}{}{perna esquerda}
-{1516}{}{olhos}
-{1517}{}{virilha}
-{1518}{}{não nomeado}
+{1510}{}{na cabeça}
+{1511}{}{no braço esquerdo}
+{1512}{}{no braço direito}
+{1513}{}{no torso}
+{1514}{}{na perna direita}
+{1515}{}{na perna esquerda}
+{1516}{}{nos olhos}
+{1517}{}{na virilha}
+{1518}{}{no corpo}
 #
 # Mantis
 #
-{1520}{}{cabeça}
-{1521}{}{perna raptorial}
-{1522}{}{perna raptorial}
-{1523}{}{abdome}
-{1524}{}{pernas}
-{1525}{}{asas}
-{1526}{}{olhos}
-{1527}{}{metatórax}
-{1528}{}{não nomeado}
+{1520}{}{na cabeça}
+{1521}{}{na perna raptorial}
+{1522}{}{na perna raptorial}
+{1523}{}{no abdome}
+{1524}{}{nas pernas}
+{1525}{}{nas asas}
+{1526}{}{nos olhos}
+{1527}{}{no metatórax}
+{1528}{}{no corpo}
 #
 # Robobrain
 #
-{1530}{}{CPU}
-{1531}{}{manipulador}
-{1532}{}{manipulador}
-{1533}{}{estrutura}
-{1534}{}{motivador}
-{1535}{}{motivador}
-{1536}{}{sensores}
-{1537}{}{regulador}
-{1538}{}{não nomeado}
+{1530}{}{na CPU}
+{1531}{}{no manipulador}
+{1532}{}{no manipulador}
+{1533}{}{na estrutura}
+{1534}{}{no motivador}
+{1535}{}{no motivador}
+{1536}{}{nos sensores}
+{1537}{}{no regulador}
+{1538}{}{no corpo}
 #
 # Eyeball (Robot)
 #
-{1540}{}{CPU}
-{1541}{}{manipulador}
-{1542}{}{manipulador}
-{1543}{}{estrutura}
-{1544}{}{motivador}
-{1545}{}{motivador}
-{1546}{}{sensores}
-{1547}{}{regulador}
-{1548}{}{não nomeado}
+{1540}{}{na CPU}
+{1541}{}{no manipulador}
+{1542}{}{no manipulador}
+{1543}{}{na estrutura}
+{1544}{}{no motivador}
+{1545}{}{no motivador}
+{1546}{}{nos sensores}
+{1547}{}{no regulador}
+{1548}{}{no corpo}
 #
 # Mutant Pig Rat (small Mole-Rat)
 #
-{1550}{}{cabeça}
-{1551}{}{pata esquerda}
-{1552}{}{pata direita}
-{1553}{}{corpo}
-{1554}{}{perna direita}
-{1555}{}{perna esquerda}
-{1556}{}{olhos}
-{1557}{}{virilha}
-{1558}{}{não nomeado}
+{1550}{}{na cabeça}
+{1551}{}{na pata esquerda}
+{1552}{}{na pata direita}
+{1553}{}{no corpo}
+{1554}{}{na perna direita}
+{1555}{}{na perna esquerda}
+{1556}{}{nos olhos}
+{1557}{}{na virilha}
+{1558}{}{no corpo}
 #
 # Deathclaw Egg
 #
-{1580}{}{casca}
-{1581}{}{casca}
-{1582}{}{casca}
-{1583}{}{casca}
-{1584}{}{casca}
-{1585}{}{casca}
-{1586}{}{casca}
-{1587}{}{casca}
-{1588}{}{não nomeado}
+{1580}{}{na casca}
+{1581}{}{na casca}
+{1582}{}{na casca}
+{1583}{}{na casca}
+{1584}{}{na casca}
+{1585}{}{na casca}
+{1586}{}{na casca}
+{1587}{}{na casca}
+{1588}{}{no corpo}
 
 #
 # Critical Hit Messages
@@ -499,7 +499,7 @@
 {5011}{}{, inutilizando o braço esquerdo}
 {5012}{}{, deixando o braço esquerdo pendurado apenas pela pele}
 {5013}{}{. Esse braço agora parece um toco ensanguentado}
-{5014}{}{, deixando o braço direito inutilizado}
+{5014}{}{, incapacitando o braço direito}
 {5015}{}{. Seu braço direito é pulverizado por este golpe poderoso}
 {5016}{}{ em um golpe contundente}
 {5017}{}{ atravessando a armadura}
@@ -540,7 +540,7 @@
 {5111}{}{, inutilizando o braço esquerdo}
 {5112}{}{. O braço esquerdo está mal preso ao seu ombro}
 {5113}{}{. Esse braço agora parece um toco ensanguentado}
-{5114}{}{, deixando o braço direito inutilizado}
+{5114}{}{, incapacitando o braço direito}
 {5115}{}{. Seu braço direito é transformado em carne moída pelo golpe}
 {5116}{}{ em um golpe contundente}
 {5117}{}{ perfurando suas defesas}
@@ -569,7 +569,7 @@
 {5201}{}{. Inconsciente, a criança pequena cai no chão}
 {5202}{}{. Ai!}
 {5203}{}{. O golpe acerta em cheio, e a criança fica inconsciente}
-{5204}{}{, jogando a criança pequena de um lado para o outro como um pano molhado}
+{5204}{}{, sacudindo a criança pequena como um boneco de pano}
 {5205}{}{. O braço esquerdo dessa criança agora tem um dodói}
 {5206}{}{, desequilibrando a criança pequena}
 {5207}{}{, quebrando aquele braço com um estalo alto. As lágrimas começam a rolar}
@@ -610,7 +610,7 @@
 {5312}{}{, fazendo o gigante voar para o chão}
 {5313}{}{. O mutante vacila e cai, sua perna mal conseguindo sustentá-lo}
 {5314}{}{, atingindo um local vital. O mutante desaba sob uma perna quebrada}
-{5315}{}{. A dor de uma perna quebrada sobrecarrega o poderoso gigante}
+{5315}{}{. A dor da perna quebrada é demais para o poderoso gigante}
 {5316}{}{, quase cegando o mutante}
 {5317}{}{, cegando o mutante agora furioso}
 {5318}{}{, quase cegando o mutante, mas desequilibrando-o}
@@ -620,7 +620,7 @@
 #
 # series 5400 - Ghouls
 #
-{5400}{}{. O ghoul fica surpreso e falha em se defender contra esse ataque}
+{5400}{}{. O ghoul fica surpreso e não se defende desse ataque}
 {5401}{}{. Esse golpe enterra o ghoul}
 {5402}{}{. A mão do ghoul atordoado se abre}
 {5403}{}{, passando por sua armadura e atingindo uma articulação crítica}
@@ -649,7 +649,7 @@
 #
 # series 5600 - Radscorpions
 #
-{5600}{}{, mandando o Radscorpion voando de costas}
+{5600}{}{, fazendo o Radscorpion voar de costas}
 {5601}{}{, separando a cabeça da carapaça}
 {5602}{}{, danificando seriamente o ferrão}
 {5603}{}{, causando um grande dano nas garras}
@@ -657,10 +657,10 @@
 {5605}{}{, perfurando a dura carapaça sem parar}
 {5606}{}{, passando pela armadura natural e derrubando o Radscorpion}
 {5607}{}{. O Radscorpion não consegue lidar com uma nova sensação, como órgãos internos faltando}
-{5608}{}{, mandando o escorpião voando e incapacitando algumas de suas patas}
+{5608}{}{, fazendo o escorpião voar e incapacitando algumas de suas patas}
 {5609}{}{. O ataque corta uma articulação desprotegida na pata, decepando-a}
 {5610}{}{, ferindo gravemente e cegando a criatura mutante}
-{5611}{}{, penetrando quase até o cérebro. Falar em esmagar um inseto}
+{5611}{}{, indo quase até o cérebro. Isso sim é esmagar um inseto}
 {5612}{}{, quase penetrando até o cérebro, mas cegando a criatura em vez disso}
 {5613}{}{. O ataque é maligno e muito sofisticado para essa simples criatura}
 {5614}{}{. Se fosse humano, você juraria que está bem irritado}
@@ -701,7 +701,7 @@
 #
 {5900}{}{, empurrado como um hábito ruim, o centauro cai e fica atordoado}
 {5901}{}{, quando o golpe atinge um ponto crítico}
-{5902}{}{, causando uma falha neurológica massiva}
+{5902}{}{, causando uma enorme falha neurológica}
 {5903}{}{, atordoando-o com seu ataque violento}
 {5904}{}{, incapacitando o braço}
 {5905}{}{, atingindo um ponto crítico e incapacitando o braço}
@@ -718,7 +718,7 @@
 {6000}{}{, infligindo alguns danos estruturais}
 {6001}{}{, faíscas voam e o robô perde momentaneamente o controle}
 {6002}{}{, atingindo um componente crítico e forçando o robô a sair de controle}
-{6003}{}{, atingindo um componente crítico e causando uma falha massiva}
+{6003}{}{, atingindo um componente crítico e causando uma enorme falha}
 {6004}{}{. O robô tenta compensar}
 {6005}{}{. O robô se esforça para compensar}
 {6006}{}{, atingindo alguma parte-chave e causando danos pesados}
@@ -736,8 +736,8 @@
 {6101}{}{, bem na fuça}
 {6102}{}{. O cachorro cai, mas ainda está respirando}
 {6103}{}{, o animal tosse e solta um jato de sangue}
-{6104}{}{, deixando a perna incapaz de funcionar}
-{6105}{}{, deixando a perna incapaz de funcionar. O animal tenta se manter de pé, mas falha}
+{6104}{}{, incapacitando a perna}
+{6105}{}{, incapacitando a perna. O animal tenta ficar de pé, mas não consegue}
 {6106}{}{. O animal cego uiva de dor}
 {6107}{}{, castrando o pobre animal}
 #
@@ -745,31 +745,31 @@
 #
 {6200}{}{, derrubando este inseto mutante}
 {6201}{}{, que desaba}
-{6202}{}{. O mantis pondera se deve continuar vivendo}
-{6203}{}{, deixando o membro incapaz de funcionar}
-{6204}{}{, fazendo o Mantis lamber suas feridas. Ele segura o membro de forma estranha}
+{6202}{}{. O louva-a-deus pensa se vai seguir vivendo}
+{6203}{}{, incapacitando o membro}
+{6204}{}{, fazendo o louva-a-deus lamber as feridas e segurar o membro torto}
 {6205}{}{, ultrapassando a armadura quitinosa}
-{6206}{}{. O mantis grita e treme de maneira nada humana}
-{6207}{}{, o que faz o mantis cair. Um membro está dobrado de forma estranha}
+{6206}{}{. O louva-a-deus solta um grito nada humano}
+{6207}{}{, derrubando o louva-a-deus. Um membro fica dobrado, todo torto}
 {6208}{}{, rasgando as asas}
-{6209}{}{, ultrapassando a armadura quitinosa e jogando o mantis de um lado para o outro}
+{6209}{}{, passando pela armadura de quitina e jogando o louva-a-deus longe}
 {6210}{}{, cegando o inseto com um golpe preciso}
 #
 # series 6300 - Deathclaw
 #
 {6300}{}{. Até essa besta parece abalada por esse ataque atordoante}
 {6301}{}{, passando pelas enormes garras para atingir o monstro. O Deathclaw treme e rosna}
-{6302}{}{. O resultado é um dano massivo nos olhos do Deathclaw}
+{6302}{}{. O resultado é um dano enorme nos olhos do Deathclaw}
 #
 # series 6400 - The Master
 #
-{6400}{}{, quebrando as defesas bioorgânicas}
+{6400}{}{, rompendo as defesas bio-orgânicas}
 {6401}{}{, causando sérios problemas para o Mestre}
-{6402}{}{, quebrando as defesas bioorgânicas e colocando pressão no Mestre}
+{6402}{}{, rompendo as defesas bio-orgânicas e colocando pressão no Mestre}
 {6403}{}{, atordoando o Mestre com um plano ofensivo sólido}
 {6404}{}{, causando uma sobrecarga de proporções cataclísmicas nos sistemas do Mestre}
 {6405}{}{. O ataque contra o Mestre parece causar menos dano do que deveria}
-{6406}{}{. O golpe ultrapassa as defesas bioorgânicas, realmente cegando o Mestre}
+{6406}{}{. O golpe passa pelas defesas bio-orgânicas e chega a cegar o Mestre}
 #
 # series 6500 - The Player
 #

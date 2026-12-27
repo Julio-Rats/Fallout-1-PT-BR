@@ -24,7 +24,7 @@
 {2300}{}{Grade de Saída}
 {2400}{}{Sinal Luminoso}
 {2500}{}{Granada}
-{2600}{}{Rocha}
+{2600}{}{Pedra}
 {2700}{}{Explosão}
 {2800}{}{Explosão}
 {2900}{}{Explosão}

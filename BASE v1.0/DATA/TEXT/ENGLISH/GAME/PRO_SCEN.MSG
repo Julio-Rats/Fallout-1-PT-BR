@@ -17,7 +17,7 @@
 {900}{}{Computador}
 {901}{}{Um terminal de computador da Vault, plugado no computador principal da Vault.}
 {1000}{}{Coluna}
-{1001}{}{Uma coluna de suporte, que alivia o estresse do complexo inteiro.}
+{1001}{}{Uma coluna de suporte, que alivia a carga do complexo inteiro.}
 {1100}{}{Computador}
 {1101}{}{Um terminal de computador da Vault, plugado no computador principal da Vault.}
 {1200}{}{Computador}
@@ -26,16 +26,16 @@
 {1301}{}{Um monitor de tela verde, mostrando vários bits de dados. De vez em quando aparecem alguns bytes.}
 {1400}{}{Monitor}
 {1401}{}{Um monitor de tela verde, mostrando vários bits de dados.}
-{1500}{}{Holo-Gerador}
+{1500}{}{Hologerador}
 {1501}{}{Um tocador de fitas de entretenimento THT em grande escala. Nenhum filme novo foi feito em 80 anos.}
 {1600}{}{Telas}
 {1601}{}{Uma série de 3 monitores de exibição, mostrando vários bits de dados.}
 {1700}{}{Telas}
 {1701}{}{Um conjunto de 3 monitores de exibição, mostrando vários bits de dados da Vault.}
 {1800}{}{Porta}
-{1801}{}{Ainda é uma porta após um exame mais próximo.}
+{1801}{}{Olhando de perto, ainda é uma porta.}
 {1900}{}{Porta}
-{1901}{}{Ainda é uma porta após um exame mais próximo.}
+{1901}{}{Olhando de perto, ainda é uma porta.}
 {2000}{}{Ventilação}
 {2001}{}{Uma passagem de ar, que fornece ar processado e limpo para todo o complexo da Vault.}
 {2100}{}{Ventilação}
@@ -53,7 +53,7 @@
 {2700}{}{Grade}
 {2701}{}{Grade padrão da Vault-Tec, que serve de base para o pedestal do Supervisor.}
 {2800}{}{Canos}
-{2801}{}{Alguns canos. Após um exame mais próximo, eles ainda são canos.}
+{2801}{}{Alguns canos. Olhando de perto, ainda são canos.}
 {2900}{}{Ventilação}
 {2901}{}{Sistema de ventilação padrão da Vault-Tec.}
 {3000}{}{Coluna}
@@ -144,22 +144,22 @@
 {7201}{}{Esta coluna grossa de rocha se estende do chão até o teto.}
 {7300}{}{Coluna de Rocha}
 {7301}{}{Esta coluna fina de rocha se estende do chão até o teto.}
-{7400}{}{Rochas}
-{7401}{}{Você estuda as rochas por um tempo, mas elas nunca se movem.}
-{7500}{}{Rochas}
-{7501}{}{Você fica de olho nestas rochas, caso elas se movam para atacar você.}
+{7400}{}{Pedras}
+{7401}{}{Você estuda as pedras por um tempo, mas elas nunca se movem.}
+{7500}{}{Pedras}
+{7501}{}{Você fica de olho nestas pedras, caso elas se movam para atacar você.}
 {7600}{}{Chão da Parede do Carro}
 {7601}{}{REMOVIDO}
 {7700}{}{Teto da Parede do Carro}
 {7701}{}{REMOVIDO}
-{7800}{}{Rochas}
-{7801}{}{Uma grande pilha de rochas. Elas parecem comuns a esta região.}
-{7900}{}{Rochas}
-{7901}{}{Uma pequena pilha de rochas.}
-{8000}{}{Rochas}
-{8001}{}{Uma pequena pilha de rochas.}
-{8100}{}{Rochas}
-{8101}{}{Uma grande pilha de rochas.}
+{7800}{}{Pedras}
+{7801}{}{Uma grande pilha de pedras. Elas parecem comuns a esta região.}
+{7900}{}{Pedras}
+{7901}{}{Uma pequena pilha de pedras.}
+{8000}{}{Pedras}
+{8001}{}{Uma pequena pilha de pedras.}
+{8100}{}{Pedras}
+{8101}{}{Uma grande pilha de pedras.}
 {8200}{}{Ossos}
 {8201}{}{Uma grande pilha de ossos de animais descorados. Pelo menos, você acha que todos os ossos são de animais...}
 {8300}{}{Ossos}
@@ -172,24 +172,24 @@
 {8601}{}{Você vê os ossos de uma grande vaca de duas cabeças.}
 {8700}{}{Portão}
 {8701}{}{Um portão de madeira. Ele abre, e fecha, e abre, e fecha, e...}
-{8800}{}{Baú de Gelo de Metal}
+{8800}{}{Caixa Térmica de Metal}
 {8801}{}{REMOVIDO}
-{8900}{}{Baú de Gelo de Metal}
+{8900}{}{Caixa Térmica de Metal}
 {8901}{}{REMOVIDO}
-{9000}{}{Rochas}
-{9001}{}{Uma pilha muito grande de rochas. Elas parecem perigosas só de estarem ali.}
-{9100}{}{Rochas}
-{9101}{}{Uma grande pilha de rochas. Se você olhar atentamente, consegue ver rostos de velhinhos nas pedras.}
-{9200}{}{Rochas}
-{9201}{}{Rochas, rochas, rochas! Para todo lado que você olha, rochas!}
-{9300}{}{Rochas}
-{9301}{}{Uma pequena pilha de rochas.}
+{9000}{}{Pedras}
+{9001}{}{Uma pilha muito grande de pedras. Elas parecem perigosas só de estarem ali.}
+{9100}{}{Pedras}
+{9101}{}{Uma grande pilha de pedras. Se você olhar atentamente, consegue ver rostos de velhinhos nas pedras.}
+{9200}{}{Pedras}
+{9201}{}{Pedras, pedras, pedras! Para todo lado que você olha, pedras!}
+{9300}{}{Pedras}
+{9301}{}{Uma pequena pilha de pedras.}
 {9400}{}{Bar}
 {9401}{}{Esta versão moderna de um alambique poderia generosamente ser chamada de microcervejaria.}
 {9500}{}{Cadeira}
 {9501}{}{Uma cadeira velha e podre feita de um antigo assento de carro.}
 {9600}{}{Cadeira}
-{9601}{}{Uma velha cadeira fedida que costumava ser um assento de carro. As molas já perderam a mola.}
+{9601}{}{Uma velha cadeira fedida que já foi um assento de carro. As molas perderam o molejo.}
 {9700}{}{Cadeira}
 {9701}{}{Uma velha cadeira podre e fedida, apoiada em tijolos. Parece bastante desconfortável.}
 {9800}{}{Sofá}
@@ -208,16 +208,16 @@
 {10401}{}{Algum tipo de erva daninha do deserto.}
 {10500}{}{Arbusto}
 {10501}{}{Algum tipo de erva daninha do deserto.}
-{10600}{}{Lixo}
+{10600}{}{Sucata}
 {10601}{}{É uma porta de carro enferrujada apoiada num barril de metal enferrujado. Muita ferrugem por aqui.}
-{10700}{}{Lixo}
+{10700}{}{Sucata}
 {10701}{}{Um vaso sanitário quebrado, meio enterrado na areia. A vida é uma privada, e então você morre.}
 {10800}{}{Ervas daninhas}
 {10801}{}{Algum tipo de arbusto do deserto. Se estava crescendo no passado recente, agora não está.}
-{10900}{}{Lixo}
+{10900}{}{Sucata}
 {10901}{}{Um pneu de carro, enterrado na areia. Alguns pequenos pedaços de madeira estão empilhados em volta dele.}
-{11000}{}{Rochas}
-{11001}{}{Num exame mais próximo, você acha que estes poderiam ser, na verdade, pedaços de madeira petrificada.}
+{11000}{}{Pedras}
+{11001}{}{Olhando de perto, você acha que isto podem ser, na verdade, pedaços de madeira petrificada.}
 {11100}{}{Terra}
 {11101}{}{Uma pequena pilha de terra, com uma erva daninha morta saindo dela.}
 {11200}{}{Terra}
@@ -228,12 +228,12 @@
 {11401}{}{Uma pequena pilha de terra.}
 {11500}{}{Erva Daninha}
 {11501}{}{Uma pequena pilha de terra, com uma erva daninha seca saindo dela.}
-{11600}{}{Lixo}
+{11600}{}{Sucata}
 {11601}{}{Um pedaço retorcido de metal enferrujado.}
-{11700}{}{Lixo}
+{11700}{}{Sucata}
 {11701}{}{Alguns pedaços quebrados de madeira.}
-{11800}{}{Lixo}
-{11801}{}{Uma pequena pilha de lixo qualquer.}
+{11800}{}{Sucata}
+{11801}{}{Uma pilha pequena de sucata.}
 {11900}{}{Terra}
 {11901}{}{Uma pequena pilha de terra.}
 {12000}{}{Terra}
@@ -303,7 +303,7 @@
 {15600}{}{Elevador}
 {15601}{}{Este é o interior de um elevador da Irmandade. Está limpo e brilhando!}
 {15700}{}{Marcador}
-{15701}{}{Este é o símbolo da Irmandade do Aço. Este marcador diz à terra devastada que esta é a área deles, e para sair imediatamente.}
+{15701}{}{Este é o símbolo da Irmandade do Aço. Ele avisa a terra devastada que esta área é deles e que todos devem sair imediatamente.}
 {15800}{}{Monitor}
 {15801}{}{Você vê um monitor de computador. Ele é feito com tecnologia da Irmandade.}
 {15900}{}{Monitor}
@@ -394,9 +394,9 @@
 {20500}{}{Poste com Direções}
 {20501}{}{A placa neste poste parece um pouco enferrujada.}
 {20600}{}{Colchão Velho}
-{20601}{}{Um colchão velho e surrado. Você acha que viu algum tipo de bichinho parecido com um inseto infestando ele.}
+{20601}{}{Um colchão velho e surrado. Você acha que viu algum bichinho parecido com um inseto nele.}
 {20700}{}{Colchão Velho}
-{20701}{}{Mesmo se você fosse dormir nesta coisa por conta própria, não estaria dormindo só.}
+{20701}{}{Mesmo dormindo sem companhia nesta coisa, você não dormiria só.}
 {20800}{}{Cama}
 {20801}{}{Uma cama improvisada. O material foi tirado de alguma outra fonte.}
 {20900}{}{Cama}
@@ -404,7 +404,7 @@
 {21000}{}{Cama}
 {21001}{}{Esta cama já viu dias melhores (e provavelmente noites também).}
 {21100}{}{Cama}
-{21101}{}{Num exame mais próximo, você conclui que os lençóis não são trocados há muito, muito tempo.}
+{21101}{}{Olhando de perto, você conclui que os lençóis não são trocados há muito, muito tempo.}
 {21200}{}{Cama}
 {21201}{}{Há algumas manchas de origem duvidosa neste dispositivo para dormir bem gasto.}
 {21300}{}{Cama}
@@ -453,11 +453,11 @@
 {23701}{}{Esta parece uma cadeira que você veria no escritório de um agente funerário - morta.}
 {23800}{}{Escrivaninha}
 {23900}{}{Escrivaninha}
-{24000}{}{Penteadeira}
-{24100}{}{Penteadeira}
-{24200}{}{Penteadeira}
+{24000}{}{Cômoda}
+{24100}{}{Cômoda}
+{24200}{}{Cômoda}
 {24300}{}{Hidrante}
-{24301}{}{Este é um hidrante. Sem os sprinklers de teto da Vault, você poderia precisar de um destes para apagar incêndios.}
+{24301}{}{Este é um hidrante. Sem os chuveiros de teto da Vault, você poderia precisar de um destes para apagar incêndios.}
 {24400}{}{Poste de Luz}
 {24401}{}{Este poste de luz parece que ainda funciona. Imagine só, algo que funciona aqui fora.}
 {24500}{}{Poste de Luz}
@@ -474,15 +474,15 @@
 {25001}{}{Este é um poste de luz funcional.}
 {25100}{}{Portão}
 {25101}{}{A tranca deste portão foi emperrada, e as barras parecem muito fortes.}
-{25200}{}{Lixo}
+{25200}{}{Sucata}
 {25201}{}{Definitivamente lixo inútil, sem nenhuma dúvida.}
-{25300}{}{Lixo}
+{25300}{}{Sucata}
 {25301}{}{Definitivamente lixo inútil, sem nenhuma dúvida.}
-{25400}{}{Lixo}
+{25400}{}{Sucata}
 {25401}{}{Definitivamente lixo inútil, sem nenhuma dúvida.}
-{25500}{}{Lixo}
+{25500}{}{Sucata}
 {25501}{}{Definitivamente lixo inútil, sem nenhuma dúvida.}
-{25600}{}{Lixo}
+{25600}{}{Sucata}
 {25601}{}{Definitivamente lixo inútil, sem nenhuma dúvida.}
 {25700}{}{Caixa de Correio}
 {25701}{}{A caixa de correio está vazia. Você tem a sensação de que ela está assim há algum tempo.}
@@ -512,33 +512,33 @@
 {26901}{}{A máquina de jornais está vazia.}
 {27000}{}{Máquina de Jornais}
 {27001}{}{A máquina de jornais está vazia. Parece que um dia ela guardou revistas para adultos.}
-{27100}{}{Lixo}
+{27100}{}{Sucata}
 {27101}{}{Um colchão em condição terrível. Nem os ratos vão dormir nele.}
-{27200}{}{Lixo}
+{27200}{}{Sucata}
 {27201}{}{Um colchão de solteiro que já viu muitos dias melhores do que este.}
-{27300}{}{Lixo}
+{27300}{}{Sucata}
 {27301}{}{Uma pilha de madeira podre e gasta pelo tempo. Não vale o seu peso em, bem, nada.}
-{27400}{}{Lixo}
+{27400}{}{Sucata}
 {27401}{}{Uma pilha de madeira, com alguns pregos inúteis e enferrujados cravados bem fundo.}
 {27500}{}{Caixas}
 {27501}{}{Uma pilha de velhas caixas de papelão. Você não consegue acreditar que elas tenham durado tanto tempo.}
 {27600}{}{Caixas}
 {27601}{}{Uma pilha de velhas caixas de papelão.}
-{27700}{}{Lixo}
+{27700}{}{Sucata}
 {27701}{}{Um lixo que você acha que pode ter sido um colchão antes de ser destruído pelo ambiente.}
-{27800}{}{Rochas}
-{27900}{}{Rochas}
-{28000}{}{Rochas}
+{27800}{}{Pedras}
+{27900}{}{Pedras}
+{28000}{}{Pedras}
 {28100}{}{Escombros}
-{28101}{}{Uma pequena pilha de entulho e rochas. Cuidado onde pisa!}
+{28101}{}{Uma pequena pilha de entulho e pedras. Cuidado onde pisa!}
 {28200}{}{Pia}
-{28201}{}{Uma pia de porcelana que há muito perdeu a habilidade de funcionar.}
+{28201}{}{Uma pia de porcelana que há muito deixou de funcionar.}
 {28300}{}{Pia}
-{28301}{}{Uma pia de porcelana quebrada. Há uma pequena poça de água marrom na bacia, com um rato morto flutuante.}
+{28301}{}{Uma pia de porcelana quebrada. Há uma pequena poça de água marrom na bacia, com um rato morto boiando.}
 {28400}{}{Pia}
 {28401}{}{Esta pia não está funcional. Dá para saber pela grande rachadura no meio.}
 {28500}{}{Pia}
-{28501}{}{Uma pia de porcelana quebrada. Há uma pequena poça de água marrom na bacia, com um rato morto flutuante.}
+{28501}{}{Uma pia de porcelana quebrada. Há uma pequena poça de água marrom na bacia, com um rato morto boiando.}
 {28600}{}{Placa de Pare}
 {28601}{}{Uma placa vermelha com a palavra PARE escrita em grandes letras.}
 {28700}{}{Placa de Pare}
@@ -549,19 +549,19 @@
 {28901}{}{Este é um antigo dispositivo de controle de tráfego de automóveis.}
 {29000}{}{Semáforo}
 {29001}{}{Este é um antigo dispositivo de controle de tráfego de automóveis.}
-{29100}{}{Luz de Rua}
+{29100}{}{Poste de Luz}
 {29101}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
-{29200}{}{Luz de Rua}
+{29200}{}{Poste de Luz}
 {29201}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
-{29300}{}{Luz de Rua}
+{29300}{}{Poste de Luz}
 {29301}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
-{29400}{}{Luz de Rua}
+{29400}{}{Poste de Luz}
 {29401}{}{Esta luz de rua fornece iluminação depois que a noite cai ou em áreas escuras.}
-{29500}{}{Luz de Rua}
+{29500}{}{Poste de Luz}
 {29501}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
-{29600}{}{Luz de Rua}
+{29600}{}{Poste de Luz}
 {29601}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
-{29700}{}{Luz de Rua}
+{29700}{}{Poste de Luz}
 {29701}{}{Esta luz de rua poderia fornecer iluminação em áreas escuras, se não estivesse completamente quebrada.}
 {29800}{}{Poste com Direções}
 {29801}{}{Esta placa deveria indicar em que rua está, mas as letras desbotaram e sumiram.}
@@ -616,7 +616,7 @@
 {32500}{}{Banheira}
 {32501}{}{Esta banheira está quebrada e rachada.}
 {32600}{}{Banheira}
-{32601}{}{Num exame mais próximo, você percebe que, afinal, não vai tomar o seu banho nesta banheira.}
+{32601}{}{Olhando de perto, você percebe que, afinal, não vai tomar o seu banho nesta banheira.}
 {32700}{}{Mictório}
 {32701}{}{É apenas um mictório.}
 {32800}{}{Mictório}
@@ -784,11 +784,11 @@
 {40901}{}{Este carro está um pouco molhado e não pode ser consertado.}
 {41000}{}{Carro}
 {41001}{}{Este carro foi mal estacionado. Infelizmente, ele não tem mais conserto.}
-{41100}{}{Lixo}
+{41100}{}{Sucata}
 {41101}{}{Este lixo foi arruinado pela água do mar contaminada.}
-{41200}{}{Lixo}
+{41200}{}{Sucata}
 {41201}{}{Este lixo quase foi levado pela água.}
-{41300}{}{Lixo}
+{41300}{}{Sucata}
 {41301}{}{Uma fina seleção de lixo inútil.}
 {41400}{}{Canos}
 {41401}{}{Estes canos costumavam transferir combustível de um tanque no subsolo para a garagem. Eles não são usados há muito tempo.}
@@ -813,22 +813,22 @@
 {42500}{}{Caixa}
 {42600}{}{Caixa}
 {42700}{}{Caixa}
-{42800}{}{Rochas}
-{42801}{}{Uma pilha de rochas. Não muito interessante.}
-{42900}{}{Rochas}
-{42901}{}{Uma pilha de rochas. Não muito interessante.}
-{43000}{}{Rochas}
-{43001}{}{Uma pequena pilha de rochas. Nem um pouco interessante para você.}
-{43100}{}{Rochas}
-{43101}{}{Uma pilha muito pequena de rochas.}
-{43200}{}{Rochas}
-{43201}{}{Uma pilha muito pequena de rochas.}
-{43300}{}{Rochas}
-{43301}{}{Uma pilha muito pequena de rochas.}
-{43400}{}{Rochas}
-{43401}{}{Uma pilha muito pequena de rochas.}
-{43500}{}{Rochas}
-{43501}{}{Uma pilha muito pequena de rochas.}
+{42800}{}{Pedras}
+{42801}{}{Uma pilha de pedras. Não muito interessante.}
+{42900}{}{Pedras}
+{42901}{}{Uma pilha de pedras. Não muito interessante.}
+{43000}{}{Pedras}
+{43001}{}{Uma pequena pilha de pedras. Nem um pouco interessante para você.}
+{43100}{}{Pedras}
+{43101}{}{Uma pilha muito pequena de pedras.}
+{43200}{}{Pedras}
+{43201}{}{Uma pilha muito pequena de pedras.}
+{43300}{}{Pedras}
+{43301}{}{Uma pilha muito pequena de pedras.}
+{43400}{}{Pedras}
+{43401}{}{Uma pilha muito pequena de pedras.}
+{43500}{}{Pedras}
+{43501}{}{Uma pilha muito pequena de pedras.}
 {43600}{}{Porta da Vault}
 {43601}{}{Esta porta de Vault é muito similar àquela da Vault-13. O mecanismo da porta foi desativado.}
 {43700}{}{Porta}
@@ -877,11 +877,11 @@
 {45901}{}{Esta é uma mesa de jogo.}
 {46000}{}{Mesa de Dados}
 {46001}{}{Esta é uma mesa de jogo.}
-{46100}{}{Rocha}
-{46101}{}{Uma rocha pequena, completamente desinteressante no contexto desta história.}
-{46200}{}{Rocha}
-{46300}{}{Rocha}
-{46400}{}{Rocha}
+{46100}{}{Pedra}
+{46101}{}{Uma pedra pequena, completamente desinteressante no contexto desta história.}
+{46200}{}{Pedra}
+{46300}{}{Pedra}
+{46400}{}{Pedra}
 {46500}{}{Caça-níqueis}
 {46501}{}{Esta é uma máquina de jogo.}
 {46600}{}{Caça-níqueis}
@@ -903,13 +903,13 @@
 {47600}{}{Porta}
 {47601}{}{Esta grande porta de enrolar de metal foi emperrada por dentro.}
 {47700}{}{Porta}
-{47701}{}{Esta grande porta de enrolar de metal foi emperrada por dentro. Ela diz APENAS CARREGAMENTO.}
+{47701}{}{Esta grande porta de enrolar de metal foi emperrada por dentro. Ela diz SÓ CARGA E DESCARGA.}
 {47800}{}{Porta}
 {47801}{}{Esta grande porta de enrolar de metal foi emperrada por dentro.}
 {47900}{}{Porta}
 {47901}{}{Esta grande porta de enrolar de metal foi emperrada por dentro.}
 {48000}{}{Porta}
-{48001}{}{Esta grande porta de enrolar de metal foi emperrada por dentro. Ela diz APENAS CARREGAMENTO.}
+{48001}{}{Esta grande porta de enrolar de metal foi emperrada por dentro. Ela diz SÓ CARGA E DESCARGA.}
 {48100}{}{Porta}
 {48101}{}{Esta porta se parece suspeitosamente com a porta que você acharia em um depósito.}
 {48200}{}{Porta}
@@ -1001,13 +1001,13 @@
 {53101}{}{Um carroção de caravana feito com os restos destroçados de um antigo automóvel.}
 {53200}{}{Carroção}
 {53201}{}{Um carroção de caravana feito com os restos destroçados de um antigo automóvel.}
-{53300}{}{Esteira}
+{53300}{}{Tatame}
 {53301}{}{Uma esteira de treinamento.}
-{53400}{}{Esteira}
+{53400}{}{Tatame}
 {53401}{}{Uma esteira de treinamento.}
-{53500}{}{Esteira}
+{53500}{}{Tatame}
 {53501}{}{Uma esteira de treinamento.}
-{53600}{}{Esteira}
+{53600}{}{Tatame}
 {53601}{}{Uma esteira de treinamento.}
 {53700}{}{Saco de Pancada}
 {53701}{}{Este é um saco de pancada StrongMan(tm).}
@@ -1085,9 +1085,9 @@
 {57500}{}{Arbusto}
 {57501}{}{Uma erva daninha do deserto de algum tipo.}
 {57600}{}{Chão}
-{57601}{}{Uma bela vista dos Boneyards deste nível da torre. Você tem uma boa noção de quão alto no céu você está.}
+{57601}{}{Uma bela vista do Boneyard deste andar da torre. Você percebe bem como está alto no céu.}
 {57700}{}{Chão}
-{57701}{}{Uma bela vista dos Boneyards deste nível da torre.}
+{57701}{}{Uma bela vista do Boneyard deste andar da torre.}
 {57800}{}{Parede}
 {57801}{}{Uma boa vista do lado de fora da Catedral.}
 {57900}{}{Parede}
@@ -1456,7 +1456,7 @@
 {76500}{}{Chão}
 {76501}{}{Você juraria que há algo se movendo no chão.}
 {76600}{}{Pedestal}
-{76601}{}{O pedestal parece estar respirando lentamente para dentro e para fora.}
+{76601}{}{O pedestal parece estar respirando lentamente.}
 {76700}{}{Chão}
 {76800}{}{Bomba}
 {76801}{}{Esta é uma bomba nuclear. Parece muito perigosa só de estar ali.}

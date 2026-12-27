@@ -41,8 +41,8 @@
 {2501}{}{}
 {2600}{}{Morador da Vault}
 {2601}{}{}
-{2700}{}{Guarda Homem}
-{2800}{}{Brahma}
+{2700}{}{Guarda}
+{2800}{}{Brahmin}
 {2801}{}{Uma vaca mutante de duas cabeças.}
 {2900}{}{Camponês}
 {3000}{}{Camponês}
@@ -106,7 +106,7 @@
 {6601}{}{}
 {6700}{}{Guarda}
 {6701}{}{}
-{6800}{}{Mantis}
+{6800}{}{Louva-a-deus}
 {6801}{}{}
 {6900}{}{Robobrain}
 {7000}{}{Guarda Saqueador}
@@ -157,7 +157,7 @@
 {9700}{}{Mercador}
 {9800}{}{Camponês}
 {9801}{}{}
-{9900}{}{Facínora}
+{9900}{}{Capanga}
 {9901}{}{}
 {10000}{}{Estranho}
 {10001}{}{}
@@ -208,13 +208,13 @@
 {13800}{}{Jeremiah}
 {13900}{}{Médico Supermutante}
 {14000}{}{Gideon}
-{14001}{}{Suas mãos estão brilhando com uma estranha energia.}
+{14001}{}{As mãos dele brilham com uma estranha energia.}
 {14100}{}{Dominic}
 {14101}{}{Uma estranha energia brilha nos olhos dele.}
 {14200}{}{Lucy}
 {14201}{}{A cabeça dela brilha com uma estranha energia.}
 {14300}{}{Wiggup}
-{14301}{}{Pequenas faíscas de energia fluem pelo seu corpo.}
+{14301}{}{Faíscas de energia correm pelo corpo dele.}
 {14400}{}{Viscious}
 {14500}{}{Tenente Supermutante}
 {14600}{}{Laura}
@@ -264,7 +264,7 @@
 {17401}{}{}
 {17500}{}{Guarda}
 {17501}{}{}
-{17600}{}{Grande Mantis}
+{17600}{}{Grande Louva-a-deus}
 {17601}{}{}
 {17700}{}{Rato-porco Malvado}
 {17701}{}{}
@@ -314,7 +314,7 @@
 {20101}{}{}
 {20200}{}{Estranho}
 {20201}{}{}
-{20300}{}{Facínora}
+{20300}{}{Capanga}
 {20301}{}{}
 {20400}{}{Mercenário}
 {20401}{}{}
@@ -332,18 +332,18 @@
 {21500}{}{Caleb}
 {21600}{}{Viajante}
 {21700}{}{Estranho}
-{21800}{}{Facínora}
+{21800}{}{Capanga}
 {21900}{}{Mercenário}
 {22000}{}{Guarda}
 {22100}{}{Cidadão}
 {22200}{}{Estranho}
-{22300}{}{Facínora}
+{22300}{}{Capanga}
 {22400}{}{Mercenário}
 {22500}{}{Guarda}
 {22600}{}{Cidadão}
 {22700}{}{Viajante}
 {22800}{}{Estranho}
-{22900}{}{Facínora}
+{22900}{}{Capanga}
 {23000}{}{Mercenário}
 {23100}{}{Guarda}
 {23200}{}{Cidadão}
@@ -352,39 +352,39 @@
 {23500}{}{Guarda}
 {23600}{}{Viajante}
 {23700}{}{Estranho}
-{23800}{}{Facínora}
+{23800}{}{Capanga}
 {23900}{}{Mercenário}
 {24000}{}{Guarda}
-{24100}{}{Facínora}
+{24100}{}{Capanga}
 {24200}{}{Mercenário}
 {24300}{}{Guarda}
 {24400}{}{Viajante}
 {24500}{}{Estranho}
-{24600}{}{Facínora}
+{24600}{}{Capanga}
 {24700}{}{Mercenário}
 {24800}{}{Guarda}
 {24900}{}{Viajante}
 {25000}{}{Estranho}
-{25100}{}{Facínora}
+{25100}{}{Capanga}
 {25200}{}{Mercenário}
 {25300}{}{Guarda}
 {25400}{}{Viajante}
 {25500}{}{Estranho}
-{25600}{}{Facínora}
+{25600}{}{Capanga}
 {25700}{}{Mercenário}
 {25800}{}{Guarda}
 {25900}{}{Viajante}
 {26000}{}{Estranho}
-{26100}{}{Facínora}
+{26100}{}{Capanga}
 {26200}{}{Mercenário}
 {26300}{}{Guarda}
-{26400}{}{Iniciado Cavaleiro}
-{26500}{}{Iniciado Cavaleiro Veterano}
+{26400}{}{Cavaleiro Iniciado}
+{26500}{}{Cavaleiro Iniciado Veterano}
 {26600}{}{Cavaleiro Aprendiz}
 {26700}{}{Cavaleiro Oficial}
 {26800}{}{Cavaleiro Veterano}
-{26900}{}{Iniciado Cavaleiro}
-{27000}{}{Iniciado Cavaleiro Veterano} 
+{26900}{}{Cavaleiro Iniciado}
+{27000}{}{Cavaleiro Iniciado Veterano} 
 {27100}{}{Cavaleiro Aprendiz}
 {27200}{}{Cavaleiro Oficial}
 {27300}{}{Cavaleiro Veterano}
@@ -394,13 +394,13 @@
 {27700}{}{Paladino Júnior}
 {27800}{}{Paladino}
 {27900}{}{Paladino Veterano}
-{28000}{}{Iniciado Escriba}
-{28100}{}{Iniciado Escriba Veterano}
+{28000}{}{Escriba Iniciado}
+{28100}{}{Escriba Iniciado Veterano}
 {28200}{}{Escriba Aprendiz}
 {28300}{}{Escriba Oficial}
 {28400}{}{Escriba Veterano}
-{28500}{}{Iniciado Escriba}
-{28600}{}{Iniciado Escriba Veterano}
+{28500}{}{Escriba Iniciado}
+{28600}{}{Escriba Iniciado Veterano}
 {28700}{}{Escriba Aprendiz}
 {28800}{}{Escriba Oficial}
 {28900}{}{Escriba Veterano}
@@ -410,12 +410,12 @@
 {29300}{}{Mulher com Manto}
 {29400}{}{Filho do Mestre}
 {29500}{}{Animal de Estimação do Mestre}
-{29600}{}{Facínora do Mestre}
+{29600}{}{Capanga do Mestre}
 {29700}{}{Guarda do Mestre}
 {29800}{}{Animal de Estimação do Mestre}
-{29900}{}{Facínora do Mestre}
+{29900}{}{Capanga do Mestre}
 {30000}{}{Guarda do Mestre}
-{30100}{}{Doutor}
+{30100}{}{Médico}
 {30200}{}{Katja}
 {30300}{}{Sasha}
 {30301}{}{Você vê uma Husky Siberiana esperando pacientemente pelo dono.}

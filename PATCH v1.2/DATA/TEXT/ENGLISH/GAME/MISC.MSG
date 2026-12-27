@@ -3,7 +3,7 @@
 #
 # Defined in game.h
 #
-{0}{}{Você tem certeza que deseja sair?}
+{0}{}{Tem certeza de que deseja sair?}
 {1}{}{Versão de demonstração}
 {2}{}{Personagem padrão será usado.}
 {3}{}{Captura de tela salva.}
@@ -36,7 +36,7 @@
 {1003}{}{Você está tendo uma hemorragia violenta. Você está muito doente, e seu cabelo está caindo.}
 {1004}{}{Você está tendo uma hemorragia violenta e contínua. O vômito está manchado de vermelho por causa do seu sangue. Sua pele está caindo dos seus ossos.}
 {1005}{}{Há sangramento em seus intestinos e você está com diarreia grave. Você se sente inchado e em intensa agonia.}
-{1006}{}{Você morreu de doença por radiação.}
+{1006}{}{Você morreu por causa da radiação.}
 {1007}{}{Você recebeu uma grande dose de radiação.}
 {1008}{}{O contador Geiger está bipando.}
 {1009}{}{O contador Geiger está bipando descontroladamente.}

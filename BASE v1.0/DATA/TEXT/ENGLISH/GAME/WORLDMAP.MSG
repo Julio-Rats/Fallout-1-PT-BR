@@ -41,7 +41,7 @@
 # Necropolis
 {250}{}{Hotel}
 {251}{}{Salão}
-{252}{}{Bacia Hidrográfica}
+{252}{}{Casa das Águas}
 #
 # Hub
 {260}{}{Entrada}

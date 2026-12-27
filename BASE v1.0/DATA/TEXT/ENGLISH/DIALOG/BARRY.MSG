@@ -7,7 +7,7 @@
 {1000}{}{Chip}
 {1001}{}{Necropolis}
 {1002}{}{Set}
-{1003}{}{Bacia}
+{1003}{}{Casa}
 {1004}{}{Salao}
 {1005}{}{Tenente}
 {1006}{}{Ghouls}

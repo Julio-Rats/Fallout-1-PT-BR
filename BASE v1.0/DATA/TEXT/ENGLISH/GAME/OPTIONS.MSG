@@ -32,16 +32,16 @@
 {111}{}{DESTACAR ITEM}
 {112}{}{VELOCIDADE DO COMBATE}
 {113}{}{ATRASO DO TEXTO}
-{114}{}{VOLUME DO ÁUDIO MESTRE}
+{114}{}{VOLUME GERAL}
 {115}{}{VOLUME DA MÚSICA/FILME}
 {116}{}{VOLUME DOS EFEITOS DE SOM}
-{117}{}{VOLUME DO DISCURSO}
+{117}{}{VOLUME DAS FALAS}
 {118}{}{NÍVEL DO BRILHO}
 {119}{}{SENSIBILIDADE DO MOUSE}
 {120}{}{PADRÃO}
 {121}{}{VOLTAR}
 {122}{}{Afeta a velocidade do jogador}
-{123}{}{Discurso do Pipboy}
+{123}{}{Fala do Pipboy}
 #
 # Label text
 #
@@ -55,9 +55,9 @@
 {208}{}{Difícil}            # 3
 {209}{}{Normal}             # 1
 {210}{}{Mais Rápido}        # 2
-{211}{}{Verboso}            # 1
+{211}{}{Extenso}            # 1
 {212}{}{Breve}              # 2
-{213}{}{Somente Mirando}
+{213}{}{Só ao Mirar}
 {214}{}{Nenhum}             # 1
 {215}{}{Mínimo}             # 2
 {216}{}{Máximo de Sangue}   # 3
@@ -67,7 +67,7 @@
 {220}{}{Muito}
 {221}{}{Baixo}              # 1
 {222}{}{Alto}               # 2
-{223}{}{Mais Brilhante}
+{223}{}{Mais Claro}
 {224}{}{Amplo}
 
 

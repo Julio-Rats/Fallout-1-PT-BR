@@ -54,7 +54,7 @@
 #
 {300}{}{Nenhum}
 {301}{}{Foguete}
-{302}{}{Combustível do Lança-Chamas}
+{302}{}{Combustível do Lança-chamas}
 {303}{}{Célula de Energia C}
 {304}{}{Célula de Energia D}
 {305}{}{.223}
@@ -94,26 +94,26 @@
 {459}{}{Centauros}
 {460}{}{Robôs}
 {461}{}{Cães}
-{462}{}{Mantis}
+{462}{}{Louva-a-deus}
 {463}{}{DeathClaws}
 {464}{}{Mestre}       # Not displayed!
 #
 # Kill type info descriptions
 #
-{465}{}{Esta linha mostra o número de humanos do sexo masculino que você matou durante suas aventuras.}
-{466}{}{Esta linha mostra o número de humanos do sexo feminino que você matou durante suas aventuras.}
-{467}{}{Esta linha mostra o número de crianças humanas que você matou durante suas aventuras. Você é um monstro.}
-{468}{}{O número de Supermutantes que você matou durante suas aventuras.}
-{469}{}{Esta linha mostra o número de mutantes ghouls, homens e mulheres, que você matou durante suas aventuras.}
-{470}{}{Esta linha mostra o número de Brahmins (vacas mutantes) que você matou durante suas viagens.}
-{471}{}{O número de Radscorpions mutantes que você matou durante sua aventura.}
-{472}{}{O número de ratos que você matou. Inclui todos os membros da família dos ratos.}
-{473}{}{Este é o número de Flutuadores mutantes que você matou.}
+{465}{}{Esta linha mostra quantos homens você matou durante suas aventuras.}
+{466}{}{Esta linha mostra quantas mulheres você matou durante suas aventuras.}
+{467}{}{Esta linha mostra quantas crianças você matou durante suas aventuras. Que monstro.}
+{468}{}{Quantos Supermutantes você matou durante suas aventuras.}
+{469}{}{Esta linha mostra quantos mutantes ghouls, homens e mulheres, você matou durante suas aventuras.}
+{470}{}{Esta linha mostra quantos Brahmins (vacas mutantes) você retalhou em suas viagens.}
+{471}{}{Quantos Radscorpions mutantes você matou durante sua aventura.}
+{472}{}{Quantos ratos você matou. Inclui todos os membros da família dos ratos.}
+{473}{}{Quantos Flutuadores mutantes você matou.}
 {474}{}{Sua contagem de Centauros mutantes mortos.}
-{475}{}{Este é o número de robôs que você destruiu ou desmontou.}
-{476}{}{O número total de cães que você enviou para o grande canil no céu.}
-{477}{}{Esta linha mostra o número total de Mantis mortas, ou grandes insetos mutantes parecidos com mantídeos, que você esmagou até agora.}
-{478}{}{Esta linha mostra que você matou o Deathclaw e qualquer um de seus descendentes.}
+{475}{}{Quantos robôs você destruiu ou desmontou.}
+{476}{}{Quantos cães você mandou para o grande canil do céu.}
+{477}{}{Esta linha mostra quantos louva-a-deus, grandes insetos mutantes, você esmagou até agora.}
+{478}{}{Esta linha mostra que você matou o Deathclaw e as crias dele.}
 {479}{}{Não Exibido. Erro!}
 
 #
@@ -171,8 +171,8 @@
 {541}{}{Pesa %d libra.}
 {544}{}{, }
 {545}{}{.}
-{546}{}{ e está empunhando um(a) %s.}
-{547}{}{ e está empunhando um(a) %s com %d/%d tiros de %s.}
+{546}{}{ e está empunhando: %s.}
+{547}{}{ e está empunhando: %s, com %d/%d tiros de %s.}
 
 #
 # Examine text error messages
@@ -183,11 +183,11 @@
 #
 # Use text messages
 #
-{580}{}{Você usa o(a) %s.}
-{581}{}{Você usa o(a) %s em %s.}
+{580}{}{Você usa: %s.}
+{581}{}{Você usa %s em %s.}
 {582}{}{Isso não faz nada.}
-{583}{}{Para seu desgosto, você percebe que já está morto(a).}
-{584}{}{Ao se agachar, você percebe que já está morto(a).}
+{583}{}{Para seu desgosto, você nota que já não há vida ali.}
+{584}{}{Ao se agachar, você nota que já não há vida ali.}
 {585}{}{Infelizmente, você chegou tarde demais.}    # This is relating to a critter being dead.
 {586}{}{Isso não funciona com os mortos.}
 {587}{}{Você acende o sinalizador.}
@@ -202,7 +202,7 @@
 {621}{}{%s você ganha %d pontos de experiência.}
 {622}{}{Por derrotar seus inimigos, }   # 622-626 prepend to line 621
 {623}{}{Por eliminar seus oponentes, }
-{624}{}{Você foi vitorioso(a) no combate, }
+{624}{}{Você venceu o combate, }
 {625}{}{Por esmagar seus inimigos, }
 {626}{}{Por destruir seus inimigos sem levar um arranhão, }
 
@@ -232,13 +232,13 @@
 {803}{}{Você aprende muito sobre consertar eletrônicos quebrados.}
 {804}{}{Você aprende novas maneiras de curar ferimentos.}
 {805}{}{Você aprende a manusear melhor suas armas.}
-{806}{}{Você aprende muito sobre sobrevivência em regiões despovoadas.}
+{806}{}{Você aprende muito sobre sobrevivência na natureza.}
 #
 # Use on messages (and some extra stuff that Jesse needed)
 #
-{900}{}{Os suprimentos na Mala do Médico acabaram.}
+{900}{}{Os suprimentos da Maleta Médica acabaram.}
 {901}{}{Os suprimentos no Kit de Primeiros Socorros acabaram.}
 {902}{}{Você não pode fazer isso em combate.}
 {903}{}{Esta pessoa não vai negociar com você.}
 {904}{}{Esta pessoa não tem nada para lhe contar.}
-{905}{}{Você não pode pegar esse item. Você atingiu a capacidade máxima de peso.}
+{905}{}{Você não pode pegar esse item. Já está com a carga máxima.}

@@ -112,7 +112,7 @@
 {1000}{}{Mestre}
 {1001}{}{Tenente}
 {1002}{}{Set}
-{1003}{}{Bacia}
+{1003}{}{Casa}
 {1004}{}{Ghouls}
 {1005}{}{Norm}
 {1006}{}{Necropolis}
@@ -126,7 +126,7 @@
 {1014}{}{Normais}
 {1015}{}{Filhos}
 {1016}{}{Filhos da Catedral}
-{1017}{}{Bacia Hidrografica}
+{1017}{}{Casa das Aguas}
 {1018}{}{Tenente}
 {1019}{}{Tenente}
 {1020}{}{Ten}

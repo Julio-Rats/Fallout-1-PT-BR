@@ -36,10 +36,10 @@
 {2801}{}{Chip de agua}
 {2802}{}{Necropolis}
 {2803}{}{Set}
-{2804}{}{Bacia}
+{2804}{}{Casa}
 {2805}{}{Salao}
 {2900}{}{Ele não é um cara grande e importante?}
-{2901}{}{Sei lá, mas a Bacia Hidrográfica talvez tenha um.}
+{2901}{}{Sei lá, mas a Casa das Águas talvez tenha um.}
 {2902}{}{Cê tá nela. Ou no que sobrou dela, pelo menos. Este lugar está
  morrendo, devagar e sempre.}
 {2903}{}{Ah, eu gosto dele, gosto sim. Você o encontra no Salão.}
@@ -57,10 +57,10 @@
 {3401}{}{Chip de agua}
 {3402}{}{Necropolis}
 {3403}{}{Set}
-{3404}{}{Bacia}
+{3404}{}{Casa}
 {3405}{}{Salao}
 {3500}{}{Ele não é um cara grande e importante?}
-{3501}{}{Sei lá, mas a Bacia Hidrográfica talvez tenha um.}
+{3501}{}{Sei lá, mas a Casa das Águas talvez tenha um.}
 {3502}{}{Cê tá nela. Ou no que sobrou dela, pelo menos. Este lugar está
  morrendo, devagar e sempre.}
 {3503}{}{Ah, eu gosto dele, gosto sim. Você o encontra no Salão.}
@@ -78,10 +78,10 @@
 {4001}{}{Chip de agua}
 {4002}{}{Necropolis}
 {4003}{}{Set}
-{4004}{}{Bacia}
+{4004}{}{Casa}
 {4005}{}{Salao}
 {4100}{}{Ele não é um cara grande e importante?}
-{4101}{}{Sei lá, mas a Bacia Hidrográfica talvez tenha um.}
+{4101}{}{Sei lá, mas a Casa das Águas talvez tenha um.}
 {4102}{}{Cê tá nela. Ou no que sobrou dela, pelo menos. Este lugar está
  morrendo, devagar e sempre.}
 {4103}{}{Ah, eu gosto dele, gosto sim. Você o encontra no Salão.}

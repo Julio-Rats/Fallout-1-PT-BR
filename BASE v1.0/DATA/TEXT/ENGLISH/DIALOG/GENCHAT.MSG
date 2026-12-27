@@ -15,42 +15,42 @@
 {114}{}{Sim.}
 {115}{}{Não.}
 {116}{}{Você ganha }
-{117}{}{ pontos de habilidade em Armas Pequenas.}
-{118}{}{ pontos de habilidade em Armas Grandes.}
-{119}{}{ pontos de habilidade em Armas de Energia.}
-{120}{}{ pontos de habilidade em Desarmado.}
-{121}{}{ pontos de habilidade em Armas Brancas.}
-{122}{}{ pontos de habilidade em Arremesso.}
-{123}{}{ pontos de habilidade em Primeiros Socorros.}
-{124}{}{ pontos de habilidade em Medicina.}
-{125}{}{ pontos de habilidade em Furtivo.}
-{126}{}{ pontos de habilidade em Roubar.}
-{127}{}{ pontos de habilidade em Gazua.}
-{128}{}{ pontos de habilidade em Armadilhas.}
-{129}{}{ pontos de habilidade em Ciência.}
-{130}{}{ pontos de habilidade em Reparo.}
-{131}{}{ pontos de habilidade em Discurso.}
-{132}{}{ pontos de habilidade em Negociação.}
-{133}{}{ pontos de habilidade em Jogatina.}
-{134}{}{ pontos de habilidade em Homem ao Ar Livre.}
-{135}{}{Você ganha um ponto de habilidade em Armas Pequenas.}
-{136}{}{Você ganha um ponto de habilidade em Armas Grandes.}
-{137}{}{Você ganha um ponto de habilidade em Armas de Energia.}
-{138}{}{Você ganha um ponto de habilidade em Desarmado.}
-{139}{}{Você ganha um ponto de habilidade em Armas Brancas.}
-{140}{}{Você ganha um ponto de habilidade em Arremesso.}
-{141}{}{Você ganha um ponto de habilidade em Primeiros Socorros.}
-{142}{}{Você ganha um ponto de habilidade em Medicina.}
-{143}{}{Você ganha um ponto de habilidade em Furtivo.}
-{144}{}{Você ganha um ponto de habilidade em Roubar.}
-{145}{}{Você ganha um ponto de habilidade em Gazua.}
-{146}{}{Você ganha um ponto de habilidade em Armadilhas.}
-{147}{}{Você ganha um ponto de habilidade em Ciência.}
-{148}{}{Você ganha um ponto de habilidade em Reparo.}
-{149}{}{Você ganha um ponto de habilidade em Discurso.}
-{150}{}{Você ganha um ponto de habilidade em Negociação.}
-{151}{}{Você ganha um ponto de habilidade em Jogatina.}
-{152}{}{Você ganha um ponto de habilidade em Homem ao Ar Livre.}
+{117}{}{ pontos de perícia em Armas Pequenas.}
+{118}{}{ pontos de perícia em Armas Grandes.}
+{119}{}{ pontos de perícia em Armas de Energia.}
+{120}{}{ pontos de perícia em Desarmado.}
+{121}{}{ pontos de perícia em Armas Brancas.}
+{122}{}{ pontos de perícia em Arremesso.}
+{123}{}{ pontos de perícia em Primeiros Socorros.}
+{124}{}{ pontos de perícia em Medicina.}
+{125}{}{ pontos de perícia em Furtivo.}
+{126}{}{ pontos de perícia em Roubar.}
+{127}{}{ pontos de perícia em Gazua.}
+{128}{}{ pontos de perícia em Armadilhas.}
+{129}{}{ pontos de perícia em Ciência.}
+{130}{}{ pontos de perícia em Reparo.}
+{131}{}{ pontos de perícia em Lábia.}
+{132}{}{ pontos de perícia em Negociação.}
+{133}{}{ pontos de perícia em Jogatina.}
+{134}{}{ pontos de perícia em Sobrevivência.}
+{135}{}{Você ganha um ponto de perícia em Armas Pequenas.}
+{136}{}{Você ganha um ponto de perícia em Armas Grandes.}
+{137}{}{Você ganha um ponto de perícia em Armas de Energia.}
+{138}{}{Você ganha um ponto de perícia em Desarmado.}
+{139}{}{Você ganha um ponto de perícia em Armas Brancas.}
+{140}{}{Você ganha um ponto de perícia em Arremesso.}
+{141}{}{Você ganha um ponto de perícia em Primeiros Socorros.}
+{142}{}{Você ganha um ponto de perícia em Medicina.}
+{143}{}{Você ganha um ponto de perícia em Furtivo.}
+{144}{}{Você ganha um ponto de perícia em Roubar.}
+{145}{}{Você ganha um ponto de perícia em Gazua.}
+{146}{}{Você ganha um ponto de perícia em Armadilhas.}
+{147}{}{Você ganha um ponto de perícia em Ciência.}
+{148}{}{Você ganha um ponto de perícia em Reparo.}
+{149}{}{Você ganha um ponto de perícia em Lábia.}
+{150}{}{Você ganha um ponto de perícia em Negociação.}
+{151}{}{Você ganha um ponto de perícia em Jogatina.}
+{152}{}{Você ganha um ponto de perícia em Sobrevivência.}
 {153}{}{Sua Força aumenta em }
 {154}{}{Sua Percepção aumenta em }
 {155}{}{Sua Resistência aumenta em }

@@ -147,7 +147,7 @@
 {1012}{}{Mestre}
 {1013}{}{Unidade}
 {1014}{}{Set}
-{1015}{}{Bacia}
+{1015}{}{Casa}
 {1016}{}{Necropolis}
 {1017}{}{Salao}
 {1018}{}{Biblioteca}

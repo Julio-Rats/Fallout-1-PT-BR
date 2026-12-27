@@ -47,14 +47,14 @@
 #
 {1022}{}{}
 {1023}{}{Eu faço isto há anos, miserável}
-{1024}{}{Você não é bom/boa o bastante}
+{1024}{}{Você não é páreo pra mim}
 {1025}{}{Esse foi seu último erro}
 {1026}{}{Amador}
 {1027}{}{}
 #
 # target hit in head
 #
-{1028}{}{Ai! Seu/Sua filho(a) da...}
+{1028}{}{Ai! Sua mãe é uma...}
 {1029}{}{Eu vou matar você por isso}
 {1030}{}{}
 #
@@ -123,7 +123,7 @@
 {1108}{}{Eu vou ensinar bons modos a você}
 {1109}{}{Você já era!}
 {1110}{}{Atacar!}
-{1111}{}{Vamos enterrar este(a) perdedor(a)!}
+{1111}{}{Vamos enterrar esse traste!}
 #
 # attacking
 #
@@ -142,7 +142,7 @@
 #
 {1122}{}{}
 {1123}{}{Isso é o melhor que você pode fazer?}
-{1124}{}{Vamos lá, perdedor(a). Me dê uma luta!}
+{1124}{}{Vamos lá, molenga. Lute de verdade!}
 {1125}{}{Tente mirar da próxima vez}
 {1126}{}{Civil}
 {1127}{}{}
@@ -197,7 +197,7 @@
 {1152}{}{Oof!}
 {1153}{}{Eu...não...consigo...respirar...}
 {1154}{}{Eu...não...consigo...respirar...}
-{1155}{}{Seu/Sua miserável...}
+{1155}{}{Miserável...}
 
 # 3. Guard 3 (Sadistic)
 # Guard 3 is the henchman of really nasty people. He likes to hurt people, and makes no bones about it and is a bit of a coward.
@@ -242,7 +242,7 @@
 {1227}{}{}
 {1228}{}{}
 {1229}{}{Muito lento!}
-{1230}{}{Perdedor(a)}
+{1230}{}{Que fracasso}
 #
 # target hit in head (3)
 #
@@ -289,7 +289,7 @@
 # target hit in groin
 #
 {1252}{}{Uuuuuu, minha virilha!}
-{1253}{}{Uuu! Eu vou aprender esse movimento...}
+{1253}{}{Uuu! Preciso aprender esse golpe...}
 {1254}{}{Urp!}
 {1255}{}{Urp!}
 {1256}{}{Urp!}
@@ -554,7 +554,7 @@
 #
 # target hit in torso
 #
-{1537}{}{Você deve se achar muito bom/boa}
+{1537}{}{Você deve se achar o máximo}
 {1538}{}{Ugh!}
 {1539}{}{Oof!}
 {1540}{}{Quer vir e tentar isso de novo?}
@@ -682,7 +682,7 @@
 # target hit in groin
 #
 {1654}{}{Ai! Minha virilha!}
-{1655}{}{Uuuuuu, seu/sua pequeno(a) sujo(a)...}
+{1655}{}{Uuuuuu, que golpe sujo, sua peste...}
 {1656}{}{Urp!}
 {1657}{}{Essas são minhas entranhas?}
 {1658}{}{Eu...não...consigo...respirar...}
@@ -720,7 +720,7 @@
 {1718}{}{Você se acha o tal, hein?}
 {1719}{}{Não deveria começar o que não pode terminar}
 {1720}{}{Você esperava se safar disto?}
-{1721}{}{Eu como vagabundo(a)s como você no café da manhã}
+{1721}{}{Eu como gentinha como você no café da manhã}
 #
 # target being missed
 #
@@ -729,13 +729,13 @@
 {1724}{}{Cara, você não tem músculos!}
 {1725}{}{Isso é o melhor que você pode fazer?}
 {1726}{}{Você não esperava me acertar, esperava?}
-{1727}{}{Vamos, frouxo. Me dê uma luta!}
+{1727}{}{Vamos, frouxo. Lute de verdade!}
 #
 # target hit in head
 #
 {1728}{}{Você quebrou meu nariz!}
 {1729}{}{Ai! Maldito seja!}
-{1730}{}{Maldição! Isso dói!}
+{1730}{}{Maldição! Isso doeu!}
 #
 # target hit in left arm
 #
@@ -763,7 +763,7 @@
 #
 {1740}{}{Ai! Está tentando me derrubar?}
 {1741}{}{Ai!}
-{1742}{}{Isso dói...}
+{1742}{}{Isso doeu...}
 #
 # target hit in eyes
 #
@@ -808,11 +808,11 @@
 {1814}{}{Você pediu por isto!}
 {1815}{}{O que acha disto?}
 {1816}{}{}
-{1817}{}{Seu/Sua bruto(a)!}
+{1817}{}{Que brutalidade!}
 {1818}{}{Eu não quero fazer isto!}
 {1819}{}{}
 {1820}{}{Eu não queria esta luta, mas...}
-{1821}{}{Seu/Sua malcriado(a)!}
+{1821}{}{Que falta de modos!}
 #
 # target being missed
 #
@@ -826,7 +826,7 @@
 # target hit in head
 #
 {1828}{}{Minha cara! Minha cara!}
-{1829}{}{Ai! Isso dói!}
+{1829}{}{Ai! Isso doeu!}
 {1830}{}{}
 #
 # target hit in left arm
@@ -843,11 +843,11 @@
 #
 # target hit in torso
 #
-{1837}{}{Ai! Isso realmente dói!}
+{1837}{}{Ai! Isso realmente doeu!}
 {1838}{}{Eu acho que vou desmaiar}
 {1839}{}{Ouch!}
 {1840}{}{}
-{1841}{}{Isso dói!}
+{1841}{}{Isso doeu!}
 {1842}{}{Só me deixe em paz!}
 {1843}{}{Ohhh, dor!}
 #
@@ -894,10 +894,10 @@
 #
 {1906}{}{Vou te colocar no seu lugar!}
 {1907}{}{Carne fresca!}
-{1908}{}{Você fez o meu dia!}
+{1908}{}{Alegrou o meu dia!}
 {1909}{}{Você vai ser minha puta!}
 {1910}{}{Vou te colocar no seu lugar!}
-{1911}{}{Eu vou me vingar!}
+{1911}{}{Vou te dar um fim!}
 #
 # attacking
 #
@@ -916,7 +916,7 @@
 #
 {1922}{}{Você nem ao menos me acertou}
 {1923}{}{}
-{1924}{}{Vamos, miserável. Me dê uma luta!}
+{1924}{}{Vamos, miserável. Lute de verdade!}
 {1925}{}{Isso é o melhor que você pode fazer?}
 {1926}{}{Isto vai ser mais fácil do que eu pensei}
 {1927}{}{Isto vai ser mais fácil do que eu pensei}
@@ -925,7 +925,7 @@
 #
 {1928}{}{Essa vai ser uma cicatriz legal!}
 {1929}{}{Estou começando a ficar irritado}
-{1930}{}{Faça isso de novo, porco(a)}
+{1930}{}{Faça isso de novo, verme}
 #
 # target hit in left arm
 #
@@ -1007,7 +1007,7 @@
 {2017}{}{Vou dar você de comer aos cachorros}
 {2018}{}{Isto vai te ensinar!}
 {2019}{}{Certo. Você pediu por isto.}
-{2020}{}{Seu/Sua animal!}
+{2020}{}{Que animal!}
 {2021}{}{}
 #
 # target being missed
@@ -1155,7 +1155,7 @@
 #
 {2143}{}{Estou cego!}
 {2144}{}{Eu tenho lágrimas de sangue!}
-{2145}{}{Isso dói...}
+{2145}{}{Isso doeu...}
 #
 # target hit in groin
 #
@@ -1355,7 +1355,7 @@
 # target hit in groin
 #
 {2352}{}{Eu não compartilho essa fraqueza com você, humano!}
-{2353}{}{Meus quadris são mais fortes do que os seus, humano!}
+{2353}{}{Minhas partes são mais fortes que as suas, humano!}
 {2354}{}{Que tática patética, humano!}
 {2355}{}{O Mestre me protege, humano!}
 {2356}{}{Sua morte fica mais dolorosa, humano!}
@@ -1516,7 +1516,7 @@
 #
 {2534}{}{Ai, meu braço}
 {2535}{}{Você quebrou meu braço!}
-{2536}{}{Seu/Sua pecador(a)!}
+{2536}{}{Alma pecadora!}
 #
 # target hit in torso
 #
@@ -1569,7 +1569,7 @@
 # moving in to attack
 #
 {2606}{}{}
-{2607}{}{Vamos enterrar este(a) arruaceiro(a)!}
+{2607}{}{Vamos enterrar essa peste!}
 {2608}{}{Hora de morrer!}
 {2609}{}{Você não tem permissão para entrar aqui!}
 {2610}{}{Hora de pôr o lixo para fora...}
@@ -1578,15 +1578,15 @@
 # attacking
 #
 {2612}{}{Tome isto!}
-{2613}{}{Seu/Sua maluco(a)!}
+{2613}{}{Que maluquice!}
 {2614}{}{Agora, você morre!}
-{2615}{}{Vamos, seu/sua nojento(a), vamos lutar!}
+{2615}{}{Venha, coisa nojenta, vamos brigar!}
 {2616}{}{Eu vou te dar uma surra}
 {2617}{}{Eu vou te dar uma surra}
 {2618}{}{}
 {2619}{}{}
-{2620}{}{Beije minha chama sagrada, amigo(a)!}
-{2621}{}{Beije minha chama sagrada, amigo(a)!}
+{2620}{}{Beije minha chama sagrada!}
+{2621}{}{Beije minha chama sagrada!}
 #
 # target being missed
 #
@@ -1601,7 +1601,7 @@
 #
 {2628}{}{Ugh!}
 {2629}{}{Oof!}
-{2630}{}{Maldição! Isso dói!}
+{2630}{}{Maldição! Isso doeu!}
 #
 # target hit in left arm
 #
@@ -1623,7 +1623,7 @@
 #
 {2637}{}{Ai, minha perna}
 {2638}{}{Você vai pagar por essa!}
-{2639}{}{Seu/Sua ^&!$%@! Eu vou pegar você!}
+{2639}{}{^&!$%@! Eu vou pegar você!}
 #
 # target hit in left leg
 #
@@ -1796,13 +1796,13 @@
 #
 {2851}{}{Maldito sangue nos meus olhos!}
 {2852}{}{Meu olho! Você pagará por isso!}
-{2853}{}{Bastardo!}
+{2853}{}{Maldito!}
 #
 # target hit in groin
 #
 {2854}{}{Uuuuuu, minha virilha!}
-{2855}{}{Uuu! Eu vou aprender esse movimento...}
-{2856}{}{Suíno desumano!}
+{2855}{}{Uuu! Preciso aprender esse golpe...}
+{2856}{}{Porco desumano!}
 {2857}{}{AAAAAAAAAAAACCCKKKKKK!}
 {2858}{}{Urp!}
 {2859}{}{Oof! Eu vou matar você por isso!}
@@ -1825,7 +1825,7 @@
 {2907}{}{Ninguém nos desafia e vive!}
 {2908}{}{Suas armas lamentáveis não me farão mal!}
 {2909}{}{Outra vítima vem brincar conosco!}
-{2910}{}{Eu vou acabar com a sua miséria}
+{2910}{}{Vou acabar com o seu sofrimento}
 {2911}{}{}
 #
 # attacking
@@ -1902,7 +1902,7 @@
 # target hit in groin
 #
 {2956}{}{Eu não compartilho essa fraqueza com você, humano!}
-{2957}{}{Meus quadris são mais fortes do que os seus, humano!}
+{2957}{}{Minhas partes são mais fortes que as suas, humano!}
 {2958}{}{Que tática patética, humano!}
 {2959}{}{Esse não é meu local vulnerável, humano!}
 {2960}{}{Sua morte fica mais dolorosa, humano!}
@@ -1921,7 +1921,7 @@
 #
 # moving in to attack
 #
-{3006}{}{Matem este(a) tolo(a)!}
+{3006}{}{Matem esse verme!}
 {3007}{}{Carne fresca...}
 {3008}{}{Saquear!}
 {3009}{}{Este é meu!}
@@ -1940,7 +1940,7 @@
 {3019}{}{Seus ossos branquearão nas terras devastadas!}
 {3020}{}{Sangue e trevas!}
 {3021}{}{}
-{3022}{}{Furem o maldito bastardo!}
+{3022}{}{Furem esse maldito!}
 #
 # target being missed (6)
 #
@@ -1974,7 +1974,7 @@
 {3038}{}{Você chama isso de dor!?}
 {3039}{}{Ouch!}
 {3040}{}{Oof!}
-{3041}{}{Maldição! Isso dói!}
+{3041}{}{Maldição! Isso doeu!}
 {3042}{}{Venha aqui, e deixe-me fazer isso com você!}
 {3043}{}{Você vai pagar! Eu juro!}
 {3044}{}{Arhh!}
@@ -2140,7 +2140,7 @@
 {3217}{}{Isto vai te ensinar!}
 {3218}{}{Eu usarei seu corpo como fertilizante.}
 {3219}{}{Certo. Você pediu por isto.}
-{3220}{}{Seu/Sua animal!}
+{3220}{}{Que animal!}
 {3221}{}{Você se arrependerá de vir aqui!}
 #
 # target being missed
@@ -2282,7 +2282,7 @@
 {3343}{}{Arhh!}
 {3344}{}{Ai! Estou desapontado com vocês, forasteiros...}
 {3345}{}{Oof!}
-{3346}{}{Isso dói!}
+{3346}{}{Isso doeu!}
 #
 # target hit in right leg
 #
@@ -2380,7 +2380,7 @@
 {3439}{}{Quem começa um problema vai encontrá-lo...}
 {3440}{}{Oof!}
 {3441}{}{Oof! Eu punirei você por isso...}
-{3442}{}{Ai! Isso dói!}
+{3442}{}{Ai! Isso doeu!}
 {3443}{}{Ai! Isso foi muito desagradável}
 {3444}{}{Ai! Por que você faz isto?}
 {3445}{}{Arg! Eu devo controlar minhas emoções...}
@@ -2403,7 +2403,7 @@
 #
 {3453}{}{Meus olhos!}
 {3454}{}{Agghh! Então é assim que você quer jogar...}
-{3455}{}{Agghh! Seu/Sua filho(a) da...}
+{3455}{}{Agghh! Sua mãe é uma...}
 #
 # target hit in groin
 #
@@ -2452,7 +2452,7 @@
 #
 {3522}{}{}
 {3523}{}{Eu estou TÃO assustado!}
-{3524}{}{Vamos, mocinho, me dê uma luta!}
+{3524}{}{Vamos, mocinho, lute de verdade!}
 {3525}{}{Isto é o melhor que você pode fazer?}
 {3526}{}{Você não é nada comparado a mim!}
 {3527}{}{Isto vai ser mais fácil do que eu pensei}
@@ -2586,7 +2586,7 @@
 {3642}{}{Não consigo respirar...}
 {3643}{}{}
 {3644}{}{Oof!}
-{3645}{}{Seu/Sua canalha! Isso doeu!}
+{3645}{}{Canalha! Isso doeu!}
 {3646}{}{}
 #
 # target hit in right leg
@@ -2606,7 +2606,7 @@
 #
 {3653}{}{Estou cego!}
 {3654}{}{Eu não consigo ver!}
-{3655}{}{Meus olhos! Seu/Sua filho(a) de um Ripper...}
+{3655}{}{Meus olhos! Sua mãe é uma Ripper...}
 #
 # target hit in groin
 #
@@ -2662,7 +2662,7 @@
 #
 # target hit in head
 #
-{3728}{}{Ai! Seu/Sua filho(a) da...}
+{3728}{}{Ai! Sua mãe é uma...}
 {3729}{}{Eu vou matar você por isso}
 {3730}{}{Eu vou arrancar sua cabeça!}
 #
@@ -2807,8 +2807,8 @@
 {3847}{}{É, miseráveis sempre miram na virilha}
 {3848}{}{Maldição, isso dói!}
 {3849}{}{Eu...não...consigo...respirar...}
-{3850}{}{Uuuuuu. Seu/Sua sádico(a) filho(a) da...}
-{3851}{}{Seu/Sua miserável...}
+{3850}{}{Uuuuuu. Que sadismo! Sua mãe é uma...}
+{3851}{}{Miserável...}
 
 # 30. Adytowner
 # They'vê broken through our defenses! Fall back!
@@ -2862,19 +2862,19 @@
 # target hit in left arm
 #
 {3931}{}{Aggghh! Meu braço}
-{3932}{}{Ai! Isso dói!}
+{3932}{}{Ai! Isso doeu!}
 {3933}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in right arm
 #
 {3934}{}{Aggghh! Meu braço}
-{3935}{}{Ai! Isso dói!}
+{3935}{}{Ai! Isso doeu!}
 {3936}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in torso
 #
 {3937}{}{Ouch!}
-{3938}{}{Oof! Isso dói!}
+{3938}{}{Oof! Isso doeu!}
 {3939}{}{Oof! É... difícil... respirar...}
 {3940}{}{Eu fui atingido! Médico!}
 {3941}{}{Vou ficar bem, é só uma ferida leve}
@@ -2908,8 +2908,8 @@
 {3957}{}{É, miseráveis sempre miram na virilha}
 {3958}{}{Maldição, isso dói!}
 {3959}{}{Eu...não...consigo...respirar...}
-{3960}{}{Uuuuuu. Seu/Sua sádico(a) filho(a) da...}
-{3961}{}{Seu/Sua miserável...}
+{3960}{}{Uuuuuu. Que sadismo! Sua mãe é uma...}
+{3961}{}{Miserável...}
 
 # 31. Generic Follower
 # No retreat, no surrender, no slogans.
@@ -2963,13 +2963,13 @@
 # target hit in left arm
 #
 {4031}{}{Aggghh! Meu braço}
-{4032}{}{Ai! Isso dói!}
+{4032}{}{Ai! Isso doeu!}
 {4033}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in right arm
 #
 {4034}{}{Aggghh! Meu braço}
-{4035}{}{Ai! Isso dói!}
+{4035}{}{Ai! Isso doeu!}
 {4036}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in torso
@@ -3009,7 +3009,7 @@
 {4058}{}{Maldição!}
 {4059}{}{Eu...não...consigo...respirar...}
 {4060}{}{}
-{4061}{}{Seu/Sua miserável!}
+{4061}{}{Miserável!}
 
 # 32. Follower, Scout
 # I don't see anything... wait! Look at the firepower on that mother!
@@ -3183,7 +3183,7 @@
 {4242}{}{Ack!}
 {4243}{}{Ai!}
 {4244}{}{Oof! Isso pode ter me machucado}
-{4245}{}{Maldição, isso dói!}
+{4245}{}{Maldição, isso doeu!}
 {4246}{}{}
 #
 # target hit in right leg
@@ -3352,7 +3352,7 @@
 #
 {4422}{}{}
 {4423}{}{Vamos! Pode vir, canalha!}
-{4424}{}{Vamos, miserável. Me dê uma luta!}
+{4424}{}{Vamos, miserável. Lute de verdade!}
 {4425}{}{Isto é o melhor que você pode fazer?}
 {4426}{}{Você não é nada!}
 {4427}{}{Eu não posso ser morto!}
@@ -3373,7 +3373,7 @@
 #
 {4434}{}{Meu braço!}
 {4435}{}{}
-{4436}{}{Bastardo! Meu braço!}
+{4436}{}{Maldito! Meu braço!}
 #
 # target hit in torso
 #
@@ -3506,7 +3506,7 @@
 #
 {4553}{}{Estou cego!}
 {4554}{}{Eu não consigo ver!}
-{4555}{}{Meus olhos! Filho(a) de um Ripper...}
+{4555}{}{Meus olhos! Cria de um Ripper...}
 #
 # target hit in groin
 #
@@ -3608,7 +3608,7 @@
 #
 {4653}{}{Estou cego!}
 {4654}{}{Eu não consigo ver!}
-{4655}{}{Meus olhos! Filho(a) de um Ripper...}
+{4655}{}{Meus olhos! Cria de um Ripper...}
 #
 # target hit in groin
 #
@@ -3664,7 +3664,7 @@
 #
 # target hit in head
 #
-{4728}{}{Ai! Seu/Sua filho(a) da...}
+{4728}{}{Ai! Sua mãe é uma...}
 {4729}{}{Eu vou matar você por isso}
 {4730}{}{Eu vou arrancar sua cabeça!}
 #
@@ -3718,7 +3718,7 @@
 {4758}{}{}
 {4759}{}{Urp!}
 {4760}{}{}
-{4761}{}{Suíno!}
+{4761}{}{Porco!}
 
 # 39. Adytum, Leader,
 # We have a situation, and it's a bad one.
@@ -3772,13 +3772,13 @@
 # target hit in left arm
 #
 {4831}{}{Maldição! Meu braço}
-{4832}{}{Ai! Isso dói!}
+{4832}{}{Ai! Isso doeu!}
 {4833}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in right arm
 #
 {4834}{}{Maldição! Meu braço}
-{4835}{}{Ai! Isso dói!}
+{4835}{}{Ai! Isso doeu!}
 {4836}{}{Maldição. Posso estar gravemente ferido}
 #
 # target hit in torso
@@ -3818,8 +3818,8 @@
 {4857}{}{}
 {4858}{}{Maldição, isso dói!}
 {4859}{}{Eu...não...consigo...respirar...}
-{4860}{}{Seu/Sua sádico(a) filho(a) da...}
-{4861}{}{Seu/Sua miserável...}
+{4860}{}{Que sadismo! Sua mãe é uma...}
+{4861}{}{Miserável...}
 
 # 40. Ghoul, Coward
 # Maybe someone else should handle this
@@ -3887,7 +3887,7 @@
 {4938}{}{Ai! Isso me machucou! Muito!}
 {4939}{}{}
 {4940}{}{Argh! Não me acerte!}
-{4941}{}{Ack! Isso dói!}
+{4941}{}{Ack! Isso doeu!}
 {4942}{}{Argh! Por favor, pare!}
 {4943}{}{Ouch!}
 {4944}{}{Oof!}
@@ -3897,13 +3897,13 @@
 # target hit in right leg
 #
 {4947}{}{Ai, minha perna}
-{4948}{}{Ei, isso dói!}
+{4948}{}{Ei, isso doeu!}
 {4949}{}{}
 #
 # target hit in left leg
 #
 {4950}{}{Ai, minha perna}
-{4951}{}{Ei, isso dói!}
+{4951}{}{Ei, isso doeu!}
 {4952}{}{Isso era realmente necessário?}
 #
 # target hit in eyes
@@ -3915,7 +3915,7 @@
 # target hit in groin
 #
 {4956}{}{Uuuuuu, minha virilha!}
-{4957}{}{Uuu! Isso dói!}
+{4957}{}{Uuu! Isso doeu!}
 {4958}{}{Isso não foi nada amigável.}
 {4959}{}{}
 {4960}{}{Urp!}
@@ -4016,7 +4016,7 @@
 # target hit in groin
 #
 {5056}{}{Uuuuuu, minha virilha!}
-{5057}{}{Uuu! Isso dói!}
+{5057}{}{Uuu! Isso doeu!}
 {5058}{}{Isso não foi nada amigável.}
 {5059}{}{}
 {5060}{}{Urp!}
@@ -4547,14 +4547,14 @@
 {5608}{}{Quem você pensa que é?}
 {5609}{}{Ninguém vai tomar este lugar...}
 {5610}{}{Nós poderíamos ter feito um acordo}
-{5611}{}{Esse foi um péssimo movimento, meu amigo}
+{5611}{}{Essa foi uma péssima jogada, meu amigo}
 #
 # attacking
 #
 {5612}{}{Não deveria começar o que não pode terminar}
 {5613}{}{Você pediu por isto!}
 {5614}{}{}
-{5615}{}{Eu sei como lidar com suínos!}
+{5615}{}{Eu sei como lidar com porcos!}
 {5616}{}{Você vai pagar pelo que fez!}
 {5617}{}{Sua vez chegou!}
 {5618}{}{}
@@ -4567,7 +4567,7 @@
 {5622}{}{Ufa!}
 {5623}{}{Você não vale vinte pratas}
 {5624}{}{Você não é muito bom nisto}
-{5625}{}{Você é só um(a) vagabundo(a) de segunda}
+{5625}{}{Você é só gentinha de segunda}
 {5626}{}{Você deveria simplesmente cair fora!}
 {5627}{}{}
 #
@@ -4660,14 +4660,14 @@
 {5717}{}{}
 {5718}{}{Escória criadora de problemas!}
 {5719}{}{}
-{5720}{}{Seu/Sua animal!}
+{5720}{}{Que animal!}
 {5721}{}{Você vai se arrepender de pôr os pés no Hub!}
 #
 # target being missed
 #
-{5722}{}{Você não é tão bom/boa quanto pensa}
+{5722}{}{Você não é tudo isso que pensa}
 {5723}{}{}
-{5724}{}{Você é apenas um(a) criminoso(a) comum}
+{5724}{}{Você não passa de ralé}
 {5725}{}{}
 {5726}{}{Eu não vou ser sua vítima}
 {5727}{}{Esse foi seu último erro}
@@ -4757,7 +4757,7 @@
 {5813}{}{O que acha disto?}
 {5814}{}{Isto é o que nós fazemos com os vermes!}
 {5815}{}{Eu vou colocar você para dormir debaixo da terra!}
-{5816}{}{Seu/Sua patife insolente!}
+{5816}{}{Que insolência, patife!}
 {5817}{}{Você é um chato de verdade}
 {5818}{}{Você me enoja!}
 {5819}{}{Morte ou glória!}
@@ -4768,7 +4768,7 @@
 #
 {5822}{}{Eu me rebaixo quando luto com você}
 {5823}{}{}
-{5824}{}{Você é só um(a) bandido(a) comum}
+{5824}{}{Você não passa de ralé}
 {5825}{}{}
 {5826}{}{Você realmente não deveria ter se incomodado}
 {5827}{}{Esse foi seu último erro}
@@ -4825,7 +4825,7 @@
 # target hit in groin
 #
 {5856}{}{Uuuuuu, minha virilha!}
-{5857}{}{Você é só um(a) bandido(a) comum!}
+{5857}{}{Você não passa de ralé!}
 {5858}{}{}
 {5859}{}{}
 {5860}{}{}
@@ -4858,7 +4858,7 @@
 {5913}{}{Morra e fique morto!}
 {5914}{}{Caia morto!}
 {5915}{}{Miserável}
-{5916}{}{Seu/Sua esquisito(a)!}
+{5916}{}{Sua aberração!}
 {5917}{}{Espero que isto doa}
 {5918}{}{Não deveria ter mexido com a gente}
 {5919}{}{Para o Glow com você!}
@@ -4928,7 +4928,7 @@
 # target hit in groin
 #
 {5956}{}{Uuuuuu, minha virilha!}
-{5957}{}{Uuu! Isso dói!}
+{5957}{}{Uuu! Isso doeu!}
 {5958}{}{}
 {5959}{}{}
 {5960}{}{Urp!}
@@ -4970,7 +4970,7 @@
 #
 # target being missed
 #
-{6022}{}{Você não é tão bom/boa quanto pensa}
+{6022}{}{Você não é tudo isso que pensa}
 {6023}{}{Isto é o melhor que você pode fazer?}
 {6024}{}{}
 {6025}{}{}
@@ -5002,7 +5002,7 @@
 {6038}{}{Oof!}
 {6039}{}{Ouch!}
 {6040}{}{Oof! Minhas costelas doem}
-{6041}{}{Ugh! Isso dói!}
+{6041}{}{Ugh! Isso doeu!}
 {6042}{}{Maldição! Eu cuspo em você!}
 {6043}{}{Argh!}
 {6044}{}{Ah, minhas costelas!}
@@ -5072,16 +5072,16 @@
 #
 # target being missed
 #
-{6122}{}{Sua mamãe ensinou a você esse movimento?}
+{6122}{}{Sua mamãe ensinou esse golpe a você?}
 {6123}{}{}
-{6124}{}{Você não é bom/boa o bastante}
+{6124}{}{Você não é páreo pra mim}
 {6125}{}{Esse foi seu último erro}
 {6126}{}{Amador}
 {6127}{}{Você aprendeu a lutar em bares?}
 #
 # target hit in head
 #
-{6128}{}{Ai! Seu/Sua filho(a) da...}
+{6128}{}{Ai! Sua mãe é uma...}
 {6129}{}{Você quebrou meu nariz!}
 {6130}{}{Eu vou arrancar sua cabeça!}
 #
@@ -5103,7 +5103,7 @@
 {6138}{}{Oof!}
 {6139}{}{Ouch!}
 {6140}{}{}
-{6141}{}{Ugh! Isso dói!}
+{6141}{}{Ugh! Isso doeu!}
 {6142}{}{Ouch!}
 {6143}{}{Argh!}
 {6144}{}{Ah, eu acho que você quebrou uma costela!}
@@ -5175,14 +5175,14 @@
 #
 {6222}{}{Você não está à minha altura}
 {6223}{}{}
-{6224}{}{Você não é bom/boa o bastante}
+{6224}{}{Você não é páreo pra mim}
 {6225}{}{Você deveria desistir enquanto ainda está inteiro}
 {6226}{}{Amador}
 {6227}{}{}
 #
 # target hit in head
 #
-{6228}{}{Ai! Seu/Sua filho(a) da...}
+{6228}{}{Ai! Sua mãe é uma...}
 {6229}{}{}
 {6230}{}{Eu vou arrancar sua cabeça!}
 #
@@ -5372,7 +5372,7 @@
 # target being missed (6)
 #
 {6422}{}{}
-{6423}{}{Eu sou bom/boa demais para morrer!}
+{6423}{}{Eu valho demais para morrer!}
 {6424}{}{}
 {6425}{}{Tente mirar, canalha!}
 {6426}{}{}
@@ -5485,13 +5485,13 @@
 #
 # target hit in left arm
 #
-{6531}{}{Seu/Sua sujo(a) beijador(a) de radscorpions...}
+{6531}{}{Vá beijar um radscorpion, sua praga...}
 {6532}{}{Você quebrou meu braço!}
 {6533}{}{Meu braço! Meu braço!}
 #
 # target hit in right arm
 #
-{6534}{}{Seu/Sua sujo(a) beijador(a) de radscorpions...}
+{6534}{}{Vá beijar um radscorpion, sua praga...}
 {6535}{}{Você quebrou meu braço!}
 {6536}{}{Meu braço! Meu braço!}
 #
@@ -5554,7 +5554,7 @@
 {6608}{}{Quem você pensa que é?}
 {6609}{}{Ninguém vai tomar este lugar...}
 {6610}{}{Você está me forçando a ser bem antipática.}
-{6611}{}{Seu/Sua filho(a) da...}
+{6611}{}{Sua mãe é uma...}
 #
 # attacking
 #
@@ -5563,7 +5563,7 @@
 {6614}{}{}
 {6615}{}{}
 {6616}{}{Por que você começou isto?}
-{6617}{}{Morra, seu/sua filho(a) da...}
+{6617}{}{Morra! Sua mãe é uma...}
 {6618}{}{Não leve isto para o lado pessoal...}
 {6619}{}{Você merece cada pedaço disto!}
 {6620}{}{Você sabe que foi você que começou isto}
@@ -5600,14 +5600,14 @@
 #
 {6637}{}{Ai!}
 {6638}{}{!}
-{6639}{}{Ai! Isso dói!}
+{6639}{}{Ai! Isso doeu!}
 {6640}{}{}
 {6641}{}{Não acerte uma dama aí!}
 {6642}{}{Ai!!}
 {6643}{}{Ouch!}
-{6644}{}{Ai! Seu/Sua pedaço de...}
+{6644}{}{Ai! Seu pedaço de...}
 {6645}{}{&*$#@!}
-{6646}{}{#$#@! Seu/Sua verme!}
+{6646}{}{#$#@! Seu verme!}
 #
 # target hit in right leg
 #
@@ -5625,7 +5625,7 @@
 #
 {6653}{}{Minha cara! Minha cara!}
 {6654}{}{Meus... olhos... MEUS OLHOS!}
-{6655}{}{Seu/Sua bastardo(a)! Eu matarei você!}
+{6655}{}{Sua praga! Eu vou matar você!}
 #
 # target hit in groin
 #
@@ -5633,8 +5633,8 @@
 {6657}{}{}
 {6658}{}{Seu pedaço de lixo do deserto!}
 {6659}{}{Esse é meu espaço pessoal!}
-{6660}{}{Seu/Sua nojento(a)!}
-{6661}{}{Seu/Sua animal!}
+{6660}{}{Coisa nojenta!}
+{6661}{}{Que animal!}
 
 # 58. Brotherhood_Initiate
 # This is a chance to prove myself!
@@ -5674,7 +5674,7 @@
 #
 {6722}{}{Encare os fatos. Você não está à altura.}
 {6723}{}{Isto é o melhor que você pode fazer?}
-{6724}{}{Perdedor! Me dê uma luta!}
+{6724}{}{Perdedor! Lute de verdade!}
 {6725}{}{}
 {6726}{}{Nós somos os Mestres do Combate!}
 {6727}{}{Você não pode tocar a Irmandade}
@@ -5735,7 +5735,7 @@
 {6758}{}{A dor...}
 {6759}{}{Eu...não...consigo...respirar...}
 {6760}{}{Eu pegarei você por isso!}
-{6761}{}{Seu/Sua miserável...}
+{6761}{}{Miserável...}
 
 # 59. Brotherhood_Scribe
 # I'm no Knight, but I can defend myself
@@ -5775,7 +5775,7 @@
 #
 {6822}{}{O fato é: você não está à altura}
 {6823}{}{Isto é o seu melhor?}
-{6824}{}{Seu/Sua tolo(a) estúpido(a)}
+{6824}{}{Que estupidez a sua}
 {6825}{}{Isso foi patético}
 {6826}{}{Você me insulta com sua incompetência}
 {6827}{}{Você não consegue tocar a Irmandade}
@@ -5836,7 +5836,7 @@
 {6858}{}{Uuuuuu, isso doeu...}
 {6859}{}{Eu...não...consigo...respirar...}
 {6860}{}{Eu estou ferido aqui! Eu preciso de ajuda!}
-{6861}{}{Isso dói...}
+{6861}{}{Isso doeu...}
 
 # 60. Brotherhood_Knight
 # I don't need to be a paladin to take care of you
@@ -5876,10 +5876,10 @@
 #
 {6922}{}{Suas habilidades são fracas}
 {6923}{}{Isto é o melhor que você pode fazer?}
-{6924}{}{Seu/Sua tolo(a) estúpido(a)}
+{6924}{}{Que estupidez a sua}
 {6925}{}{Isso foi patético}
 {6926}{}{Você me insulta com sua incompetência}
-{6927}{}{Você não é lutador(a)}
+{6927}{}{Você não sabe lutar}
 #
 # target hit in head (3)
 #
@@ -5937,7 +5937,7 @@
 {6958}{}{Uuuuuu, isso doeu...}
 {6959}{}{Eu...não...consigo...respirar...}
 {6960}{}{Vamos manter isto justo}
-{6961}{}{Isso dói...}
+{6961}{}{Isso doeu...}
 
 # 61. Brotherhood_Paladin
 # We are the Elite.
@@ -5957,7 +5957,7 @@
 {7007}{}{Este é meu!}
 {7008}{}{Isto deve ser rápido}
 {7009}{}{Mais uma vez à batalha}
-{7010}{}{Vamos neutralizar este(a) criador(a) de problemas}
+{7010}{}{Vamos neutralizar essa ameaça}
 {7011}{}{Eu vou entrar!}
 #
 # attacking
@@ -5975,16 +5975,16 @@
 #
 # target being missed
 #
-{7022}{}{Você é um(a) tolo(a) fraco(a)!}
+{7022}{}{Que fraqueza, que tolice!}
 {7023}{}{Isso foi o seu melhor?}
 {7024}{}{Você está levando esta luta a sério?}
-{7025}{}{Mantenha os olhos no alvo, seu/sua idiota!}
+{7025}{}{Mantenha os olhos no alvo, idiota!}
 {7026}{}{Esse será seu último erro}
 {7027}{}{Você deveria ter ficado em casa}
 #
 # target hit in head (3)
 #
-{7028}{}{Hmm, isso dói!}
+{7028}{}{Hmm, isso doeu!}
 {7029}{}{Uh!}
 {7030}{}{Uuu}
 #
@@ -6002,11 +6002,11 @@
 #
 # target hit in torso
 #
-{7037}{}{Ai! Seu cão/Sua cadela!}
+{7037}{}{Ai! Que cachorrada!}
 {7038}{}{Oof!}
 {7039}{}{Ouch!}
 {7040}{}{Oof! Minha mãe já fez pior comigo}
-{7041}{}{Ai! Seu/Sua malcriado(a)!}
+{7041}{}{Ai! Que falta de modos!}
 {7042}{}{Oof! A Irmandade me vingará se eu morrer!}
 {7043}{}{Eu dominarei minha dor assim como dominarei você!}
 {7044}{}{Sim...Dor, minha velha amiga}
@@ -6036,8 +6036,8 @@
 {7056}{}{Uuuuuu, minha virilha!}
 {7057}{}{Eu estou realmente começando a não gostar deste miserável}
 {7058}{}{Eu já me senti melhor}
-{7059}{}{Então, este(a) miserável gosta de golpe baixo}
-{7060}{}{Hora de acabar com este(a) miserável}
+{7059}{}{Então é de golpe baixo que você gosta}
+{7060}{}{Hora de acabar com esse verme}
 {7061}{}{Outro trapaceiro de golpes baixos, não!}
 
 # 62. Brotherhood_Elders
@@ -6059,7 +6059,7 @@
 {7108}{}{Isto deve ser rápido}
 {7109}{}{Isto talvez seja um desafio}
 {7110}{}{Alguém acabou de cometer um grande erro}
-{7111}{}{Alguém quer nos perturbar? Quem é este(a) imbecil!}
+{7111}{}{Alguém quer nos perturbar? Que imbecil!}
 #
 # attacking
 #
@@ -6085,7 +6085,7 @@
 #
 # target hit in head (3)
 #
-{7128}{}{Hmm, isso dói!}
+{7128}{}{Hmm, isso doeu!}
 {7129}{}{Uh!}
 {7130}{}{Uuu, não foi um golpe ruim}
 #
@@ -6111,7 +6111,7 @@
 {7142}{}{Oof! A Irmandade me vingará se eu morrer!}
 {7143}{}{Oof!}
 {7144}{}{Arhh!}
-{7145}{}{Isso dói!}
+{7145}{}{Isso doeu!}
 {7146}{}{Você sentirá a ira da Irmandade por isso!}
 #
 # target hit in right leg
@@ -6158,7 +6158,7 @@
 {7207}{}{Este é meu!}
 {7208}{}{Eu vou cuidar deste patife.}
 {7209}{}{Deixe-me apresentar você à dor}
-{7210}{}{Pequeno bastardo insolente}
+{7210}{}{Que pestinha insolente}
 {7211}{}{Eu vou entrar!}
 #
 # attacking
@@ -6180,12 +6180,12 @@
 {7223}{}{Pare de desperdiçar meu tempo, garoto}
 {7224}{}{Você está levando esta luta a sério?}
 {7225}{}{Você não faz isto há muito tempo, faz?}
-{7226}{}{Tolo(a) Fraco(a)}
+{7226}{}{Que fraqueza}
 {7227}{}{Você deveria ter ficado em casa}
 #
 # target hit in head (3)
 #
-{7228}{}{Hmm, isso dói!}
+{7228}{}{Hmm, isso doeu!}
 {7229}{}{Uh!}
 {7230}{}{Uuu}
 #
@@ -6204,14 +6204,14 @@
 # target hit in torso
 #
 {7237}{}{Eu não sentirei dor!}
-{7238}{}{Oof! Cão/Cadela insolente!}
+{7238}{}{Oof! Que insolência!}
 {7239}{}{Oof! Patife insolente! Sinta minha ira!}
 {7240}{}{Ai! Você cometeu um erro grave de tática}
 {7241}{}{Ouch!}
 {7242}{}{Oof! A Irmandade vingará minha morte}
 {7243}{}{Oof!}
 {7244}{}{A dor me faz saber que estou vivo}
-{7245}{}{Isso dói!}
+{7245}{}{Isso doeu!}
 {7246}{}{}
 #
 # target hit in right leg
@@ -6229,12 +6229,12 @@
 # target hit in eyes
 #
 {7253}{}{Aggghh!}
-{7254}{}{Seu/Sua bastardo(a)!}
+{7254}{}{Sua praga!}
 {7255}{}{Meus olhos!}
 #
 # target hit in groin
 #
-{7256}{}{Garoto(a), quem faz joguinhos comigo acaba morto!}
+{7256}{}{Criança, quem brinca comigo acaba morto!}
 {7257}{}{}
 {7258}{}{Eu já me senti melhor}
 {7259}{}{}
@@ -6247,11 +6247,11 @@
 #  running away (6)
 #
 {7300}{}{Isto foi divertido, mas devo ir.}
-{7301}{}{Esta batalha não tem sentido. Adeus, tolo(a)!}
+{7301}{}{Esta batalha não tem sentido. Adeus!}
 {7302}{}{Eu não desperdiçarei mais tempo com você}
 {7303}{}{Eu tenho coisas melhores para fazer do que sujar minhas mãos com você!}
 {7304}{}{Eu deixarei os Nightkin cuidarem de você}
-{7305}{}{Adeus, tolo(a). Você não sobreviverá para me encontrar de novo}
+{7305}{}{Adeus. Você não sobreviverá para me encontrar de novo}
 #
 # moving in to attack
 #
@@ -6267,7 +6267,7 @@
 {7312}{}{Tome isto!}
 {7313}{}{Eu unjo você com a chama sagrada!}
 {7314}{}{É assim que eu lido com animais}
-{7315}{}{Seu/Sua pequeno(a) selvagem abominável!}
+{7315}{}{Selvagem abominável!}
 {7316}{}{Eu ouvirei você gritar!}
 {7317}{}{Este é só o começo da sua agonia!}
 {7318}{}{Eu sou Morpheus, e empunho um cajado negro!}
@@ -6282,7 +6282,7 @@
 {7324}{}{Patético}
 {7325}{}{Eu tive brigas melhores com putas}
 {7326}{}{Você sempre foi incompetente, ou isso é recente?}
-{7327}{}{Blasfemador(a), fracassado(a), tolo(a). Em breve acrescentaremos cadáver à sua lista de realizações}
+{7327}{}{Blasfêmia, fracasso, tolice. Em breve acrescentaremos cadáver à sua lista de realizações}
 #
 # target hit in head
 #
@@ -6330,9 +6330,9 @@
 #
 # target hit in eyes
 #
-{7353}{}{Meus olhos! Seu/Sua porco(a) imundo(a)!}
+{7353}{}{Meus olhos! Sua criatura imunda!}
 {7354}{}{Eu verei você despedaçado, membro por membro!}
-{7355}{}{Agghh! Seu/Sua filho(a) da...}
+{7355}{}{Agghh! Sua mãe é uma...}
 #
 # target hit in groin
 #
@@ -6384,7 +6384,7 @@
 {7424}{}{Temo que redimir você esteja além da minha capacidade.}
 {7425}{}{Não há fim para a sua perfídia, criança?}
 {7426}{}{Embora você me ataque, eu ainda amo você}
-{7427}{}{Blasfemador(a), fracassado(a), tolo(a). Arrependa-se!}
+{7427}{}{Blasfêmia, fracasso, tolice. Arrependa-se!}
 #
 # target hit in head
 #
@@ -6476,7 +6476,7 @@
 {7517}{}{Conheça a paz do túmulo, criança!}
 {7518}{}{Agora desce o golpe da morte!}
 {7519}{}{Você profana a Chama Sagrada!}
-{7520}{}{Sofra, tolo(a)!}
+{7520}{}{Sofra, verme!}
 {7521}{}{Só no fim você entende!}
 
 #
@@ -6514,7 +6514,7 @@
 {7539}{}{Você está derramando o sangue de uma mulher santa!}
 {7540}{}{Oof! Você não pode vencer}
 {7541}{}{Ai! Eu punirei você por seus pecados}
-{7542}{}{Ai! Você desgraça a si próprio}
+{7542}{}{Ai! Você se desonra}
 {7543}{}{Ah!}
 {7544}{}{Meu Mestre me protege de suas fracas tentativas}
 {7545}{}{Ai!}
@@ -6611,7 +6611,7 @@
 # target hit in torso
 #
 {7637}{}{Oof!}
-{7638}{}{Isso dói!}
+{7638}{}{Isso doeu!}
 {7639}{}{Continue, tente isso de novo!}
 {7640}{}{Oof!}
 {7641}{}{Arhh!}
@@ -6642,7 +6642,7 @@
 # target hit in groin
 #
 {7656}{}{Uuuuuu, minha virilha!}
-{7657}{}{Uuu! Eu vou aprender esse movimento...}
+{7657}{}{Uuu! Preciso aprender esse golpe...}
 {7658}{}{Eu sentirei isso de manhã}
 {7659}{}{Eu odeio golpes na virilha}
 {7660}{}{Urp!}
@@ -6686,14 +6686,14 @@
 #
 {7722}{}{Você não esperava me acertar, esperava?}
 {7723}{}{Eu sou um profissional treinado}
-{7724}{}{Você não é bom/boa o bastante}
+{7724}{}{Você não é páreo pra mim}
 {7725}{}{Esse foi seu último erro}
 {7726}{}{Amador}
 {7727}{}{Você aprendeu a lutar em bares?}
 #
 # target hit in head
 #
-{7728}{}{Ai! Seu/Sua filho(a) da...}
+{7728}{}{Ai! Sua mãe é uma...}
 {7729}{}{Eu vou matar você por isso}
 {7730}{}{Eu vou arrancar sua cabeça!}
 #
@@ -6744,7 +6744,7 @@
 #
 {7756}{}{Uuuuuu, minha virilha!}
 {7757}{}{Eu sentirei isso de manhã}
-{7758}{}{Seu/Sua miserável!}
+{7758}{}{Miserável!}
 {7759}{}{Urp!}
 {7760}{}{Agora você está levando para o lado pessoal!}
 {7761}{}{Maldição, isso doeu}
@@ -6798,13 +6798,13 @@
 #
 # target hit in left arm
 #
-{7831}{}{Seu/Sua sujo(a) beijador(a) de radscorpions...}
+{7831}{}{Vá beijar um radscorpion, sua praga...}
 {7832}{}{Você quebrou meu braço!}
 {7833}{}{Meu braço! Meu braço!}
 #
 # target hit in right arm
 #
-{7834}{}{Seu/Sua sujo(a) beijador(a) de radscorpions...}
+{7834}{}{Vá beijar um radscorpion, sua praga...}
 {7835}{}{Você quebrou meu braço!}
 {7836}{}{Meu braço! Meu braço!}
 #
@@ -6824,13 +6824,13 @@
 # target hit in right leg
 #
 {7847}{}{Ai, minha perna}
-{7848}{}{Uuu.... Seu/Sua miserável!}
+{7848}{}{Uuu.... Miserável!}
 {7849}{}{Ah, meu joelho!}
 #
 # target hit in left leg
 #
 {7850}{}{Ai, minha perna}
-{7851}{}{Uuu.... Seu/Sua miserável!}
+{7851}{}{Uuu.... Miserável!}
 {7852}{}{Ah, meu joelho}
 #
 # target hit in eyes
@@ -6917,7 +6917,7 @@
 {7941}{}{Oof! Vocês, miseráveis, são todos iguais...}
 {7942}{}{Gulp! Tenho... que... respirar...}
 {7943}{}{Ouch!}
-{7944}{}{Ai! Vá embora, seu/sua pirralho(a)!}
+{7944}{}{Ai! Cai fora, pestinha!}
 {7945}{}{Ah, bosta...}
 {7946}{}{Argh! Eu acho que você rachou uma costela!}
 #
@@ -7043,7 +7043,7 @@
 # target hit in groin
 #
 {8056}{}{Uuuuuu, minha virilha!}
-{8057}{}{Ai! Seu/Sua bebê do Glow sujo(a) e fedido(a)!}
+{8057}{}{Ai! Seu bebê do Glow sujo e fedido!}
 {8058}{}{Urp!}
 {8059}{}{Eu...não...consigo...respirar...}
 {8060}{}{Uuuuu...}
@@ -7165,7 +7165,7 @@
 {8207}{}{Você acabou de passar dos limites!}
 {8208}{}{Você não vai se safar disso aqui!}
 {8209}{}{Não no meu turno!}
-{8210}{}{Ninguém faz isso no meu lugar!}
+{8210}{}{Ninguém faz isso por aqui!}
 {8211}{}{Ei, você!}
 #
 # attacking
@@ -7194,7 +7194,7 @@
 #
 {8228}{}{Você quebrou meu nariz!}
 {8229}{}{Eu não precisava daquela orelha mesmo}
-{8230}{}{Maldição! Isso dói!}
+{8230}{}{Maldição! Isso doeu!}
 #
 # target hit in left arm
 #
@@ -7290,7 +7290,7 @@
 #
 # target being missed
 #
-{8409}{}{Seu/Sua perdedor(a)!}
+{8409}{}{Que fracasso!}
 {8410}{}{Tente mais!}
 #
 # target hit in head
@@ -7328,7 +7328,7 @@
 # target hit in eyes
 #
 {8425}{}{Aah! Eu não consigo ver!}
-{8426}{}{Você me cegou, seu/sua cuzão(ona)!}
+{8426}{}{Você me cegou, sua desgraça!}
 #
 # target hit in groin
 #
@@ -7354,7 +7354,7 @@
 #
 # target being missed
 #
-{8506}{}{Não exatamente.}
+{8506}{}{Quase.}
 {8507}{}{Quase, mas isso não foi uma bomba nuclear.}
 #
 # target hit in head
@@ -7428,10 +7428,10 @@
 {8613}{}{E pensar que nós éramos amigos!}
 {8614}{}{Eu queria que você nunca tivesse ido à superfície}
 {8615}{}{Olá, velho amigo}
-{8616}{}{Eu vou acabar com a sua miséria}
-{8617}{}{Eu vou acabar com a minha miséria}
+{8616}{}{Vou acabar com o seu sofrimento}
+{8617}{}{Vou acabar com o meu sofrimento}
 {8618}{}{Isto não me dá prazer}
-{8619}{}{Seu/Sua ratinho de caverna raivoso!}
+{8619}{}{Seu ratinho de caverna raivoso!}
 {8620}{}{Eu tenho que tirar você de cena}
 {8621}{}{Você é só um valentão traiçoeiro}
 #
@@ -7490,7 +7490,7 @@
 # target hit in eyes
 #
 {8653}{}{Aggghhh!}
-{8654}{}{Seu/Sua bastardo(a)!}
+{8654}{}{Sua praga!}
 {8655}{}{Meus olhos!}
 #
 # target hit in groin
@@ -7500,7 +7500,7 @@
 {8658}{}{Eu já me senti melhor...}
 {8659}{}{Uuu, minha virilha!}
 {8660}{}{Você sempre foi o lutador mais sujo da Vault}
-{8661}{}{Seu/Sua ratinho de caverna sujo!}
+{8661}{}{Seu ratinho de caverna sujo!}
 
 # 78. Garl during Honor Fight
 # I'm fighting you over Tandi.  I shall triumph, unless you win!
@@ -7574,7 +7574,7 @@
 {8743}{}{}
 {8744}{}{}
 {8745}{}{}
-{8746}{}{Argh! Isso dói!}
+{8746}{}{Argh! Isso doeu!}
 
 #
 # target hit in right leg

@@ -134,7 +134,7 @@
 {145}{}{Boneyard}                               // LARIPPER.MAP
 {146}{}{Boneyard}                               // LAGUNRUN.MAP
 {147}{}{Catedral}                               // CHILDEAD.MAP
-{148}{}{Militares}                              // MBDEAD.MAP
+{148}{}{Base Militar}                              // MBDEAD.MAP
 {149}{}{Montanhas}                              // MOUNTN1.MAP
 {150}{}{Montanhas}                              // MOUNTN2.MAP
 {151}{}{Deserto}                                // FOOT.MAP
@@ -180,7 +180,7 @@
 {214}{}{}
 # Necropolis Watershed, WATRSHD.MAP
 {215}{}{Esgotos}
-{216}{}{Bacia Hidrográfica}
+{216}{}{Casa das Águas}
 {217}{}{}
 # Vault 13, VAULT13.MAP
 {218}{}{Entrada}

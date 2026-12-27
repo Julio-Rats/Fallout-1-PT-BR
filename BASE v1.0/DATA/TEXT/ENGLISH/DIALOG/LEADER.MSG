@@ -33,16 +33,16 @@
 {123}{}{Eu não ficaria com vocês nem para defender um
  saco de papel. E que história é essa de água?}
 {124}{}{Até pouco tempo atrás, bombeávamos a nossa água
- do solo, com uma bomba na Bacia Hidrográfica.}
+ do solo, com uma bomba na Casa das Águas.}
 {125}{}{Até pouco tempo atrás? O que aconteceu para mudar as coisas?}
-{126}{}{Como chego à Bacia Hidrográfica?}
-{127}{}{O que é a Bacia Hidrográfica?}
+{126}{}{Como chego à Casa das Águas?}
+{127}{}{O que é a Casa das Águas?}
 {128}{}{Desde que a nossa bomba parou de funcionar, a nossa água
  vem de um lugar debaixo da terra. Ouvi dizer que um
  computador de água está sendo usado para purificá-la.}
 {129}{}{Obrigado(a).}
 {130}{}{Onde fica isso?}
-{131}{}{A Bacia Hidrográfica fica ao norte. Você vai
+{131}{}{A Casa das Águas fica ao norte. Você vai
  ter que ir pelos esgotos para chegar lá.}
 {132}{}{Você não está pensando em tirar o Chip de Água de nós, está?}
 {133}{}{Hum... Eu, não, eu nunca faria uma coisa
@@ -61,7 +61,7 @@
 {142}{}{Bom, eu não me importo. Se você não sair da
  minha frente, eu mesmo tiro você do caminho.}
 {143}{}{Talvez seja difícil. As peças necessárias para consertar a
- bomba se perderam nos esgotos debaixo da Bacia Hidrográfica.}
+ bomba se perderam nos esgotos debaixo da Casa das Águas.}
 {144}{}{Por que isso é tão difícil?}
 {145}{}{Você se refere a estas peças? (Você mostra
  as peças que encontrou ao Líder dos Ghouls)}
@@ -87,10 +87,10 @@
 {159}{}{Sim, mas resolvi esquecer essa história de consertar a Bomba de Água.}
 {160}{}{Bom, parece que você talvez precise de ajuda com as peças. Aqui estão
  alguns livros que encontramos jogados por aí. Talvez ajudem. Agora,
- por favor, leve as peças à Bacia Hidrográfica e conserte a bomba.}
+ por favor, leve as peças à Casa das Águas e conserte a bomba.}
 {161}{}{Infelizmente, não vou poder ajudar mais. Boa
  sorte com a Bomba de Água. Por favor, leve as
- peças à Bacia Hidrográfica e conserte a bomba.}
+ peças à Casa das Águas e conserte a bomba.}
 {162}{}{Já consertou a Bomba de Água?}
 {163}{}{Não, ainda não, mas continuo tentando.}
 {164}{}{Não, e agora não pretendo mais.}
@@ -99,8 +99,8 @@
 {166}{}{Há mais alguma coisa que eu deva saber?}
 {167}{}{Bom, isso é o mais perto que elas vão chegar da Bomba de Água.}
 {168}{}{Como eu já lhe disse, elas podem ser encontradas nos esgotos
- debaixo da Bacia Hidrográfica. Vá para leste daqui e depois para
- o norte. Você vai encontrar a Bacia Hidrográfica nessa direção.}
+ debaixo da Casa das Águas. Vá para leste daqui e depois para
+ o norte. Você vai encontrar a Casa das Águas nessa direção.}
 {169}{}{Obrigado(a) pelas indicações. Adeus.}
 {170}{}{Bom, obrigado por esse serviço.
  Quer saber mais alguma coisa?}
@@ -108,10 +108,10 @@
 {172}{}{É onde toda a água é armazenada e distribuída a nós.}
 {173}{}{Onde ela fica?}
 {174}{}{Ultimamente tenho ouvido boatos de que alguém assumiu o
- controle da Bacia Hidrográfica. No entanto, por algum
+ controle da Casa das Águas. No entanto, por algum
  motivo, as nossas rações ainda estão sendo entregues.}
-{175}{}{Como chego à Bacia Hidrográfica?}
-{176}{}{O que é a Bacia Hidrográfica?}
+{175}{}{Como chego à Casa das Águas?}
+{176}{}{O que é a Casa das Águas?}
 {177}{}{Obrigado por consertar a Bomba de Água, e espero que tudo esteja
  bem com o seu povo quando você voltar com o que encontrou.}
 {178}{}{Obrigado(a) pela ajuda. Adeus.}
@@ -119,7 +119,7 @@
  No entanto, vejo que você não encontrou o que procura.}
 {180}{}{É, não consigo achar o lugar onde fica o Chip de Água.}
 {181}{}{Ouvi dizer que ele fica bem no fundo, debaixo da
- Bacia Hidrográfica. Desejo sorte na sua busca.}
+ Casa das Águas. Desejo sorte na sua busca.}
 {182}{}{Vejo que você tem o que veio buscar aqui. Você entende
  que vamos morrer se tirar o Chip de Água de nós?}
 {183}{}{Sim, mas ainda estou tentando consertar a Bomba de Água.
@@ -129,9 +129,9 @@
 {185}{}{Que outras opções eu tenho?}
 {186}{}{Estou cansado de aturar os seus comentários
  maldosos. Não quero mais falar com você.}
-{187}{}{Já tivemos uma bomba na Bacia Hidrográfica, que trazia o fluxo das
+{187}{}{Já tivemos uma bomba na Casa das Águas, que trazia o fluxo das
  profundezas. No entanto, ela quebrou, e as peças necessárias para
- consertá-la se perderam nos esgotos logo abaixo da Bacia Hidrográfica.}
+ consertá-la se perderam nos esgotos logo abaixo da Casa das Águas.}
 {189}{}{Por que vocês mesmos não recuperaram as peças?}
 {190}{}{Você não tem nada a temer de nós!}
 {191}{}{Quero falar com você antes que vá embora.}
@@ -144,7 +144,7 @@
 {201}{}{Não dá para consertar a bomba de água?}
 {202}{}{Desculpe, mas o meu povo precisa do chip para sobreviver.}
 {203}{}{Por favor, não leve o nosso chip. Sem ele, vamos morrer.}
-{204}{}{Talvez, mas as peças se perderam nos esgotos debaixo da Bacia Hidrográfica.
+{204}{}{Talvez, mas as peças se perderam nos esgotos debaixo da Casa das Águas.
  Com todos aqueles monstros lá, não conseguimos recuperá-las.}
 {205}{}{Desculpe, eu queria poder ajudar.}
 {206}{}{Eu encontro as peças.}
@@ -155,15 +155,15 @@
 {1000}{}{Set}
 {1001}{}{Mestre}
 {1002}{}{Agua}
-{1003}{}{Bacia}
+{1003}{}{Casa}
 {1004}{}{Salao}
 {1005}{}{Necropolis}
 {1006}{}{Chip}
 
 {1100}{}{Ele tenta controlar Necrópolis e nos forçou a viver debaixo da terra.}
 {1101}{}{Ele tem algo a ver com os Mutantes. Não sei muito mais.}
-{1102}{}{A nossa água vem do lugar debaixo da Bacia Hidrográfica. Talvez tenha algo a ver com isso.}
+{1102}{}{A nossa água vem do lugar debaixo da Casa das Águas. Talvez tenha algo a ver com isso.}
 {1103}{}{A bomba de água quebrada fica lá. Também é onde os Mutantes distribuem a água da nova fonte deles.}
 {1104}{}{O suposto palácio do Set.}
 {1105}{}{A Cidade dos Mortos, onde gostaríamos de viver em paz, se o Set ou os Mutantes deixarem.}
-{1106}{}{A nossa água vem do lugar debaixo da Bacia Hidrográfica. Talvez tenha algo a ver com isso.}
+{1106}{}{A nossa água vem do lugar debaixo da Casa das Águas. Talvez tenha algo a ver com isso.}

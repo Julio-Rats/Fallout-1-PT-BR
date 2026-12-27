@@ -20,14 +20,14 @@
 {16}{}{Alc:}
 {17}{}{Mun:}
 {18}{}{(Não usado)}
-{19}{}{Você não tem pontos de ação o bastante para usar o inventário.}
+{19}{}{Faltam pontos de ação para usar o inventário.}
 {20}{}{Peso Total:}
 {21}{}{MOVER ITENS}
 {22}{}{TUDO}
 {23}{}{DEFINIR TIMER}
 {24}{}{Desarmado:}
-{25}{}{Você não pode pegar aquilo. Você está na sua capacidade máxima de peso.}
-{26}{}{Não há espaço restante para aquele item.}
-{27}{}{Ok, essa é uma boa negociação.}
+{25}{}{Você não pode pegar isso. Já está com a carga máxima.}
+{26}{}{Não há mais espaço para esse item.}
+{27}{}{Ok, é uma boa troca.}
 {28}{}{Não, sua oferta não é boa o bastante.}
-{29}{}{Você ganha %d pontos de experiência por usar sua habilidade de roubar com sucesso.}
+{29}{}{Você ganha %d pontos de experiência por usar a perícia Roubar com sucesso.}

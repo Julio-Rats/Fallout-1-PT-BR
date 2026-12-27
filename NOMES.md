@@ -15,7 +15,7 @@ ideia decidir juntos (?).
 - O jogo ignora a quebra de linha dentro do texto e junta tudo: precisa haver um espaço antes ou depois dela.
 - `%s`, `%d` e colchetes `[ ]` ficam iguais e na mesma ordem.
 - Tratamento por "você". Quem joga pode ser homem ou mulher: prefira frases neutras. Agradecimento é sempre "obrigado(a)".
-- Pasta `GAME`: só corrigir ortografia e acentos do que já existe, sem reescrever nem alongar, porque esses textos aparecem na tela em espaço limitado.
+- Pasta `GAME`: os textos aparecem na tela em espaço limitado. Pode melhorar a frase, mas sem deixar maior do que já era.
 - Personagens que falam errado, com gíria ou sotaque continuam assim em português, mas sem erro acidental.
 - Palavras-chave do "Fale-me sobre" (o que se digita no jogo): sem acento, para poder digitar em qualquer teclado.
 
@@ -41,7 +41,7 @@ ideia decidir juntos (?).
 | Skum Pitt | Skum Pitt | M | bar de Junktown |
 | Crash House | Crash House | M | hotel de Junktown |
 | Maltese Falcon | Falcão Maltês | T | bar do Hub |
-| Watershed | Bacia Hidrográfica | ? | setor de Necrópolis, como no mapa; é a casa da bomba de água: "Casa das Águas"? |
+| Watershed | Casa das Águas | T | setor de Necrópolis, onde fica a bomba de água; no "Fale-me sobre": "Casa" ou "Casa das Aguas" |
 | Hall of the Dead | Salão dos Mortos | T | |
 | Hot Spot | Ponto Quente | ? | |
 | The Wastes / wasteland | o deserto / a terra devastada | T | |
@@ -103,7 +103,7 @@ ideia decidir juntos (?).
 | Special Forces Operations | Operações das Forças Especiais | T | TYLIER |
 | Vault Emergency Medical Lab (EML) | Laboratório Médico de Emergência da Vault (EML) | T | VALTMED |
 | Central Core | Núcleo Central | T | VALTCORE |
-| Vats Control Room | Vats Control Room | M | VATSIGN, VCONDOOR |
+| Vats Control Room | Sala de Controle dos Tanques | T | VATSIGN, VCONDOOR |
 | Upper Sanctuary | Santuário Superior | T | VIOLA |
 | Rectory | Reitoria | T | VIOLA |
 | Merchant's Chamber | Câmara dos Mercadores | T | WTRMGRD |
@@ -189,7 +189,8 @@ ideia decidir juntos (?).
 | Senior Member | Membro Veterano | T | ORFEO |
 | leader of the Follower Scouts | líder dos Batedores dos Seguidores | T | PETER |
 | head of Energy Weapons Development | chefe do Desenvolvimento de Armas de Energia | T | PAUL |
-| Initiate Knight / Initiate Scribe | Iniciado Cavaleiro / Iniciado Escriba | T | RD1INIT |
+| Initiate Knight / Initiate Scribe | Cavaleiro Iniciado / Escriba Iniciado | T | RD1INIT, THOMAS, `PRO_CRIT` |
+| Thug / Master's Thug | Capanga / Capanga do Mestre | T | `PRO_CRIT`, `SCRNAME` |
 | Senior Initiate | Iniciado Veterano | T | RD1INIT |
 | Leader of Necropolis | Líder de Necrópolis | T | SET |
 | Set's Elites | Elites | T | SET |
@@ -206,14 +207,14 @@ ideia decidir juntos (?).
 |---|---|---|---|
 | Deathclaw | Deathclaw | ? | opção: "Garra da Morte" |
 | Radscorpion | Radscorpion | ? | opção: "Radescorpião" |
-| Brahmin / Brahma | brahmin / brahma | M | |
+| Brahmin / Brahma | brahmin | M | os dois nomes ingleses são o mesmo animal |
 | Mole Rat | rato-toupeira | T | |
 | Pig Rat | rato-porco | T | |
 | Ghoul | ghoul | M | |
 | Glowing One | Brilhante | T | GLOWONE |
 | Floater | Flutuador | T | |
 | Centaur | Centauro | T | |
-| Mantis | louva-a-deus / Mantis | ? | diálogos: "louva-a-deus"; em `GAME` o nome da criatura é "Mantis" |
+| Mantis / Manti | louva-a-deus | T | masculino; o plural é igual |
 | Rad Scorpion lair / the Nest | covil / o Ninho | T | ARADESH, BARTER |
 | Mr. Handy | Mr. Handy | M | DANE |
 | prime normal | normal puro | T | LT (também "primes" em DCMUTANT) |
@@ -225,7 +226,7 @@ ideia decidir juntos (?).
 | Inglês | Português | Situação | Observação |
 |---|---|---|---|
 | Water Chip | Chip de Água | T | |
-| Power Armor / Powered Armor | Power Armor | ? | o item em `GAME` se chama "Armadura Fortalecida" |
+| Power Armor / Powered Armor | Power Armor | M | feminino: "a Power Armor" |
 | Hardened Power Armor | Power Armor Reforçada | T | |
 | Combat Armor | Armadura de Combate | T | |
 | Bottle caps / caps / Hub Bucks | tampinhas / tampinhas / grana do Hub | T | |
@@ -234,7 +235,7 @@ ideia decidir juntos (?).
 | Holodisk | holodisco | T | |
 | Stimpak / Rad-X / RadAway / Mentats / Buffout / Psycho | iguais | M | |
 | Nuka-Cola | Nuka-Cola | M | |
-| Stealth Boy | Stealth Boy | ? | o item em `GAME` se chama "Garoto Disfarce" |
+| Stealth Boy | Stealth Boy | M | só aparece como item |
 | Systolic Motivator | Motivador Sistólico | T | KYLE |
 | Iguana Bits / Iguana-on-a-stick | Iscas de Iguana / iguana no espeto | T | |
 | Hub Script | grana do Hub | T | ARADESH |
@@ -255,7 +256,7 @@ ideia decidir juntos (?).
 | liquor | birita / bebida forte | T | FALCON1 |
 | Inner Mysteries | Mistérios Interiores | T | FRANCIS |
 | Crusade | Cruzada | T | FRANCIS |
-| nomes de habilidades e atributos | os mesmos de GAME (Armas Pequenas, Furtivo, Gazua, Homem ao Ar Livre...) | T | GENCHAT |
+| nomes de perícias e atributos | os mesmos de GAME (Armas Pequenas, Furtivo, Gazua, Sobrevivência, Lábia...) | T | GENCHAT |
 | World War II | Segunda Guerra Mundial | T | GENDISK |
 | Psychic Nullifier / Nullifier | Anulador (Psíquico) | T | GIDEON |
 | Red Pass Key | Chave de Acesso Vermelha | T | GLO4WEAP |
@@ -275,7 +276,7 @@ ideia decidir juntos (?).
 | junja juice | suco de junja | T | IAN |
 | plasma rifle / Gatling laser | rifle de plasma / Gatling laser | T | INVGRD |
 | Electronic Lockpicks | Gazuas Eletrônicas | T | JASMINE |
-| flares | sinalizadores | T | JASMINE, GARRET |
+| flares | sinalizadores | T | JASMINE, GARRET, `PRO_ITEM` |
 | bug / wire tap (Killian) | escuta / gravador | T | KILLIAN |
 | Mach IV Computer | Computador Mach IV | T | MACHIV |
 | Power Fist | Punho de Força | T | MATHIA (como em GAME) |
@@ -486,7 +487,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Smitty | Smitty | M | HUBSMITY, LORRI, RAZOR, SMITTY |
 | Christopher | Christopher | M | HUNTER |
 | Mother Jain | Madre Jain | T | HUBFLRCD |
-| Flower Child | Criança das Flores | T | HUBFLRCD |
+| Flower Child | Criança das Flores | T | HUBFLRCD; também o benefício em `PERK` |
 | Father Lasher | Padre Lasher | T | HUBFLRCD, LASHER, VIOLA |
 | Ian | Ian | M | IAN, SETH, SSGUIDE |
 | Sean | Sean | M | INVADED (batedor da Vault) |
@@ -547,7 +548,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Gabriel (Gun Runners) | Gabriel | M | MOATGRD, ZACK |
 | Flash, Cougar | iguais | M | MORBID |
 | Iguana Bob | Bob das Iguanas | T | MORBID |
-| Father Morpheus | Father Morpheus | M | MORPH, SLUMMER |
+| Father Morpheus | Padre Morpheus | T | MORPH, SLUMMER |
 | Dark God | Deus Sombrio | T | MORPH |
 | Father Death | Padre Morte | T | MORPH (brincadeira de Morpheus) |
 | Neal | Neal | M | NEAL, KILLIAN, LARS (dono do Skum Pitt; não confundir com Neil) |
@@ -613,17 +614,45 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Zax | Zax | M | ZAX (inteligência artificial do Glow; em TYLIER aparece "ZAX") |
 | Justin Lee | Justin Lee | M | ZAX |
 
-## Textos de tela para decidirmos juntos
+## Termos de tela (pasta `GAME`)
 
-Estes textos de `GAME` não têm erro de português, por isso ficaram como estavam. A sugestão
-seria mais fiel ou mais clara, mas muda o que aparece na tela.
-
-| Inglês | Hoje | Sugestão | Onde |
+| Inglês | Português | Situação | Onde |
 |---|---|---|---|
-| Damage Threshold | Começo do Dano | Limiar de Dano | `STAT.MSG` |
-| Poor / Fair | Pobre / Justo | Fraco / Regular | `STAT.MSG`, `EDITOR.MSG` |
-| Carry Weight | Carregar Peso | Carga Máxima | `STAT.MSG` |
-| Good Natured | Boa Natureza | Boa Índole | `TRAIT.MSG` |
-| Power Armor | Armadura Fortalecida (item) | Power Armor (como nos diálogos) | `PRO_ITEM.MSG` |
-| Stealth Boy | Garoto Disfarce (item) | Stealth Boy (como nos diálogos) | `PRO_ITEM.MSG` |
-| Mantis | Mantis | Louva-a-deus (como nos diálogos) | `PRO_CRIT.MSG`, `COMBAT.MSG`, `PROTO.MSG` |
+| Skill | perícia | T | todos; "habilidade" só no sentido comum |
+| Tag Skill | Perícia Principal / PRINCIPAIS | T | `EDITOR`, `STAT`, `PERK` |
+| Tag! (benefício) | Perícia! | T | `PERK` |
+| Speech | Lábia | T | `SKILL`, GENCHAT |
+| Outdoorsman | Sobrevivência | T | `SKILL`, GENCHAT |
+| Sneak / Lockpick / Steal / Gambling | Furtivo / Gazua / Roubar / Jogatina | T | `SKILL`, `SKILLDEX`, GENCHAT |
+| Damage Threshold | Limiar de Dano | T | `STAT` |
+| Carry Weight | Carga Máxima | T | `STAT`, `EDITOR` |
+| Melee Damage | Dano Corpo a Corpo (na ficha: Corpo a Corpo) | T | `STAT`, `EDITOR` |
+| Better Criticals | Críticos Melhores | T | `STAT`, `PERK` |
+| Poor / Fair / Excellent / Heroic | Fraco / Comum / Exímio / Épico | T | `STAT`, `EDITOR`; no máximo 6 letras, senão passa do espaço |
+| Crippled | incapacitado; na ficha: Ferido | T | `COMBAT`, `SKILL`, `EDITOR` |
+| Chem | droga | T | `TRAIT`, `PERK`, `EDITOR`, `PRO_ITEM` |
+| Small Frame | Porte Pequeno | T | `TRAIT` |
+| One Hander | Mão Única | T | `TRAIT` |
+| Finesse | Precisão | T | `TRAIT` |
+| Bloody Mess | Banho de Sangue | T | `TRAIT` |
+| Good Natured | Boa Índole | T | `TRAIT` |
+| Awareness | Atenção | T | `PERK` |
+| Pathfinder | Desbravador | T | `PERK` |
+| Scout (benefício) | Batedor | T | `PERK` |
+| Weapon Knockback | Arma de Impacto | T | `PERK` |
+| Flamer / Flamethrower | Lança-chamas | T | `PRO_ITEM`, `PROTO`, HUBJAKE |
+| Assault Rifle | Rifle de Assalto | T | `PRO_ITEM` |
+| Red Ryder BB Gun / BBs | Espingarda de Chumbinho Red Ryder / Chumbinhos | T | `PRO_ITEM` |
+| Doctor's Bag | Maleta Médica | T | `PRO_ITEM`, `PROTO`, KILLIAN |
+| Red / Blue / Yellow Pass Key | Chave Vermelha / Azul / Amarela | T | `PRO_ITEM` |
+| Key Ring | Molho de Chaves | T | `PRO_ITEM` |
+| Bug (item) | Escuta | T | `PRO_ITEM` |
+| Rock | Pedra | T | `PRO_ITEM`, `PRO_SCEN`; "rocha" só em chão, colunas e formações |
+| Junk | Sucata | T | `PRO_ITEM`, `PRO_SCEN` |
+| Dresser | Cômoda | T | `PRO_ITEM`, `PRO_SCEN` |
+| Ice Chest | Caixa Térmica | T | `PRO_ITEM`, `PRO_SCEN` |
+| Footlocker | Baú | T | `PRO_ITEM` |
+| Water Flask | Cantil | T | `PRO_ITEM` |
+| Workbench | Bancada | T | `PRO_ITEM` |
+| Mat | Tatame | T | `PRO_SCEN` |
+| partes do corpo (head, eyes...) | na cabeça, nos olhos... | T | `COMBAT` 1110 a 1588; já vêm com "no/na/nos/nas", e as frases usam só `%s` |

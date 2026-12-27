@@ -16,18 +16,18 @@
 {109}{}{Classe de Armadura}
 {110}{}{Dano Desarmado}
 {111}{}{Dano Corpo a Corpo}
-{112}{}{Carregar Peso}
+{112}{}{Carga Máxima}
 {113}{}{Sequência}
 {114}{}{Taxa de Cura}
 {115}{}{Chance Crítica}
-{116}{}{Melhores Críticos}
-{117}{}{Começo do Dano}
-{118}{}{Começo do Dano por Laser}
-{119}{}{Começo do Dano por Fogo}
-{120}{}{Começo do Dano por Plasma}
-{121}{}{Começo do Dano por Eletricidade}
-{122}{}{Começo do Dano por PEM}
-{123}{}{Começo do Dano por Explosão}
+{116}{}{Críticos Melhores}
+{117}{}{Limiar de Dano}
+{118}{}{Limiar de Dano por Laser}
+{119}{}{Limiar de Dano por Fogo}
+{120}{}{Limiar de Dano por Plasma}
+{121}{}{Limiar de Dano por Eletricidade}
+{122}{}{Limiar de Dano por PEM}
+{123}{}{Limiar de Dano por Explosão}
 {124}{}{Resistência ao Dano}
 {125}{}{Resistência ao Dano por Laser}
 {126}{}{Resistência ao Dano por Fogo}
@@ -48,49 +48,49 @@
 # @ Basic stats @
 #
 # Strength
-{200}{}{Força física bruta. Uma alta Força é boa para personagens físicos. Modifica: Pontos de Vida, Dano Corpo a Corpo e Peso máximo de Carga.}
+{200}{}{Força física bruta. Uma alta Força é boa para personagens físicos. Modifica: Pontos de Vida, Dano Corpo a Corpo e Carga Máxima.}
 # Perception
-{201}{}{A capacidade de ver, ouvir, saborear e notar coisas incomuns. Uma alta Percepção é importante para atiradores de precisão. Modifica: Sequência de ação e modificadores de combate à distância.}
+{201}{}{A capacidade de ver, ouvir, saborear e notar coisas incomuns. Alta Percepção é importante para atiradores de precisão. Modifica: Sequência e o efeito da distância ao atirar.}
 # Endurance
-{202}{}{Resistência e robustez. Uma alta Resistência ajudará a sobreviver em locais inapropriados. Modifica: Pontos de Vida, Resistência a Veneno e Rad., Taxa de Cura e pts. de vida adicionais por nível.}
+{202}{}{Vigor e robustez. Com alta Resistência, você sobrevive onde outros não conseguiriam. Modifica: Pontos de Vida, Resistência a Veneno e Radiação, Taxa de Cura e Pontos de Vida extras por nível.}
 # Charisma
-{203}{}{Uma combinação de aparência e charme. Um alto Carisma é importante para personagens que desejam influenciar pessoas com palavras. Modifica: Reações de NPCs e preços de negociações.}
+{203}{}{Uma combinação de aparência e charme. Um alto Carisma é importante para quem quer influenciar pessoas com palavras. Modifica: reações dos NPCs e preços nas negociações.}
 # Intelligence
-{204}{}{Conhecimento, sabedoria e a capacidade de pensar rapidamente. Alta Inteligência é importante para qualquer personagem. Modifica: o número de pontos de perícias novos por nível, opções de diálogo e muitas outras perícias.}
+{204}{}{Conhecimento, sabedoria e raciocínio rápido. Alta Inteligência é importante para qualquer personagem. Modifica: pontos de perícia novos por nível, opções de diálogo e muitas perícias.}
 # Agility
-{205}{}{Coordenação e capacidade de se mover bem. Alta Agilidade é importante para qualquer personagem ativo. Modifica: Pontos de Ação, Classe de Armadura, Sequência e muitas outras perícias.}
+{205}{}{Coordenação e capacidade de se mover bem. Alta Agilidade é importante para qualquer personagem ativo. Modifica: Pontos de Ação, Classe de Armadura, Sequência e muitas perícias.}
 # Luck
-{206}{}{Destino. Karma. Uma Sorte extremamente alta ou baixa afetará o(a) personagem - de alguma forma. Eventos e situações serão alterados pela sorte (ou azar) do seu/sua personagem.}
+{206}{}{Destino. Karma. Uma Sorte extremamente alta ou baixa afetará você - de alguma forma. Eventos e situações vão mudar conforme a sua sorte (ou azar).}
 #
 # Derived/Non Derived stats
 #
 # Maximum Hit Points
-{207}{}{Quanto de dano seu/sua personagem pode receber antes de morrer. Se chegar a 0 HP ou menos, você estará morto.}
+{207}{}{Quanto dano você pode sofrer antes de morrer. Se chegar a 0 Pontos de Vida ou menos, você morre.}
 # Maximum Action Points
-{208}{}{O número de ações que o(a) personagem pode realizar durante um turno de combate.}
+{208}{}{O número de ações que você pode realizar em um turno de combate.}
 # Armor Class
-{209}{}{Modifica a chance de acertar esse/essa personagem.}
+{209}{}{Modifica a chance de acertarem você.}
 # Unarmed Damage
-{210}{}{A quantidade de dano bônus que seu/sua personagem causa em combate corpo a corpo.}
-{211}{}{A quantidade de dano bônus que seu/sua personagem causa em combate corpo a corpo.}
+{210}{}{O dano extra que você causa no combate corpo a corpo.}
+{211}{}{O dano extra que você causa no combate corpo a corpo.}
 # Carry Weight
-{212}{}{A quantidade máxima de equipamento que seu/sua personagem pode carregar, em libras.}
+{212}{}{O peso máximo de equipamento que você pode carregar, em libras.}
 # Sequence
-{213}{}{Determina quão rapidamente seu/sua personagem pode reagir em um turno de combate.}
+{213}{}{Determina quão cedo você pode agir em um turno de combate.}
 # Healing Rate
-{214}{}{No final de cada dia, seu/sua personagem cura 1 HP para cada ponto de Taxa de Cura. Quando você descansa, você cura a cada seis horas.}
+{214}{}{Ao fim de cada dia, você recupera 1 Ponto de Vida para cada ponto de Taxa de Cura. Ao descansar, você se cura a cada seis horas.}
 # Critical Chance
-{215}{}{A chance de causar um golpe crítico em combate é aumentada por esta quantidade.}
-{216}{}{Melhores Críticos}
-{217}{}{Começo do Dano}
-{218}{}{Começo do Dano por Laser}
-{219}{}{Começo do Dano por Fogo}
-{220}{}{Começo do Dano por Plasma}
-{221}{}{Começo do Dano por Eletricidade}
-{222}{}{Começo do Dano por PEM}
-{223}{}{Começo do Dano por Explosão}
+{215}{}{Aumenta nesta quantidade a chance de causar um golpe crítico em combate.}
+{216}{}{Críticos Melhores}
+{217}{}{Limiar de Dano}
+{218}{}{Limiar de Dano por Laser}
+{219}{}{Limiar de Dano por Fogo}
+{220}{}{Limiar de Dano por Plasma}
+{221}{}{Limiar de Dano por Eletricidade}
+{222}{}{Limiar de Dano por PEM}
+{223}{}{Limiar de Dano por Explosão}
 # Damage Resistance
-{224}{}{Qualquer dano recebido é reduzido por este valor. A Resistência ao Dano pode ser aumentada ao usar armaduras.}
+{224}{}{Todo dano recebido é reduzido por este valor. A Resistência ao Dano pode aumentar com o uso de armaduras.}
 {225}{}{Resistência ao Dano por Laser}
 {226}{}{Resistência ao Dano por Fogo}
 {227}{}{Resistência ao Dano por Plasma}
@@ -98,9 +98,9 @@
 {229}{}{Resistência ao Dano por PEM}
 {230}{}{Resistência ao Dano por Explosão}
 # Radiation Resistance
-{231}{}{A quantidade de radiação à qual você está exposto é reduzida por essa porcentagem. A Resistência à Radiação pode ser modificada pelo tipo de armadura usada e por químicos antirradiação.}
+{231}{}{A radiação que você recebe é reduzida por esta porcentagem. A Resistência à Radiação pode mudar com o tipo de armadura usada e com drogas antirradiação.}
 # Poison Resistance
-{232}{}{Reduz o dano de veneno por esta quantia.}
+{232}{}{Reduz o dano de veneno nesta quantidade.}
 {233}{}{Idade}
 {234}{}{Gênero}
 {235}{}{Pontos de Vida Atuais}
@@ -111,14 +111,14 @@
 #
 {301}{}{M. Ruim}
 {302}{}{Ruim}
-{303}{}{Pobre}
-{304}{}{Justo}
+{303}{}{Fraco}
+{304}{}{Comum}
 {305}{}{Médio}
 {306}{}{Bom}
 {307}{}{M. Bom}         # Abbreviated for character editor
 {308}{}{Ótimo}
-{309}{}{Exclnte}
-{310}{}{Heroico}
+{309}{}{Exímio}
+{310}{}{Épico}
 #
 #	 PC STAT NAMES
 #
@@ -131,15 +131,15 @@
 #	 PC STAT DESCRIPTIONS
 #
 # Unspent Skill Points
-{500}{}{Pontos ganhos ao subir de Nível. Podem ser usados para aumentar uma perícia em 1% ou uma perícia de identidade em 2%, por ponto gasto.}
+{500}{}{Pontos ganhos ao subir de Nível. Cada ponto gasto aumenta uma perícia em 1%, ou uma perícia principal em 2%.}
 # Level
-{501}{}{A competência geral do(a) personagem do(a) jogador(a). Uma medida da sua experiência e habilidades.}
+{501}{}{Sua competência geral. Uma medida da sua experiência e das suas habilidades.}
 # Experience
-{502}{}{Uma recompensa por completar tarefas específicas ou derrotar inimigos em combate. Mais pontos de experiência são necessários para atingir níveis mais altos.}
+{502}{}{Uma recompensa por cumprir tarefas ou derrotar inimigos em combate. É preciso cada vez mais experiência para alcançar níveis mais altos.}
 # Reputation
-{503}{}{O que o mundo sabe sobre suas ações e feitos. Isso modificará as reações dos NPCs (personagens não jogáveis).}
+{503}{}{O que o mundo sabe das suas ações e feitos. Isso muda as reações dos NPCs (personagens não jogáveis).}
 # Karma
-{504}{}{Os efeitos das ações que você tomou. Informações importantes serão exibidas.}
+{504}{}{Os efeitos das suas ações. Informações importantes serão exibidas.}
 
 #
 #  Experience-gain messages

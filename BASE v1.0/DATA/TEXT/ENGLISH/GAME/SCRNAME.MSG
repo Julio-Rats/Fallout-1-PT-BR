@@ -117,7 +117,7 @@
 {217}{}{Cama da Agatha}                                #  AgathBed
 {218}{}{Cama do Razlo}                                 #  RozBed
 {219}{}{Esposa do Razlo}                               #  Wife
-{220}{}{Penteadeira}                                   #  SDresser
+{220}{}{Cômoda}                                   #  SDresser
 {221}{}{Tapete}                                        #  ShadyRug
 {222}{}{Estante de Livros}                             #  SBokcase
 {223}{}{Jarro de Frutas}                               #  MuteJar
@@ -161,7 +161,7 @@
 {261}{}{Escada}                                        #  NDwn2Up2
 {262}{}{Guarda do Portão}                              #  GateDemo
 {263}{}{Guarda do Racionamento d'Água}                 #  WtrGrd
-{264}{}{Bacia Hidrográfica}                            #  WatrShed
+{264}{}{Casa das Águas}                            #  WatrShed
 {265}{}{Bueiro}                                  #  NWUp2Dn1
 {266}{}{Bueiro}                                  #  NWUp2Dn2
 {267}{}{Bueiro}                                  #  NWUp2Dn3
@@ -380,7 +380,7 @@
 {480}{}{Refrigerador}                                  # demodoor
 {481}{}{Escriba da Irmandade}                          # SCRIBEC
 {482}{}{Jason}                                         # JASON
-{483}{}{Facínora}                                      # THUG
+{483}{}{Capanga}                                      # THUG
 {484}{}{Lasher}                                        # lasher
 {485}{}{Vinnie}                                        # Vinnie
 {486}{}{Victor}                                        # Victor
@@ -407,7 +407,7 @@
 {507}{}{Picador de Gelo}                             # Icepick
 {508}{}{Skizzer}                                       # Skizzer
 {509}{}{Cidadão de Scrapheap}                      # Pez
-{510}{}{Rocha}                                         # Rock
+{510}{}{Pedra}                                         # Rock
 {511}{}{Lex}                                           # Lex.int
 {512}{}{Rayze}                                         # Rayze.int
 {513}{}{Skippy}                                        # Skippy.int
@@ -732,7 +732,7 @@
 {832}{}{Terminal de Computador}                        # term7.int
 {833}{}{Terminal de Computador}                        # term8.int
 {834}{}{Armário}                                       # Lccker.int
-{835}{}{Mantis}                                        # Mantis.int
+{835}{}{Louva-a-deus}                                        # Mantis.int
 {836}{}{Mesa de Trabalho}                              # WkTbl.int
 {837}{}{Cientista Louco}                               # MadBrot.int
 {838}{}{Prisioneira}                             # Women.int
@@ -861,7 +861,7 @@
 {961}{}{Holodisco com os Dados da Vault}               # ValtDisk.int
 {962}{}{Sra. Staple}                                   # Staple.int
 {963}{}{Luz do Alarme}                                 # Klaxon.int
-{964}{}{Alternar Interruptor}                      # Toggle.int
+{964}{}{Interruptor}                      # Toggle.int
 {965}{}{Cavaleiro Paul}                                # Paul.int
 {966}{}{Leon}                                          # HtwrLeon.int
 {967}{}{Chão}                                         # VPlasTrap.int
@@ -943,7 +943,7 @@
 {1043}{}{Rato-toupeira}                                # MoleRat2.int
 {1044}{}{Ancião da Irmandade}                           # BroEld.int
 {1045}{}{Ghoul}                                        # RanGhoul.int
-{1046}{}{Baú de Gelo}                                  # IceChest.int
+{1046}{}{Caixa Térmica}                                  # IceChest.int
 {1047}{}{Holodisco}                                    # LtCodes.int
 {1048}{}{Campo de Força}                               # PrisFeld.int
 {1049}{}{Campo de Força}                               # PsyField.int

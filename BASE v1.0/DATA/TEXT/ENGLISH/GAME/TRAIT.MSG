@@ -6,36 +6,36 @@
 #
 {100}{}{Metabolismo Rápido}
 {101}{}{Brutamonte}
-{102}{}{Estatura Pequena}
+{102}{}{Porte Pequeno}
 {103}{}{Mão Única}
-{104}{}{Destreza}
+{104}{}{Precisão}
 {105}{}{Kamikaze}
 {106}{}{Mão Pesada}
 {107}{}{Tiro Rápido}
-{108}{}{Bag. Sangrenta}
+{108}{}{Banho de Sangue}
 {109}{}{Azarado}
-{110}{}{Boa Natureza}
-{111}{}{Dep. a Químicos}
-{112}{}{Res. a Químicos}
+{110}{}{Boa Índole}
+{111}{}{Dep. de Drogas}
+{112}{}{Res. a Drogas}
 {113}{}{Pessoa Noturna}
 {114}{}{Hábil}
 {115}{}{Dotado}
 #
 #   TRAIT DESCRIPTIONS
 #
-{200}{}{Sua taxa metabólica é o dobro da normal. Isso significa que você é muito menos resistente à radiação e veneno, mas seu corpo se cura mais rápido.}
-{201}{}{Um pouco mais devagar, mas um pouco maior. Você pode não acertar com tanta frequência, mas eles sentirão quando você acertar! Seus pontos de ação totais são reduzidos, mas sua Força aumenta.}
-{202}{}{Você não é tão grande quanto os outros moradores da Vault, mas isso nunca te impediu. Você não pode carregar tanto, mas é mais ágil.}
-{203}{}{Uma de suas mãos é muito dominante. Você se destaca com armas de uma mão, mas armas de duas mãos causam problemas.}
-{204}{}{Seus ataques demonstram muita finesse. Você não causa tanto dano, mas causa mais acertos críticos.}
-{205}{}{Ignorando qualquer ameaça, você consegue agir muito mais rápido em uma rodada. Isso reduz sua classe de armadura para apenas o que está usando, mas você faz sequências mais rápidas em combate.}
-{206}{}{Você bate mais forte, não melhor. Seus ataques são muito brutais, mas sem finesse. Você raramente causa um bom crítico, mas sempre causa mais dano no combate corpo a corpo.}
-{207}{}{Você não tem tempo para mirar em um ataque direcionado, pois ataca mais rápido do que pessoas normais. Usar uma arma custa um ponto de ação a menos.}
-{208}{}{(Bagunça Sangrenta) Por alguma estranha reviravolta do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior forma de uma pessoa morrer.}
-{209}{}{A parte boa é que todos ao seu redor têm mais falhas críticas no combate, a parte ruim é que você também tem!}
-{210}{}{Você estudou habilidades menos combativas enquanto crescia. Perícias de combate começam em níveis mais baixos, mas Primeiros Socorros, Medicina, Discurso e Negociação são substancialmente melhorados.}
-{211}{}{(Dependência a Químicos) Você sente mais facilmente a necessidade de químicos. Sua chance de viciar em químicos é o dobro do normal, mas você se recupera mais rapidamente dos efeitos negativos deles.}
-{212}{}{(Resistência a Químicos) Químicos só te afetam metade do tempo normal, mas sua chance de ficar viciado é também apenas 50% do normal.}
-{213}{}{Como uma pessoa noturna, você fica mais acordado quando o sol se põe. Sua Inteligência e Percepção são melhoradas à noite, mas diminuídas durante o dia.}
-{214}{}{Como você dedicou mais tempo ao aprimoramento das suas habilidades, você começa com níveis melhores de perícias. Porém, você ganhará um benefício a cada quatro níveis em vez de um a cada três níveis.}
-{215}{}{Você tem mais habilidades inatas do que a maioria. Suas estatísticas básicas são +1 em cada uma, mas você perde -10% em todas as perícias no início e recebe 5 pontos de perícia a menos por nível.}
+{200}{}{Seu metabolismo é duas vezes mais rápido. Por isso, você resiste muito menos à radiação e ao veneno, mas seu corpo se cura mais rápido.}
+{201}{}{Um pouco mais lento, mas um pouco maior. Você pode não acertar tanto, mas eles vão sentir quando acertar! Você tem menos pontos de ação, mas sua Força é maior.}
+{202}{}{Você não é tão grande quanto os outros moradores da Vault, mas isso nunca atrapalhou. Você não carrega tanto, mas é mais ágil.}
+{203}{}{Uma das suas mãos é muito dominante. Você se destaca com armas de uma mão, mas tem problemas com as de duas mãos.}
+{204}{}{Seus ataques mostram muita precisão. Você não causa tanto dano, mas causa mais golpes críticos.}
+{205}{}{Ignorando qualquer ameaça, você age muito mais rápido no turno. Sua classe de armadura cai para só a do que está usando, mas sua Sequência em combate fica bem maior.}
+{206}{}{Você bate mais forte, não melhor. Seus ataques são brutais, mas sem precisão. Você raramente causa um bom crítico, mas sempre causa mais dano corpo a corpo.}
+{207}{}{Você não tem tempo de mirar em um ponto exato, pois ataca mais rápido que as pessoas normais. Usar uma arma custa um ponto de ação a menos.}
+{208}{}{(Banho de Sangue) Por alguma ironia do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior forma de alguém morrer.}
+{209}{}{A parte boa é que todos ao seu redor têm mais falhas críticas em combate. A parte ruim é que você também!}
+{210}{}{Enquanto crescia, você estudou perícias menos combativas. Suas perícias de combate começam mais baixas, mas Primeiros Socorros, Medicina, Lábia e Negociação são bem melhores.}
+{211}{}{(Dependência de Drogas) Você se vicia com mais facilidade. Sua chance de se viciar em drogas é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
+{212}{}{(Resistência a Drogas) As drogas só afetam você por metade do tempo, mas sua chance de se viciar também é só 50% do normal.}
+{213}{}{Como pessoa noturna, você fica mais alerta quando o sol se põe. Sua Inteligência e sua Percepção melhoram à noite, mas pioram de dia.}
+{214}{}{Como você passou mais tempo treinando suas perícias, começa com níveis melhores nelas. Em troca, você ganha um benefício a cada quatro níveis, em vez de a cada três.}
+{215}{}{Você tem mais talentos inatos que a maioria, mas treinou menos. Cada estatística básica ganha +1, mas você perde 10% em todas as perícias no início e recebe 5 pontos de perícia a menos por nível.}

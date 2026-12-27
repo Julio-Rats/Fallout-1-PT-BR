@@ -62,7 +62,7 @@
 {1006}{}{Apocalipse}
 {1007}{}{Necropolis}
 {1008}{}{Set}
-{1009}{}{Bacia}
+{1009}{}{Casa}
 {1010}{}{Salao}
 
 {1100}{}{Somos nós.}

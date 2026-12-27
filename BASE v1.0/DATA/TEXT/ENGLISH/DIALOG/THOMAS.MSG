@@ -20,7 +20,7 @@
 {117}{}{Tá, vamos deixar outro moleque tentar a sorte com o vovô.}
 {118}{}{Vamos ver se você aprendeu com o exemplo anterior.}
 {119}{}{Nada mau, esse último golpe quase me pegou.}
-{120}{}{Tem certeza de que quer ser Iniciado Escriba?}
+{120}{}{Tem certeza de que quer ser Escriba Iniciado?}
 {121}{}{Seria uma pena desperdiçar esse talento.}
 {122}{}{Vamos deixar você na reserva. Tá?}
 {123}{}{Só estou brincando com você.}

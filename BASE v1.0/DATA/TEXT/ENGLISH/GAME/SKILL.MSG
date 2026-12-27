@@ -18,31 +18,31 @@
 {111}{}{Armadilhas}
 {112}{}{Ciência}
 {113}{}{Reparo}
-{114}{}{Discurso}
+{114}{}{Lábia}
 {115}{}{Negociação}
 {116}{}{Jogatina}
-{117}{}{Homem ao Ar Livre}
+{117}{}{Sobrevivência}
 #
 #   SKILL DESCRIPTIONS
 #
-{200}{}{O uso, cuidado e conhecimento geral sobre armas de fogo pequenas. Pistolas, SMGs e rifles.}
-{201}{}{A operação e manutenção de armas realmente grandes. Miniguns, Lançadores de Foguetes, Lança-chamas e similares.}
-{202}{}{O cuidado e operação de armas baseadas em energia. Como armar e operar armas que utilizam tecnologia laser ou plasma.}
-{203}{}{Uma combinação de artes marciais, boxe e outras artes marciais corpo a corpo. Combate com mãos e pés.}
-{204}{}{Uso de armas a curta distância no combate corpo a corpo, ou uso de armas brancas. Facas, marretas, lanças, bastões e assim por diante.}
-{205}{}{A habilidade com armas de longo alcance impulsionadas por músculos. Facas, lanças e granadas.}
-{206}{}{Habilidade geral de cura. Usado para curar pequenos cortes, arranhões e outros problemas menores. Em termos de jogo, o uso de primeiros socorros pode curar mais pontos de vida ao longo do tempo do que apenas o descanso.}
-{207}{}{A cura de ferimentos graves e membros comprometidos. Sem esta habilidade, levará um período muito mais longo para restaurar membros comprometidos ao uso.}
-{208}{}{Movimento silencioso e a habilidade de permanecer despercebido. Se bem-sucedido, você será muito mais difícil de localizar. Você não pode correr e se esconder ao mesmo tempo.}
-{209}{}{A habilidade de abrir fechaduras sem a chave apropriada. O uso de gazuas ou gazuas eletrônicas aumentará muito essa habilidade.}
-{210}{}{A habilidade de fazer as coisas dos outros se tornarem suas. Pode ser usada para roubar de pessoas ou lugares.}
-{211}{}{Encontrar e remover armadilhas. Também a colocação de explosivos para fins de demolição.}
-{212}{}{Abrange uma variedade de habilidades de alta tecnologia, como computadores, biologia, física e geologia.}
-{213}{}{A aplicação prática da habilidade de Ciência. O conserto de equipamentos, máquinas e eletrônicos quebrados.}
-{214}{}{A habilidade de se comunicar de maneira prática e eficiente. A habilidade de convencer os outros de que sua posição está correta. A capacidade de mentir e não ser pego.}
-{215}{}{Negociação e tarefas relacionadas ao comércio. A habilidade de conseguir melhores preços para os itens que você vende e preços mais baixos para os itens que você compra.}
-{216}{}{O conhecimento e as habilidades práticas relacionadas ao jogo. A habilidade com cartas, dados e outros jogos.}
-{217}{}{Conhecimento prático sobre a vida ao ar livre e a capacidade de viver da terra. O conhecimento sobre plantas e animais.}
+{200}{}{Uso, cuidado e conhecimento geral de armas de fogo pequenas. Pistolas, SMGs e rifles.}
+{201}{}{Operação e manutenção de armas realmente grandes. Miniguns, Lançadores de Foguetes, Lança-chamas e similares.}
+{202}{}{O cuidado e o uso de armas de energia. Como armar e operar armas com tecnologia laser ou plasma.}
+{203}{}{Uma combinação de artes marciais, boxe e outras lutas corpo a corpo. Combate com as mãos e os pés.}
+{204}{}{O uso de armas brancas no combate corpo a corpo. Facas, marretas, lanças, bastões e assim por diante.}
+{205}{}{Perícia com armas lançadas com a força dos músculos. Facas de arremesso, lanças e granadas.}
+{206}{}{Perícia geral de cura. Serve para curar pequenos cortes, arranhões e outros males menores. No jogo, os primeiros socorros podem curar mais pontos de vida ao longo do tempo do que só descansar.}
+{207}{}{A cura de ferimentos graves e membros incapacitados. Sem esta perícia, um membro incapacitado leva muito mais tempo para se recuperar.}
+{208}{}{Mover-se em silêncio e passar despercebido. Se der certo, será muito mais difícil localizar você. Não dá para correr e se esconder ao mesmo tempo.}
+{209}{}{A perícia de abrir fechaduras sem a chave certa. O uso de gazuas ou gazuas eletrônicas melhora muito esta perícia.}
+{210}{}{A capacidade de tornar suas as coisas dos outros. Pode ser usada para roubar de pessoas ou lugares.}
+{211}{}{Encontrar e remover armadilhas. Também a colocação de explosivos para demolição.}
+{212}{}{Abrange várias perícias de alta tecnologia, como computação, biologia, física e geologia.}
+{213}{}{A aplicação prática da perícia Ciência. O conserto de equipamentos, máquinas e eletrônicos quebrados.}
+{214}{}{A capacidade de se comunicar de maneira prática e eficiente. A arte de convencer os outros de que você tem razão. A capacidade de mentir sem ser pego.}
+{215}{}{Comércio e tarefas relacionadas. A capacidade de conseguir preços melhores pelo que você vende e mais baixos pelo que você compra.}
+{216}{}{O conhecimento e a prática em apostas. A perícia com cartas, dados e outros jogos.}
+{217}{}{Conhecimento prático da vida ao ar livre e a capacidade de viver da terra. O conhecimento de plantas e animais.}
 #
 #   SKILL ATTRIBUTES
 #
@@ -72,29 +72,29 @@
 {500}{}{Você cura %d pontos de vida.}
 {501}{}{Você já parece saudável.}
 {502}{}{%s já parece saudável.}
-{503}{}{Você falha em fazer qualquer cura.}
-{505}{}{Você ganha %d XP por aprimorar suas habilidades.}
-{510}{}{\nskill_use: habilidade inválida usada.}
+{503}{}{Você não consegue curar nada.}
+{505}{}{Você ganha %d XP por aprimorar suas perícias.}
+{510}{}{\nskill_use: perícia inválida usada.}
 {512}{}{Você não pode curar os mortos.}
 {513}{}{Deixe os mortos descansarem em paz.}
 {514}{}{Está morto, supere.}
-{520}{}{Você cura seu/sua %s.}
-{521}{}{Você cura o %s.}
-{525}{}{Você falha em curar seu/sua %s.}
-{526}{}{Você falha em curar o %s.}
+{520}{}{Você cura: %s.}
+{521}{}{Você cura: %s.}
+{525}{}{Você não curou: %s.}
+{526}{}{Você não curou: %s.}
 {530}{}{olho danificado}    # Lines 530-534 are the endings to lines 525 & 526.
 {531}{}{braço esquerdo incapacitado}
 {532}{}{braço direito incapacitado}
 {533}{}{perna direita incapacitada}
 {534}{}{perna esquerda incapacitada}
-{550}{}{Você falha em abrir a tranca.}
-{551}{}{Você falha em achar quaisquer armadilhas.}
-{552}{}{Você falha em aprender qualquer coisa.}
+{550}{}{Você não abriu a tranca.}
+{551}{}{Você não acha nenhuma armadilha.}
+{552}{}{Você não consegue aprender nada.}
 {553}{}{Você não pode reparar isso.}
-{570}{}{Você é pego roubando o %s.}
-{571}{}{Você rouba o %s.}
-{572}{}{Você é pego plantando a %s.}
-{573}{}{Você planta a %s.}
-{590}{}{Você sobrecarregou seu/sua personagem com essa habilidade. Espere um pouco.}
+{570}{}{Pegaram você roubando: %s.}
+{571}{}{Você rouba: %s.}
+{572}{}{Pegaram você colocando: %s.}
+{573}{}{Você coloca: %s.}
+{590}{}{Você já abusou dessa perícia. Espere um pouco.}
 {591}{}{Você está muito cansado.}
 {592}{}{O esforço poderia matar você.}

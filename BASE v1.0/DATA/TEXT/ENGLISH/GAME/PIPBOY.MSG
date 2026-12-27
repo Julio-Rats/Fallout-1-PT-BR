@@ -147,7 +147,7 @@
 {740}{}{Saqueadores}
 #
 {750}{}{Necrópolis}
-{751}{}{Destruir os Supermutantes na Bacia Hidrográfica.}
+{751}{}{Destruir os Supermutantes na Casa das Águas.}
 {752}{}{Consertar a bomba d'água de Necrópolis.}
 #
 {760}{}{Hub}
@@ -187,7 +187,7 @@
 {1000}{}{Data do Registro: 21 de março de 2075}
 {1001}{}{O Major Barnett ordenou experimentos com o lote}
 {1002}{}{10-011 do vírus de pan-imunidade, o qual foi renomeado}
-{1003}{}{VEF, Vírus Evolucionário Forçado. Sua principal}
+{1003}{}{VEF, Vírus de Evolução Forçada. Sua principal}
 {1004}{}{preocupação é com os efeitos colaterais da estrutura}
 {1005}{}{de hélice quádrupla, e não com seu efeito principal de}
 {1006}{}{estabilidade replicativa. Ele acredita que a nova}
@@ -235,7 +235,7 @@
 {1045}{}{infecção. Foi notado um aumento da atividade elétrica}
 {1046}{}{no cérebro em 3,2 segundos (em média) após a injeção.}
 {1047}{}{Novamente, o aumento típico de tamanho foi notado.}
-{1048}{}{Contudo, maior agressividade e pose (especialmente}
+{1048}{}{Contudo, mais agressividade e exibição (especialmente}
 {1049}{}{entre os machos) também foram notadas. O sacrifício e}
 {1050}{}{a perfusão renderam tecido cerebral que apresentava}
 {1051}{}{maior conexão dendrítica, especialmente no sistema}
@@ -326,8 +326,8 @@
 {3026}{}{foi fatiado em pedaços antes que ele soubesse o que}
 {3027}{}{tinha acontecido. Nós nunca tínhamos visto armas que}
 {3028}{}{pudessem atravessar as Power Armors assim. Homens}
-{3029}{}{começaram a cair à direita e à esquerda, e aqueles que}
-{3030}{}{ainda estavam vivos se perderam. Eu tentei reagrupar,}
+{3029}{}{começaram a cair por todos os lados, e aqueles que}
+{3030}{}{ainda viviam entraram em pânico. Tentei reagrupar,}
 {3031}{}{mas só Soto e Camarillo conseguiram voltar aqui para o}
 {3032}{}{primeiro nível comigo.}
 {3033}{}{**END-PAR**}
@@ -511,7 +511,7 @@
 {6077}{}{   Conteúdo Sulfúrico:          ,02%}
 {6078}{}{   Vírus que Muda de Fase:  Limpo}
 {6079}{}{   Vírus Gama Ciclotrônico:   Limpo}
-{6080}{}{   Vírus Evolucionário Forçado II:  Overdose severa}
+{6080}{}{   Vírus de Evolução Forçada II:  Overdose severa}
 {6081}{}{**END-PAR**}
 # -
 {6082}{}{• Hipóteses}
@@ -574,7 +574,7 @@
 {7010}{}{pensamento que vinha na minha cabeça era de que eu nunca}
 {7011}{}{veria meu pai novamente. Ele sabia que, se ficasse para trás,}
 {7012}{}{morreria. E, mesmo assim, ele ficou. Ele respeitava a}
-{7013}{}{bandeira, o CIC e o distintivo que usava.}
+{7013}{}{bandeira, o comandante-chefe e o distintivo que usava.}
 {7014}{}{**END-PAR**}
 # -
 {7015}{}{Que idiota.}
@@ -954,7 +954,7 @@
 {12080}{}{Eu comecei a me modificar para ficar mais agradável à}
 {12081}{}{Unidade, injetando pequenas doses do vírus em meu}
 {12082}{}{corpo. O lodo nos tanques é um vírus feito pelo homem}
-{12083}{}{e é chamado de Vírus Evolucionário Forçado. Esta}
+{12083}{}{e é chamado de Vírus de Evolução Forçada. Esta}
 {12084}{}{informação foi adquirida através do meu neurolink}
 {12085}{}{recém-criado com o computador da base.}
 {12086}{}{**END-PAR**}
@@ -1150,7 +1150,7 @@
 {14018}{}{conhecimento destas descobertas e, no interesse da}
 {14019}{}{segurança nacional, transferiu uma equipe para o local}
 {14020}{}{para assegurar e supervisionar o projeto, o qual foi}
-{14021}{}{agora apelidado de projeto VEF (Vírus Evolucionário Forçado).}
+{14021}{}{agora apelidado de projeto VEF (Vírus de Evolução Forçada).}
 {14022}{}{**END-PAR**}
 #
 {14023}{}{2077. O VEF está quase concluído. Os testes em animais}
@@ -1175,7 +1175,7 @@
 {15002}{}{passiva tanto para distúrbios militares quanto civis.}
 {15003}{}{O Pacote de MicroFusão TX-28 montado nas costas gera}
 {15004}{}{60.000 Watts para alimentar os sistemas hidráulicos}
-{15005}{}{HiFlo embutidos na estrutura do traje. Feita do mais}
+{15005}{}{HiFlo embutidos na estrutura do traje. Feito do mais}
 {15006}{}{recente composto polilaminado, o casco da T-51b é leve}
 {15007}{}{e capaz de absorver mais de 2.500 Joules de}
 {15008}{}{impacto cinético. O revestimento ablativo de prata}
@@ -1294,7 +1294,7 @@
 {17046}{}{futuros moradores da Vault mais seguros, com a}
 {17047}{}{certeza de que até mesmo no caso de um grande}
 {17048}{}{terremoto, os computadores reguladores da Vault}
-{17049}{}{continuariam a funcionar. Visitas recentes ao}
+{17049}{}{continuariam a funcionar. Visitas recentes à}
 {17050}{}{recém-construída Vault fizeram com que muitos}
 {17051}{}{potenciais moradores da Vault saíssem com uma nova}
 {17052}{}{admiração pelas melhorias feitas a esta já}
