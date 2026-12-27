@@ -665,6 +665,10 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Flamer / Flamethrower | Lança-chamas | T | `PRO_ITEM`, `PROTO`, HUBJAKE |
 | Assault Rifle | Rifle de Assalto | T | `PRO_ITEM` |
 | Red Ryder BB Gun / BBs | Espingarda de Chumbinho Red Ryder / Chumbinhos | T | `PRO_ITEM` |
+| Micro Fusion Cell | Célula de Microfusão | T | `PRO_ITEM`; "microfusão" sempre junto |
+| Shotgun Shells | Cartuchos de Espingarda | T | `PRO_ITEM`; não usar "cápsulas" |
+| JHP / FMJ (descrição) | ponta oca encamisada / totalmente encamisada | T | `PRO_ITEM`, MICHAEL |
+| magazine (de arma) | pente | T | `PRO_ITEM` |
 | Doctor's Bag | Maleta Médica | T | `PRO_ITEM`, `PROTO`, KILLIAN |
 | Red / Blue / Yellow Pass Key | Chave Vermelha / Azul / Amarela | T | `PRO_ITEM` |
 | Key Ring | Molho de Chaves | T | `PRO_ITEM` |
