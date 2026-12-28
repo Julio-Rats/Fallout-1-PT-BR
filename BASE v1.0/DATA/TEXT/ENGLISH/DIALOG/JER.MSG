@@ -105,7 +105,7 @@
 {184}{}{Eu gostaria de fazer mais algumas outras perguntas.}
 {185}{}{Você não reconheceria um humano de linhagem pura
  nem que ele estivesse bem na sua frente. Idiota.}
-{186}{}{Você não reconheceria um humano de linhagem pura
+{186}{}{Você não reconheceria uma humana de linhagem pura
  nem que ela estivesse bem na sua frente. Idiota.}
 {187}{}{Você age de um jeito muito estranho. Não
  acredito que seja quem diz ser. Guardas!}

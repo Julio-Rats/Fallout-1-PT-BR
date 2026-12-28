@@ -26,7 +26,7 @@
 {121}{}{Na verdade, acho que vou ficar.}
 {122}{}{Quem é Victor?}
 {123}{}{Certo, estou de saída.}
-{124}{}{Certo. O funeral é seu.}
+{124}{}{Certo. O azar é seu.}
 {125}{}{O Victor está bem ali. É o pior de todos nós. Gosta
  de torturar as iguanas que pega. Pra falar a verdade,
  eu não gosto muito dele, mas ele é um dos nossos.}
@@ -75,7 +75,7 @@
 {151}{}{Estou bem, valeu.}
 {152}{}{Já estive melhor.}
 {153}{}{Tudo certo. E você?}
-{154}{}{Que pena ouvir isso! Talvez você devesse alugar um quarto e dormir um pouco. Fale
+{154}{}{Que pena! Talvez você devesse alugar um quarto e dormir um pouco. Fale
  com a Marcelles. Ah, e tome, posso preparar alguma coisa pra você comer, se quiser.}
 {155}{}{Seria ótimo, valeu.}
 {156}{}{Não, valeu, mas a gente se vê por aí.}

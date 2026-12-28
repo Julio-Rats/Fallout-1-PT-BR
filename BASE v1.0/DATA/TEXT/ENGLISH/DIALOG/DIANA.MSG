@@ -25,5 +25,5 @@
 {117}{}{Estou procurando uma mulher chamada Tandi. Você a viu?}
 {118}{}{Você pode consertar o meu equipamento?}
 {119}{}{Estou ocupada agora. Por favor, vá para outro lugar.}
-{120}{}{É você a nova amizade de Garl, não é? O que quer?}
+{120}{}{Você é a nova amizade de Garl, não é? O que quer?}
 {121}{}{Hmm. O seu equipamento parece funcionar. Tenho tarefas mais importantes.}

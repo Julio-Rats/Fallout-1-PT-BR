@@ -55,7 +55,7 @@
 {137}{}{Um dos seus seguidores me contou.}
 {138}{}{Eu sei.}
 {139}{}{Odeio quando eles fazem isso. Vou ter que fazer aquele
- linguarudo pagar pelos seus crimes. Depois de acabar com você.}
+ linguarudo pagar pelos crimes dele. Depois de acabar com você.}
 {140}{}{Hmmm. Pois bem. O que você oferece pela libertação dela?}
 {141}{}{Represento uma ameaça que você nem entende. Quer
  mesmo correr o risco de provocar a nossa ira?}
@@ -120,7 +120,7 @@
 {182}{}{Sim.}
 {183}{}{Não.}
 {184}{}{Então é melhor ir embora. Eu não voltaria.}
-{185}{}{Já me cansei destas mulheres. Mate-as.}
+{185}{}{Já me cansei destas mulheres. Matem todas.}
 {186}{}{Não!}
 {187}{}{Tá.}
 {188}{}{Você provou o que eu disse. Só os Saqueadores têm

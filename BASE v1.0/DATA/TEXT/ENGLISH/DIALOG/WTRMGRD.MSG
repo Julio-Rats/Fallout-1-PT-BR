@@ -9,10 +9,10 @@
 {107}{}{Você tem alguns segundos para sair ou levar tiro.}
 {108}{}{Não ouviu? Saia agora!}
 {109}{}{É isso.}
-{110}{}{Vai ter que aprender do jeito difícil.}
+{110}{}{Vai ter que aprender na marra.}
 {111}{}{Você não escuta mesmo.}
-{112}{}{Ensine uma lição a ele.}
-{113}{}{Ensine uma lição a ela.}
+{112}{}{Dê uma lição nele.}
+{113}{}{Dê uma lição nela.}
 {114}{}{Quem não é mercador não pode se aproximar da torre de água nem das bombas.}
 {115}{}{É melhor sair.}
 {116}{}{Não confiamos em ninguém, e não vamos começar com você.}

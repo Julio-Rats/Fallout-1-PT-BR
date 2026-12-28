@@ -134,7 +134,7 @@
 {227}{}{Foi o Deathclaw. Eu o vi devorar uma caravana inteira.}
 {228}{}{Esqueci.}
 {229}{}{Mutantes destruíram as nossas caravanas? Isso é quase tão bom quanto aquela do Deathclaw.}
-{230}{}{Não estou brincando. Encontrei o Deathclaw e o matei. Mas também achei este holodisco no corpo daquelas criaturas supermutantes.}
+{230}{}{Não estou brincando. Encontrei o Deathclaw e o matei. Mas também achei este holodisco no corpo de uma daquelas criaturas supermutantes.}
 {231}{}{Bom, veja este holodisco. Peguei de um dos mutantes que fazem os ataques.}
 {232}{}{É a verdade, eu estava lá. Vou trazer provas.}
 {233}{}{Tenho que ir.}

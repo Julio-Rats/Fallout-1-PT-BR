@@ -75,13 +75,13 @@
 {166}{}{Mas...}
 {167}{Cab_30}{Tudo certo, então vou deixar você entrar. Mas só depois vou explicar o que
  está acontecendo. Tá bom? Vou estar na sala da guarda. Você pode sair por conta
- própria, mas sou eu que tenho que abrir para você entrar de volta. Ah, e o
+ própria, mas sou eu que tenho que abrir para você entrar de novo. Ah, e o
  Ancião-Mor quer falar com você na sala de guerra. Fica no terceiro andar.}
 {168}{Cab_31}{Não precisa mentir. É só voltar quando tiver alguma coisa.}
 {169}{Cab_32}{Bom, me avise quando conseguir.}
-{170}{Cab_33g}{Olá! Quer entrar de volta?}
-{171}{Cab_33b}{Você vai entrar de volta?}
-{172}{Cab_33n}{Quer entrar de volta?}
+{170}{Cab_33g}{Olá! Quer entrar de novo?}
+{171}{Cab_33b}{Você vai entrar de novo?}
+{172}{Cab_33n}{Quer entrar de novo?}
 {173}{}{Sim, por favor.}
 {174}{}{Se você abrir o portão...}
 {175}{Cab_34g}{Ótimo! A gente se vê, né?}

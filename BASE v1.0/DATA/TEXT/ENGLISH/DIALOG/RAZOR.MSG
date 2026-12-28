@@ -109,7 +109,7 @@
 {208}{}{Vou falar com o Zimmerman e entregar a ele este holodisco, vai ficar tudo bem.}
 {209}{}{Quer saber? Vou matar você.}
 {210}{}{A... Quê?}
-{211}{}{Vá em frente. O funeral é seu. Sem aquelas armas, não temos com que nos garantir.}
+{211}{}{Vá em frente. O azar é seu. Sem aquelas armas, não temos com que nos garantir.}
 {212}{}{Vá embora!}
 {213}{}{A sua presença não é bem-vinda aqui.}
 {214}{}{Suma daqui.}

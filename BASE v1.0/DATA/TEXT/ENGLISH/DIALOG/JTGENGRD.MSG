@@ -24,7 +24,7 @@
  você não terá problemas com os guardas. Desobedeça à lei, e
  devolveremos você à terra devastada sem lei... vivo ou morto.}
 {119}{}{Claro, já que você pediu com jeitinho.}
-{120}{}{Enfie essas leis!}
+{120}{}{Enfie essas leis você sabe onde!}
 {121}{}{Bom, ahn, por mim tudo bem. Mas é melhor tomar cuidado.}
 {122}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, a não
  ser em legítima defesa. Se você começar uma briga, a culpa

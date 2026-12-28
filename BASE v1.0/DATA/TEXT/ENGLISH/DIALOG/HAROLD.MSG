@@ -171,8 +171,8 @@ Posso fazer alguma coisa por você?}
 {227}{}{Não}
 {228}{hrold43a}{A coisa toda? Bom...}
 {229}{HROLD44}{
-Oh, bom, obrigado. Espero que não tenha sido muito esforço. [tosse]}
-{230}{HROLD45}{Oh, aquela coisa. Amigo, aquilo é um pesadelo só. Por que diabos você está perguntando disso?}
+Ah, bom, obrigado. Espero que não tenha sido muito esforço. [tosse]}
+{230}{HROLD45}{Ah, aquela coisa. Amigo, aquilo é um pesadelo só. Por que diabos você está perguntando disso?}
 {231}{}{Vou matá-lo.}
 {232}{}{Se ele me alcançar, quero saber o que fazer.}
 {233}{HROLD47}{Tá. Bom, ele é tipo um homem enorme, é isso que ele é. Tem espinhos e garras que cortam a armadura mais pesada. Mas não se engane com o tamanho, ele é rápido.}

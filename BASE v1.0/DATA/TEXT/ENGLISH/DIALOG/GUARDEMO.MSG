@@ -20,7 +20,7 @@
 {114}{}{Desobedeça à lei, e devolveremos você à
  terra devastada sem lei... vivo ou morto.}
 {115}{}{Claro, já que você pediu com jeitinho.}
-{116}{}{Enfie essas leis!}
+{116}{}{Enfie essas leis você sabe onde!}
 {117}{}{Bom, ahn, por mim tudo bem. Mas é melhor tomar cuidado.}
 {118}{}{Então tá. Heh.}
 {119}{}{Que bom que perguntou. Nenhuma arma pode ser sacada, a não

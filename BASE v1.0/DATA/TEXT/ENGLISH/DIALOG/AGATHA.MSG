@@ -60,7 +60,7 @@
 {140}{}{Então eu quero uma história.}
 {141}{}{Que bom que você está melhor.}
 {142}{}{Obrigado(a). Adeus.}
-{143}{}{Você lembra mesmo o meu bebê. Aliás, quando
+{143}{}{Você lembra mesmo o meu bebê. Para ser exata, quando
  ela tinha só alguns meses de idade.}
 {144}{}{Obrigada. Dharma sempre dizia que o fazendeiro que planta
  gentileza caminha tranquilo quando a estação termina.}

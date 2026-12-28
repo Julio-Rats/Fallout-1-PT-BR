@@ -89,11 +89,11 @@
 {166}{Kill24}{Ora, olá! O que posso fazer por você hoje?}
 {167}{Kill26}{Você de novo. O que quer agora?}
 {168}{Kill27}{A não ser que vá pagar por isso, é melhor pôr de volta no lugar.}
-{169}{Kill28}{Você não é muito inteligente, não é? Rapazes...}
+{169}{Kill28}{Você não é muito inteligente, hein? Rapazes...}
 {170}{Kill29}{Está na cara que a sua mãe não lhe ensinou bons modos. Será que eu vou ter que ensinar?}
 {171}{Kill30}{Bom, parabéns. Você acaba de ganhar
  uma noite na cela. Rapazes...}
-{172}{Kill31}{Mas que diabos do Tio Sam você pensa que está fazendo aqui?}
+{172}{Kill31}{Mas que raios você pensa que está fazendo aqui?}
 {173}{}{Ahn... eu me perdi?}
 {174}{}{Ah, esta é a sua casa?}
 {175}{}{Bom... eu arrombei a porta.}

@@ -123,7 +123,7 @@
 {200}{}{Droga, seu pirralho! Para de tagarelar e vai trabalhar!}
 {201}{}{Eu mandei parar de vadiar!}
 {202}{}{Estou avisando, Billy!}
-{203}{}{Cê não quer que seja do jeito difícil, quer?}
+{203}{}{Cê não quer que seja na marra, quer?}
 {204}{}{Desculpe, garoto, não posso falar. Tenho um negócio para tocar.}
 {208}{}{Desculpe, não posso falar. Tenho um negócio para tocar.}
 {209}{}{É bom que cê não esteja incomodando o

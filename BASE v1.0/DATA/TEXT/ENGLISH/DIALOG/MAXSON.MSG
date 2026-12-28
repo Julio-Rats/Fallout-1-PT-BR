@@ -199,7 +199,7 @@
 {271}{}{Não me importa, eu vou ficar.}
 {272}{Gen_84}{Ótimo, agora feche a porta ao sair.}
 {273}{Gen_84a}{Estou avisando: não interfira.}
-{274}{Gen_85}{Ha! Você se esquece. Eu já ensinei essas coisas.}
+{274}{Gen_85}{Ha! Esqueceu? Eu já dei aula disso.}
 {275}{Gen_86}{Ao contrário do que dizem, não queremos soldados sem cérebro nenhum.}
 {276}{Gen_87}{Bom, sugiro que fale com a minha assistente, a Mathia, sobre isso.}
 
