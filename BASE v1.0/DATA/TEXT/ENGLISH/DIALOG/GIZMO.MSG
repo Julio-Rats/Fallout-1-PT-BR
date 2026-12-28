@@ -103,7 +103,7 @@
  Não estou acusando. Vim ajudar.}
 {178}{}{Eu sei de tudo. Então confesse!}
 {179}{}{Você tem razão. Vou embora.}
-{180}{gizmo_24}{É mesmo? [Gizmo dá uma risadinha.] Ele vai me
+{180}{gizmo_24}{É mesmo? [Gizmo dá uma risadinha.] Você, me
  ajudar? De que tipo de ajuda estamos falando?}
 {181}{}{Fácil. Você mandou alguém matar Killian. Ele falhou.
  Você precisa de alguém que faça o serviço... melhor.}
@@ -167,7 +167,7 @@
 {223}{}{Ei, tá, se não quer que ele morra, tudo bem. Só estou tentando ajudar.}
 {224}{}{Eu estava pensando numa faca nas costas ou numa bala na cabeça.}
 {225}{}{Entendi. Por que você quer que ele morra?}
-{226}{gizmo_24}{É mesmo? [Gizmo dá uma risadinha.] Ela vai me
+{226}{gizmo_24}{É mesmo? [Gizmo dá uma risadinha.] Você, me
  ajudar? De que tipo de ajuda estamos falando?}
 
 # Gizmo's Tell-Me-Abouts generic responses
