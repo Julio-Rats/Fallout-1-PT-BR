@@ -47,7 +47,7 @@
 {141}{}{Desculpe, mas não vou oferecer um trabalho a você.}
 {142}{}{Eu adoraria dar um trabalho a você, mas não vai rolar.}
 {143}{}{Saia.}
-{144}{}{Bonitinho, mas gente do seu tipo não é a minha praia.}
+{144}{}{Que gracinha, mas gente do seu tipo não é a minha praia.}
 {145}{}{Então tá bom! O pagamento é de 400 em grana do Hub. Qual rota você prefere?}
 {146}{}{Que bom. Volte nesta data: }
 {147}{}{8}

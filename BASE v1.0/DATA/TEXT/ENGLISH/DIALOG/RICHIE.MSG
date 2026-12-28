@@ -4,7 +4,7 @@
 {103}{}{O seu turno acabou. Vim render você.}
 {104}{}{Inspetor de cofres do Hub. Estou aqui para inspecionar o cofre. Saia da frente.}
 {105}{}{Garoto, resista. Acabe agora com o ciclo da violência!}
-{106}{}{Quem te contou isso?! Moço, se me atacar, vai ser o maior erro da sua vida!}
+{106}{}{Quem te contou isso?! Se me atacar, vai ser o maior erro da sua vida!}
 {107}{}{Oi, garoto! O que tem no cofre de aço?}
 {108}{}{Tarde demais, marginal. Você já era.}
 {109}{}{Ahn... é... runk...}

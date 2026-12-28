@@ -101,7 +101,7 @@
 {184}{}{Quem mandou vocês?}
 {185}{}{O seu guarda me mandou.}
 {186}{}{O Jake me mandou.}
-{187}{}{Eu me mandei.}
+{187}{}{Vim por minha conta.}
 {188}{}{Deixa pra lá. Adeus.}
 {189}{}{Que autoconfiança a sua. Não preciso de você. Fale com a
  Nicole se quiser oferecer os seus serviços. Boa noite.}

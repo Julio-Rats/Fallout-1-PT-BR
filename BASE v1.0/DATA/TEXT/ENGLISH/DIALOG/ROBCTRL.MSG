@@ -21,7 +21,7 @@
 {116}{}{Que programas estão em execução?}
 {117}{}{Este terminal é responsável pela operação de todos os robôs
  industriais da General Atomics International nesta instalação.}
-{118}{}{Por favor, seja mais específico.}
+{118}{}{Por favor, especifique melhor.}
 {119}{}{Que programas estão em execução?}
 {120}{}{Este estilo de robô industrial é comumente chamado de
  'Robobrain'. [Clique!] A General Atomics International tem

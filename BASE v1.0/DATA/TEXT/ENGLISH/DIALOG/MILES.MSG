@@ -53,7 +53,7 @@
  trabalho. Obrigado pela ajuda, e tome umas coisas pelo seu trabalho.}
 {136}{}{[Miles lhe entrega algumas tampinhas e alguns Stimpaks.]}
 {137}{}{Se um dia voltar para estes lados, talvez queira procurar
- o Smitty e eu. Talvez possamos ajudar com alguns ajustes
+ a mim e ao Smitty. Talvez possamos ajudar com alguns ajustes
  no seu equipamento. O Smitty faz maravilhas com certas
  armas, e eu posso ajudar com certos tipos de armadura.}
 {138}{}{Parece que você achou uma Power Armor. Ouvi falar de um processo

@@ -34,8 +34,8 @@
  que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
 {124}{}{Caramba, como você é feio, seu filho da mãe!}
 {125}{}{Que medo. Até mais.}
-{126}{}{Especial, não. Sortudo, sim; e, a não ser que cê queira ficar sem sorte, é melhor ser um pouco
- mais educado com as pessoas que encontra. Para mim tanto faz, mas esta cidade está cheia de
+{126}{}{Especial, não. Sortudo, sim; e, a não ser que cê queira ficar sem sorte, é melhor ter um pouco
+ mais de educação com as pessoas que encontra. Para mim tanto faz, mas esta cidade está cheia de
  degoladores que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
 {127}{}{Caramba, como você é feio, seu filho da mãe!}
 {128}{}{Se você diz...}

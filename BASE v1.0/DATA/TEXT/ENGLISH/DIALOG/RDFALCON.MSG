@@ -23,7 +23,7 @@
 {122}{}{Saia daqui, você vai me dar azar!}
 {123}{}{Não quebre a minha concentração.}
 {124}{}{Ainda vou ganhar desta droga de jogo!}
-{125}{}{Você é bom nisto?}
+{125}{}{Você joga bem?}
 {126}{}{Você viu isso? Era impossível!}
 {127}{}{Acho que eles estão trapaceando.}
 {128}{}{Agora sim, as chances são boas.}

@@ -172,9 +172,9 @@
  e me diga onde fica a sua Vault. Isto está ficando muito maçante.}
 {217}{}{Vá para o inferno.}
 {218}{}{Eu conto! Só não me machuque mais!}
-{219}{}{Como admiro a sua força de vontade. Guardas, levem-no
- de volta à cela e preparem-no para a imersão. Ele nos
- dirá onde fica a Vault dele quando for um de nós.}
+{219}{}{Como admiro a sua força de vontade. Guardas, levem
+ de volta à cela e preparem para a imersão. Quando for
+ um de nós, vai nos dizer onde fica a Vault.}
 {220}{}{Se você tem tanta certeza de que vou contar depois da imersão, então por que tudo isto?}
 {221}{LIEUT39a}{Bom, veja, há um pequeno inconveniente. Às vezes, nem sempre, a
  memória da pessoa é, hum... como dizer, interrompida pela imersão.

@@ -18,8 +18,8 @@
 {115}{}{Eu, ahn, deixei no meu outro manto.}
 {116}{}{Está bem aqui, grampeado na frente da minha arma.}
 {117}{}{Então apresse-se com a sua tarefa, mas fica o aviso... estou de olho em você.}
-{118}{}{Sim, irmãozinho. O que precisa de mim?}
-{119}{}{Sim, irmãzinha. O que precisa de mim?}
+{118}{}{Sim, irmãozinho. O que quer de mim?}
+{119}{}{Sim, irmãzinha. O que quer de mim?}
 {120}{}{Hng!}
 {121}{}{Hmm, onde fica esse tal de Mestre?}
 {122}{}{Louvada seja a Unidade, irmão.}

@@ -5,7 +5,7 @@
 {104}{}{Por quê?}
 {105}{}{Procurando uma coisa de que preciso.}
 {106}{}{Cadê mamãe?!?}
-{107}{}{Não sei bem, grandão. A gente se vê por aí.}
+{107}{}{Não sei bem, não. A gente se vê por aí.}
 {108}{}{Ahh.}
 {109}{}{Por mim, tudo bem. Só queria ver se dava pra ser um bom vizinho. [Lemmy vira as costas]}
 {110}{}{Bom, você tem cara de homem de negócios. E eu sou um homem de negócios, aí pensei que a gente podia, ah, tratar de, ah, negócios.}

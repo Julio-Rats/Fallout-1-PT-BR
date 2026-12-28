@@ -65,7 +65,7 @@
 {145}{}{Peguem ele!}
 {146}{}{Peguem ela!}
 {147}{}{Muito bem, já para a cela.}
-{148}{}{Fique quieto aí. Você não vai a lugar nenhum por um bom tempo.}
+{148}{}{Fique aí mesmo. Você não vai a lugar nenhum por um bom tempo.}
 {149}{}{Fugitivo! Peguem ele!}
 {150}{}{Fugitiva! Peguem ela!}
 {151}{}{Vamos?}

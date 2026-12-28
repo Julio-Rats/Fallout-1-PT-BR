@@ -420,7 +420,7 @@
  mas não se preocupe, uma hora a gente passa para dar um 'oi'.}
 {442}{}{(Kane apenas encara você com raiva.)}
 {443}{}{Você sobreviveu à minha festa de despedida... Não sei como conseguiu,
- devo ter subestimado você. Vá embora, e talvez continue vivo.}
+ devo ter subestimado você. Vá embora, e talvez continue respirando.}
 {444}{}{(Kane ignora você, mas está com a arma pronta para atirar.)}
 {445}{}{Muito bem! Já para fora!}
 {446}{}{Não vou repetir. Dê o fora.}

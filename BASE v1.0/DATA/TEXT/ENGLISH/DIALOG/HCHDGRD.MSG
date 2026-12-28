@@ -57,8 +57,8 @@
 {154}{}{Meu parceiro. O cara que está protegendo a Jain.}
 {155}{}{Depende de quanto risco você gosta. Minha vida anda meio agitada, então vim para cá para ficar na
  moita. Mas, se você gosta de ação, claro. É só não fazer besteira, senão você morre, só isso.}
-{156}{}{Ouvi dizer que os Mercadores de Água sempre têm o que há de melhor. Mas falam qualquer
- coisa sobre os Mercadores de Água. Uma coisa é certa: aqui, com essa turma, não tem.}
+{156}{}{Ouvi dizer que os Mercadores de Água sempre têm o que há de melhor. Mas falam de tudo
+ sobre os Mercadores de Água. Uma coisa é certa: aqui, com essa turma, não tem.}
 {157}{}{Faz semanas que tento entender esses caras. No começo eu achava que eram uns
  tolos, mas agora... já não sei. São organizados e têm um plano. Sinto o cheiro!}
 {158}{}{Ouvi dizer que o Decker tem serviço, mas, cara, é um trabalho de merda e, se você fizer besteira, já pode se considerar morto.}

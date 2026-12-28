@@ -2,7 +2,7 @@
 {101}{}{Ouvi coisas ruins sobre você, são verdade?}
 {102}{}{Oi.}
 {103}{}{Este é o meu lugar, quer ficar um pouco por aqui?}
-{104}{}{Hmm, você parece suculento...}
+{104}{}{Hmm, você parece uma delícia...}
 {105}{}{Espero que você não vá me expulsar daqui.}
 {106}{}{Não.}
 {107}{}{Que jeito estranho de começar uma conversa.}

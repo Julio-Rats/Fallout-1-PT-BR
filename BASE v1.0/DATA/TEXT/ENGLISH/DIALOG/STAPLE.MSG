@@ -42,5 +42,5 @@
 {129}{}{Ug.}
 {130}{}{Você tem uma coleção de revistas de Química? O Miles, de Adytum, disse que talvez tivesse.}
 {131}{}{Sim, tive notícias do Miles, e tenho as que ele procura. Vão custar 750 tampinhas.}
-{132}{}{Aqui estão, senhor. Mande lembranças minhas ao Miles.}
+{132}{}{Aqui estão elas. Mande lembranças minhas ao Miles.}
 {133}{}{Desculpe, mas você não tem dinheiro suficiente. Por favor, volte quando tiver.}

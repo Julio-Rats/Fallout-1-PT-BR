@@ -43,7 +43,7 @@
 
 {123}{}{Não quebre a minha concentração.}
 {124}{}{Ainda vou ganhar desta droga de jogo!}
-{125}{}{Você é bom nisto?}
+{125}{}{Você joga bem?}
 {126}{}{Você viu isso? Era impossível!}
 # referring to dice roll
 

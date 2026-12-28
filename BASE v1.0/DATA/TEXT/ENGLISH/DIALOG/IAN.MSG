@@ -236,7 +236,7 @@
 {1124}{}{Desculpe, amigo. Não sei muita coisa.}
 {1125}{}{Killian é o prefeito de Junktown. Também tem uma loja lá. É um
  sujeito decente. Nunca trabalhei para ele, mas parece boa gente.}
-{1126}{}{Gizmo tem um cassino em Junktown. Mas ouvi dizer que é viciado.}
+{1126}{}{Gizmo tem um cassino em Junktown. Mas ouvi dizer que lá o jogo é roubado.}
 {1127}{}{Desculpe, amigo. Não sei muita coisa.}
 {1128}{}{O cassino é o grande projeto do Gizmo em Junktown. Atrai
  muitos turistas e dinheiro, mas traz problemas junto.}
