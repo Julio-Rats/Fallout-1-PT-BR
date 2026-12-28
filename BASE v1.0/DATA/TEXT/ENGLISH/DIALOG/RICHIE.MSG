@@ -21,7 +21,7 @@
 {115}{}{Ah, é? Pois ninguém pisa em Richie Glowsteader e sai impune!}
 {116}{}{Ah, só uns dez mil em grana do Hub. Espero que você não esteja pensando em roubar. Eu
  teria que te matar. Quase matei alguém uma vez, então nem pense em se meter comigo!}
-{117}{}{Cara, como você é burro. Ah, desculpe, não quis ofender. Vamos tentar de novo. "Sim" quer dizer
+{117}{}{Cara, que burrice a sua. Ah, desculpe, não quis ofender. Vamos tentar de novo. "Sim" quer dizer
  que eu estouro a sua cabeça. "Não" quer dizer que você tira o traseiro daqui. Qual vai ser?}
 {118}{}{Ah... sim...}
 {119}{}{Ahn... não...}

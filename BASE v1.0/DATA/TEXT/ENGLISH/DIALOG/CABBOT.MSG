@@ -237,7 +237,7 @@
  cavaleiros procurar por eles, mas tudo o que encontraram
  foram ruínas. Ninguém sabe o que aconteceu.}
 {1112}{Cab_65}{A antiga Irmandade veio de algum lugar bem ao norte, há
- muito, muito tempo. Nós chamamos isso de o grande Êxodo.
+ muito, muito tempo. Nós chamamos isso de grande Êxodo.
  Você pode ler mais se pedir à Vree na biblioteca. }
 {1113}{Cab_53}{Bom, esse sou eu.}
 {1114}{Cab_64}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos.

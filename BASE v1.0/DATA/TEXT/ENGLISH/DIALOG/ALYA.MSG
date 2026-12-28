@@ -13,7 +13,7 @@
 {110}{}{Mas vocês estão ferindo o gado deles e deixando todos apavorados.}
 {111}{}{Isso me parece justo.}
 {112}{}{Ahn, é. Acho que já vou indo.}
-{113}{}{Você parece tão frouxo quanto eles. Olhe, se eles corressem
+{113}{}{Você parece tão covarde quanto eles. Olhe, se eles corressem
  algum risco de passar fome, a culpa seria deles por não se
  prepararem. Pense no que fazemos como uma troca de talentos.}
 {114}{}{Uma troca de talentos?!? Como isso pode ser uma

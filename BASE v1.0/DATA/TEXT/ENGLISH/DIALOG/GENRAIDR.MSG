@@ -12,7 +12,7 @@
 {111}{}{Que bom que você pôde voltar para uma visita.}
 {112}{}{A menos que queira confusão, é melhor guardar isso.}
 {113}{}{Quer festejar? Se não, guarde a arma.}
-{114}{}{Ah, você é durão, é?}
+{114}{}{Ah, que valentia, hein?}
 {115}{}{Garl Mão da Morte ama os seus guerreiros. Guarde essa coisa e vá falar com ele.}
 {116}{}{Então você se acha durão, é? Mexa comigo e nós dois vamos descobrir.}
 {117}{}{Não vou com a sua cara.}

@@ -81,7 +81,7 @@
  um dos nossos bens mais preciosos?}
 {157}{}{É a coisa certa.}
 {158}{}{Tenho algo de igual valor.}
-{159}{}{Você vai poder continuar vivo.}
+{159}{}{Você vai poder continuar com vida.}
 {160}{}{Certa?! Quem decide o que é certo por aqui sou
  eu. Você está pisando em terreno perigoso.}
 {161}{}{Desculpe.}
@@ -141,7 +141,7 @@
 {200}{}{Vim festejar com vocês!}
 {201}{}{Então vá buscar mais bebida e mulheres para a nossa festa.}
 {203}{}{Eu luto com você, um contra um, por Tandi.}
-{204}{}{Você não é um Saqueador, não merece honra nenhuma.}
+{204}{}{Você não é dos Saqueadores, não merece honra nenhuma.}
 {205}{}{O seu suborno não vale o meu tempo. Matem ela.}
 {206}{}{Não gostamos desse tipo de gente. Não
  podemos permitir isso aqui. Matem ela.}

@@ -34,7 +34,7 @@
 {128}{}{Não, eu só queria saber se você é surdo ou burro.}
 {129}{}{Não, mas os meus ouvidos já estavam começando a doer.}
 {130}{}{Ha! Talvez os dois! Bom, vá falar com a Keri na sala ao lado se quiser um trabalho.}
-{131}{}{Você é metido a engraçadinho, hein? Bom, para mim tanto
+{131}{}{Quanta gracinha, hein? Bom, para mim tanto
  faz! Contanto que defenda as caravanas, fico satisfeito.
  Vá falar com a Keri na sala ao lado se quiser um trabalho.}
 {132}{}{Ha! Essa foi boa! Bom, se achar que consegue

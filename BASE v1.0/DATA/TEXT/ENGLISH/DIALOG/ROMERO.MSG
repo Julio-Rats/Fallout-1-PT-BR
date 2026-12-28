@@ -24,7 +24,7 @@
  Eles querem que eu faça todo mundo deixá-los em paz.}
 {124}{}{Toma AQUI a sua paz!}
 {125}{}{Desculpe. Já vou indo.}
-{126}{}{Hmm. Se você é mesmo de Adytum, continua sendo um fracassado.
+{126}{}{Hmm. Se você é mesmo de Adytum, continua não valendo nada.
  Nunca vai haver paz enquanto aqueles Rippers estiverem por aí.}
 {127}{}{Como assim?}
 {128}{}{Ahn, claro.}

@@ -47,7 +47,7 @@
 {133}{}{Como ousa me acusar?!}
 {134}{}{Não me importa o que você pensa.}
 {135}{}{Bom, ele não tentou nada.}
-{136}{}{Estávamos no Falcão, e havia muita gente por perto}
+{136}{}{Estávamos no Falcão, e havia muita gente por perto.}
 {137}{}{Desculpe. Faz anos que o Decker joga uns contra os outros. Já não sei
  em quem confiar. Mas a sua ajuda seria mesmo bem-vinda. Vai ser difícil,
  mas pago 1000 tampinhas: 200 agora e 800 quando terminarmos.}

@@ -6754,7 +6754,7 @@
 #  running away
 {7800}{}{Isso não acabou. Nem de longe!}
 {7801}{}{Eu volto...}
-{7802}{}{Você está morto. Está me ouvindo? Morto!}
+{7802}{}{Você já era. Está me ouvindo? Já era!}
 {7803}{}{Ainda te vejo num caixão!}
 {7804}{}{Ainda vai ouvir falar de mim!}
 {7805}{}{Vai ter troco, eu prometo!}
@@ -6854,7 +6854,7 @@
 #  running away
 {7900}{}{Isso não acabou. Nem de longe!}
 {7901}{}{Eu volto...}
-{7902}{}{Você está morto. Está me ouvindo? Morto!}
+{7902}{}{Você já era. Está me ouvindo? Já era!}
 {7903}{}{Ainda te vejo num caixão!}
 {7904}{}{Ainda vai ouvir falar de mim!}
 {7905}{}{Vai ter troco, eu prometo!}

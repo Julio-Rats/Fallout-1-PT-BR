@@ -14,7 +14,7 @@
 {113}{}{Não. Vá embora.}
 {114}{}{Você pode me falar do seu chefe?}
 {115}{}{O que mais tem nesta cidade?}
-{116}{}{Qual é, você é burro? Vá embora.}
+{116}{}{Qual é, que burrice é essa? Vá embora.}
 {117}{}{Não. Vá mendigar em outro lugar.}
 {118}{}{Cai fora.}
 {119}{}{Não precisamos de pobretões aqui.}

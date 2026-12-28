@@ -50,7 +50,7 @@
 {149}{}{A Cidade Velha está caindo aos pedaços.}
 {150}{}{Este lugar fede.}
 {151}{}{A gente devia demolir esta área inteira.}
-{152}{}{Eu sei que aquele maldito círculo de ladrões fica por aqui em algum lugar.}
+{152}{}{Eu sei que aquele maldito Círculo dos Ladrões fica por aqui em algum lugar.}
 {153}{}{Coitado do Harold... teve uma vida dura.}
 {154}{}{Ande na linha.}
 {155}{}{Ei. Eu conheço você. Nada de brigas, tá?}

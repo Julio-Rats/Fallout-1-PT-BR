@@ -23,7 +23,7 @@
 {118}{}{Assim é melhor. Bom. Tenho um problema com
  um espião por aqui. Você vai me ajudar?}
 {119}{}{Vou. O que é?}
-{120}{}{Resolva por conta própria, já que você é tão bom.}
+{120}{}{Resolva por conta própria, já que você é tão incrível.}
 {121}{}{Acabei de dizer que temos um espião por
  aqui. Acho que pode ser um dos guardas. Mas
  também pode ser um batedor. São os únicos

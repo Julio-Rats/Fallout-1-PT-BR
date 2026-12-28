@@ -25,13 +25,13 @@
 {1300}{}{Monitor}
 {1301}{}{Um monitor de tela verde, mostrando vários bits de dados. De vez em quando aparecem alguns bytes.}
 {1400}{}{Monitor}
-{1401}{}{Um monitor de tela verde, mostrando vários bits de dados.}
+{1401}{}{Um monitor de tela verde, mostrando vários dados.}
 {1500}{}{Hologerador}
 {1501}{}{Um tocador de fitas de entretenimento THT em grande escala. Nenhum filme novo foi feito em 80 anos.}
 {1600}{}{Telas}
-{1601}{}{Uma série de 3 monitores de exibição, mostrando vários bits de dados.}
+{1601}{}{Uma série de três monitores, mostrando vários dados.}
 {1700}{}{Telas}
-{1701}{}{Um conjunto de 3 monitores de exibição, mostrando vários bits de dados da Vault.}
+{1701}{}{Um conjunto de três monitores, mostrando vários dados da Vault.}
 {1800}{}{Porta}
 {1801}{}{Olhando de perto, ainda é uma porta.}
 {1900}{}{Porta}
@@ -49,7 +49,7 @@
 {2500}{}{Monitor}
 {2501}{}{Se você já viu um monitor, você viu todos eles.}
 {2600}{}{Monitor}
-{2601}{}{Um monitor de computador, exibindo vários bits de dados.}
+{2601}{}{Um monitor de computador, exibindo vários dados.}
 {2700}{}{Grade}
 {2701}{}{Grade padrão da Vault-Tec, que serve de base para o pedestal do Supervisor.}
 {2800}{}{Canos}
@@ -83,17 +83,17 @@
 {4200}{}{Cadeira}
 {4201}{}{É uma cadeira. Pena que você não tem tempo para sentar e relaxar.}
 {4300}{}{Monitor}
-{4301}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4301}{}{Um monitor de computador, exibindo vários dados.}
 {4400}{}{Monitor}
-{4401}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4401}{}{Um monitor de computador, exibindo vários dados.}
 {4500}{}{Monitor}
-{4501}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4501}{}{Um monitor de computador, exibindo vários dados.}
 {4600}{}{Monitor}
-{4601}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4601}{}{Um monitor de computador, exibindo vários dados.}
 {4700}{}{Monitor}
-{4701}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4701}{}{Um monitor de computador, exibindo vários dados.}
 {4800}{}{Monitor}
-{4801}{}{Um monitor de computador, exibindo vários bits de dados.}
+{4801}{}{Um monitor de computador, exibindo vários dados.}
 {4900}{}{Marcador no Mapa da Grade de Saída}
 {4901}{}{Marcador no Mapa da Grade de Saída}
 {5000}{}{Unidade de Processamento de Ar}

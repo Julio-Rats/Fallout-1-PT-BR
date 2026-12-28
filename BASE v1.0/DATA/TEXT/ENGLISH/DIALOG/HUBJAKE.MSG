@@ -53,7 +53,7 @@
 {138}{}{É bem simples, na verdade. Você usa, e ele diz quantos Rads você tem. Enquanto a
  contagem ficar abaixo de 100, tudo deve ir bem. Se passar de 100, a coisa complica.
  O pior é que você só vai saber que anda absorvendo Rads alguns dias depois. Se passar
- de 1000, você está frito... a menos que consiga um bom estoque de RadAway.}
+ de 1000, aí já era... a menos que consiga um bom estoque de RadAway.}
 {139}{}{Vamos ver se fechamos negócio.}
 {140}{}{O que você pode me dizer sobre a radiação?}
 {141}{}{Não caio nessa conversa de vendedor. Até mais.}

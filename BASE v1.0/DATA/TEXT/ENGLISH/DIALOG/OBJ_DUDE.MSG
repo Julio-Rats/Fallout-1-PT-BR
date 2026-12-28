@@ -750,7 +750,7 @@
 {19103}{}{Você é inferior demais para me questionar.}
 {19104}{}{Não é da sua conta.}
 {19105}{}{Isso não é assunto seu.}
-{19106}{}{Você é tolo demais para saber deles.}
+{19106}{}{Você não tem sabedoria para saber deles.}
 {19107}{}{Você não tem autorização para saber deles.}
 {19108}{}{Não me incomode com brinquedos.}
 
@@ -771,7 +771,7 @@
 {19703}{}{Você é inferior demais para me questionar.}
 {19704}{}{Não é da sua conta.}
 {19705}{}{Isso não é assunto seu.}
-{19706}{}{Você é tolo demais para saber deles.}
+{19706}{}{Você não tem sabedoria para saber deles.}
 {19707}{}{Você não tem autorização para saber deles.}
 {19708}{}{Não me incomode com brinquedos.}
 
@@ -792,7 +792,7 @@
 {20303}{}{Você é inferior demais para me questionar.}
 {20304}{}{Não é da sua conta.}
 {20305}{}{Isso não é assunto seu.}
-{20306}{}{Você é tolo demais para saber deles.}
+{20306}{}{Você não tem sabedoria para saber deles.}
 {20307}{}{Você não tem autorização para saber deles.}
 {20308}{}{Não me incomode com brinquedos.}
 
@@ -814,7 +814,7 @@
 {20903}{}{Você é inferior demais para me questionar.}
 {20904}{}{Não é da sua conta.}
 {20905}{}{Isso não é assunto seu.}
-{20906}{}{Você é tolo demais para saber deles.}
+{20906}{}{Você não tem sabedoria para saber deles.}
 {20907}{}{Você não tem autorização para saber deles.}
 {20908}{}{Não me incomode com brinquedos.}
 
@@ -835,7 +835,7 @@
 {21503}{}{Você é inferior demais para me questionar.}
 {21504}{}{Não é da sua conta.}
 {21505}{}{Isso não é assunto seu.}
-{21506}{}{Você é tolo demais para saber deles.}
+{21506}{}{Você não tem sabedoria para saber deles.}
 {21507}{}{Você não tem autorização para saber deles.}
 {21508}{}{Não me incomode com brinquedos.}
 

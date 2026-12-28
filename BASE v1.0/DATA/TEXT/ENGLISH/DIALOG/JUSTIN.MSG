@@ -7,7 +7,7 @@
  cidade. Posso fazer alguma coisa pela senhora neste belo dia?}
 {104}{}{Vamos, desembuche!}
 {105}{}{O Decker tentou me contratar para matar um mercador e a esposa dele.}
-{106}{}{O Decker tentou me contratar para matar alguém chamado Jain.}
+{106}{}{O Decker tentou me contratar para matar uma tal de Jain.}
 {107}{}{Nada, desculpe.}
 {108}{}{Desculpe, não posso contar. Iam me matar.}
 {109}{}{Bom, obrigado. Fazemos o possível. É muito difícil numa cidade deste tamanho, mas fazemos o melhor

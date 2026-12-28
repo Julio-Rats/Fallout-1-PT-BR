@@ -1320,7 +1320,7 @@
 {18014}{}{vez que isso vai acontecer. Elimine-o e faça parecer}
 {18015}{}{que os Blades fizeram isso. Entendido? Câmbio.}
 {18016}{}{**END-PAR**}
-{18017}{}{Mensagem enviada: Senhor? Uh... Eu entendi corretamente,}
+{18017}{}{Mensagem enviada: Senhor? Ah... Eu entendi corretamente,}
 {18018}{}{senhor? Matá-lo? Câmbio.}
 {18019}{}{**END-PAR**}
 {18020}{}{Mensagem recebida: Afirmativo, Regulador. E eu quero}

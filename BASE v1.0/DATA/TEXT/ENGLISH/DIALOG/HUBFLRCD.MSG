@@ -32,17 +32,17 @@
 {131}{}{Fale da Chama Sagrada...}
 {132}{}{Claro, criança!}
 {128}{}{Olha. Eu não quero a droga da sua flor.}
-{135}{}{Obrigado, ah, obrigado! Eu dei uma flor! Não é o máximo?...}
+{135}{}{Obrigado, ah, obrigado! Eu dei uma flor! Não é o máximo?}
 {136}{}{Que maldade! Eu odeio você! Tomara que a Chama Sagrada coma você!}
-{137}{}{Cheiram mesmo! Tome uma! Eu dei uma flor! Não é o máximo?...}
-{138}{}{Você é burro! Tomara que a Chama Sagrada mate você antes que fale
+{137}{}{Cheiram mesmo! Tome uma! Eu dei uma flor! Não é o máximo?}
+{138}{}{Quanta burrice! Tomara que a Chama Sagrada mate você antes que fale
  mais alguma burrice. Madre Jain, cuidado com essa gente burra!}
 {139}{}{Nós somos os Filhos da Catedral. A própria Chama Sagrada mandou a gente dar
  comida a quem tem fome e curar os doentes. A gente vai espalhar a paz e a
  unidade por toda parte... e tudo vai ficar tããão bom! Aqui, tome a sua flor!}
 {140}{}{Acho que você não quer flor nenhuma. Quanta maldade comigo!}
 {141}{}{Rosas não fazem isso, que bobagem! Só as pessoas podem mudar o mundo. E, com a Chama Sagrada
- como nossa mestra, com certeza vamos deixar tudo bonito e especial! Então, quer uma flor?...}
+ como nossa mestra, com certeza vamos deixar tudo bonito e especial! Então, quer uma flor?}
 {142}{}{Fale da Catedral...}
 {143}{}{Fale da Chama Sagrada...}
 {144}{}{Claro, criança!}

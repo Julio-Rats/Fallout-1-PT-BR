@@ -88,7 +88,7 @@
 {174}{}{Sim, consegui mesmo.}
 {175}{}{Não, não fui eu. Juro que não.}
 {176}{}{Hnn.}
-{177}{}{Saia! Você é burro demais para entender o que
+{177}{}{Saia! Você nem tem cabeça para entender o que
  fez, mas agora a minha vida é um inferno!}
 {178}{}{Seu filho da mãe. Não acredito que você matou o
  Killian. Ele era um bom homem, e agora sobra todo

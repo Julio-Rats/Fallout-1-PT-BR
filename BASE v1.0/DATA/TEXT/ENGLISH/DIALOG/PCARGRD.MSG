@@ -4,7 +4,7 @@
 {103}{}{Que belo dia. Espero que não haja nenhum ataque hoje.}
 {104}{}{Bom dia.}
 {105}{}{Alguns desses mercadores das Caravanas são meio estranhos.}
-{106}{}{Oi, que beleza, hein?}
+{106}{}{Oi, coisa linda.}
 {107}{}{Saudações, Iniciado.}
 {108}{}{Se tiver perguntas sobre a nossa ordem,
  fale com o Cabbot, ali perto da porta.}

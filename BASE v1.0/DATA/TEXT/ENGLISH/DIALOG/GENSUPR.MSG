@@ -16,7 +16,7 @@
 {114}{}{Tudo bem. Então é até a morte.}
 {115}{}{Bom. Vir comigo, nada de coisa de rir.}
 {116}{}{Tá. Vamos.}
-{117}{}{Coisa de rir? Mas você vai ficar tão engraçado quando eu te encaixotar!}
+{117}{}{Coisa de rir? Mas você vai ficar uma graça quando eu te encaixotar!}
 {118}{}{Mim não acredita em você.}
 {119}{}{Acho que não.}
 {120}{}{Não. Você humano. Você morre.}

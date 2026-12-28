@@ -129,7 +129,7 @@ armadura. Cuide bem dela. Não posso entregar mais de uma. Precisava de mais algu
 {196}{}{Desculpe. Pode me dizer de novo onde ela está?}
 {197}{}{Eu perdi. Pode me dar mais?}
 {198}{}{Desculpe, perdi a noção do tempo.}
-{199}{}{Ha! Achou que eu ia mesmo entregar? Você é mais burro do que parece!}
+{199}{}{Ha! Achou que eu ia mesmo entregar? A sua burrice é maior do que parece!}
 {200}{}{Ela costuma ficar na biblioteca, no terceiro andar.}
 {201}{}{Guardas! Temos um ladrão! Mostrem a ele o que fazemos com quem trai a Irmandade.}
 {202}{}{Guardas! Temos uma ladra! Mostrem a ela o que fazemos com quem trai a Irmandade.}

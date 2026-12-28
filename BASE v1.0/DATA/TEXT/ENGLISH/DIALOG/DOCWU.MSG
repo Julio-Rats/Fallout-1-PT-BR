@@ -52,14 +52,14 @@
 {145}{}{Tá... faça isso e cale a boca!}
 {146}{}{Vá para o inferno.}
 {147}{}{Cale a boca e me dê o diagnóstico.}
-{148}{}{Seu jumento burro! Você é burro demais para sentir
+{148}{}{Seu jumento! É tanta burrice que você nem sente
  dor. Você me lembra uma forma de vida inferior!}
 {149}{}{Ouvi dizer que você é tão louco quanto burro!}
-{150}{}{Ha ha! Você é burro mesmo! Acabei de dar um veneno mortal a você! Ha ha ha!}
+{150}{}{Ha ha! Que burrice a sua! Acabei de dar um veneno mortal a você! Ha ha ha!}
 {151}{}{Isto vai doer muito!}
 {152}{}{Aaaaaiii!}
 {153}{}{Você gritou feito porco castrado! Ha ha ha!}
-{154}{}{Você é um idiota! Qualidade, não quantidade! Acha que os
+{154}{}{Que idiotice! Qualidade, não quantidade! Acha que os
  Nightkin ligam se estão em menor número? Vá chorar para a
  sua mãe, seu bebezinho! Agora, quer melhorar ou não?}
 {155}{}{Silêncio, ou eu arranco as suas cordas vocais! Tiro o latido

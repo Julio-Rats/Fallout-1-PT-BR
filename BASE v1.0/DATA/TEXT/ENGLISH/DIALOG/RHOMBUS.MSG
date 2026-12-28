@@ -65,7 +65,7 @@
 {164}{Rhom24}{Ponha isso de volta agora!}
 {165}{Rhom25}{É isto que fazemos com criminosos...}
 {166}{Rhom26}{Pare com isso!}
-{167}{Rhom27}{Então você é um ladrão? Vou mostrar o que fazemos com ladrões...}
+{167}{Rhom27}{Então você veio roubar? Vou mostrar o que fazemos com ladrões...}
 {168}{}{Não, espere! Eu posso explicar!}
 {169}{}{Vá em frente. Mostre do que é capaz.}
 {170}{Rhom28}{Tudo bem, explique-se, Iniciado.}

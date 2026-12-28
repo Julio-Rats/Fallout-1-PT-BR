@@ -103,7 +103,7 @@
 {408}{}{Hunh?}
 {409}{}{Sim!}
 {410}{}{Droga! Foi um fracasso. Bem, eu não tinha muito com que trabalhar.
- Desculpe, você é simplesmente um idiota e muito provavelmente vai
+ Desculpe, você é simplesmente idiota e muito provavelmente vai
  continuar sendo. Infelizmente, só podemos fazer a operação uma vez.}
 {411}{}{Foi um sucesso! Consegui aumentar o seu QI para um nível
  aceitável. Como é a sensação de ter meio cérebro?}

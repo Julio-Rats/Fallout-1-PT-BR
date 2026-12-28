@@ -31,7 +31,7 @@
 {127}{}{Então você é um Ripper! Eu lamentaria saber disso,
  mas já sabia que eles eram burros. Boa noite!}
 {128}{}{Os Rippers. Aqueles degenerados do outro lado da cidade. Deixa
- pra lá. Você é burro demais para saber de alguma coisa.}
+ pra lá. Você não tem cabeça para saber de nada.}
 {129}{}{Quer entrar para os Blades? Boa sorte. Mas,
  se achar a Razor, fale com ela sobre isso.
  Talvez ela deixe você passar pelo batismo.}

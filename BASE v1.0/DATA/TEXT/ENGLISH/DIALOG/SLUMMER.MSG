@@ -170,7 +170,7 @@
 {270}{}{Claro. Sem problema. }
 {271}{}{Por quê? }
 {272}{}{Só tenho uma pergunta sobre eles. Eles gritam bem alto quando a gente os mata? }
-{273}{}{Não sabe de nada? Você deve ser burro, né? }
+{273}{}{Não sabe de nada? Que burrice, hein? }
 {274}{}{Nightkin! Nightkin! Matar! }
 {275}{}{Esta conversa foi maravilhosa, mas estou me atrasando nos meus louvores. Adeus. Louvado seja o Mestre! Louvada seja a Chama Sagrada! Cantemos as canções sagradas... }
 {276}{}{Se não gosta daqui, pode ir embora. Louvado seja o Mestre, e tenha um bom dia. }

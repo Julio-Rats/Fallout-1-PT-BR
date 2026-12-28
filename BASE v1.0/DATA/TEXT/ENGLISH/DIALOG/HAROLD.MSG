@@ -144,7 +144,7 @@ Não, não. Ainda dói demais. Obrigado pela ajuda, amigo. Boa sorte para você.}
 {207}{HROLD36}{
 Você está no Hub, certo? Gente que mora no Hub? Hubenses. Sacou? [tosse] Caramba! Valeu pela ajuda e boa sorte... acho que você vai precisar.}
 {208}{HROLD37}{
-Você é tão ruim quanto os outros. [Tosse chiada]}
+Você não é melhor do que os outros. [Tosse chiada]}
 {209}{HROLD38}{
 Ah, bom, obrigado mesmo assim. [tosse]}
 {210}{HROLD39}{

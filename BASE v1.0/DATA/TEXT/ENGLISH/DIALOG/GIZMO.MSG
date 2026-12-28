@@ -130,8 +130,8 @@
 {198}{gizmo_29}{Ótimo. Volte com as plaquinhas de identificação que ele usa no
  pescoço, como prova. E nós nunca tivemos esta conversa, não
  fale disso com ninguém. Ninguém me passa a perna. Ninguém.}
-{199}{gizmo_30}{Ou você é muito burro... ou é um espião muito burro. Não
- importa, porque agora o Izo vai deixar você muito morto.}
+{199}{gizmo_30}{Ou é muita burrice... ou é muita burrice para um espião. Não
+ importa, porque agora o Izo vai matar você de verdade.}
 {200}{gizmo_32}{Não gosto de gente que me faz perder tempo. Não volte tão cedo!}
 {201}{gizmo_33}{Por exemplo?}
 {202}{}{Bom, digamos que você tenha mesmo tentado matar Killian, e o seu assassino

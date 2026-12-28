@@ -100,7 +100,7 @@
 {199}{}{Quem eram os saqueadores?}
 {200}{}{O que fez você trazer os Seguidores para o norte?}
 {201}{Nic_32}{Nunca descobrimos, embora tenhamos ouvido falar de um grupo que vive no norte, numa velha cidade em ruínas. Deixamos isso para trás.}
-{202}{}{Por quê? Vocês podiam se vingar!}
+{202}{}{Por que não? Vocês podiam se vingar!}
 {203}{}{Por que você acabou trazendo os Seguidores para o norte?}
 {204}{Nic_33}{Viemos fazer a paz, não matar por ódio.}
 {205}{}{Parece mais é medo.}
