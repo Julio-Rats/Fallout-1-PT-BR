@@ -92,6 +92,20 @@ Confira se os arquivos estão em `data\TEXT\ENGLISH`, e não em `data\DATA\TEXT\
 </details>
 
 <details>
+<summary><b>O jogo não abre e diz "Not enough free hard disk space"</b></summary>
+<br>
+
+É um defeito antigo do jogo, não falta de espaço: ele erra a conta do espaço livre em discos grandes. Abra o `fallout.cfg` e troque a linha `free_space=20480` por:
+
+```text
+free_space=0
+```
+
+Se o erro continuar, veja o próximo item.
+
+</details>
+
+<details>
 <summary><b>Mudei o <code>fallout.cfg</code> e nada aconteceu</b></summary>
 <br>
 
