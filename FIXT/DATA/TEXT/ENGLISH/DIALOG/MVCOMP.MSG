@@ -1,0 +1,3 @@
+{100}{}{Este computador tem a etiqueta "Terminal de Acesso Atômico".}
+{102}{}{Você armou a ogiva. Um temporizador marcando "4:00" iniciou a contagem regressiva.}
+{109}{}{É impossível abrir com gazua esta fechadura tão segura.}

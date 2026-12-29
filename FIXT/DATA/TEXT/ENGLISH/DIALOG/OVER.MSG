@@ -1,0 +1,9 @@
+{110}{}{Marcamos no seu mapa a localização de outra Vault. Não é um mau lugar para começar, eu acho. Mas, enfim, o que é que eu sei do mundo lá fora? Eu... olha. V-Você sabe que é importante para mim e para... Eu-eu realmente... apenas tome cuidado, tá?}
+{118}{}{Ah, tá. Valeu.}
+{128}{}{Tá, vou ver se consigo encontrá-lo.}
+{143}{}{Fazer o quê? Com quem? Qualquer outra pessoa seria menos qualificada e teria menos suprimentos. Seria suicídio.}
+{159}{}{Nada? Não, ah, não! Foi muita coisa. Não diminua o que você fez. Você salvou muitas vidas. Muito bem, agora precisamos de um relatório sobre o que há lá fora. Por favor, vá até a biblioteca.}
+{170}{}{Obrigado. Agora, vá até a biblioteca e descanse um pouco, tá?}
+{176}{}{Preocupação com o quê?}
+{236}{}{A água das caravanas vai manter o nosso estoque atual, mas não vai aumentá-lo muito. E esses mercadores do Hub estão nos cobrando os olhos da cara. Isso ajuda, e somos gratos, mas não é uma solução.}
+{252}{}{Você ganha 7.500 pontos de experiência por devolver o Chip de Água e salvar a Vault. Parabéns!}

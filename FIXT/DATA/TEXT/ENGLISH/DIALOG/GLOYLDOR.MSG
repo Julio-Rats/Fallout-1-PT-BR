@@ -1,0 +1,2 @@
+{114}{}{Você aumentou a potência do campo elétrico.}
+{120}{}{Você leva um choque intenso do sistema de segurança e perde a concentração para arrombar a fechadura.}

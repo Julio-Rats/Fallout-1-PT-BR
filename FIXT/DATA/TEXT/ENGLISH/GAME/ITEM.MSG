@@ -1,0 +1,3 @@
+{3}{}{Agora você se sente melhor.}
+{4}{}{Você sofre um ataque cardíaco fatal por overdose de drogas.}
+{8}{}{Você passa o contador Geiger pelo seu corpo. Ele mostra: %d rads.}

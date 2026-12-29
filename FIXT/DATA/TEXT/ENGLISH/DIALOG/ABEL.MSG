@@ -1,0 +1,7 @@
+{981}{}{Por que você diz isso?}
+{983}{}{Ung... hein?}
+{984}{}{Hmm?}
+{986}{}{Quê, hmm?}
+{987}{}{Ahn... mim não sabe.}
+{988}{}{Mim não sabe.}
+{989}{}{Que isso?}

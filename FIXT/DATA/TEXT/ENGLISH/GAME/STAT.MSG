@@ -1,0 +1,11 @@
+{200}{}{Força física bruta. Uma alta Força é boa para quem luta e para quem carrega muita coisa. Modifica: Pontos de Vida, Dano Corpo a Corpo e Carga Máxima.}
+{207}{}{Quanto dano você pode sofrer antes de morrer. Se chegar a 0 Pontos de Vida ou menos, você morre.}
+{208}{}{Quantas ações sua personagem pode realizar por turno de combate. Cada tipo de ação exige uma quantidade de Pontos de Ação.}
+{209}{}{Modifica a chance de acertarem sua personagem em combate corpo a corpo ou à distância. Quanto maior, melhor.}
+{213}{}{Determina quando sua personagem age no combate. Quanto maior, melhor. Com uma Sequência bem alta, você pode "emboscar" os oponentes e ter dois turnos seguidos.}
+{214}{}{Quando você descansa, cura esta quantidade de pontos de vida a cada quatro horas.}
+{215}{}{A chance de causar um golpe crítico em combate é igual a este valor. Golpes críticos sempre causam mais dano e também podem cegar, incapacitar, nocautear ou matar na hora. Ai.}
+{231}{}{A radiação que você recebe é reduzida por esta porcentagem. A Resistência à Radiação pode mudar com o tipo de armadura usada e com drogas antirradiação.}
+{232}{}{Reduz o dano de veneno nesta porcentagem.}
+{502}{}{Uma recompensa por cumprir tarefas ou derrotar inimigos em combate. É preciso cada vez mais experiência para alcançar níveis mais altos.}
+{600}{}{Você subiu de nível!}

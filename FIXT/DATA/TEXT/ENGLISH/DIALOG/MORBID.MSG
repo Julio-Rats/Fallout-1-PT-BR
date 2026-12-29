@@ -1,0 +1,13 @@
+{107}{}{Bom, então tá. Volte sempre.}
+{112}{}{Você parece estar com a saúde quase perfeita. São 10 tampinhas pelo exame.}
+{115}{}{Eu nunca brinco. Ainda mais quando se trata de trauma físico. Você vai pagar, ou terei que recorrer a outras formas de compensação, muitas delas bem mais dolorosas do que simplesmente pagar o que me deve.}
+{116}{}{Tá, aqui está o seu dinheiro.}
+{120}{}{Parece que você não tem dinheiro suficiente para pagar pelos meus serviços. Tenho um jeito muito especial de lidar com devedores e mentirosos: não lido. Flash e Cougar, levem a nossa mais nova fonte de renda ao laboratório para "processamento".}
+{121}{}{Tá, estou com os resultados dos seus exames:}
+{123}{}{O custo total será de}
+{124}{}{tampinhas. O pagamento é feito antes do tratamento. Sem exceções. Vai pagar?}
+{144}{}{Ah, é você de novo. Gosto do seu estilo, mesmo sem gostar de você. Em que posso ajudar agora?}
+{151}{}{Você parece animado em me ver. Por quê?}
+{205}{}{ele!}
+{206}{}{ela!}
+{237}{}{Espere, não podemos chegar a um acordo?}

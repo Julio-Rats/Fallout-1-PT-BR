@@ -1,0 +1,2 @@
+{100}{}{A menos que já tenha sido saqueada, você acha que deve haver uma Uzi em algum lugar por aqui.}
+{101}{}{Uma caixa na parede diz "Uzi 9mm - só para emergências". O vidro está quebrado e a caixa está vazia.}

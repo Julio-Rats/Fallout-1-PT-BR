@@ -1,0 +1,3 @@
+{211}{}{Você se vicia com mais facilidade. Sua chance de se viciar em drogas é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
+{212}{}{As drogas só afetam você por metade do tempo, mas sua chance de se viciar também é só 50% do normal.}
+{215}{}{Você tem mais talentos inatos que a maioria, mas treinou menos. Cada estatística básica ganha +1, mas você perde 10% em todas as perícias no início e recebe 5 pontos de perícia a menos por nível.}

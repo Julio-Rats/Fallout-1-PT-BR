@@ -1,0 +1,6 @@
+{101}{}{Você! Foi você! Quando eu crescer, vou te pegar! Vou te caçar e te matar! Você matou todos eles! Tooooodos! (Ele soluça sem parar)}
+{111}{}{Mim faz o quê? Eles não só homem pequeno?}
+{133}{}{Que ótimo! Que o Mestre abençoe você. (Ele lhe entrega uma flor.)}
+{155}{}{É. É mesmo. Bom, adeus! Que o Mestre abençoe você!}
+{157}{}{Ouvi dizer que tem uma passagem secreta por aqui, mas ainda não achei. Dizem que é muito perigosa. Só Morpheus e os Nightkin podem entrar lá. Bom, é melhor eu ir. Louvado seja o Mestre!}
+{173}{}{Não vai, não. Vai piorar. Mas, se você for esperto, vire o preferido dele, e ele vai deixar você torturar as crianças novas que chegarem.}

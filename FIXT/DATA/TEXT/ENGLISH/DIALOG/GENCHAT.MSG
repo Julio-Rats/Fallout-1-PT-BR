@@ -1,0 +1,122 @@
+{103}{}{Você ganha}
+{104}{}{pontos de experiência.}
+{107}{}{Ops!}
+{109}{}{A gente se vê.}
+{110}{}{Vá com calma.}
+{135}{}{Você ganha 1 ponto de perícia em Armas Pequenas.}
+{136}{}{Você ganha 1 ponto de perícia em Armas Grandes.}
+{137}{}{Você ganha 1 ponto de perícia em Armas de Energia.}
+{138}{}{Você ganha 1 ponto de perícia em Desarmado.}
+{139}{}{Você ganha 1 ponto de perícia em Armas Brancas.}
+{140}{}{Você ganha 1 ponto de perícia em Arremesso.}
+{141}{}{Você ganha 1 ponto de perícia em Primeiros Socorros.}
+{142}{}{Você ganha 1 ponto de perícia em Medicina.}
+{143}{}{Você ganha 1 ponto de perícia em Furtividade.}
+{144}{}{Você ganha 1 ponto de perícia em Roubo.}
+{145}{}{Você ganha 1 ponto de perícia em Arrombamento.}
+{146}{}{Você ganha 1 ponto de perícia em Armadilhas.}
+{147}{}{Você ganha 1 ponto de perícia em Ciência.}
+{148}{}{Você ganha 1 ponto de perícia em Reparo.}
+{149}{}{Você ganha 1 ponto de perícia em Lábia.}
+{150}{}{Você ganha 1 ponto de perícia em Negociação.}
+{151}{}{Você ganha 1 ponto de perícia em Jogatina.}
+{152}{}{Você ganha 1 ponto de perícia em Sobrevivência.}
+{153}{}{Sua Força aumentou em}
+{154}{}{Sua Percepção aumentou em}
+{155}{}{Sua Resistência aumentou em}
+{156}{}{Seu Carisma aumentou em}
+{157}{}{Sua Inteligência aumentou em}
+{158}{}{Sua Agilidade aumentou em}
+{159}{}{Sua Sorte aumentou em}
+{161}{}{Sua Força aumentou em 1 ponto.}
+{162}{}{Sua Percepção aumentou em 1 ponto.}
+{163}{}{Sua Resistência aumentou em 1 ponto.}
+{164}{}{Seu Carisma aumentou em 1 ponto.}
+{165}{}{Sua Inteligência aumentou em 1 ponto.}
+{166}{}{Sua Agilidade aumentou em 1 ponto.}
+{167}{}{Sua Sorte aumentou em 1 ponto.}
+{170}{}{A sua tentativa de vestir uma armadura humana fracassou; a armadura foi destruída.}
+{186}{}{Você ouve pelo alto-falante: "Atenção! Alerta de intruso."}
+{200}{}{Você vê um emissor de campo terrivelmente danificado.}
+{202}{}{O emissor está danificado demais para ser consertado.}
+{190}{}{Dê licença, por favor.}
+{197}{}{Sai da minha frente, porra!}
+{301}{}{Opa, foi mal.}
+{302}{}{Ah, com licença.}
+{191}{}{Tycho agora está no nível}
+{192}{}{Ian agora está no nível}
+{193}{}{Katja agora está no nível}
+{294}{}{Você agora está no nível}
+{214}{}{O veneno saiu do seu organismo.}
+{400}{}{A explosão enfraquece muito este campo de energia. Agora deve dar para passar por ele sem perigo.}
+{194}{}{cê mexe? tá na minha FRENTE! *bico*}
+{195}{}{vai vai, num precisa amigo.}
+{196}{}{nóis é amigo?}
+{198}{}{Ele está usando}
+{199}{}{Ela está usando}
+{188}{}{Armadura de Metal.}
+{189}{}{Armadura de Couro.}
+{205}{}{Armadura de Combate.}
+{206}{}{Jaqueta de Couro.}
+{207}{}{Mantos.}
+{208}{}{Power Armor Reforçada.}
+{209}{}{Armadura da Irmandade.}
+{210}{}{Armadura Tesla.}
+{211}{}{Você não pode roubar esta criatura.}
+{225}{}{Boa tentativa, mas isso não vai funcionar.}
+{212}{}{Você se olha por um tempo. Gosta do que vê?}
+{218}{}{Você deve ter muito tempo livre para ficar se admirando desse jeito.}
+{215}{}{Valeu, vou fazer bom uso disso em combate!}
+{216}{}{Andar quando perto.}
+{217}{}{Sempre correr.}
+{219}{}{O nível de violência atual é}
+{221}{}{Mínimo.}
+{222}{}{Normal.}
+{223}{}{Máximo de Sangue.}
+{224}{}{Máximo de Sangue é o ideal para personagens com Carnificina.}
+{401}{}{AVISE O SDUIBEK SE VIR ESTA MENSAGEM}
+{402}{}{Variáveis do mod EndGame redefinidas. Tente entrar na Vault 13 de novo.}
+{403}{}{Você morreu. A Vault está condenada.}
+{404}{}{Seu título:}
+{405}{}{Morador da Vault.}
+{406}{}{Descendente da Vault.}
+{407}{}{Veterano da Vault.}
+{408}{}{Elite da Vault.}
+{409}{}{Viajante.}
+{410}{}{Viajante do Deserto.}
+{411}{}{Viajante da Terra Devastada.}
+{412}{}{Viajante de Elite.}
+{413}{}{Caminhante.}
+{414}{}{Caminhante do Deserto.}
+{415}{}{Caminhante da Terra Devastada.}
+{416}{}{Caminhante de Elite.}
+{417}{}{Herói da Vault.}
+{418}{}{Herói Viajante.}
+{419}{}{Herói Caminhante.}
+{420}{}{Herói do Deserto.}
+{421}{}{Herói da Terra Devastada.}
+{422}{}{Herói das Terras Brilhantes.}
+{423}{}{Exemplo de Virtude.}
+{424}{}{Lenda Viva.}
+{425}{}{A Última e Maior Esperança da Humanidade.}
+{426}{}{Você carregou um jogo salvo em uma versão de Fallout mais antiga que o Fallout Fixt}
+{427}{}{VERSION_NUM_HERE -}
+{428}{}{continuar a partir dele pode causar falhas, comportamento inesperado ou travamentos. Desculpe pelo transtorno e por este aviso.}
+{429}{}{[Continuar] Entendo o risco e quero continuar jogando.}
+{430}{}{[Voltar ao menu principal] Hmm. Não quero continuar carregando este jogo salvo.}
+{431}{}{Ugga-hein?}
+{432}{}{[Continuar] Entendo o risco e concordo em não relatar erros de jogo ao usar personagens de versões antigas. (Erros de digitação ainda podem ser relatados)}
+{433}{}{AVISO: Jogo salvo em uma versão antiga do Fixt. Pode haver falhas ou travamentos.}
+{434}{}{Eu venho de uma versão mais antiga!}
+{500}{}{A porta zomba de você: resiste à explosão só com amassados e marcas de queimado.}
+{501}{}{A porta range e se curva com a explosão, preocupada com o quanto ainda aguenta apanhar.}
+{502}{}{A porta geme de agonia ao ser arrancada das dobradiças e desaba no chão com um grande estrondo.}
+{503}{}{Você ganha}
+{504}{}{pontos de experiência por usar explosivos com sucesso.}
+{505}{}{A explosão não chega a destruir a porta. Você vai precisar de mais uma.}
+{700}{}{Você ganha 10000 pontos de experiência!}
+{701}{}{Você ganha 10000 pontos de experiência por destruir os Tanques.}
+{702}{}{Você ganha 10000 pontos de experiência por destruir O Mestre.}
+{800}{}{Por que você está falando com ratos?}
+{900}{}{O Pip-Boy 2000 mostra "ÁGUA DA VAULT 13:}
+{902}{}{DIAS RESTANTES."}

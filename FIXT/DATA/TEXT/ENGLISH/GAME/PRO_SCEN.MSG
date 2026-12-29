@@ -1,0 +1,89 @@
+{1801}{}{Olhando mais de perto, continua sendo uma porta.}
+{1901}{}{Olhando mais de perto, continua sendo uma porta.}
+{2401}{}{Um pilar hidráulico, projetado para ajudar a fornecer suporte, energia e linhas de comunicação para a plataforma do Supervisor.}
+{9601}{}{Uma velha cadeira fedida que já foi um assento de carro. As molas perderam o molejo.}
+{12901}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{13001}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{13101}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{13201}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{13301}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{13401}{}{O fedor de mofo vem destas paredes úmidas de esgoto.}
+{14401}{}{Uma pesada tampa de bueiro. Parece que está em bom estado e que foi movida recentemente.}
+{17301}{}{Esta grande porta é a ligação entre a Vault e o mundo lá fora. É grande demais para abrir com as mãos. Use o terminal de entrada.}
+{17601}{}{Sua dedução e sua percepção afiadas concluem que este elevador desce.}
+{17701}{}{Sua dedução e sua percepção afiadas concluem que este elevador sobe.}
+{17801}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{17901}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{18001}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{19001}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{19101}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{19201}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{19301}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{19401}{}{Está quebrada. Que pena.}
+{27101}{}{Um colchão em péssimo estado. Nem os ratos dormem nele.}
+{27201}{}{Um colchão de solteiro que já viu muitos dias melhores do que este.}
+{27701}{}{Um lixo que você acha que pode ter sido um colchão antes de ser destruído pelo ambiente.}
+{27801}{}{Olhando mais de perto, continuam sendo pedras.}
+{27901}{}{É, são pedras.}
+{28001}{}{Você conclui que são pedras.}
+{30901}{}{Eca! Quem usou este por último não deu descarga!}
+{32201}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{33401}{}{Esta lâmpada parece estar funcionando bem.}
+{33601}{}{Esta lâmpada parece estar funcionando bem.}
+{33801}{}{Esta lâmpada parece estar funcionando bem.}
+{34001}{}{Esta lâmpada parece estar funcionando bem.}
+{37601}{}{Um tapete simples. Quem o teceu tinha, obviamente, muito talento.}
+{37701}{}{Um tapete simples. Quem o teceu tinha, obviamente, muito talento.}
+{37801}{}{Um tapete simples. Quem o teceu tinha, obviamente, muito talento.}
+{38301}{}{Por mais que você tente, não consegue pensar num jeito de levar este poço para a sua Vault.}
+{40400}{}{Mesa com Computador}
+{40401}{}{É um balcão de recepção muito gasto, com um computador rachado e cheio de pó equilibrado em cima.}
+{40500}{}{Mesa com Computador}
+{40501}{}{É um balcão de recepção muito gasto, com um computador rachado e cheio de pó equilibrado em cima.}
+{42401}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{42501}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{42601}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{42701}{}{Um recipiente de armazenamento e transporte com cara de caro, talvez de um composto de alta tecnologia, com o emblema da Irmandade do Aço estampado.}
+{44701}{}{Parede de tijolos com uns desenhos bonitos de sujeira.}
+{45001}{}{Por mais que você tente, não consegue pensar num jeito de levar este poço para a sua Vault.}
+{48101}{}{Esta porta se parece suspeitosamente com a porta que você acharia em um depósito.}
+{48201}{}{Esta porta se parece suspeitosamente com a porta que você acharia em um depósito.}
+{48901}{}{Este é um poderoso campo de energia, que impede a passagem de qualquer matéria, viva ou não.}
+{49001}{}{Este é um poderoso campo de energia, que impede a passagem de qualquer matéria, viva ou não.}
+{49101}{}{Este é um poderoso campo de energia, que crepita de forma ameaçadora.}
+{49201}{}{Este é um poderoso campo de energia, que crepita de forma ameaçadora.}
+{54201}{}{Você decide que agora não é hora de ganhar músculos na musculação.}
+{54301}{}{Você decide que agora não é hora de ganhar músculos na musculação.}
+{55900}{}{NÃO USE ISTO}
+{56000}{}{NÃO USE ISTO}
+{56101}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{56201}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{56301}{}{Um beliche de estilo militar. Parece muito desconfortável. Também parece que daria para quicar uma moeda nestes lençóis.}
+{57601}{}{Uma bela vista de Adytum e do Boneyard de L.A. deste andar da torre. Você percebe bem como está alto no céu.}
+{57701}{}{Uma bela vista de Adytum e do Boneyard de L.A. deste andar da torre.}
+{58501}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{58601}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{58701}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{58801}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{58901}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{59001}{}{Parece uma velha máquina de impressão ou uma geringonça de fábrica.}
+{61801}{}{Se você tivesse um fetiche por vasos sanitários, então este seria um bom para usar. Ou para "usar".}
+{63201}{}{Uma estação de computador muito bonita.}
+{63301}{}{Uma estação de computador muito bonita.}
+{64600}{}{Terminal de Acesso}
+{64601}{}{Um aparelho para operar equipamento de alta tecnologia, como emissores de campo de força.}
+{64700}{}{Terminal de Acesso}
+{64701}{}{Um aparelho para operar equipamento de alta tecnologia, como emissores de campo de força.}
+{65001}{}{Alguma coisa de alta tecnologia.}
+{65401}{}{Estes canos grandes e enferrujados servem para transportar muita água ou outros líquidos.}
+{65501}{}{Estes canos grandes e enferrujados servem para transportar muita água ou outros líquidos.}
+{68601}{}{A Irmandade do Aço caiu.}
+{68701}{}{Esta era a entrada da poderosa Irmandade do Aço - agora é só mais uma construção em ruínas no deserto.}
+{87801}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{87901}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88001}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88101}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88201}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88301}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88401}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}
+{88501}{}{Pedaços de uma casca quebrada de ovo de Deathclaw.}

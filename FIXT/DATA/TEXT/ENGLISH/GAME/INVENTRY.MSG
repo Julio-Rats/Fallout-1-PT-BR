@@ -1,0 +1,7 @@
+{4}{}{IN}
+{14}{}{Sem item}
+{19}{}{Faltam pontos de ação para usar o inventário.}
+{20}{}{Peso Total:}
+{27}{}{Ok, é uma boa troca.}
+{29}{}{Você ganha %d pontos de experiência por usar a perícia Roubo com sucesso.}
+{30}{}{Peso Total:}

@@ -1,0 +1,6 @@
+{112}{}{O quê? O que você quer dizer, exatamente?}
+{119}{}{Quero acabar com a guerra com Adytum!}
+{121}{}{Então você está procurando no lugar errado. Suma daqui.}
+{126}{}{Hmm. Se você é mesmo de Adytum, continua não valendo nada. Nunca vai haver paz enquanto aqueles Reguladores estiverem por aí.}
+{129}{}{Pergunte à Razor. Ela explica sobre aqueles degenerados sanguinários.}
+{131}{}{Ei, agora que você é um Blade, preciso pedir um favor.}

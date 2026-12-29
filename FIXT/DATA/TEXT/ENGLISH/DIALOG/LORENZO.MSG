@@ -1,0 +1,11 @@
+{101}{}{Cavalheiro, este é um estabelecimento respeitável. Não fazemos negócio com gente do seu tipo. Vá embora.}
+{102}{}{Madame, este é um estabelecimento respeitável. Não fazemos negócio com gente do seu tipo. Vá embora.}
+{143}{}{Certo. Você não tem nenhum empréstimo pendente conosco. Emprestamos em múltiplos de duzentas tampinhas, com um máximo de mil. Mas lembre-se: não vou emprestar as quantias maiores enquanto você não provar que consegue pagar as menores.}
+{197}{}{Certo. Mil tampinhas. Você tem 10 dias para pagar.}
+{198}{}{Certo. Oitocentas tampinhas. Você tem 10 dias para pagar.}
+{199}{}{Certo. Seiscentas tampinhas. Você tem 10 dias para pagar.}
+{200}{}{Certo. Quatrocentas tampinhas. Você tem 10 dias para pagar.}
+{201}{}{Certo. Duzentas tampinhas. Você tem 10 dias para pagar.}
+{224}{}{Aposto que o líder deles, esse tal de Morpheus, não vive na pindaíba! Não, senhor! Aposto que lá no Boneyard de L.A. ele leva um vidão!}
+{249}{}{Bom, tá. Pode ficar com todas as minhas tampinhas.}
+{259}{}{Tudo bem. Acho que isto vai ter que servir. Você entende que nunca mais posso fazer negócio com você? Se eu vir você aqui de novo, serei obrigado a aplicar um castigo bem mais severo.}

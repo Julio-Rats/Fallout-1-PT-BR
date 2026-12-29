@@ -1,0 +1,18 @@
+{101}{}{Ora, se não é o carrasco dos inocentes. Já ouvi falar de você, e a sua sorte é que tenho um distintivo que me impede de lhe meter uma bala agora mesmo. Sugiro que saia da nossa cidade... já. E fique longe das nossas crianças.}
+{113}{}{Excelente! Eu já tinha ouvido falar do plano dele por outras fontes. Você é a confirmação final de que eu precisava para agir contra ele. Vai ser difícil, e toda ajuda é bem-vinda. Posso pagar 1300 tampinhas: 300 agora, e o resto quando tudo acabar. O que me diz?}
+{114}{}{Você chegou tarde demais... Droga! Eu sabia que ele era o responsável, só queria ter sabido a tempo de impedir. De todo modo, você é a testemunha final de que eu precisava para agir. Vamos ter que 'eliminá-lo'. Vai ser difícil, e toda ajuda é bem-vinda. Posso pagar 1300 tampinhas: 300 agora, e o resto quando tudo acabar. O que me diz?}
+{137}{}{Desculpe. Faz anos que o Decker joga uns contra os outros. Já não sei em quem confiar. Mas a sua ajuda seria mesmo bem-vinda. Vai ser difícil, mas pago 1300 tampinhas: 300 agora e 1000 quando terminarmos.}
+{139}{}{Que estranho. Nunca ouvi falar de o Decker sair do escritório. Ele deve estar ficando mais ousado. Aquele maldito assassino... argh! Ainda pego ele! Vamos fazer assim: você nos ajuda, e eu pago 1300 tampinhas... 300 agora e 1000 quando tudo acabar. O que me diz?}
+{140}{}{Essa é a maior merda de brahmin que já ouvi. O Decker nunca sai do escritório. Eu sabia que havia algo errado com você. A sua sorte é que não tenho provas, e sugiro que saia da cidade antes que eu encontre alguma!}
+{173}{}{Bom, aqui está o resto da sua recompensa. Obrigado mais uma vez pela ajuda. Esta cidade tem uma dívida de gratidão com você. [O Xerife lhe entrega 1000 tampinhas]}
+{180}{}{O Bob das Iguanas usa carne de cadáveres humanos no Corte Nobre Especial dele.}
+{181}{}{Você só pode estar brincando! Tem certeza? Hmmm... Vou investigar isso e depois falo com você.}
+{183}{}{Bom, a sua história confere. Droga. O Bob sempre pareceu meio "estranho", mas eu nunca ia suspeitar que ele nos vendia carne humana. Eu comia um ou dois daqueles no almoço todo dia!}
+{184}{}{Eu sei. É uma pena, porque são uma delícia.}
+{186}{}{Certo. Tá, vamos cuidar disso. Obrigado pela denúncia.}
+{187}{}{Ótimo, só fico feliz em saber que ele vai pagar pelo que fez. Tchau!}
+{188}{}{Ué, não tem recompensa?}
+{189}{}{Claro, quando quiser.}
+{190}{}{Que droga, eu sabia que você ia dizer isso! Tome, pegue a sua recompensa e saia. [Greene lhe entrega 250 tampinhas]}
+{191}{}{Que seja, tchau.}
+{192}{}{Obrigado(a). Tenha um bom dia!}

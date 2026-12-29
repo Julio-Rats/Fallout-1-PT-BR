@@ -1,0 +1,7 @@
+{100}{}{Não está vendo que estou treinando?}
+{101}{}{O Thomas é um ótimo instrutor.}
+{102}{}{Por favor, vá embora, não posso falar.}
+{103}{}{Agora não, estou ouvindo o Thomas.}
+{104}{}{O aprendiz ignora você.}
+{105}{}{O aluno olha para você de relance e volta a observar Thomas.}
+{106}{}{O aluno franze a testa por um momento.}

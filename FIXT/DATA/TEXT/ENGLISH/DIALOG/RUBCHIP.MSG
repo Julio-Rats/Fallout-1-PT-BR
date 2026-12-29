@@ -1,0 +1,4 @@
+{100}{}{Parece que o Centro de Comando e Controle está soterrado sob ainda mais rocha. Você vai ter que procurar o Chip de Água em outro lugar.}
+{101}{}{A grande quantidade de entulho que bloqueia este corredor impressiona. Você acha que não dá para removê-la nem com explosivos de alta potência.}
+{102}{}{Você ganha}
+{103}{}{pontos de experiência.}

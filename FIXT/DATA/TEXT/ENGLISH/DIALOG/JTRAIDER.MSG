@@ -1,0 +1,11 @@
+{112}{}{Tá, tá. Já estou me afastando. Não precisa se preocupar comigo.}
+{126}{}{Tá, mas você tem que continuar falando comigo.}
+{132}{}{Confio em você. Vamos resolver isso juntos, tá?}
+{136}{}{Você parece um cara legal. Ninguém nunca quis me ajudar antes. Acho que dá para a gente conversar mais um pouco.}
+{137}{}{Você parece uma garota legal. Ninguém nunca quis me ajudar antes. Acho que dá para a gente conversar mais um pouco.}
+{151}{}{Tá, mas você tem que soltar a moça primeiro. Mostre que confia em mim, e eu confio em você.}
+{153}{}{Tá. Quero 100 tampinhas. Aí a gente sai daqui. Ninguém me segue, e eu solto ela quando chegarmos à saída da cidade.}
+{157}{}{Tudo bem, eu acho.}
+{162}{}{Tudo bem. Vamos ver o que acontece, não é?}
+{163}{}{Aqui estão 100 tampinhas. Tenha um bom dia.}
+{165}{}{Quero o meu dinheiro. Quero 200 tampinhas.}

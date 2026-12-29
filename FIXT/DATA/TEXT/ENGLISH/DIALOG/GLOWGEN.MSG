@@ -1,0 +1,7 @@
+{100}{}{Você vê um gerador de energia. Deve ser ele que fornece eletricidade para as portas, os elevadores e as luzes deste complexo.}
+{101}{}{O gerador está ligado.}
+{102}{}{O gerador parece estar desligado. Será que você consegue religá-lo?}
+{103}{}{O gerador já está ligado.}
+{104}{}{Você liga o gerador, e todos os sistemas parecem voltar a funcionar.}
+{105}{}{Você não consegue ligar o gerador.}
+{107}{}{Você ouve um zumbido mecânico constante neste nível, que lembra alguma coisa, mas você não sabe bem o quê...}

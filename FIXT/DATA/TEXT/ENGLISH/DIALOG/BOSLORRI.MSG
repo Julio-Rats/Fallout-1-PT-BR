@@ -1,0 +1,75 @@
+{100}{}{Você vê uma mulher de expressão gentil e uniforme de médica.}
+{101}{}{Você vê: Lorri, a Médica-Chefe das instalações médicas da Irmandade.}
+{102}{}{Olá, como posso ajudar?}
+{104}{}{Estou com radiação.}
+{107}{}{Cê conserta?}
+{113}{}{Pronto, mas pare de se meter em tantas brigas.}
+{114}{}{Isso deve resolver, tudo consertado.}
+{116}{}{Prontinho!}
+{119}{}{Mas é claro, só que custa muito caro e leva bastante tempo.}
+{122}{}{Bem, posso ajudar a aumentar a sua força, a sua percepção e a sua resistência, melhorar o seu aprendizado e aumentar a sua destreza. Também estudei cirurgia plástica. Sobre qual deles você quer mais informações?}
+{222}{}{Bem, posso ajudar a aumentar a sua força, a sua percepção e a sua resistência, melhorar o seu aprendizado e aumentar a sua destreza. Sobre qual deles você quer mais informações?}
+{125}{}{Meu nome é Lorri. Eu chefio a equipe médica e faço todas as cirurgias e procedimentos mais importantes. Na prática sou a única médica daqui, então prefiro que todos se tratem pelo primeiro nome. E você é...?}
+{126}{}{Certo, sobre qual operação você quer conversar?}
+{123}{}{Carisma.}
+{133}{}{Essa é fácil de fazer, mas a recuperação é longa. Custa só}
+{137}{}{Essa sim é uma operação difícil. Custa}
+{138}{}{É um prazer conhecer você, Irmão}
+{139}{}{Esta não é tão difícil. Leva cerca de uma semana e custa}
+{141}{}{Esta é a mais complexa e perigosa! Leva 3 semanas e custa}
+{142}{}{Então, o que posso fazer por você?}
+{143}{}{Esta operação não é tão complicada, mas é muito cara e demorada. Leva 3 semanas e custa}
+{144}{}{[Continuar]}
+{145}{}{Esta operação tem dificuldade média e uma recuperação longa. Vai custar}
+{147}{}{Sinto muito, não posso ajudar se você não tem o dinheiro.}
+{149}{}{Avise quando tiver o dinheiro necessário para esta operação.}
+{150}{}{Não consigo avaliar direito a sua força física enquanto você estiver usando Power Armor. Tire a armadura e fale comigo de novo.}
+{155}{}{Barriguinha dodói!}
+{157}{}{Hep?}
+{158}{}{Olá de novo, como posso ajudar?}
+{154}{}{Certo, seja o que Deus quiser... Brincadeirinha. Podemos começar agora mesmo. (Você respira o anestésico e apaga aos poucos)}
+{159}{}{Sai o velho, entra o novo... Cadê o meu alicate? (Você cai como uma pedra em um abismo)}
+{161}{}{Hmmm. Você parece igualzinho, mas como se sente? (Os seus sentidos parecem bem mais aguçados) Bem, você está ocupando um leito valioso. Vá andando!}
+{166}{}{Bem, você parece mesmo um pouco mais forte agora. (Você se sente muito bem!) Avise se houver algum problema e não vá nadar por pelo menos uma hora.}
+{180}{}{Tomara que você não acabe com o olho torto como o último... (Você luta contra as drogas, mas elas são fortes demais)}
+{181}{}{Ora, ora, que beleza. Eu me superei mesmo. (Ela olha você de cima a baixo algumas vezes e então parece voltar a si) Ah, desculpe, já pode ir.}
+{185}{}{Não chego aos seus pés.}
+{170}{}{Bem, parece que coloquei tudo de volta. Tudo parece estar funcionando direitinho. (É como se os caminhos dos seus pensamentos tivessem ligação direta com cada canto da sua cabeça, e suas lembranças estão bem mais nítidas)}
+{174}{}{Muito bem, vamos testar isso. Tente não se mexer. (As drogas são tão... amigáveis. O sono vem depressa)}
+{176}{}{Certo, já pode voltar à ativa. (Você move os membros e sente que ganhou velocidade e controle.) Só peço que, por favor, não estrague a minha obra-prima.}
+{233}{}{tampinhas, mas leva 3 semanas para sarar.}
+{237}{}{tampinhas, mas a recuperação desta operação é de só uma semana.}
+{239}{}{tampinhas.}
+{241}{}{tampinhas.}
+{243}{}{tampinhas.}
+{245}{}{tampinhas e leva 3 semanas para sarar.}
+{283}{}{A Doutora é a Lorri.}
+{400}{}{Hmmm. Se alguém aqui precisa de uma Melhoria de Inteligência, é você. Aliás, faço por 3000 tampinhas em vez das 6000 que você normalmente pagaria pela operação. Não garanto que vá ajudar, mas acho que vale a tentativa. Também vai levar 3 semanas de recuperação. Mas você provavelmente não está entendendo nada disso, né?}
+{402}{}{Quer não! Médico dá medo...}
+{403}{}{Pois muito bem. Está com radiação ou com ferimentos? Vou ajudar se eu puder.}
+{404}{}{mim doDói.}
+{407}{}{Certo. Você acordou. Vamos ver. Está se sentindo mais inteligente?}
+{411}{}{Fantástico, foi um sucesso! Consegui aumentar o seu QI para um nível aceitável. Como é a sensação de ter meio cérebro?}
+{502}{}{Que outras operações você sabe fazer?}
+{503}{}{Bem, tecnicamente eu não deveria falar disso, mas temos outros procedimentos disponíveis. Já aviso que alguns são muito perigosos e podem ter efeitos colaterais, enquanto outros são bem seguros, mas têm uma recuperação longuíssima. Quer mais informações?}
+{504}{}{Ah, sim, deixe-me ver...}
+{300}{}{Que gracinha, mas não tenho interesse. Volte se precisar de atendimento médico.}
+{301}{}{Sem ofensa, meu bem, mas você está um pouco abaixo dos meus padrões. Mas fico lisonjeada.}
+{302}{}{Ah, muito obrigada. (Ela fica corada) Quase não recebo elogios. Ser médica da Irmandade é, na maior parte do tempo, um trabalho estressante e ingrato. Gosto de brincar um pouco para me divertir e manter o ânimo.}
+{303}{}{Eu entendo. Não ajudaria relaxar um pouco de vez em quando?}
+{304}{}{De nada. Tchau!}
+{305}{}{Bem... às vezes eu me sinto sozinha, e não existe 'férias' quando se é a única médica da Irmandade. Ah, mas o que estou dizendo? Que bobagem.}
+{306}{}{Você devia aguentar firme. Tenha orgulho do seu trabalho, e o resto vem.}
+{307}{}{A vida é curta, e depois a gente morre. Não quer aproveitar enquanto dura?}
+{308}{}{Não é bobagem nenhuma. (Tocar de leve o rosto dela, depois se inclinar e beijá-la)}
+{309}{}{É, acho que você tem razão. (Ela balança a cabeça e suspira, depois se recompõe e sorri) Bem, de volta ao trabalho! Obrigada pelo elogio.}
+{310}{}{(Ela pensa por um momento) Você tem razão. E eu quero. Me dê uns dez minutos - preciso preparar a mesa de exame. (Ela dá um sorriso travesso e morde o lábio)}
+{311}{}{(Ela pega a sua mão e leva você até o quarto dela...)}
+{312}{}{Foi lindo. Eu... acho que estou apaixonada por você. (Ela ri) Brincadeira! Muito bem, hora de ir. Tenho trabalho a fazer.}
+{313}{}{Nossa. Fazia anos que não me comiam assim. Acho que vou ficar dolorida por uma semana, mas valeu a pena. (Ela olha para você com desejo) Vamos repetir isso em breve!}
+{315}{}{Com certeza. Até mais.}
+{314}{}{Oi, coisa linda. Quer se divertir mais um pouco?}
+{316}{}{O que você está fa... (A princípio ela se assusta, mas logo se derrete no seu abraço e retribui o beijo com ternura. Quando os beijos ficam mais intensos, ela para e se afasta) Venha comigo. (Ela se levanta e leva você até os aposentos dela...)}
+{317}{}{Sim! Você me faz sentir tão bonita e desejada.}
+{318}{}{(Ela sorri e pega a sua mão...)}
+{319}{}{Bem, preciso mesmo revisar umas lições de anatomia... (Ela dá uma piscadela)}

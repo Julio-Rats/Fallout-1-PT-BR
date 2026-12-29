@@ -1,0 +1,4 @@
+{112}{}{Ah, quando o Killian estava vivo, eu não gostava deste lugar. Agora dá para vir aqui.}
+{114}{}{Ei, como vai o seu dia? O meu vai bem.}
+{115}{}{Ei, como vai a sua noite? A minha vai bem.}
+{120}{}{Agora estou ganhando uma bolada.}

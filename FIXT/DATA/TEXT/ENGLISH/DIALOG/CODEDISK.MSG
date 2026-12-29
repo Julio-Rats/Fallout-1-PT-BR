@@ -1,0 +1,5 @@
+{100}{}{Este é um holodisco que detalha o Código de Conduta da Irmandade do Aço.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Você vê um disco decodificador.}
+{105}{}{Parece que isto deve ser inserido num terminal de computador para rodar algoritmos de decifragem.}

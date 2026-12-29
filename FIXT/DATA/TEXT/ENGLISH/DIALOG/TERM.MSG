@@ -1,0 +1,4 @@
+{200}{}{Você vê um computador. Há nele uns pedaços de algo que pode ser carne humana.}
+{201}{}{Você mexe no computador por um momento, mas não consegue passar pelo sistema de segurança.}
+{204}{}{Você ganha}
+{205}{}{pontos de experiência por invadir este computador.}

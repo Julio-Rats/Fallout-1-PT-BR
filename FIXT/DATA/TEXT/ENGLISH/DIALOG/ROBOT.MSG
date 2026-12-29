@@ -1,0 +1,2 @@
+{100}{}{[Clique] A paz esteja com você. [Bipe!]}
+{101}{}{Exterminar. Exterminar.}

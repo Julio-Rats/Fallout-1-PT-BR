@@ -1,0 +1,24 @@
+{100}{}{Você vê um ghoul zumbi.}
+{101}{}{Você vê: Zumbi.}
+{103}{}{Céééérebroooo}
+{104}{}{Buuuu...}
+{105}{}{Uuhnnng..}
+{108}{}{Mmmuuh...}
+{111}{}{*gemido*}
+{112}{}{*gorgolejo*}
+{113}{}{Mmmmmmm.}
+{114}{}{*gemido*}
+{201}{}{Parece ter sido humana um dia, ou pelo menos descender de humanos. Você supõe que a deterioração do corpo se deva a ácido ou radiação.}
+{203}{}{O corpo do humanoide parece ter recebido muita radiação, e boa parte dos músculos e do cérebro parece ter se deteriorado. No entanto, indicadores genéticos levam você a crer que ele descende, como você, daqueles que entraram nas Vaults.}
+{204}{}{Esta coisa digna de pena recebeu muita radiação. Você não consegue saber se ela enlouqueceu por viver enjaulada ou se simplesmente perdeu massa cerebral demais por causa da radiação.}
+{205}{}{O corpo do humanoide parece ter recebido muita radiação; no entanto, ele conservou massa cerebral e coordenação suficientes para falar com clareza.}
+{300}{}{Você recebe uma dose pequena de radiação.}
+{301}{}{Você recebe uma dose moderada de radiação.}
+{302}{}{Você recebe uma dose grande de radiação.}
+{303}{}{Você sofreu uma leve irradiação.}
+{304}{}{Você sofreu irradiação.}
+{305}{}{Você sofreu uma irradiação moderada.}
+{306}{}{Você sofreu uma forte irradiação.}
+{1004}{}{Você recebeu uma dose leve de radiação.}
+{1005}{}{Você recebeu uma dose pequena de radiação.}
+{1006}{}{Você recebeu uma dose moderada de radiação.}

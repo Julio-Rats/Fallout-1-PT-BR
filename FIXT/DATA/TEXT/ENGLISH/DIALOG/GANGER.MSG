@@ -1,0 +1,3 @@
+{110}{}{Cê tem uns problemas mentais pra resolver. O Set não vai deixar um fracassado que nem você acabar com ele. Ele tem os guardas e tem as armas.}
+{125}{}{Tá, vou dar o fora daqui.}
+{126}{}{Acho que não. Some antes que eu chame a rapaziada pra dançar em cima da sua cara.}

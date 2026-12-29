@@ -1,0 +1,24 @@
+{124}{}{(Você nota que ele parece tenso)}
+{182}{}{Ah, tá bom.}
+{196}{}{Bom, tem o Falcão Maltês, um ótimo lugar para comer, pode acreditar. E aí... vejamos, a loja All-N-One, a Loja de Armas... e, claro, o Iscas de Iguana do Bob.}
+{225}{}{Do noroeste. Acho que eles têm algum tipo de posto por lá.}
+{226}{}{Bem longe, a noroeste, de um posto militar fortificado. Eles trabalham para um doido chamado O Mestre. E também não são mutantes comuns.}
+{332}{}{Bem longe, a noroeste, de um posto militar fortificado. E não são mutantes comuns. São enormes e fortemente armados. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{333}{}{Bem longe, a noroeste, de um posto militar fortificado. E não são mutantes comuns. São enormes e fortemente armados.}
+{334}{}{Bem longe, a noroeste. É algum tipo de posto ou centro de operações. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{335}{}{Bem longe, a noroeste. É algum tipo de posto ou centro de operações.}
+{336}{}{Do noroeste. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{337}{}{Do noroeste. Acho que eles têm algum tipo de posto por lá.}
+{338}{}{Ainda não sei, mas eles trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{339}{}{Ainda não sei, mas havia um mutante grande e verde numa caverna perto da cidade, balbuciando sobre uma missão dada por um tal de "Mestre".}
+{340}{}{Ainda não sei, mas achei este disco esquisito com um mutante grande e verde que falou alguma coisa sobre o "Mestre" dele.}
+{341}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são verdes e vêm de bem longe, a noroeste, de um posto militar fortificado. E não são mutantes comuns. São enormes e fortemente armados. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{342}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são verdes e vêm de bem longe, a noroeste, de um posto militar fortificado. E não são mutantes comuns. São enormes e fortemente armados.}
+{343}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes e vêm de bem longe, a noroeste. É algum tipo de posto ou centro de operações. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{344}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes e vêm de bem longe, a noroeste. É algum tipo de posto ou centro de operações.}
+{345}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes e vêm do noroeste. Trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{346}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes e vêm do noroeste. Acho que eles têm algum tipo de posto por lá.}
+{347}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes e trabalham para um doido chamado O Mestre. São organizados e sequestram gente das caravanas.}
+{348}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes. Havia um numa caverna perto da cidade, balbuciando sobre uma missão dada por um tal de "Mestre".}
+{349}{}{Não, não, não, seu cabeça de bagre. Esses mutantes são grandes e verdes. Achei este disco esquisito com um mutante grande e verde que falou alguma coisa sobre o "Mestre" dele.}
+{1034}{}{All-N-One}

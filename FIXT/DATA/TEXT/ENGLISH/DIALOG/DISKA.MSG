@@ -1,0 +1,5 @@
+{100}{}{Este é um disquete de aparência estranha. Talvez possa ser usado no seu Pip-Boy 2000.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Você nota que o disco tem um rótulo gasto e desbotado que diz "Registro dos Experimentos Alfa".}
+{104}{}{Você vê: Disco dos Experimentos Alfa.}

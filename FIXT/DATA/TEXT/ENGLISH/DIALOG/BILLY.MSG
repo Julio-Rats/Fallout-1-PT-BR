@@ -1,0 +1,9 @@
+{103}{}{Você me dá um brahmin?}
+{107}{}{Por que você ia querer um brahmin? Você tem uma caravana? Bom, não importa. Eu só cuido deles. O dono é o Dan, mas ele não vende.}
+{115}{}{O que é um 'brahmin'? Você deve estar brincando. Os brahmins são uma das principais fontes de comida e de transporte por aqui. Eles puxam as caravanas. O Dan diz que é um trabalho importante, mas é um saco. E, a propósito, é 'brahma' - brahmin é o plural. Mané.}
+{118}{}{É, é o que parece. Divirta-se.}
+{124}{}{É, acho que estou começando a concordar com você. Este trabalho não é tão ruim, na verdade. Não sei por quê, mas ele me faz sentir bem. Bom, tenho que ir antes que eu arrume encrenca.}
+{136}{}{Por favor, não fale comigo. O Dan vai gritar comigo de novo. Ele fica muito puto - quer dizer - bravo quando não presto atenção no que estou fazendo.}
+{138}{}{Aqui, garoto, pegue 50 tampinhas e fique longe desse idiota.}
+{147}{}{É, talvez você tenha razão... na verdade, ele parece bem legal, mas eu queria que não gritasse tanto comigo.}
+{168}{}{Você me dá um brahmin?}

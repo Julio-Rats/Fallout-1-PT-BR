@@ -1,0 +1,7 @@
+{100}{}{Uma vaca mutante de duas cabeças. Esta foi domesticada.}
+{102}{}{Por que você está falando com um brahmin?}
+{103}{}{O brahmin encara você por um momento e depois desvia o olhar.}
+{104}{}{O animal ignora você.}
+{105}{}{O animal grunhe, mas não reage.}
+{106}{}{Uma vaca mutante de duas cabeças. Esta é um animal selvagem.}
+{113}{}{Você enfureceu a vaca ao atacar a companheira dela.}

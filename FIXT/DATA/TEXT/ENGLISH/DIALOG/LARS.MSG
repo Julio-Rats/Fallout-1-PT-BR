@@ -1,0 +1,4 @@
+{101}{}{Você vê: Lars, o sargento da guarda de Junktown.}
+{154}{}{Você ganha 300 pontos de experiência por se arriscar contra os Skulz.}
+{158}{}{Muito bem, vamos lá.}
+{174}{}{Você ganha 500 pontos de experiência por ajudar a eliminar a gangue dos Skulz.}

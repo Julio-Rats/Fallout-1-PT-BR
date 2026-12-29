@@ -1,0 +1,5 @@
+{100}{}{Você vê: Caleb, líder dos Reguladores.}
+{107}{}{Pode me dizer o que está acontecendo aqui no Boneyard de L.A.?}
+{118}{}{É, acho que sim. Tem os Blades lá ao norte, um rebanho de gente bem patético, e os Gun Runners, um pouco ao norte e bem a leste, passando pelo parquinho dos Deathclaws.}
+{128}{}{Quem governa Adytum é o Jon Zimmerman. É um sujeito correto, cuida bem da cidade. Você devia ir falar com ele. Mais alguma coisa?}
+{140}{}{Tá bom, já entendi. Vou falar com o Zimmerman.}

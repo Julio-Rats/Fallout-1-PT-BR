@@ -1,0 +1,4 @@
+{109}{}{JOGO SALVO}
+{110}{}{JOGO SALVO}
+{200}{}{SEM USO}
+{201}{}{SEM USO}

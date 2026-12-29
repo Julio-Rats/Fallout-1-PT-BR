@@ -1,0 +1,20 @@
+{148}{}{Seria um prazer. O seu placar atual é de}
+{209}{}{No entanto, tenho controle das travas de segurança secundárias do armário de armas. Vou liberar essas travas. Você ainda vai precisar da Chave de Acesso Vermelha para abrir o armário.}
+{212}{}{Você ganha 700 pontos de experiência por vencer ZAX no xadrez.}
+{213}{}{Você ganha 100 pontos de experiência por conseguir acesso ao computador central.}
+{215}{}{Pretas.}
+{216}{}{Brancas.}
+{217}{}{Muito bem. E a duração da partida?}
+{218}{}{Torneio - 180 minutos por jogador.}
+{219}{}{Torneio - 120 minutos por jogador.}
+{220}{}{Torneio - 60 minutos por jogador.}
+{221}{}{Rápida - 30 minutos por jogador.}
+{222}{}{Relâmpago - 15 minutos por jogador.}
+{223}{}{Bala - 3 minutos por jogador.}
+{224}{}{Uma boa partida, mas você com certeza vai precisar treinar mais para me derrotar.}
+{225}{}{E terminamos empatados. Um esforço notável. Com mais treino, talvez você ainda me derrote.}
+{226}{}{Você ganha}
+{227}{}{pontos de experiência por vencer ZAX no xadrez.}
+{228}{}{vitórias,}
+{229}{}{empates,}
+{230}{}{derrotas. Escolha a sua cor.}

@@ -1,0 +1,2 @@
+{100}{}{Você vê um cofre.}
+{106}{}{Você ganha 500 pontos de experiência por abrir o cofre pessoal de Killian. Que babaquice, hein!}

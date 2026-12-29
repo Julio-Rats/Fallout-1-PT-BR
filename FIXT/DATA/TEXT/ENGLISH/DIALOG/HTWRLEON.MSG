@@ -1,0 +1,9 @@
+{105}{}{Tá. Mas estou de olho em você. Ele está no escritório.}
+{110}{}{Tá, eu saio.}
+{111}{}{Atitude? Vou lhe mostrar o que é atitude!!!}
+{122}{}{(Ele mostra a lateral da arma, onde se veem 5 riscos profundos.)}
+{123}{}{Cada uma destas marcas é de um atentado contra a vida do Hightower. Peguei todos eles. Me fale desse idiota que o Decker contratou... você sabe como ele é?}
+{132}{}{Tá, eu saio.}
+{134}{}{Tá bom, camarada. Vamos. (Ele agarra você pelo braço.)}
+{135}{}{Tire essas mãos imundas de cima de mim!}
+{136}{}{Tá bom, tá bom! Já vou.}

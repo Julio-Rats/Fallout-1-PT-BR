@@ -1,0 +1,2 @@
+{101}{}{Você olha de novo e não vê nada. Conclui que eram só as sombras pregando uma peça nos seus olhos.}
+{102}{}{Você olha de novo e vê um contorno na poeira, como se um pequeno objeto tivesse sido movido há pouco.}

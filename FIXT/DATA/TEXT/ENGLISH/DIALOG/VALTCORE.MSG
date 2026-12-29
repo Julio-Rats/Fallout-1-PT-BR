@@ -1,0 +1,1 @@
+{100}{}{Este é o Núcleo Central, o coração do sistema de computadores.}

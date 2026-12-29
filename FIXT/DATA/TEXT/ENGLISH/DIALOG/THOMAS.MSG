@@ -1,0 +1,3 @@
+{105}{}{Muito bem, meu pequeno, tente machucar o pobre vovô.}
+{300}{}{Você ganha 500 pontos de experiência por assistir ao treinamento de combate. Você sente que aprendeu umas coisas!}
+{400}{}{Thomas ignora você.}

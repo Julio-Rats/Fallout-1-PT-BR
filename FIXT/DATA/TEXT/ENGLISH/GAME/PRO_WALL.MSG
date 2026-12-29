@@ -1,0 +1,24 @@
+{97700}{}{Caminhão de Nuka-Cola}
+{97701}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{97800}{}{Caminhão de Nuka-Cola}
+{97801}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{97900}{}{Caminhão de Nuka-Cola}
+{97901}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98000}{}{Caminhão de Nuka-Cola}
+{98001}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98100}{}{Caminhão de Nuka-Cola}
+{98101}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98200}{}{Caminhão de Nuka-Cola}
+{98201}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98300}{}{Caminhão de Nuka-Cola}
+{98301}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98400}{}{Caminhão de Nuka-Cola}
+{98401}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98500}{}{Caminhão de Nuka-Cola}
+{98501}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98600}{}{Caminhão de Nuka-Cola}
+{98601}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{98700}{}{Caminhão de Nuka-Cola}
+{98701}{}{Este caminhão já viu dias melhores. Mas parece que não foi saqueado...}
+{115501}{}{Esta era a entrada da poderosa Irmandade do Aço - agora é só mais uma construção em ruínas no deserto.}
+{115601}{}{Esta era a entrada da poderosa Irmandade do Aço - agora é só mais uma construção em ruínas no deserto.}

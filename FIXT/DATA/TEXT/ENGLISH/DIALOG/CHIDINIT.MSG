@@ -1,0 +1,6 @@
+{113}{}{Um dia serei Erudito e sairei pregando a Unidade.}
+{119}{}{Se você tem algum problema com o Set, tem um problema comigo.}
+{120}{}{A paz esteja com você. Por favor, fale com a Laura.}
+{121}{}{A Laura me ensinou que somos todos um só povo e que devemos ver o lado bom de cada um. Ela é muito sábia.}
+{122}{}{A Laura é uma pessoa sábia e maravilhosa.}
+{123}{}{Você vê um dos acólitos dos Filhos da Catedral.}

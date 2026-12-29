@@ -1,0 +1,5 @@
+{1004}{}{Vício em Nuka-Cola}
+{1005}{}{Vício em Buffout}
+{1006}{}{Vício em Mentats}
+{1008}{}{Vício em RadAway}
+{1009}{}{Alcoólatra}

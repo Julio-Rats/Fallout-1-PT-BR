@@ -1,0 +1,8 @@
+{100}{}{Você vê um ghoul furioso.}
+{101}{}{O que cê tá fazeno aqui?}
+{112}{}{Num vem me encará desse jeito. Quem manda aqui sô eu.}
+{114}{}{Vou pegar essa sua cara e enfiar bem no meio do seu...}
+{115}{}{Ack! Tá, eu me rendo. Já vou.}
+{119}{}{Sô um ghoul. Cê nunca viu um ghoul antes?}
+{200}{}{Ele parece ser o dono deste estabelecimento. A frase "sob nova direção" vem à mente.}
+{201}{}{Você vê: Gerente do Hotel.}

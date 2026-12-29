@@ -1,0 +1,27 @@
+{100}{}{Você vê um homem de negócios. Que tipo de negócio, você não sabe bem.}
+{105}{}{Vance, né? Ouvi dizer que você tem o que eu preciso. Dá para arrumar um pouco?}
+{110}{}{Mim qué bagulho.}
+{111}{}{Não. Tchau.}
+{114}{}{Tá. Eu saio.}
+{115}{}{'Nada' mesmo! Não me faça perder tempo. Agora suma daqui!}
+{117}{}{Tá, tá... Estou indo.}
+{118}{}{É, você parece legal. É isto que eu tenho.}
+{119}{}{Ele olha para você com desconfiança.}
+{120}{}{Ah, oi. É sempre bom ver a clientela voltar. O que posso fazer por você?}
+{125}{}{Quem são os seus amigos na sala dos fundos?}
+{133}{}{Só vou ficar um pouco por aqui, se não for problema para vocês.}
+{137}{}{Só vou ficar um pouco por aqui, se não for problema para vocês.}
+{139}{}{Tá, o que cê tem aí?}
+{141}{}{A sua presença não é bem-vinda aqui! Suma antes que a coisa fique feia.}
+{146}{}{Não, mim fica.}
+{149}{}{Tá bom, tá bom, já estou saindo.}
+{151}{}{Valeu, fica bem.}
+{153}{}{Quem diabos é você e o que está fazendo na porra da minha casa?}
+{155}{}{. [sorri] ...quem é cê?}
+{156}{}{! [encara] quEm é *cê*?}
+{157}{}{Farra demais com Psycho, né? Não é a primeira vez que vejo isso. [ri]}
+{158}{}{Ótimo, mais um drogado de cérebro torrado. Suma daqui, porra.}
+{159}{}{Ungh!}
+{160}{}{Justin, Chad, vamos mostrar a esse babaca como a gente lida com essa laia...}
+{161}{}{mim Qué um pouco.}
+{162}{}{Nuuhhh... tchau-tchau.}

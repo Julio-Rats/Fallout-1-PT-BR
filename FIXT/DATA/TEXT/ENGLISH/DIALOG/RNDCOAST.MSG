@@ -1,0 +1,5 @@
+{100}{}{Você vê várias criaturas flutuantes estranhas...}
+{111}{}{De repente, um enxame de louva-a-deus mutantes ataca você!}
+{101}{}{Um bando de ratos se aproxima depressa!}
+{103}{}{Você vê umas pessoas pescando.}
+{104}{}{Há um cadáver medonho por perto, parcialmente devorado. Você acaba de perder o apetite.}

@@ -1,0 +1,3 @@
+{119}{}{Olá. Você deve ser a pessoa de fora de quem todos estão falando. *suspiro* Como posso ajudar?}
+{131}{}{É bem verdade. (Ela olha fixamente para você por um momento.) É bom que os jovens se lembrem, mas é muito difícil agir dentro do fluxo da história. Às vezes, o próprio caminho que seguimos foi decidido por acontecimentos de muito tempo atrás. Que Dharma esteja com você. Preciso descansar um pouco. Volte quando eu estiver mais forte e conversaremos de novo.}
+{132}{}{Obrigada por perguntar. Só estou velha, é isso. Não consigo dormir à noite. Fecho os olhos... (Ela faz uma pausa), mas não descanso. Por favor, são só os meus ossos velhos e cansados...}

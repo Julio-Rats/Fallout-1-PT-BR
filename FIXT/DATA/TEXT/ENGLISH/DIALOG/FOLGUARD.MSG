@@ -1,0 +1,9 @@
+{117}{}{Certo. Vejo que você tem a cabeça meio lenta. Quem você?}
+{125}{}{Você quer ajudar? Acho que precisa falar com Nicole ou Jake se quiser nos ajudar. Eles têm mais tempo para lidar com pessoas mais lentas.}
+{126}{}{Certo. Só fique longe de encrenca por aqui.}
+{127}{}{Você veio acabar com o mal dos Filhos?}
+{153}{}{Boa sorte com isso.}
+{154}{}{Em toda a história, nunca conseguimos ter tolerância. Por que você acha que a Guerra aconteceu?}
+{167}{}{Você tem alguma pista de quem pode ser?}
+{177}{}{Posso ajudar você a treinar para lutar com mais eficiência.}
+{179}{}{Pronto. Talvez isso ajude se você se meter numa briga.}

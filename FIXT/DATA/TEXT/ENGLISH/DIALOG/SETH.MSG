@@ -1,0 +1,3 @@
+{128}{}{Tá, é só me avisar quando quiser ir às cavernas.}
+{203}{}{Tá. Aproveite a sua estadia aqui.}
+{1102}{}{Fica de 4 a 6 dias a sudoeste. De vez em quando há bons negócios, mas quase sempre tentam nos passar a perna.}

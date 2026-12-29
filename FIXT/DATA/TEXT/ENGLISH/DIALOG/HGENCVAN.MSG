@@ -1,0 +1,11 @@
+{106}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+{117}{}{Se quer trabalho, vá ver no Mercado dos Comerciantes.}
+{119}{}{Vou direto para o Bob!}
+{201}{}{Vejo vocês amanhã. Durmam bem e cuidado com os percevejos...}
+{230}{}{Você pode perguntar a quase qualquer um aqui no Hub. Ou pode olhar um dos quadros de empregos. Há alguns espalhados pelo Hub. Com certeza tem mais trabalho do que gente aqui.}
+{235}{}{Haha! É. Acho que dá para dizer isso. Depois de um tempo, todas começam a parecer iguais. Mas, acredite, não são.}
+{405}{}{Bom... Um monte de coisas. Coisas que as pessoas precisam para viver: comida, água, muita água. A água deve ser a mercadoria mais rara da terra devastada.}
+{406}{}{Você pode perguntar a quase qualquer um aqui no Hub. Ou pode olhar um dos quadros de empregos, há alguns espalhados pelo Hub.}
+{409}{}{Ahhhh. (Ele assume um tom sarcástico.) Que história triste. Que tal se juntar ao seu amigo?}
+{501}{}{Você vê um guarda de caravana.}
+{504}{}{Você vê um mercador de caravana.}

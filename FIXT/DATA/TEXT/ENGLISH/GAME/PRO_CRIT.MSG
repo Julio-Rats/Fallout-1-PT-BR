@@ -1,0 +1,21 @@
+{800}{}{O Supervisor}
+{1101}{}{Um escorpião mutante gigante, flagelo de animais e humanos.}
+{1401}{}{Já foi humano, ou descende de humanos. A deterioração dos tecidos deve ter sido causada por ácido ou radiação.}
+{1601}{}{Este humanoide recebeu muita radiação. Já foi humano, mas regrediu a uma vida mais animalesca.}
+{3601}{}{Um canino, provavelmente vira-lata.}
+{4100}{}{Pessoa envolvida numa armadura estranha}
+{4700}{}{Supervisor}
+{5101}{}{Há muitos mitos e boatos sobre estas criaturas, mas sua verdadeira origem ainda é desconhecida. Grandes, fortes e rápidas.}
+{7700}{}{Olho Flutuante, Mk II}
+{10601}{}{Um ghoul que recebeu muita radiação. Os músculos e o cérebro apodreceram, mas ele já foi morador de uma Vault, como você.}
+{10901}{}{Já foi humano, ou descende de humanos. A deterioração dos tecidos deve ter sido causada por ácido ou radiação.}
+{16100}{}{Rato Irradiado Resistente}
+{16501}{}{Uma versão menor e mais jovem de sua assustadora contraparte, mas não menos perigosa.}
+{18201}{}{Este humanoide recebeu muita radiação. Já foi humano, mas regrediu a uma vida mais animalesca.}
+{18301}{}{Este ghoul irradiado conservou massa cerebral e coordenação suficientes para falar com clareza.}
+{18401}{}{Já foi humano, ou descende de humanos. A deterioração dos tecidos deve ter sido causada por ácido ou radiação.}
+{19300}{}{Mestre Nightkin}
+{30501}{}{Um ghoul que recebeu muita radiação. Os músculos e o cérebro apodreceram, mas ele já foi morador de uma Vault, como você.}
+{39400}{}{Radscorpion Filhote}
+{39500}{}{Radscorpion Mãe}
+{39600}{}{O Supervisor}

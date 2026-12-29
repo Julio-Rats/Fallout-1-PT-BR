@@ -1,0 +1,45 @@
+{101}{}{Tá, tá, estou com o seu dinheiro.}
+{108}{}{Sinto muito, mas não pago mais. Faça o que quiser comigo.}
+{118}{}{Oi! Boas-vindas ao Iscas de Iguana do Bob, o restaurante da família. Posso anotar o seu pedido?}
+{119}{}{Vai se foder.}
+{120}{}{Vai mesmo? Bom, tá...}
+{124}{}{tampinhas a cada cinco dias.}
+{127}{}{Tenho uma iguana inteira por vinte pratas.}
+{128}{}{Tenho corte nobre especial por oito pratas.}
+{140}{}{Claro. No momento só tenho iguanas inteiras. Trinta pratas cada. Você não vai achar iguana assada melhor no deserto, eu garanto!}
+{141}{}{Só temos corte nobre especial. Mas é uma delícia. Oito tampinhas cada.}
+{142}{}{Claro. Temos iguana inteira no espeto por vinte tampinhas e os nossos pedaços nobres especiais por oito.}
+{144}{}{Vou querer o corte nobre especial.}
+{145}{}{Sabe, ouvi dizer que o seu corte nobre tem gosto de galinha. Você gosta de comer gente covarde?}
+{151}{}{Hum... tá.}
+{156}{}{Se a sua memória falhou, posso falar com o xerife em vez disso.}
+{157}{}{O Corte Nobre Especial é feito de gente!!!! É feito de gente!!!}
+{160}{}{Alguém matou o Decker. Estamos de luto. *risinho*}
+{169}{}{Desculpe, você não tem dinheiro para isso.}
+{173}{}{Desculpe, você não tem dinheiro para isso.}
+{174}{}{Um corte nobre especial de iguana saindo! Mais alguma coisa?}
+{175}{}{Boa escolha. Perder uns quilinhos não faria mal a você.}
+{183}{}{Não sei do que você está falando e não gosto das suas calúnias! Sugiro que não apareça mais aqui.}
+{198}{}{Só temos corte nobre especial. Oito tampinhas.}
+{199}{}{De novo? Cara, você deve estar com fome. Temos iguana inteira no espeto por vinte tampinhas e os nossos pedaços nobres especiais por oito.}
+{201}{}{Vou querer o corte nobre especial.}
+{202}{}{Sabe, ouvi dizer que o seu corte nobre tem gosto de galinha. Você gosta de comer gente covarde?}
+{219}{}{tampinhas a cada cinco dias.}
+{223}{}{tampinhas, a cada cinco dias. Então nos vemos daqui a cinco...}
+{230}{}{É a primeira coisa sensata que ouço você dizer. Agora suma!}
+{242}{}{Não tenho esse dinheiro todo. Já mal consigo pagar as contas.}
+{243}{}{Trinta tampinhas?! Tá de brincadeira?}
+{244}{}{Olha aqui, babaca, foi você quem acabou com a minha margem de lucro. Se não gosta dos meus preços, vai se foder. Tem um monte de outras barracas de iguana por aqui. Ah, espera, não tem. Babaca.}
+{245}{}{Uma desgraça, graças a você. Ninguém gosta de dedo-duro. Agora, se não veio comprar nada, suma da minha frente.}
+{246}{}{Que seja. Tchau.}
+{247}{}{Pensando bem, até que estou com fome.}
+{250}{}{pontos de experiência por chantagear Bob para ele pagar pelo seu silêncio.}
+{251}{}{Como vão os negócios, Bob? *piscadela*}
+{252}{}{O que diabos você veio fazer aqui? Você fechou o meu negócio e com certeza ganhou uma bela recompensa. Veio só se gabar ou o quê?}
+{253}{}{É, mais ou menos isso. Como vão os negócios, Bob? *piscadela*}
+{254}{}{Não, só vim ver como você está.}
+{255}{}{Uma desgraça, graças a você. Ninguém gosta de dedo-duro. Do jeito que vai, podem até me deixar morrer aqui.}
+{256}{}{Bem feito.}
+{257}{}{Posso mandar matarem você agora mesmo, se preferir isso a esperar.}
+{258}{}{Vou perguntar se podemos transformar você em Iscas de Iguana depois da execução!}
+{259}{}{Que seja. Vai se foder.}

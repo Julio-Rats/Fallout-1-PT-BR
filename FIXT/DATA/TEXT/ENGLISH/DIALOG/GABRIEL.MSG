@@ -1,0 +1,10 @@
+{115}{}{Que dureza. O que me dariam para cuidar dos Deathclaws?}
+{122}{}{Certo. Negócio fechado.}
+{126}{}{Tá, eu vou.}
+{132}{}{Está indo bem.}
+{134}{}{Precisamos ter certeza. Matamos mais de 20 nos últimos 2 anos, e eles sempre parecem voltar. E nunca descobrimos como. Vamos esperar alguns dias e, se eles não voltarem, vemos o que podemos fazer por você.}
+{135}{}{Tá bom, valeu}
+{140}{}{Não é sempre que recebemos visitas. Posso ajudar?}
+{145}{}{Nós iríamos, se pudéssemos. Mas mudar é um trabalho enorme, com todos os tornos e fresadoras. Não são coisas que se pegam e se levam fácil. Até poderíamos nos mudar, mas os Deathclaws tornam isso impossível.}
+{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
+{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}

@@ -1,0 +1,4 @@
+{100}{}{O recipiente parece estar trancado.}
+{101}{}{Você consegue abrir a fechadura.}
+{111}{}{A explosão destrói a fechadura por completo.}
+{112}{}{O recipiente é destruído pela explosão!}

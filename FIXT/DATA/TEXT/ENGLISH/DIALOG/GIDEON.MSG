@@ -1,0 +1,3 @@
+{307}{}{(Ela olha intensamente para você.) Eu matarei você por isso! Vou deixar o seu sangue vermelho. Espere aí. O sangue já é vermelho, como posso deixá-lo vermelho? Não dá para fazer isso. Hmmm. Preciso pensar no assunto. Vá embora!}
+{501}{}{Você ganha}
+{502}{}{pontos de experiência por convencer o psíquico a lhe dar um Anulador.}

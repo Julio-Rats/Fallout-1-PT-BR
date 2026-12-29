@@ -1,0 +1,4 @@
+{107}{}{Ah, oh. Tá.}
+{124}{}{Hmmm. Tá. Saia daqui.}
+{136}{}{Hmm, tá. Mais alguma coisa?}
+{145}{}{Hmm. Tá.}

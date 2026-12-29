@@ -1,0 +1,6 @@
+{102}{}{Oye, muchacho, permita que eu me apresente. Sou Hernandez, um homem de mucho gusto! Você parece não ser daqui. Por favor, deixe-me ser o seu informante sobre o cassino.}
+{111}{}{(Você tem a sensação de que ele está tentando lhe passar a perna.)}
+{117}{}{Muito obrigado, mi amigo! (Ele aceita 100 tampinhas de você.) Em alguns dias poderei pagar de volta, com juros. Meu sistema é lento, sabe, exige muita paciência, mas com certeza vai render grandes lucros!}
+{120}{}{Beleza!}
+{127}{}{Bem, Gizmo tem uma casa muito boa, embora os jogos sejam, como diremos, bastante favoráveis a ela. Mas não é que os crupiês dele trapaceiem. A menos que você tenha um sistema, como eu, vai precisar de muita esperteza.}
+{135}{}{Então você acha que descobriu o meu jogo, é? Pois não vai conseguir nada de mim!}

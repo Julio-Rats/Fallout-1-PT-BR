@@ -1,0 +1,6 @@
+{100}{}{Você vê algum tipo de disco estranho.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Este objeto é muito antigo e traz uma insígnia estranha. Você acha que talvez seja o que a Irmandade do Aço mandou você buscar.}
+{104}{}{Você vê: Disco da Irmandade Antiga.}
+{127}{}{Este holodisco está em excelente estado. O rótulo brilhante diz: "Locais das Vaults v34.129".}

@@ -1,0 +1,50 @@
+{185}{}{[por cima do ombro] Para trás, rapazes, ele é meu.}
+{186}{}{[por cima do ombro] Para trás, rapazes, ela é minha.}
+{188}{}{Palavras duras, garotinha. Vamos fazer assim: eu guardo os meus brinquedos, e a gente vê quem fica de pé.}
+{198}{}{[por cima do ombro] Para trás, rapazes. Ela é minha.}
+{199}{}{[por cima do ombro] Para trás, rapazes. Ele é meu.}
+{212}{}{Veremos. Tenha um 'bom' dia.}
+{277}{}{Ótimo, acho que vai dar tudo certo. Só lembre que o que você ouvir lá embaixo fica lá embaixo. Muito bem, vamos.}
+{284}{}{Achei que você não quisesse o trabalho. Espero que tenha sido só um mal-entendido. Vou pagar metade, e agradeça por eu lhe dar alguma coisa. [Kane lhe dá 1500 tampinhas]}
+{293}{}{Soube que você é responsável pela morte de Jain, a Suma Sacerdotisa. Não sei que desavenças você tinha com ela, e não me importa, mas ainda assim ficamos muito gratos. [Kane lhe dá 1000 tampinhas]}
+{302}{}{Bom trabalho. Aqui estão as suas tampinhas pela conclusão do primeiro serviço. [Kane lhe entrega 2500 tampinhas].}
+{303}{}{Belo trabalho com o mercador. Espero o mesmo resultado no próximo. Aqui estão o último pagamento do primeiro serviço e o primeiro do segundo. [Kane lhe entrega 3500 tampinhas]. Você já deve saber, mas os Filhos da Catedral ficam ao sul, logo ao norte dos Mercadores de Água. De novo: nada de testemunhas 'vivas'.}
+{304}{}{Estava com pressa de sair daqui? Não levou as suas tampinhas. Aqui está o seu dinheiro, o pagamento inicial e o bônus de conclusão do primeiro serviço. [Kane lhe entrega 3000 tampinhas]}
+{306}{}{[Kane lhe entrega 5000 tampinhas]}
+{308}{}{Aqui está o seu pagamento inicial. [Kane lhe entrega 1000 tampinhas] Você já deve saber, mas os Filhos da Catedral ficam ao sul, logo ao norte dos Mercadores de Água. De novo: nada de testemunhas 'vivas'.}
+{309}{}{Droga, é muito dinheiro. O Decker queria mesmo aquela vadia morta. Aqui estão as suas tampinhas. [Kane lhe dá 4000 tampinhas] Você se mostrou bastante útil.}
+{353}{}{Tchau... [Kane aperta os olhos, como se tentasse descobrir o que você está tramando.]}
+{354}{}{Acho que sim. [Kane começa a olhar para você de um jeito estranho]}
+{356}{}{Sapatos de Brahmin São Muito Saborosos.}
+{357}{}{Não... Você queria alguma coisa? [Kane parece estar ficando irritado com você]}
+{362}{}{[Kane espera alguns segundos] E então... o que é? [Kane parece muito irritado]}
+{366}{}{[Quase parece que sai vapor das orelhas de Kane, e as veias do pescoço dele parecem pulsar.] FORA! [Alguns segundos depois, você volta a ouvir.] ... DAQUI! SEU IDIOTA!}
+{367}{}{[Kane range os dentes e ignora você.]}
+{368}{}{Esqueceu? [suspiro] Por que isso não me surpreende? [Balançando a cabeça, incrédulo.] Agora... FORA!}
+{369}{}{[Kane olha para um dos guardas e gira um dedo ao lado da orelha.]}
+{373}{}{Resposta... a QUÊ? [Kane parece confuso e um pouco irritado.]}
+{376}{}{[Kane parece furioso, você não sabe por quê.] Saia daqui, seu filho da mãe maluco.}
+{377}{}{[Kane parece furioso. Você não sabe por quê.] Saia daqui, sua vadia maluca.}
+{380}{}{Não, acho que não. Agora SAIA. [Ele não parece achar graça.]}
+{391}{}{Então tá bom. Tchau!}
+{392}{}{[Kane olha para um dos capangas e dá de ombros]}
+{395}{}{Você ganha 100 pontos de experiência por deixar Kane completamente puto.}
+{396}{}{[Por uma fração de segundo, você acha que viu Kane corar] Que... [ele olha para os lados] gentil. Agora, o que você queria?}
+{399}{}{Sim, quer dizer, não. Quer dizer, eu não... eu não posso. Eu... [De repente, Kane acerta um soco no queixo de um dos guardas.] Está rindo do quê?! [Então ele volta a olhar para você.] O que você ainda está fazendo aqui?!}
+{400}{}{[Kane ignora você] O que você quer?}
+{406}{}{Tudo bem.}
+{414}{}{O quê? Não teve coragem, não é? [Ele sussurra para você] Não se preocupe, a gente se acostuma. Se ele tem guardas, tente esperar até que saiam. Uma hora eles têm que comer, certo? Se puder, distraia eles. Faça o que for preciso, não aceitamos fracassos. É só fazer, e você recebe o seu dinheiro e pode sumir daqui. Agora... você precisava mesmo de alguma coisa?}
+{417}{}{E então... vai fazer o serviço ou não? Eles estão bem aqui [Kane aponta de novo para o mapa da cidade no seu Pip-Boy 2000.] É melhor se apressar, o chefe espera que isto seja feito logo.}
+{418}{}{MAS QUE DIABOS... [Kane olha em volta e então sussurra.] Que diabos você está fazendo aqui? É melhor terminar de matar o outro, e é melhor que não haja NENHUMA testemunha.}
+{419}{}{Chega. Você estragou tudo. Agora vai ter que pagar pelos seus erros. Espero que não esteja planejando passar a noite aqui.}
+{420}{}{Você não terminou o seu servicinho. [sussurrando] Você sabe o que está em jogo aqui. Se fizer, você enriquece, e todos ficamos felizes. Se falhar, ninguém vai ficar feliz.}
+{431}{}{[Kane parece bem satisfeito consigo mesmo. Ele só fica ali parado com um sorriso maligno.]}
+{441}{}{Ou você tem muita coragem ou MUITA burrice para dar as caras aqui, mas não se preocupe, uma hora a gente passa para dar um 'oi'.}
+{442}{}{[Kane apenas encara você com raiva.]}
+{444}{}{[Kane ignora você, mas está com a arma pronta para atirar.]}
+{445}{}{Muito bem! Já para fora!}
+{447}{}{Eu avisei. Muito bem, rapazes, acabem com ele!}
+{453}{}{[Kane lança um olhar mortal para você.] Pois bem... Vou tentar levar você até ele em breve. Pode deixar que eu mostro você a ele... pedaço por pedaço.}
+{455}{}{[Kane ignora você.]}
+{456}{}{[Kane encara você por alguns segundos] Tudo bem. Vou lhe dar uma última chance de falar com ele. Venha comigo.}
+{457}{}{[Kane encara você por alguns segundos] Você perdeu a sua chance. Cai fora.}

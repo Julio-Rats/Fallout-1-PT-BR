@@ -1,0 +1,26 @@
+{100}{}{Você vê um Paladino solitário. Ele parece estar com medo e com raiva ao mesmo tempo.}
+{101}{}{Parado aí! Identifique-se!}
+{105}{}{. O que aconteceu com este lugar?}
+{106}{}{O meu nome não importa.}
+{107}{}{Tome cuidado,}
+{108}{}{, você pode se machucar. Um exército de mutantes malvados veio aqui e fez um grande bum. Viu?}
+{110}{}{Vi. Então é melhor você procurar outro lugar para ir. Aqui não é seguro.}
+{112}{}{Mutantes. Era um exército enorme. Eles vieram, mataram todo mundo, levaram tudo o que puderam e explodiram este lugar.}
+{113}{}{E como você conseguiu sobreviver a tudo isso?}
+{114}{}{Eu estava voltando de uma patrulha distante. Quando cheguei, a batalha já tinha acabado. Não pude fazer nada. Então me escondi e fiquei observando.}
+{115}{}{Quer dizer que o medo não deixou você fazer nada?}
+{116}{}{Mais ninguém sobreviveu a essa invasão?}
+{117}{}{Olha, posso não ser o homem mais corajoso da Irmandade, mas também não sou idiota. Não havia mesmo nada que eu pudesse fazer.}
+{118}{}{Covarde. Fique aí vigiando um monte de ruínas. É melhor eu ir matar uns desses seus mutantes.}
+{119}{}{Desculpe. Mais alguém sobreviveu a esse massacre?}
+{120}{}{Várias equipes de batedores, alguns Paladinos em patrulha... pouca gente para fazer alguma coisa. A Irmandade do Aço está praticamente morta. Vou ficar aqui por enquanto, tentar reunir o máximo de sobreviventes que puder e contar a eles o que aconteceu. Depois... na verdade, não sei o que vem depois. Nem tive chance de pensar nisso.}
+{121}{}{Entendo. Continue o bom trabalho, Paladino, preciso ir.}
+{122}{}{Adeus,}
+{123}{}{. Se encontrar sobreviventes da Irmandade nas suas viagens, conte a eles o que aconteceu aqui.}
+{124}{}{Parado aí... Ah, é você,}
+{127}{}{Sim, sou eu. O que aconteceu aqui?}
+{130}{}{Adeus,}
+{131}{}{. Se encontrar algum dos nossos Irmãos, conte a eles o que aconteceu aqui.}
+{132}{}{Claro. Agora eu preciso mesmo ir.}
+{133}{}{Então é melhor ir. Não tenho nada a dizer a você.}
+{150}{}{O Paladino ignora você. Parece estar perdido em pensamentos.}

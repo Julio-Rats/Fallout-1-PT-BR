@@ -1,0 +1,2 @@
+{100}{}{Você vê: Ghoul Brilhante.}
+{103}{}{Obrigado por consertar a bomba d'água.}

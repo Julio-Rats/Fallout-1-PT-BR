@@ -1,0 +1,9 @@
+{117}{}{Não vou com a sua cara.}
+{129}{}{Ah, tá.}
+{136}{}{Não vou com a sua cara. É melhor sair de perto de mim.}
+{200}{}{Ele parece calejado pelo combate e acostumado à vida dura do deserto.}
+{201}{}{A linguagem corporal dele diz mais do que a expressão. Nenhuma das duas é muito simpática.}
+{202}{}{Ele olha para você com desprezo e segura a arma com mais força.}
+{203}{}{Ela parece calejada pelo combate e acostumada à vida dura do deserto.}
+{204}{}{Você tem a sensação de que "dama" não seria a palavra certa para esta mulher.}
+{205}{}{Ela faz um gesto obsceno com os quadris e pisca para você.}

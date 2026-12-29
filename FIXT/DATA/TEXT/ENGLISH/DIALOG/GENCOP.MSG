@@ -1,0 +1,3 @@
+{119}{}{Ouvi dizer que foi você quem matou o Deathclaw... obrigado.}
+{121}{}{Eu ficaria longe do Decker se fosse você.}
+{163}{}{Esta cidade vai ser mais segura com o Decker fora de cena.}

@@ -1,0 +1,8 @@
+{102}{}{Ah, tá.}
+{106}{}{Você recebe: uma espingarda, 10 cartuchos de espingarda, 4 sinalizadores, 4 garrafas de Nuka-Cola e 200 tampinhas.}
+{107}{}{Você recebe: uma espingarda, 10 cartuchos de espingarda e 100 tampinhas.}
+{108}{}{Você recebe: 4 sinalizadores, 4 garrafas de Nuka-Cola e 50 tampinhas.}
+{119}{}{Você recebe 100 tampinhas.}
+{208}{}{algumas garrafas de Nuka-Cola}
+{209}{}{uma garrafa de Nuka-Cola}
+{210}{}{tampinhas}

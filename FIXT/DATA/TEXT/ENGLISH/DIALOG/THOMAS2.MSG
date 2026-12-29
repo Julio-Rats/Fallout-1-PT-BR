@@ -1,0 +1,4 @@
+{114}{}{Bom, os Anciões disseram que não era para treinar novos Iniciados, mas... claro. Você parece um bom rapaz. Eu odiaria que algo lhe acontecesse lá fora, quando eu podia ter ajudado. Em que você quer treinar?}
+{115}{}{Bom, os Anciões disseram que não era para treinar novos Iniciados, mas... claro. Você parece uma boa moça. Eu odiaria que algo lhe acontecesse lá fora, quando eu podia ter ajudado. Em que você quer treinar?}
+{125}{}{Ora, eu devia expulsar você do meu quarto, mas sou um velho bonzinho. Os Anciões disseram que não era para treinar novos Iniciados, mas... talvez eu possa ajudar. Não deviam estar pensando em você quando disseram isso. Em que você quer treinar?}
+{142}{}{Ah, tudo bem. Como eu disse, quase nunca durmo. Volte quando quiser.}

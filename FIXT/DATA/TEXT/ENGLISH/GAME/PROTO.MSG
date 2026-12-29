@@ -1,0 +1,47 @@
+{314}{}{RESERVADO}
+{315}{}{RESERVADO}
+{316}{}{RESERVADO}
+{317}{}{RESERVADO}
+{318}{}{RESERVADO}
+{465}{}{Esta linha mostra quantos homens adultos você removeu à força, e para sempre, do patrimônio genético.}
+{466}{}{Quantas mulheres adultas você eliminou brutalmente durante suas aventuras.}
+{467}{}{Quantos futuros brilhantes de crianças humanas inocentes e indefesas você destruiu com seu jeito assassino. Que canalhice.}
+{468}{}{Quantos Supermutantes grandes e assustadores você massacrou com habilidade por todo o deserto.}
+{469}{}{Quantas criaturas irradiadas parecidas com zumbis você pôs para descansar. Inclui machos e fêmeas. (Não que você note a diferença.)}
+{470}{}{Quantos brahmins (vacas mutantes de duas cabeças) você retalhou em suas viagens.}
+{471}{}{Esta linha mostra quantos escorpiões mutantes enormes você exterminou em seu caminho pelo deserto.}
+{472}{}{Quantos ratinhos fofos e peludos você eliminou da cadeia alimentar. Inclui todos os membros da família dos ratos.}
+{473}{}{Quantas estranhas criaturas flutuantes mutantes você matou com alegria.}
+{474}{}{Quantos Centauros, aberrações de várias cabeças e muitas pernas, você teve o prazer de executar.}
+{475}{}{Quantos robôs você exterminou sem dó, transformou em peças ou desativou de algum outro modo.}
+{476}{}{Quantos cãezinhos simpáticos você mandou para o grande canil do céu. Que maldade.}
+{477}{}{Esta linha mostra quantos louva-a-deus, grandes insetos mutantes, você esmagou até agora.}
+{478}{}{Esta linha mostra que você matou o lendário Deathclaw e/ou alguma de suas muitas crias ferozes.}
+{479}{}{Você matou o Mestre. Mestre! Mestre.}
+{510}{}{Mod. CA: %d}
+{511}{}{Mod. RD: %d}
+{512}{}{Mod. Dano: %d/%d}
+{525}{}{%s tem %d/%d PV.}
+{535}{}{Ele tem %d/%d PV}
+{536}{}{Ela tem %d/%d PV}
+{537}{}{Ele tem %d/%d PV}
+{582}{}{Isso não faz nada.}
+{620}{}{Você ganha %d pontos de experiência por matar: %s.}
+{621}{}{%s você ganha %d pontos de experiência.}
+{652}{}{[Mais]}
+{654}{}{[Voltar]}
+{655}{}{[Continuar]}
+{672}{}{Como quiser.}
+{673}{}{Você que manda.}
+{674}{}{Vou tentar.}
+{675}{}{Não posso fazer isso.}
+{676}{}{Acho que não posso fazer isso.}
+{677}{}{Au!}
+{700}{}{Faltam pontos de ação.}
+{802}{}{Você aprende sobre a aplicação prática da ciência e da tecnologia.}
+{803}{}{Você aprende sobre procedimentos de reparo mecânico e eletrônico.}
+{804}{}{Você aprende formas melhores de curar ferimentos em campo.}
+{805}{}{Você aprende a manusear e conservar melhor suas armas.}
+{806}{}{Você aprende muito sobre sobrevivência na natureza.}
+{902}{}{Você não pode fazer isso em combate.}
+{913}{}{Esta criatura não pode carregar nada.}

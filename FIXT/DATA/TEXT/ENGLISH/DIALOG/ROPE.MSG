@@ -1,0 +1,5 @@
+{100}{}{Não dá para descer este poço do elevador sem uma corda.}
+{101}{}{Você consegue prender a corda e lançá-la para dentro do poço do elevador.}
+{104}{}{Não dá para descer este poço do elevador sem uma corda.}
+{105}{}{Você consegue prender a corda e lançá-la para dentro do poço do elevador.}
+{106}{}{Não é preciso prender outra corda no poço do elevador.}

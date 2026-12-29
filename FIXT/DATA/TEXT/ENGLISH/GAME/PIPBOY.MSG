@@ -1,0 +1,39 @@
+{100}{}{Feliz Ano Novo!}
+{102}{}{Alt+F4 e depois Y ativa o Modo Deus}
+{107}{}{Feliz Natal!}
+{215}{}{Você não pode descansar agora.}
+{301}{}{Pontos de Vida Atuais:}
+{314}{}{Descansar até se curar (PV total)}
+{400}{}{Disco dos Experimentos com VEF}
+{402}{}{Disco da Irmandade Antiga}
+{403}{}{Registro dos Experimentos Alfa}
+{404}{}{Registro dos Experimentos Delta}
+{405}{}{Autópsias da Vree}
+{408}{}{Disco da Irmandade}
+{409}{}{Disco da Sophia}
+{410}{}{Registro do Maxson}
+{415}{}{Registros da West Tek}
+{503}{}{Destruição dos Tanques}
+{601}{}{SEM USO}
+{603}{}{Vídeos}
+{701}{}{Acalmar ou dissolver a facção rebelde.}
+{702}{}{Eliminar o líder dos Supermutantes.}
+{703}{}{Destruir a fonte dos Supermutantes.}
+{704}{}{Achar um novo Chip de Água para a Vault.}
+{705}{}{Achar e prender o Ladrão de Água.}
+{721}{}{Diagnosticar e curar o mal de Jarvis.}
+{722}{}{Ajudar Razlo a achar uma cura para o veneno de Radscorpion.}
+{724}{}{Acabar com a ameaça dos Radscorpions.}
+{740}{}{Os Khans}
+{751}{}{Cuidar dos Supermutantes na Casa das Águas.}
+{752}{}{Consertar a bomba d'água.}
+{760}{}{Hub}
+{761}{}{Achar e destruir o Deathclaw.}
+{763}{}{Livrar-se do mercador.}
+{765}{}{Roubar o colar do mercador.}
+{780}{}{Base Militar Mariposa}
+{790}{}{Glow}
+{791}{}{Desarmar as armadilhas da Instalação.}
+{792}{}{Ligar a energia.}
+{805}{}{Consertar as fazendas hidropônicas de Adytum.}
+{810}{}{Catedral dos Filhos}

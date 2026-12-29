@@ -1,0 +1,2 @@
+{100}{}{Você vê uma bandida do deserto. Pelo jeito como os outros olham para ela, deve ter um cargo importante ou de autoridade.}
+{200}{}{Você vê: Gwen, segunda em comando dos Khans e conselheira de Garl.}

@@ -1,0 +1,15 @@
+{102}{}{Uma rosquinha.}
+{110}{}{Sabia que há uma recompensa de}
+{200}{}{tampinhas pela sua cabeça por matar crianças? Hora de receber!}
+{111}{}{(Ele examina você com cuidado, pensando em alguma coisa. Parece que já tomou uma decisão.) Me diga, com que frequência você vai ao Hub ou a Junktown?}
+{112}{}{Com bastante frequência, por que a pergunta?}
+{113}{}{Bom, veja só... o trabalho toma quase todo o meu tempo, e não tenho chance de ir até lá. E, como fumante incurável, sinto muita falta de um velho isqueiro Zippo. Dizem que dá para achar muitas dessas coisas de antes da Guerra nas lojas de lá. Se me conseguir um Zippo, eu conto umas informações sobre os povoados vizinhos. Acho que podem ser úteis!}
+{114}{}{Que pena. Parece que me enganei a seu respeito. Suma daqui.}
+{115}{}{Claro, por que não? Vou arranjar um para você.}
+{117}{}{Ei, eu tenho um bem aqui. Não preciso dele e posso dar a você em troca das informações.}
+{118}{}{Obrigado! (Ele pega o isqueiro.) Então, o que você quer saber, exatamente?}
+{119}{}{Aqui está o seu isqueiro. Hora de me dar umas informações.}
+{123}{}{Preciso de umas informações.}
+{124}{}{Buuhhh.. Hein?}
+{125}{}{Tá falando sério? Suma da minha vista.}
+{126}{}{Vou fazer um favor ao mundo e meter uma bala na sua cabeça.}

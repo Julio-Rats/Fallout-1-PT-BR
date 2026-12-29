@@ -1,0 +1,7 @@
+{167}{}{Que bobalhão! Já ouvi crianças gritarem menos! Ha ha ha!}
+{170}{}{Você está saudável como um brahmin, mas não tão inteligente! Fora daqui, seu hipocondríaco babaca!}
+{171}{}{Você tem uns ferimentos. Posso consertar isso, imbecil, se não se mexer!}
+{178}{}{Isso deve consertar você direitinho!}
+{180}{}{Seu babaquinha! Quem você pensa que é para incomodar o Doutor Wu? Que cabeça de merda!}
+{181}{}{Você tem uns ferimentos. Posso consertar isso, imbecil, se não se mexer!}
+{182}{}{Cinco ossos quebrados, no mínimo, e você perdeu muito sangue. Ser idiota faz mal à saúde! Quer que eu conserte você?}

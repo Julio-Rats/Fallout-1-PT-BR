@@ -1,0 +1,2 @@
+{100}{}{Esta é uma ogiva nuclear ativa.}
+{102}{}{Você armou a ogiva. Um temporizador marcando "4:00" iniciou a contagem regressiva.}

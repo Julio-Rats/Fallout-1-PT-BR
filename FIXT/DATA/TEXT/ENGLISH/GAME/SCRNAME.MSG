@@ -1,0 +1,49 @@
+{103}{}{Comerciante de Shady Sands}
+{150}{}{Tenente}
+{155}{}{Supervisor}
+{181}{}{Líder do Subterrâneo}
+{199}{}{Depósito de Necrópolis}
+{228}{}{Cheiro do Curral de Brahmins}
+{274}{}{Lorraine}
+{296}{}{Barraco Abandonado}
+{308}{}{Abertura da Caverna}
+{312}{}{Abertura da Caverna}
+{316}{}{Sala de Segurança da Vault 13}
+{338}{}{Os Khans}
+{351}{}{Morador de Adytum}
+{353}{}{Lorraine}
+{356}{}{Tine}
+{394}{}{Pessoa envolvida numa armadura estranha}
+{395}{}{Holodisco Vazio}
+{397}{}{Pessoa envolvida numa armadura estranha}
+{409}{}{Computador de Regulagem de Defesa}
+{412}{}{Supercomputador}
+{433}{}{Disco da Irmandade Antiga}
+{445}{}{Disco dos Experimentos Alfa}
+{446}{}{Disco dos Experimentos Delta}
+{447}{}{Disco dos Experimentos com VEF}
+{448}{}{Relatórios de Autópsia da Vree}
+{449}{}{Disco de Substituição de Segurança}
+{450}{}{Disco Decodificador de Criptografia}
+{469}{}{Sargento Nightkin}
+{480}{}{Refrigerador}
+{520}{}{Refrigerador}
+{576}{}{Óvni Acidentado}
+{625}{}{Sargento Supermutante}
+{632}{}{Sargento Nightkin}
+{681}{}{Guarda do Hub}
+{741}{}{Disco de Rádio dos Supermutantes}
+{798}{}{Mercador do Hub}
+{801}{}{Mercador do Hub}
+{847}{}{Refrigerador}
+{865}{}{Caravana Itinerante}
+{877}{}{Caravana Itinerante}
+{917}{}{Líder da Caravana}
+{949}{}{Membro da Caravana da Far Go Traders}
+{952}{}{Refrigerador}
+{962}{}{Sra. Stapleton}
+{1052}{}{Fazenda do Irwin}
+{1061}{}{Item de Trapaça}
+{1062}{}{Cliente da Caravana}
+{1063}{}{Boxeador}
+{1072}{}{Campo de Força Danificado}

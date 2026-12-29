@@ -1,0 +1,21 @@
+{108}{}{(Ele ri de você.) Meu amigo, acho que você não tem a menor chance de entrar aqui. Os Anciões exigem um QI mínimo dos novos Iniciados.}
+{112}{}{Que tipo de armadura é essa que você está usando?}
+{128}{}{Tudo bem... É que as pessoas nem tentam entender o que nós somos.}
+{130}{}{Bem... acho que vocês podem ser mesmo meio malucos.}
+{133}{}{Vocês são estranhos demais para mim.}
+{135}{}{Esta é uma Armadura Motorizada de Infantaria de Combate modelo T-51b, mais conhecida como Power Armor.}
+{136}{}{Ando vagando pelo deserto há semanas e nunca vi uma armadura como essa.}
+{139}{}{A Irmandade é a única detentora da Power Armor no deserto. Somente os honrados e os Cavaleiros da mais alta estirpe têm o privilégio de usar a armadura suprema.}
+{144}{}{Acho que vou tentar tirá-la do seu cadáver, frio e morto.}
+{146}{}{Preciso sacrificar um filhotinho para entrar?}
+{154}{}{Então você aceitou a famosa Missão do Glow, hein? *risinho*}
+{164}{}{O Glow, como é conhecido pelo povo da superfície, foi supostamente um lugar onde se desenvolveram algumas das armas mais avançadas daquele tempo. Pelo menos é o que dizem os escritos antigos. Agora, até onde sabemos, é uma grande cratera cheia de rads. Acho que os Anciões mandam os aspirantes à Irmandade para lá só para se livrar deles.}
+{165}{}{Outros? Houve outros antes de mim?}
+{167}{}{Você tem razão. Não é da minha conta.}
+{168}{}{Bem... Para começar, são uns 10 dias de viagem para sudeste. E ainda tem a radiação. Há um motivo para nenhum de nós ter ido à "Ordem Antiga". Sem Rad-X, você vai cozinhar antes mesmo de saber o que aconteceu.}
+{171}{}{A maioria do povo da superfície acha que é só um grande buraco radioativo. Daí veio o nome Glow, e alguns até o chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a fonte de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá.}
+{176}{}{Eles eram fracos. A gente se vê.}
+{189}{}{A maioria do povo da superfície acha que é só um grande buraco radioativo. Daí veio o nome Glow, e alguns até o chamam de Ponto Quente. Nós, da Irmandade, sabemos a verdade. Segundo os escritos antigos, esse lugar foi a fonte de toda a nossa tecnologia. E quem sabe o que ainda pode haver lá.}
+{199}{}{Na verdade, não, mas suspeito que tenha sido coisa de gente... se bem que há muitas criaturas estranhas e perigosas lá fora, no deserto. Pode ter sido simplesmente alguma criatura ou, mais provável, um bando delas. Espero ter ajudado. Bom dia.}
+{205}{}{Tá... Obrigado(a) pela informação.}
+{206}{}{Obrigado(a) pelo aviso. Tchau.}

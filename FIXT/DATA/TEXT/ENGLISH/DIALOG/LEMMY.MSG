@@ -1,0 +1,5 @@
+{139}{}{Tá, tá, tá, olha, eu só estava brincando sobre pagar pela informação. Boa piada, hein?}
+{150}{}{Tá, mas posso perguntar sobre outras coisas?}
+{162}{}{Tá, esqueça. Posso fazer outra pergunta?}
+{177}{}{Ora, você voltou para falar com o seu velho amigo Lemmy, é? Em que posso ajudar?}
+{178}{}{Bom, você tem cara de mulher de negócios. E eu trabalho com negócios, aí pensei que a gente podia, ah, tratar de, ah, negócios.}

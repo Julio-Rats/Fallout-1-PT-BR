@@ -1,0 +1,3 @@
+{110}{}{Cai fora.}
+{111}{}{Num quero falá com você.}
+{112}{}{Num gosto de normalzinho.}

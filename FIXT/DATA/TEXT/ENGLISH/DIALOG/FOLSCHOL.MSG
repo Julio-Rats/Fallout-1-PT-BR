@@ -1,0 +1,4 @@
+{100}{}{Você vê um estudioso dos Seguidores do Apocalipse.}
+{101}{}{Silêncio, por favor, estou tentando estudar.}
+{105}{}{Boas-vindas aos Seguidores do Apocalipse. Por favor, respeite a santidade da nossa Biblioteca.}
+{111}{}{Nicole nos ajuda a entender a santidade do conhecimento.}

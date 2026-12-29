@@ -1,0 +1,5 @@
+{106}{}{Ungh.. hein?}
+{109}{}{Tá. Conto tudo o que você quiser saber.}
+{129}{}{Acho que todo mundo aqui é louco, e você mais do que todos. Preciso acabar com isso agora mesmo.}
+{170}{}{Tá, é melhor do que morrer...}
+{171}{}{A radiação não tem efeito sobre nós. O Vírus de Evolução Forçada nos torna imunes. O seu argumento é fraco, e você também.}

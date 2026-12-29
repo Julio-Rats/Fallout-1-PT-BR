@@ -1,0 +1,18 @@
+{111}{}{Vício Fácil}
+{112}{}{Vício Difícil}
+{200}{}{Seu metabolismo é duas vezes mais rápido que o dos outros moradores da Vault. Como seu corpo se cura mais rápido, não criou uma resistência normal aos elementos. +2 de Taxa de Cura, mas as Resistências a Veneno e à Radiação começam em 0%}
+{201}{}{Um pouco mais lento, mas um pouco maior. Você pode não acertar tanto, mas eles vão sentir quando acertar! +2 de Força, -2 Pontos de Ação.}
+{202}{}{Você não é tão grande quanto os outros moradores da Vault, mas isso nunca atrapalhou. +1 de Agilidade, mas a Carga Máxima cai 10 vezes sua Força (de -10 lb com Força 1 a -100 lb com Força 10).}
+{203}{}{Uma das suas mãos é muito dominante. Você se destaca com armas de uma mão. +20% de Chance de Acerto com armas de uma mão (inclui corpo a corpo e desarmado), -40% com armas de duas mãos.}
+{204}{}{Seus ataques têm muita precisão. Você causa mais golpes críticos, mas menos dano. +10% de Chance de Crítico, mas seus ataques causam 30% menos dano.}
+{205}{}{Ignorando qualquer ameaça, você age muito mais rápido no turno de combate. +5 de Sequência, mas a Classe de Armadura é 0 se não usar armadura.}
+{206}{}{Você bate mais forte, não melhor. Seus ataques são brutais, mas sem precisão. +4 de Dano Corpo a Corpo, mas -30% na tabela de Golpes Críticos (os efeitos deles são menores e/ou menos prováveis).}
+{207}{}{Você ataca mais rápido que o normal e não tem tempo de mirar. Todos os ataques (inclusive corpo a corpo e desarmado) custam 1 Ponto de Ação a menos, mas você não pode mirar em partes do corpo.}
+{208}{}{Por alguma ironia do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior forma de alguém morrer. Na Vault você nunca viu tanta violência, e isso pode ter efeitos imprevistos nas suas ações futuras.}
+{209}{}{O caos parece seguir você. Todos ao seu redor têm mais falhas críticas em combate. O ruim é que você também! Todo erro em combate tem uma boa chance de virar uma Falha Crítica.}
+{210}{}{Você passou mais tempo que o normal estudando perícias fora do combate. +15% em Primeiros Socorros, Medicina, Lábia e Negociação, mas -10% em Armas Pequenas, Armas Grandes, Armas de Energia, Arremesso, Armas Brancas e Desarmado.}
+{211}{}{Você gostou um pouco demais das visitas à enfermaria da Vault. Você se recupera duas vezes mais rápido dos efeitos ruins do vício em drogas, mas sua chance de se viciar também é o dobro do normal.}
+{212}{}{Você resiste a todas as drogas e remédios, o que frustrava muito o médico da Vault. Sua chance de se viciar é 50% do normal, mas as drogas só fazem efeito por metade do tempo.}
+{213}{}{Você já preferia a noite desde a infância e fica mais alerta depois do pôr do sol. +1 de Inteligência e de Percepção das 18:01 às 6:00, mas -1 de Inteligência e de Percepção das 6:01 às 18:00.}
+{214}{}{Você passou mais tempo que a maioria aprimorando perícias, porque nasceu com menos potencial. +10% em todas as perícias e +5 Pontos de Perícia por nível, mas Benefícios só a cada 4 níveis. (O normal é a cada 3)}
+{215}{}{Você tem mais talentos inatos que a maioria, mas treinou menos. Cada estatística básica ganha +1, mas você perde 10% em todas as perícias no início e recebe 5 pontos de perícia a menos por nível.}

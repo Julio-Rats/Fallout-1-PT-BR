@@ -1,0 +1,4 @@
+{119}{}{Pode me contar mais sobre o Boneyard de L.A.?}
+{124}{}{A leste de nós ficam os Seguidores. São um bando de malucos pela paz. A leste ficam os Blades, um bando de vadios, na minha opinião. Bem ao sul daqui fica a Catedral, onde os Filhos têm o seu centro religioso.}
+{1101}{}{Vivem a leste daqui.}
+{1115}{}{Este é o Boneyard de L.A.}

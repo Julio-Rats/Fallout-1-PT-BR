@@ -1,0 +1,11 @@
+{120}{}{Só temos corte nobre especial. Mas é uma delícia. Oito tampinhas cada.}
+{121}{}{Claro. Temos iguana inteira no espeto por vinte tampinhas e os nossos pedaços nobres especiais por oito.}
+{123}{}{Vou querer o corte nobre especial.}
+{124}{}{Sabe, ouvi dizer que o seu corte nobre tem gosto de galinha.}
+{126}{}{Hmm, cheiro bom! Corte nobre faz barriga feliz!}
+{166}{}{Alguém irritou de verdade gente importante, porque ouvi dizer que tem um prêmio alto pela cabeça de algum coitado.}
+{176}{}{Desculpe, você não tem dinheiro para isso.}
+{185}{}{Desculpe, você não tem dinheiro para isso.}
+{186}{}{Um corte nobre especial de iguana saindo! Mais alguma coisa?}
+{203}{}{Tá bom, você venceu. Aqui está o seu dinheiro. Pegue e não volte mais!}
+{210}{}{Não vou à falência por causa dos seus escrúpulos, mas você vai morrer por eles! Engole esta!}

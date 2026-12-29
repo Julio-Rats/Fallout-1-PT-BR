@@ -1,0 +1,13 @@
+{143}{}{Tudo bem. Foi bom conversar com você, tenha um bom dia.}
+{155}{}{Meu amigo era maníaco por limpeza. Não chegava nem a cem metros da Cidade Velha. Levou tiros de Magnum; ninguém na Cidade Velha tem dinheiro para uma dessas. Além disso, foi um tiro na cabeça e dois nas costas. Isso parece um assalto? O meu amigo só estava tentando ter a vida dele de volta.}
+{169}{}{Bom, há três grandes grupos de mercadores: os Mercadores de Água, a Caravana Carmesim e a Far Go Traders. Eles também comandam o conselho municipal. Sobre o que você quer saber?}
+{271}{}{Ora, você não sabe? (Ela baixa a voz.) Ouvi dizer que eles fazem sacrifícios humanos e todo tipo de coisa terrível!}
+{324}{}{Você veio comprar alguma coisa ou não?}
+{334}{}{Foi você? Sério? Eu te amo! (Ela olha para o Sid.) Nem pense nisso, espertinho... Aqui, para mostrar a minha gratidão... (Ela lhe dá seis Stimpaks.) Não é muito, mas eu agradeço de coração!}
+{335}{}{Foi você? Sério? Você é demais! Não imagina como fiquei feliz em saber que ele morreu. Aqui, tome isto... (Ela lhe dá seis Stimpaks.) Não é muito, mas eu agradeço de coração!}
+{338}{}{Desculpe se não gostou da minha oferta, mas preciso revender com lucro.}
+{362}{}{Obrigada, e tenha um bom dia.}
+{365}{}{Fazendo estoque de munição? Boa ideia. Nunca é demais.}
+{367}{}{Bom, achei que você não fosse comprar nada.}
+{386}{}{Por favor, desculpe o meu guarda detestável - quer dizer, 'prestativo'.}
+{390}{}{*suspiro* Eu}

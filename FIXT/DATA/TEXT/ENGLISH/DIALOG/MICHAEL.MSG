@@ -1,0 +1,23 @@
+{103}{}{O almoxarifado é área restrita, senhor. Só eu e mais duas pessoas temos acesso àquela sala. Se precisar de alguma coisa, tem que falar comigo.}
+{120}{}{Bob? Que Bob? Do que você está falando? Que novo trocinho de alta tecnologia? Preciso de mais detalhes do que isso, e você vai precisar dizer ao 'Bob' para me mandar a autorização correta. Não posso entregar nada sem autorização.}
+{121}{}{Ah, a pistola laser? Tá, só um momento, por favor. Não tenho autorização de nenhum 'Bob' para dar um laser a ninguém. Ah, espere aí. Já entendi. Aquelas garotas lá de baixo se acham muito engraçadas, não é? Eu queria que elas parassem de me incomodar.}
+{124}{}{Desculpe. Foi uma piada de mau gosto. Eu só estava brincando com você.}
+{125}{}{Você está fazendo de novo! Pare de me atormentar! Elas são tão cruéis! Não acredito que você se rebaixaria ao nível delas. Nós, homens, devíamos ficar unidos.}
+{127}{}{É mesmo? Você não estaria me passando a perna de novo, estaria? Não, você parece um bom rapaz. Elas devem ter forçado você a fazer isso. Sabe, já peguei a Lara olhando para mim durante o treinamento. Aposto que foi ela, certo?}
+{131}{}{É mesmo? Você não estaria me passando a perna de novo, estaria? Não, você parece uma boa moça. Elas devem ter forçado você a fazer isso. Sabe, já peguei a Lara olhando para mim durante o treinamento. Aposto que foi ela, certo?}
+{134}{}{Bom, nem sei o que dizer. Já faz um tempo que tenho uma quedinha por ela, mas não quis fazer nada porque não sabia se ela sentia o mesmo. Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um belo jantar romântico. Muito obrigado. Você salvou o meu dia. Tome, leve isto. Você deve achar alguma utilidade para elas. São granadas de pulso eletromagnético. Muito úteis contra robôs. Com sorte, nunca vai precisar usá-las. Tchau.}
+{141}{}{Sabe, você tem razão. O que eu tenho a perder? Da próxima vez que a vir, acho que vou convidá-la para sair. Talvez eu tente entrar na mesma patrulha que ela e a surpreenda com um belo jantar romântico. Muito obrigado. Você salvou o meu dia. Tome, leve isto. Você deve achar alguma utilidade para eles. São estimulantes de destreza. Tome cuidado, podem ser muito viciantes. Tchau.}
+{142}{}{Não, é pouco provável. As mulheres às vezes me confundem mesmo. Consigo ler e entender qualquer esquema novo que ponham na minha frente; mas, quando se trata de mulheres, fico completamente perdido. Obrigado mesmo assim.}
+{143}{}{Não, é pouco provável. Vocês, mulheres, às vezes me confundem mesmo. Consigo ler e entender qualquer esquema novo que ponham na minha frente; mas, quando se trata de mulheres, fico completamente perdido. Obrigado mesmo assim.}
+{190}{}{Bom, na verdade, a Sophia precisa de umas granadas de PEM, mas ainda não tive a chance de levar para ela. Será que você poderia levar para mim?}
+{194}{}{Tá, aqui estão. A Sophia é uma das duas Assistentes da Mestre Escriba Vree. Ela costuma ficar na biblioteca, no terceiro andar.}
+{208}{}{Só me dê o que tenho para retirar, e eu saio da sua frente.}
+{211}{}{Tá, você precisa de munição, certo? Bom, de que tipo?}
+{232}{}{Hmmm... Power Armor. Cuide bem dela. Não posso entregar mais de uma. Precisava de mais algum item?}
+{249}{}{Tá. Desculpe o incômodo.}
+{250}{}{Não tem? A Intendência ficou de mandar um pedido ontem. Olha, pode me ajudar? Se eu não conseguir essa peça, quem vai pagar o pato sou eu. Com certeza o formulário chega ainda hoje.}
+{251}{}{Tá. Aqui está. Só não conte a ninguém que eu lhe dei isto. O Rhombus arrancaria a minha cabeça se soubesse que entreguei peças sem a autorização correta.}
+{257}{}{Sem autorização, você não pode receber peças de reposição.}
+{259}{}{Tá. Desculpe o incômodo. Tchau.}
+{268}{}{Você não vai receber a peça e ponto-final. Já lhe disse o que precisa fazer, e não vou me repetir.}
+{300}{}{Parece que a Sophia gosta mesmo de você. Ela me pediu para lhe dar estas baterias quase vencidas. De qualquer forma, precisamos abrir espaço no depósito para a pesquisa dela.}

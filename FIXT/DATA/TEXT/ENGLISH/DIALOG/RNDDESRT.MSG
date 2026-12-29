@@ -1,0 +1,48 @@
+{177}{}{Você encontra}
+{180}{}{Você ganha}
+{181}{}{pontos de experiência por usar a perícia Sobrevivência com sucesso.}
+{182}{}{. Quer entrar no combate?}
+{186}{}{Camponeses atacados por Saqueadores}
+{125}{}{Você evita a desidratação graças à sua reserva de água, esvaziando}
+{119}{}{cantil.}
+{124}{}{cantis.}
+{112}{}{Você evita a desidratação graças à sua reserva de líquidos, esvaziando}
+{116}{}{cantil}
+{117}{}{cantis}
+{141}{}{Nuka-Cola}
+{140}{}{Nuka-Colas}
+{142}{}{cerveja}
+{149}{}{cervejas}
+{150}{}{garrafa de bebida}
+{151}{}{garrafas de bebida}
+{152}{}{Recorrer ao álcool reduz a sua}
+{156}{}{em 1 ponto.}
+{157}{}{em 2 pontos.}
+{155}{}{Força e Resistência}
+{158}{}{em 1 ponto cada.}
+{114}{}{A sua água acaba,}
+{161}{}{A sua reserva de líquidos acaba,}
+{162}{}{e a sua busca de}
+{115}{}{horas não encontra água nenhuma. A desidratação se instala e causa a você}
+{148}{}{ponto de dano à saúde.}
+{163}{}{mas você consegue evitar a desidratação procurando água. A busca leva}
+{164}{}{1 hora.}
+{147}{}{Você consegue evitar a desidratação procurando água. A busca leva 1 hora.}
+{138}{}{Você enche}
+{118}{}{o cantil}
+{159}{}{os cantis}
+{160}{}{com a água potável.}
+{165}{}{Você ganha}
+{166}{}{pontos de experiência por usar a perícia Sobrevivência com sucesso.}
+{121}{}{horas, mas não encontra o suficiente para matar a sede. Você sofreu 1 ponto de dano à saúde.}
+{104}{}{Você se depara com uma batalha feroz entre Radscorpions e Ratos-toupeira.}
+{132}{}{Você se depara com um bando enorme de Radscorpions!}
+{144}{}{Você se depara com um grande grupo de Ratos-toupeira.}
+{128}{}{Há lixo e pedras espalhados por toda parte. Será que restou alguma coisa de valor...}
+{129}{}{Um Radscorpion solitário armou uma emboscada para você!}
+{174}{}{Você encontra os restos de um mercador e dos guardas dele.}
+{283}{}{Você sente náusea, e o ar parece tremular de calor. De repente, uma criatura mutante se aproxima!}
+{284}{}{Você se depara com umas criaturas mutantes bizarras.}
+{287}{}{Você se depara com um bando de Radscorpions em migração. Eles parecem estar fugindo de...}
+{302}{}{Um jovem Deathclaw parece achar que você é o almoço.}
+{313}{}{De repente, um enxame de Louva-a-deus mutantes ataca você!}

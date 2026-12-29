@@ -1,0 +1,14 @@
+{102}{}{Oi, querido, como vai você?}
+{108}{}{Você vai encontrar o que, ou quem, está procurando, querido, e aí vai ficar tudo bem, tenho certeza.}
+{110}{}{Talvez possa. Quanto você cobra?}
+{113}{}{Oh, docinho, isso é simplesmente nojento.}
+{124}{}{Quer dizer, o meu chefe nem mandou uns capangas pra ajudar. Com toda a grana que eu ganho praquele traste, era de se esperar que ele ao menos cumprisse a parte dele no trato.}
+{127}{}{O Gizmo, claro. Ele controla todo o pecado desta cidade. O Killian com certeza não ia tolerar a mim nem gente como eu. Se eu não ganhasse uma montanha de dinheiro pro Giz, teria que fazer outras coisas com ele.}
+{141}{}{Seu desgraçado! Não acredito que você matou ele. Tudo o que ele queria era alguém pra conversar. Você não dá a mínima pra vida humana, né?}
+{142}{}{Sua desgraçada! Não acredito que você matou ele. Tudo o que ele queria era alguém pra conversar. Você não dá a mínima pra vida humana, né?}
+{148}{}{Ah, desculpe. Achei que ele estivesse morto. Achei que você tivesse matado ele. Ele não é um cara tão ruim, no fim das contas. Só um pouco solitário.}
+{152}{}{Tenho 40 tampinhas, se você tiver dez minutos.}
+{155}{}{Estou bem, graças a você, docinho.}
+{167}{}{Querido, você precisa de mais dinheiro. Eu gosto de você e tal, mas uma garota tem que ganhar a vida.}
+{168}{}{Eu me reservo o direito de recusar a entrada, e, querido, você não chega nem perto de mim!}
+{175}{}{Você ganha}

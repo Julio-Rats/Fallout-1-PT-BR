@@ -1,0 +1,4 @@
+{101}{}{Tá, alguém tem alguma pergunta?}
+{321}{}{Tá, valeu pela ajuda.}
+{352}{}{Eu gostaria de ver tudo o que você tiver sobre a história da Irmandade.}
+{359}{}{Não conseguiu muita coisa com ela, né? A Vree está ocupada demais com as 'experiências' dela para ainda ligar para a história.}

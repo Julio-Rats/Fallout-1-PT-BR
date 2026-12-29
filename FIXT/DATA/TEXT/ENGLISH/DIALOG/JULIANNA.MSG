@@ -1,0 +1,2 @@
+{101}{}{Você vê uma simples moradora de Adytum.}
+{126}{}{Você ganha 250 pontos de experiência por ajudar os amantes desafortunados com a entrega do medalhão de Romero a Julianna.}

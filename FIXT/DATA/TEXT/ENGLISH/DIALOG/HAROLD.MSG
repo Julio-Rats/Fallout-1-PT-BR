@@ -1,0 +1,37 @@
+{101}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{102}{}{Claro, aqui estão 25 tampinhas. Boa sorte para você.}
+{103}{}{Que tal 5 tampinhas?}
+{111}{}{*cof* O resto dos hubenses vive me cutucando feito meleca desde que voltei para a cidade. Mas não posso ir embora. No fim das contas *chiado* aqui ainda é o meu lar.}
+{115}{}{Bom, depois da Grande Guerra, a minha Vault foi uma das primeiras a abrir. *respira fundo* Ufa. Faz muito tempo.}
+{122}{}{Sabe, *cof* já não tenho muita certeza. A oeste, eu acho. Ahn, espere... leste? Ah, não sei. *tosse seca*}
+{124}{}{Bom, eu era comerciante. Me saí muito bem fazendo a ronda entre os sobreviventes. Mas perdi muita gente boa. *cof*}
+{126}{}{As gangues pegaram eles. Carniceiros atacando as caravanas. E mutantes, filhos de uma cadela, que brotavam feito coelhos com uma missão. *cof* Era preciso levar um exército de guardas só para fechar um negócio.}
+{131}{}{Não sobrevivi. Me mataram. *ri e tosse* Adoro essa piada.}
+{137}{}{*risinho* Essa foi boa... Nããão...}
+{149}{}{Tá, a longa então.}
+{155}{}{Mentindo para um pobre mutante velho. Onde este mundo vai parar? *cof*}
+{159}{}{Tá. A longa, então.}
+{163}{}{Robôs e coisas assim. Um monte deles. Fiquei espantado de ainda funcionarem depois de tanto tempo, com a guerra e tudo mais. Puxa vida, eles acabaram com a gente.}
+{179}{}{Não sobrevivi. Me mataram! Haha! *cof* Meu Deus, adoro essa piada.}
+{193}{}{Como diabos eu vou saber? Se alguém pudesse saber, seria o Grey. *suspiro* Enfim, foi assim que a coisa aconteceu.}
+{207}{}{Você está no Hub, certo? Gente que mora no Hub? Hubenses. Sacou? *cof* Caramba! Valeu pela ajuda e boa sorte... acho que você vai precisar.}
+{208}{}{Você não é melhor do que os outros. *tosse chiada*}
+{209}{}{Ah, bom, obrigado mesmo assim. *cof*}
+{211}{}{Claro, aqui estão 25 tampinhas.}
+{212}{}{Tome 5 tampinhas.}
+{215}{}{Ei, valeu! Tenho que admitir, quando vi você pela primeira vez, *cof* achei que fosse me atormentar.}
+{219}{}{Aqui estão 20 tampinhas, se você precisar.}
+{224}{}{Ouviu alguma novidade boa ultimamente?}
+{229}{}{Ah, bom, obrigado. Espero que não tenha sido muito esforço. *cof*}
+{244}{}{Não acredito nesta, mas tem gente dizendo que um exército de mutantes está a caminho. *cof*}
+{246}{}{Me deixe em paz. *cof*}
+{250}{}{Não quero o seu dinheiro. Vá embora. *cof*}
+{251}{}{Por mais que eu adore negociar, não tenho nada para trocar. *cof*}
+{253}{}{Talvez seja bom tomar mais cuidado. *cof* Ouvi dizer que você apagou várias pessoas ultimamente.}
+{254}{}{Hum... O Decker está procurando você. Ele quer conversar. *cof*}
+{259}{}{Ah, ele. É o líder do Círculo dos Ladrões. Acha que é o Robin Hood. *cof* Até que é gente boa, eu acho.}
+{263}{}{*cof* Encrenca. Só dá encrenca.}
+{266}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{267}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{1103}{}{Ah, ele. É o líder do Círculo dos Ladrões. Acha que é o Robin Hood. *cof* Até que é gente boa, eu acho.}
+{1107}{}{*cof* Encrenca. Só dá encrenca.}

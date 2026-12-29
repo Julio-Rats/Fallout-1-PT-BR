@@ -1,0 +1,5 @@
+{109}{}{Não, não, de jeito nenhum. Ele é um cara legal. [Brincando] Além disso, eu não falaria mal dele com ele bem do meu lado.}
+{113}{}{Tá, valeu pela informação.}
+{119}{}{Muito bem, vamos. [Ela puxa você pelo braço]}
+{124}{}{Tá. O Maxson liberou uma melhoria de armas para você. O que vai querer?}
+{134}{}{Tá. Obrigado(a).}

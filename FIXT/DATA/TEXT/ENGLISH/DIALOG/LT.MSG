@@ -1,0 +1,9 @@
+{109}{}{Tudo bem, eu digo. Fica do outro lado das montanhas, bem ao norte. Você vai encontrá-la perto de uma rocha estranha, em forma de meia cúpula... Agora, o que eu ganho?}
+{121}{}{Tudo bem, mas posso fazer umas perguntas antes?}
+{188}{}{Por que eu sou um normal puro?}
+{211}{}{Você venceu. Fica a uns oito ou nove dias de viagem para o leste, na encosta de uma montanha. Eu desenho um mapa.}
+{215}{}{Você venceu. Fica a uns oito ou nove dias de viagem para o leste, na encosta de uma montanha. Eu desenho um mapa.}
+{260}{}{O Vírus de Evolução Forçada foi descoberto pelo Mestre há muitos anos. É o que faz de nós os Escolhidos. Mas logo você aprenderá isso, eu lhe garanto.}
+{1100}{}{A Unidade é o objetivo de todos os Supermutantes. Por meio do Vírus de Evolução Forçada, uniremos toda a humanidade em paz.}
+{1101}{}{O Vírus de Evolução Forçada foi descoberto pelo Mestre há muitos anos. É o que faz de nós os Escolhidos. Mas logo você aprenderá isso, eu lhe garanto.}
+{1108}{}{O Vírus de Evolução Forçada foi descoberto pelo Mestre há muitos anos. É o que faz de nós os Escolhidos. Mas logo você aprenderá isso, eu lhe garanto.}

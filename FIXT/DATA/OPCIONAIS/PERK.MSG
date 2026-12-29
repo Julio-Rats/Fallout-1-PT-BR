@@ -1,0 +1,5 @@
+{154}{}{Vício em Nuka-Cola}
+{155}{}{Vício em Buffout}
+{156}{}{Vício em Mentats}
+{158}{}{Vício em RadAway}
+{164}{}{Alcoólatra}

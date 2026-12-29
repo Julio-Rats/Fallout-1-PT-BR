@@ -1,0 +1,8 @@
+{103}{}{Mestre, era nisto que eu devia me transformar?}
+{138}{}{Estou entediado. Pior ainda, me ferraram. Isso não tem mais graça. Já teve a sensação de ser só um monte de cordas que eles nem se deram ao trabalho de pendurar? Estou espalhado pelo chão!}
+{150}{}{Ah, Deus! Mestre, não Deus! Pelo menos eu me lembro do meu nome. Pelo menos isso ainda me resta. A maioria dos outros fracassos não se lembrava. Eles costumavam levar tiros. E nem deram cadáveres bonitos. Prática de tiro dos Nightkin!}
+{171}{}{A maioria perde o juízo, mas ainda é útil. Jogam todos lá embaixo, fazem discursos sobre o Mestre, e eles ficam vagando num estupor. Você viu os zumbis. Ótima mão de obra escrava... e soldados...}
+{181}{}{Eu estou ferrado, mas esta é só a Fase 1 do Plano Catedral de Ferrar Todo Mundo. Quando os Servidores sofrem a lavagem cerebral completa, vão para a Fase 2. É aí que o Mestre os batiza no VEF-2!}
+{190}{}{MUUUU! MUUUUU! MUUUU! Brahmins Nightkin passando! Aí vem um leite estéril!}
+{206}{}{Eu também machucava muita gente. Eu era um garanhão! Ora, eu era um deus! Um durão filho da mãe! Mas não bastava! Eu era uma máquina de combate marchando a passo de ganso! Mas agora eu sou... eu sou... me ajude...}
+{215}{}{É o amor que faz o cacto crescer! É o amor que faz o brahmin mugir! O amor é ferrar, é ferrar com a sua vida! Eu odeio o amor! Eu amo o ódio! Se o Mestre nos odiasse, estaríamos bem!}

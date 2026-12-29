@@ -1,0 +1,78 @@
+{100}{}{Você precisa de %d pontos de ação.}
+{101}{}{Sem munição. Recarregue.}
+{103}{}{Não dá para encerrar o combate. Se não há hostis, encerre o turno.}
+{105}{}{Você não pode usar armas com ambos os braços incapacitados.}
+{106}{}{Você não pode usar armas de duas mãos com um braço incapacitado.}
+{107}{}{Você não tem força suficiente para usar esta arma de forma adequada.}
+{210}{}{em chamas}
+{213}{}{sua arma foi destruída}
+{214}{}{sua arma caiu}
+{260}{}{em chamas}
+{263}{}{sua arma foi destruída}
+{264}{}{sua arma caiu}
+{310}{}{em chamas}
+{313}{}{sua arma foi destruída}
+{314}{}{a arma dele caiu}
+{410}{}{em chamas}
+{413}{}{sua arma foi destruída}
+{414}{}{a arma dela caiu}
+{533}{}{%s errou criticamente e sofreu 1 ponto de dano}
+{534}{}{%s errou criticamente e sofreu %d pontos de dano}
+{583}{}{%s errou criticamente e sofreu 1 ponto de dano}
+{584}{}{%s errou criticamente e sofreu %d pontos de dano}
+{633}{}{%s errou criticamente e sofreu 1 ponto de dano}
+{634}{}{%s errou criticamente e sofreu %d pontos de dano}
+{733}{}{%s errou criticamente e sofreu 1 ponto de dano}
+{734}{}{%s errou criticamente e sofreu %d pontos de dano}
+{1150}{}{nas cabeças}
+{1171}{}{nos braços esq.}
+{1172}{}{nos braços dir.}
+{1174}{}{no motor}
+{1186}{}{no monóculo}
+{1222}{}{nas pinças}
+{1234}{}{nas bolsas de ar}
+{1250}{}{nas cabeças}
+{1251}{}{nas caudas}
+{1252}{}{nos braços}
+{1254}{}{nas pernas dir.}
+{1255}{}{nas pernas esq.}
+{1504}{}{no cabo principal}
+{1505}{}{na espinha}
+{1507}{}{no visor}
+{1534}{}{nas esteiras}
+{1542}{}{na arma}
+{5002}{}{sem nem parar na armadura}
+{5007}{}{, reduzindo-o a um pesadelo de agente funerário. A morte é instantânea}
+{5019}{}{atravessando a armadura e derrubando o combatente no chão}
+{5024}{}{, jogando-o ao chão e decepando aquela perna feito uma peça de carne}
+{5102}{}{passando pela armadura dela}
+{5106}{}{. O ataque esmaga a têmpora dela num jorro de sangue. Boa noite, lindeza}
+{5107}{}{, fazendo-a girar numa dança da morte. A morte é instantânea}
+{5111}{}{, perfurando com facilidade o cotovelo esquerdo dela}
+{5114}{}{, inutilizando o braço numa chuva carmesim}
+{5119}{}{ignorando a armadura e derrubando a lutadora no chão}
+{5124}{}{, derrubando-a e transformando aquela perna em carne moída}
+{5135}{}{. Os dias férteis dela estão contados, e ela desaba feito um trapo}
+{5224}{}{, o golpe continua até o pequeno cérebro e o transforma em escória}
+{5318}{}{, quase cegando o mutante, mas desequilibrando-o}
+{5401}{}{. Esse golpe enterra o ghoul}
+{5407}{}{, e o olho estoura feito uma morcela}
+{5503}{}{, quebrando uma das pernas do Brahmin}
+{5509}{}{, cegando completamente o Brahmin e nocauteando-o}
+{5511}{}{. O Brahmin treme de raiva}
+{5512}{}{. O Brahmin bufa de dor}
+{5513}{}{. O Brahmin está muito chateado com este ataque totalmente devastador}
+{5614}{}{. Se fosse humano, você juraria que está bem irritado}
+{5705}{}{, reduzindo a pata direita a uma pasta vermelha}
+{5706}{}{. O rato está seriamente ferido por este ataque e guincha de dor}
+{5709}{}{, arrancando a pata direita com facilidade}
+{5802}{}{, com sérias consequências para a continuidade da existência da criatura}
+{5908}{}{, cegando uma cabeça e liquefazendo a outra}
+{6103}{}{, o animal tosse e solta um jato de sangue}
+{6202}{}{. O louva-a-deus pensa se vai seguir vivendo}
+{6204}{}{, fazendo o louva-a-deus lamber as feridas e segurar o membro torto}
+{6206}{}{. O louva-a-deus solta um grito nada humano}
+{6207}{}{, derrubando o louva-a-deus. Um membro fica dobrado, todo torto}
+{6209}{}{, passando pela armadura de quitina e jogando o louva-a-deus longe}
+{6514}{}{, te mandando de pernas para o ar}
+{6517}{}{. A dor da sua perna quebrada te deixa inconsciente}

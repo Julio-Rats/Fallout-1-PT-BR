@@ -1,0 +1,3 @@
+{128}{}{Tudo bem, certo. Posso fazer mais algumas perguntas?}
+{141}{}{É, acho que não. Posso fazer mais algumas perguntas?}
+{170}{}{Tudo bem, explique-se, Iniciado.}

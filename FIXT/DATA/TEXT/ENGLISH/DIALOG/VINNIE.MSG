@@ -1,0 +1,6 @@
+{119}{}{Entendi muito bem. Vocês têm que se esconder dele.}
+{123}{}{Você quer apagar o Killian? Cara, isso é loucura. Cara, não sei não... tudo bem, tô dentro.}
+{141}{}{Tudo bem, eu faço.}
+{158}{}{Ahn, tudo bem... encontra a gente mais tarde, mas não demora muito.}
+{163}{}{Você ganha 400 pontos de experiência por roubar a urna do Neal. Os mortos nunca descansarão em paz.}
+{164}{}{Você ganha 300 pontos de experiência por meter uma bala no Neal, seu Skul.}

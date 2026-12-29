@@ -1,0 +1,6 @@
+{113}{}{Fique à vontade.}
+{117}{}{E aí, parceria! Beleza? Durma aqui se precisar de um lugar seguro.}
+{118}{}{Então você se ofereceu para ajudar. Melhor do que nada, eu acho. Valeu. Vou espalhar a notícia.}
+{119}{}{Tá, vou lá ver o que posso fazer.}
+{120}{}{Oi de novo. Soube que você ajudou a gente de verdade. Você merece todo o nosso respeito. Agora somos livres. (Agora você faz parte da gangue dos Blades.)}
+{121}{}{Não posso ajudar com isso. Vá falar com a Razor.}

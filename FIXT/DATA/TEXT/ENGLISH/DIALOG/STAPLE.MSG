@@ -1,0 +1,7 @@
+{108}{}{Bom, nos meus estudos encontrei algumas referências a essas coisas. Aliás, tenho em meu poder um holodisco com certas informações que podem ser úteis para você.}
+{111}{}{Um holodisco contém informações, mas só pode ser lido por alguns aparelhos eletrônicos. Vejo que você tem um Pip-Boy 2000. Pode usá-lo para decodificar, consultar e armazenar as informações que um holodisco contém.}
+{113}{}{É difícil conseguir informações hoje em dia. Vou precisar cobrar 750 tampinhas pelo disco.}
+{119}{}{Desculpe, mas guarde as suas tendências piromaníacas para si. Por favor, saia.}
+{123}{}{Como talvez eu tenha explicado, você vai precisar usar isto e depois acessar as informações pelo seu Pip-Boy 2000. [A Sra. Stapleton entrega a você o holodisco]}
+{126}{}{Desculpe, não entendo você. Em algum lugar, tenho um holodisco para aprender o nosso idioma, se tiver interesse.}
+{131}{}{Sim, tive notícias do Miles, e tenho as que ele procura. Vão custar 750 tampinhas.}

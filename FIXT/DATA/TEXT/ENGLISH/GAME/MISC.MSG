@@ -1,0 +1,6 @@
+{7}{}{O Pip-Boy 2000 não está disponível em combate!}
+{14}{}{FALLOUT v1.2 Copyright(c) 1997 Interplay Productions. TeamX v1.3.5, Fixt 0.81alpha, PT-BR JulioRats}
+{17}{}{Sensor de movimento não encontrado!}
+{1000}{}{Você sente um pouco de náusea. Sua pele está vermelha e sensível.}
+{1004}{}{Você está tendo uma hemorragia violenta e contínua. O vômito está manchado de vermelho por causa do seu sangue. Sua pele está caindo dos seus ossos.}
+{2000}{}{Ação cancelada.}

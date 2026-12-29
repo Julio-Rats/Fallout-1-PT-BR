@@ -1,0 +1,15 @@
+{100}{}{Você vê Fire, um membro dos Blades.}
+{114}{}{O que eu teria que fazer para haver paz entre vocês e Adytum?}
+{115}{}{Isto! [você dá um tapa nele]}
+{117}{}{Só estou inspecionando o lugar de vocês.}
+{118}{}{Que ótimo. Mais um idiota. Você fala feito um Ripper.}
+{127}{}{Então você é um Ripper! Eu lamentaria saber disso, mas já sabia que eles eram burros. Boa noite!}
+{128}{}{Os Rippers. Aqueles degenerados do outro lado da cidade. Deixa pra lá. Você não tem cabeça para saber de nada.}
+{129}{}{Quer entrar para os Blades? Boa sorte. Mas, se achar a Razor, fale com ela sobre isso. Talvez ela deixe você passar pelo batismo.}
+{132}{}{Como assim, 'batismo'?}
+{138}{}{Não. Não posso. Eu não lidero. Só mantenho a Razor na linha.}
+{139}{}{É simples. Massacre os nossos inimigos, e aí a gente dá uma folga para Adytum.}
+{143}{}{Os Reguladores. Eles mandam em Adytum. Não são burros e são muito perigosos.}
+{144}{}{Tá, eu mato os Reguladores.}
+{148}{}{Eu não faço os acordos. Só dou sugestões. Fale com a Razor se quer um acordo.}
+{149}{}{Então matar você agora vai lhe poupar muitos anos de sofrimento.}

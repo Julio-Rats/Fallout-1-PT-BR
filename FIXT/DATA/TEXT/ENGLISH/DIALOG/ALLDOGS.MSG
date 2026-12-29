@@ -1,0 +1,17 @@
+{105}{}{Você ganha 200 pontos de experiência por fazer amizade com o cachorro.}
+{106}{}{Você ganha 335 pontos de experiência por derrotar o cachorro e deixar Phil voltar para casa.}
+{110}{}{Você vê: Dogmeat.}
+{114}{}{Você ganha 100 pontos de experiência por ajudar Phil a resolver o seu dilema canino.}
+{116}{}{Você ganha 35 pontos de experiência por ajudar Phil a resolver o seu dilema canino.}
+{117}{}{Au-au!}
+{118}{}{Vem, amigão.}
+{119}{}{Fique aqui e espere, tá?}
+{120}{}{Bom garoto.}
+{121}{}{Cachoinho!!!}
+{122}{}{Au?}
+{123}{}{Au?}
+{300}{}{Au-au!! au-au qué sê amigo?}
+{301}{}{au-au Fica! num mexe!}
+{304}{}{Au-au bonzinho!}
+{302}{}{Sai da frente, amigão. Bom garoto.}
+{303}{}{Vira-lata burro!}

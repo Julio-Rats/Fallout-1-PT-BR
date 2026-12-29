@@ -1,0 +1,6 @@
+{143}{}{Temos o Rhombus. Ele é o nosso Paladino-Chefe, também conhecido como Mestre Cavaleiro. Depois vem a Vree; ela é a Mestre Escriba. E, claro, não podemos nos esquecer do nosso ilustre Ancião-Mor, Maxson.}
+{218}{}{Vejo que alguém já lhe deu a sua Power Armor. Eu esperava entregá-la pessoalmente, mas tudo bem. Espero que ela ajude na sua missão.}
+{302}{}{O que você está fazendo aqui dentro? Estes não são os seus aposentos.}
+{305}{}{Você costuma incomodar as pessoas nos aposentos delas?}
+{408}{}{Você ganha}
+{409}{}{pontos de experiência por resgatar o Iniciado da Irmandade do Aço que estava no Hub.}

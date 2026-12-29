@@ -1,0 +1,3 @@
+{133}{}{Ah. Quase me esqueci. Tome umas coisas pelo seu trabalho. (Miles lhe entrega algumas tampinhas e alguns Stimpaks.)}
+{136}{}{[Miles lhe entrega algumas tampinhas e alguns Stimpaks.]}
+{140}{}{Tenho mais o que fazer do que buscar outra coisa para você.}

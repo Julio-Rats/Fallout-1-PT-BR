@@ -1,0 +1,6 @@
+{100}{}{Você vê um disco com umas marcas estranhas e manchas que talvez sejam de sangue.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Este holodisco parece ter sido usado para gravar o áudio de um transmissor de rádio militar.}
+{104}{}{Você vê: Disco de Transmissões de Rádio dos Supermutantes.}
+{105}{}{Tem umas marcas estranhas e manchas que talvez sejam de sangue.}

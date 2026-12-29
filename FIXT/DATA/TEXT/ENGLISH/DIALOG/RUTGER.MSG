@@ -1,0 +1,19 @@
+{135}{}{Tá, chega dessa conversa chata de mercador. Onde fica a porta?}
+{155}{}{Certo. Vê se decide logo, sou um homem ocupado... Vou passar os detalhes.}
+{167}{}{O trabalho paga 500 tampinhas quando você puder contar ao Butch exatamente o que vem acontecendo com todas as caravanas que desapareceram nos últimos tempos. Então, recolha qualquer prova que encontrar. Eu, pessoalmente, acho que são aqueles malditos Mercadores de Água ou aqueles malucos por armas da Irmandade do Aço. O Butch acha que é uma tal de Garra da Morte ou coisa assim. Fale com a Beth, ela sabe mais sobre isso.}
+{168}{}{Tá, mas não sei o que você perdeu. Não há muito o que explicar.}
+{180}{}{Eu sabia que você tinha que ser um deles. Só podia ser, com essa roupa de aço. Espero que tenha razão, e espero que contratar você não seja um erro, mas você não é a única pessoa que contratamos, então tudo bem.}
+{196}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{208}{}{O quê? Como? Isso é impossível. Só pode estar brincando. Você está brincando, não está?}
+{218}{}{Ei, eu sei usar uma coisa dessas. Há muito tempo, o Butch conseguiu com um batedor da Irmandade uma engenhoca que lê esses discos. Vamos ver... [Rutger insere o disco no aparelho e lê o conteúdo depressa] ...Desculpe por não ter acreditado em você. Isso não é bom sinal para o lado do bem. Bom, aqui estão as suas 500 tampinhas. Que diabo, que sejam 800, e obrigado pela informação! Se precisar de mais trabalho, a porta está sempre aberta.}
+{220}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{225}{}{É, são eles! Querem pegar vocês. Eles... querem os seus... brahmins.}
+{230}{}{Não estou brincando. Encontrei o Deathclaw e o matei. Mas também achei este holodisco no corpo de uma daquelas criaturas supermutantes.}
+{235}{}{Tenho. Aqui está um holodisco que achei no corpo de uma daquelas... criaturas mutantes enormes.}
+{265}{}{Bom, ouvi dizer que algumas pessoas viram uns grupos dispersos de mutantes bem lá no noroeste. Muito além da Irmandade do Aço.}
+{266}{}{Sabe, desde que os mutantes foram destruídos, os Filhos da Catedral andam agindo de um jeito MUITO estranho. Cheguei a ouvir um deles falando de você. Parece que estão procurando você desesperadamente.}
+{268}{}{Claro, você nos seria útil numa das nossas caravanas. Faz serviço de guarda? O pagamento é o padrão, 400 tampinhas. Interessa?}
+{273}{}{Vou ficar de olho, mas preciso de umas tampinhas.}
+{277}{}{Vou lhe dar mais uma chance. O pagamento é de 400 tampinhas. Vá falar com o condutor de caravanas perto da porta da frente para saber quando sai a próxima.}
+{281}{}{Não acho que isso vá adiantar muito, mas você pode trabalhar numa, se quiser.}
+{300}{}{É, que diabos você quer?}

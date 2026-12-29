@@ -1,0 +1,5 @@
+{112}{}{Maxson, o Ancião-Mor, fica no Quarto Andar. Se pegar o outro elevador até o nível quatro, ele deve estar na sala do conselho ou nos aposentos dos Anciões.}
+{130}{}{Claro que há. Duas dos nossos cinco Anciões são mulheres, a nossa Mestre Escriba é uma mulher, e temos muitas outras mulheres em todas as patentes.}
+{148}{}{Vree é a Mestre Escriba. É com ela que você deve falar se tiver perguntas técnicas, mas não a incomode durante as meditações noturnas dela.}
+{163}{}{Bom, você é uma graça... mas acho que não. De qualquer forma, não acho que seria uma boa ideia me envolver com alguém de fora. Mas você é uma graça, e até atraente.}
+{237}{}{Aqui, amorzinho!}

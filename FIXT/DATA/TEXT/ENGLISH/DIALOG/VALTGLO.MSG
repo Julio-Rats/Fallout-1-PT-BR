@@ -1,0 +1,3 @@
+{100}{}{Você vê: Ghoul Brilhante.}
+{103}{}{Você condenou todos nós.}
+{104}{}{Você vai pagar pelo que fez com sangue...}

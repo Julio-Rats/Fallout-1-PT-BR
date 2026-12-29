@@ -1,0 +1,12 @@
+{103}{}{Como se só você tivesse problemas.}
+{109}{}{É mesmo? Você faria isso? Sabe, não tenho mais coragem de ir lá. Por que você não volta e me avisa quando for seguro ir para casa de novo?}
+{110}{}{Olha aqui, aberração, eu já tinha dito para me deixar em paz. Agora cai fora!}
+{115}{}{Ah, muito obrigado. Lamento não ter riquezas para lhe dar, mas tome, fique com este rifle por salvar a minha casa. Era do meu pai, que o herdou do vovô Rick. Você deve precisar dele mais do que eu.}
+{122}{}{Você ganha 500 pontos de experiência por salvar a fazenda de Irwin.}
+{123}{}{Num achei fazenda. Cê mostra?}
+{403}{}{Brigadu!}
+{302}{}{Você acabou de comer o seu último pão de queijo!}
+{303}{}{Vou furar você feito queijo suíço!}
+{400}{}{Ainda não. Pode me dizer de novo como chego lá?}
+{401}{}{Digo, mas, por favor, vá logo. Quero voltar para a minha casa.}
+{402}{}{Obrigado(a).}

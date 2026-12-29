@@ -1,0 +1,31 @@
+{65}{}{HUBMIS0.MAP}
+{124}{}{Os Khans}
+{127}{}{Glow}
+{136}{}{Hub}
+{137}{}{Hub}
+{138}{}{Hub}
+{139}{}{Hub}
+{140}{}{Hub}
+{141}{}{Hub}
+{142}{}{Glow}
+{143}{}{Glow}
+{165}{}{Fazenda do Irwin}
+{166}{}{Fazenda do Irwin}
+{266}{}{Caminhão Tombado}
+{269}{}{Nave Espacial}
+{276}{}{Curral de Brahmins}
+{353}{}{Pegada}
+{359}{}{Vacas Falantes}
+{362}{}{Carros Usados}
+{380}{}{Acampamento dos Vipers}
+{395}{}{- Fazenda do Irwin}
+{396}{}{- Fazenda do Irwin}
+{397}{}{- Fazenda do Irwin}
+{398}{}{- Fazenda do Irwin}
+{399}{}{- Fazenda do Irwin}
+{400}{}{- Fazenda do Irwin}
+{504}{}{Os Khans}
+{506}{}{Hub}
+{508}{}{Base Militar Mariposa}
+{509}{}{Glow}
+{511}{}{Catedral dos Filhos}

@@ -1,0 +1,55 @@
+{100}{}{É um balcão de recepção muito gasto, com um computador rachado e cheio de pó equilibrado em cima.}
+{101}{}{Você encaixa um chip solto e, para sua surpresa, o monitor se acende!}
+{102}{}{O dano parece ser físico, não elétrico. Talvez ele ainda ligue com um pouco de trabalho.}
+{103}{}{Este equipamento parece não funcionar.}
+{104}{}{Você mexe aqui e ali e corta as mãos no gabinete. Ai!}
+{105}{}{Macro$oft (tm) Wyndoze 99 (c) iniciando... Concluído. U:\ >}
+{106}{}{DIR}
+{108}{}{FALLOUT <DIR> 10-20-99 1:04p 0 bytes em 0 arquivos, 0 bytes alocados, 4,379,255 bytes livres}
+{109}{}{CD FALLOUT}
+{110}{}{Uau! Que jogo incrível!}
+{112}{}{Depois de procurar por vários minutos, você encontra um jumper do Modo de Depuração e muda para 01.}
+{113}{}{FALLOUTW.EXE}
+{114}{}{U:\Fallout\ >}
+{115}{}{FALLOUTW.EXE 1384432 10-20-99 1:04p FALLDEMO.EXE 995328 04-22-97 2:13p 2,379,760 bytes em 2 arquivos, 2,436,874 bytes alocados}
+{116}{}{[Continuar]}
+{117}{}{> CARREGANDO...}
+{118}{}{[Concluído]}
+{119}{}{Você ganha 100 pontos de experiência por jogar Fallout.}
+{120}{}{U:\Fallout\ >}
+{121}{}{Não me canso deste jogo, Fallout. Não se fazem mais jogos como antes da Guerra.}
+{122}{}{Hmmm... o que será que essa configuração muda?}
+{123}{}{> Iniciar sequência de depuração}
+{124}{}{*clique* ............. Aguarde ... ... ... ... ... ... %s Concluído.}
+{125}{}{> Iniciar protocolo de despejo de memória}
+{126}{}{FALLDEMO.EXE}
+{127}{}{Você ganha 25 pontos de experiência.}
+{128}{}{[Concluído]}
+{129}{}{DESPEJO DE MEMÓRIA INICIADO >>> NÃO DESLIGUE NEM REINICIE ESTE TERMINAL ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ... ...}
+{130}{}{Não entendo nada disto. Não sou nenhum gênio da tecnologia!}
+{131}{}{Você vê: Mesa com Computador.}
+{132}{}{> INSIRA A MÍDIA DE EXTRAÇÃO <}
+{133}{}{Hum... não tenho nada parecido.}
+{134}{}{[Ver se há alguma coisa nas unidades externas do computador]}
+{135}{}{Sucesso! Você acha um disquete de 5" debaixo do teclado. Está cheio de pó, mas parece funcionar.}
+{136}{}{Você não encontra nada que pareça um disco ou cartucho...}
+{137}{}{[Continuar procurando]}
+{138}{}{Há um holodisco velho na unidade de fita que parece servir no seu Pip-Boy 2000!}
+{139}{}{[Instalar os discos]}
+{140}{}{rrrggg... In-doh?}
+{141}{}{Você sopra o holodisco, confere se a fita está bem alinhada nos carretéis e o empurra até o fim na unidade de fita. Depois de tirar o pó do disquete de 5", você o insere na unidade de disquete e gira a trava.}
+{142}{}{> 12:50 [Pressione Enter]}
+{143}{}{[Por alguns instantes, as luzes da unidade de disquete piscam e a unidade de fita solta um zumbido agudo. Ele para, e a unidade de disquete começa a ranger sem parar.]}
+{144}{}{>>> NÃO DESLIGUE NEM REINICIE ESTE TERMINAL >>> :: OS DADOS SERÃO CORROMPIDOS :: VERIFICANDO DADOS: 0% ### ### ### 32% ### ### ### 59% ### ### ### 82% ### ### ### 99% ### ### ### ... Concluído. GRAVANDO 512KB NO BUFFER DE MEMÓRIA: 0% ### ### ### 28% ### ### ### 62% ### ### ### 77% ### ### ### 95% ### ### ### ... Concluído. VERIFICANDO MEMÓRIA: 0% ### ### ### 17% ### ### ### 50% ### ### ### 79% ### ### ### 97% ### ### ### ... Concluído.}
+{145}{}{:::TRANSFERÊNCIA DE MÍDIA EM ANDAMENTO::: . ... ..... Transferindo 6,759,015 bytes para a unidade de fita................................ ....... ......... ...........}
+{146}{}{TRANSFERÊNCIA DE MÍDIA CONCLUÍDA. REMOVA A MÍDIA EXTERNA. TENHA UM BOM DIA. [O sistema desliga, entra em curto-circuito e fica em silêncio total]}
+{152}{}{Você ganha 25 pontos de experiência por jogar Fallout.}
+{153}{}{Interessante. Aposto que a versão completa vai ser um ótimo jogo!}
+{154}{}{Hmm. A versão completa de Fallout é melhor, mas mesmo assim esta demo tem um charme único.}
+{155}{}{Você ganha 25 pontos de experiência por jogar a Demo Interativa de Fallout.}
+{400}{}{Com o gerador quebrado, as gangues têm poucos motivos para brigar por Scrapheap. O povo de Scrapheap terá uma vida mais pobre sem energia; mas, sem as gangues, pelo menos terá uma vida. O seu trabalho aqui terminou, mas a sua missão de encontrar o chip de purificação de água continua.}
+{401}{}{Depois de uma longa batalha e muito sangue derramado, você vence. Com as gangues derrotadas, Scrapheap volta a ser um lugar seguro. O povo da cidade agradece - eles lhe dão informações valiosas, e a sua tarefa em Scrapheap está concluída. No entanto, a missão de encontrar o chip de purificação de água continua.}
+{500}{}{500 Depois de deter o Mestre e o laboratório onde ele criava o seu exército de Supermutantes, você volta para casa, só para descobrir que expulsaram você da Vault por causar destruição demais. Obrigado por jogar Fallout.}
+{501}{}{501 Depois de convencer o Mestre a abandonar o seu plano insensato de dominação e de destruir os Tanques, você volta para casa, só para saber do seu exílio, supostamente para impedir que outros deixem a Vault. Obrigado por jogar Fallout.}
+{502}{}{502 Depois de destruir os Tanques, o Mestre e o seu exército de Supermutantes, você volta para casa, mas proíbem a sua entrada. Você revida e deixa para trás o cadáver despedaçado do Supervisor. Obrigado por jogar Fallout.}
+{503}{}{503 Você é mergulhado no VEF e se une à Unidade do Mestre, revelando a localização da Vault 13. Como recompensa, você lidera o ataque contra a sua Vault e mata o Supervisor com as próprias mãos. Obrigado por jogar Fallout.}

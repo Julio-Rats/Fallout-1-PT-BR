@@ -1,0 +1,3 @@
+{100}{}{Você desliza a tampa de ferro de volta sobre o bueiro.}
+{101}{}{Você abre a tampa do bueiro e espia a escuridão. Vê uma escada que leva aos esgotos.}
+{102}{}{Você força os músculos, mas o pesado disco de ferro é demais para o seu físico fraco. Você sente algo estalar nas costas.}

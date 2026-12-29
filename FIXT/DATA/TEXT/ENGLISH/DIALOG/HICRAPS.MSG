@@ -1,0 +1,2 @@
+{100}{}{Você vê a mesa de dados de apostas altas. Custa 40 tampinhas para jogar.}
+{112}{}{Você ganha 70 pontos de experiência por matar o crupiê.}

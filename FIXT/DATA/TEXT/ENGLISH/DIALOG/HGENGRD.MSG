@@ -1,0 +1,2 @@
+{104}{}{Não estamos contratando. Fale com os mercadores.}
+{111}{}{Amanhã vamos ao Falcão.}

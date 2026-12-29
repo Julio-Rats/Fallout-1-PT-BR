@@ -1,0 +1,27 @@
+{108}{}{Vai indo bem.}
+{111}{}{Hmm... Ah. Sim. Aqui, encontrei isto. Use quando precisar de um estímulo.}
+{120}{}{Que gente mais sem graça! Obrigado(a) por nada.}
+{125}{}{Os Stimpaks estão sendo racionados. Pode pegar o que temos no armário médico da parede, do lado de fora desta sala. Leve quantos precisar, mas use com moderação. Vai demorar até conseguirmos mais para você.}
+{127}{}{Você me parece bem. Ferimentos leves saram com o tempo. Volte se piorar, e a gente dá um jeito.}
+{129}{}{Se precisar de cura, volte aqui ou use alguns dos Stimpaks que temos. Você pode pegar mais Stimpaks no armário da parede, do lado de fora desta sala.}
+{131}{}{Pronto, cura completa. Cuide-se daqui para a frente e volte se precisar de mais cura. Tenha um bom dia!}
+{137}{}{Tá, vamos dar uma olhada, então. Não se mexa por um momento.}
+{144}{}{Tá, tudo bem; o corpo é seu.}
+{145}{}{Vai levar cerca de}
+{146}{}{horas. O RadAway seria um pouco mais rápido, mas não temos nenhum sobrando. Vamos começar?}
+{149}{}{Vai levar cerca de}
+{150}{}{horas. Vou conseguir remover uns}
+{151}{}{rads. O RadAway seria um pouco mais rápido, mas não temos nenhum sobrando. Vamos começar?}
+{155}{}{Não se preocupe, isto não deve doer nada.}
+{156}{}{Pronto, você deve estar se sentindo bem melhor. Tenha cuidado lá fora.}
+{162}{}{Recebi radiação demais, me ajude! A minha pele está derretendo!}
+{163}{}{De nada. Tchau!}
+{164}{}{[Continuar]}
+{165}{}{Vai levar menos de}
+{166}{}{uma hora.}
+{167}{}{Vou conseguir curar por completo o seu envenenamento por radiação, que é de}
+{168}{}{horas. Vou conseguir curar por completo o seu envenenamento por radiação, que é de}
+{169}{}{e meia}
+{170}{}{O RadAway seria um pouco mais rápido, mas não temos nenhum sobrando. Vamos começar?}
+{171}{}{Hmph.}
+{172}{}{Quer mais um estímulo? Em que tipo de encrenca você anda se metendo? Eu não devia fazer isso, mas tome, pegue estes. Mas depois disso acabou, e tome cuidado.}

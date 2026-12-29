@@ -1,0 +1,57 @@
+{122}{}{Há grupos diferentes? Quais são?}
+{147}{}{Bom, já que você pede, tudo bem. A gente se vê.}
+{160}{}{Tudo bem, eu ajudo em troca da minha parte do saque.}
+{169}{}{Você ganha 100 pontos de experiência por convencer Ian a participar da sua missão.}
+{175}{}{Achei que o Boneyard de L.A. fosse pior.}
+{1101}{}{Aconteceu há uns cem anos. Basicamente, um monte de países ficou meio nervoso, e tudo fez BUM!}
+{1103}{}{Uma cidade de tamanho médio feita de sucata, sob o comando de um xerife chamado Killian. Fica a poucos dias a sudoeste de Shady Sands.}
+{1109}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1110}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1112}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1113}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1114}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1115}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1117}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1118}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1119}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1120}{}{Razlo é um ótimo médico. Procure por ele se tiver algum ferimento.}
+{1121}{}{Razlo é muito bom em curar as pessoas, e o suco de junja dele vale a pena!}
+{1122}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1123}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1124}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1127}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1130}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1131}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1132}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1133}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1134}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1136}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1137}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1138}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1139}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1142}{}{Vi umas coisas esquisitas quando protegia caravanas para o Hub. Coiotes, louva-a-deus e escorpiões mutantes, coisas assim.}
+{1143}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1146}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1147}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1148}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1149}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1150}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1151}{}{Tem cerveja? Eu bem que queria beber alguma coisa.}
+{1156}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1157}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1158}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1159}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1160}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1161}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1163}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1164}{}{Desculpe, amigo. Não sei muita coisa sobre isso.}
+{1999}{}{Aprendi uns truques novos!}
+{2000}{}{Vamos discutir as nossas táticas de combate.}
+{2001}{}{Sim?}
+{2010}{}{Saque a sua melhor arma.}
+{2011}{}{Troque de armadura.}
+{2012}{}{Prefira combate à distância.}
+{2013}{}{Prefira combate de perto.}
+{2014}{}{Escolha a distância por conta própria.}
+{2015}{}{Por enquanto é só.}
+{2100}{}{Pode deixar, amigo.}

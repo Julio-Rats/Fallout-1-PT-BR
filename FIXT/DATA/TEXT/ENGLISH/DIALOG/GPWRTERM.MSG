@@ -1,0 +1,4 @@
+{229}{}{Baixar Registros para o Pip-Boy 2000}
+{250}{}{O Módulo de Microfusão TX-28, montado nas costas, gera 60.000 watts para alimentar os sistemas hidráulicos HiFlo embutidos na estrutura do traje.}
+{234}{}{2076. No início de 2076, começaram a surgir efeitos colaterais imprevistos no PVP. As cobaias animais passaram a apresentar um ritmo de crescimento anormal, acompanhado de maior atividade cerebral.}
+{236}{}{2077. O VEF está quase concluído. Os testes em animais de laboratório têm quase 100% de sucesso. O tamanho e a densidade muscular aumentam cerca de 60%, e a inteligência potencial aumenta 200%.}

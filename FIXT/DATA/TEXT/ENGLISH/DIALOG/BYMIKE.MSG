@@ -1,0 +1,3 @@
+{104}{}{Você pode me falar um pouco sobre o Boneyard de L.A.?}
+{111}{}{Obrigado por nos ajudar a tirar os Reguladores de Adytum. Aqui está o que podemos dar para ajudar você na sua viagem.}
+{115}{}{(Ele entrega a você alguns Stimpaks e algumas tampinhas.)}

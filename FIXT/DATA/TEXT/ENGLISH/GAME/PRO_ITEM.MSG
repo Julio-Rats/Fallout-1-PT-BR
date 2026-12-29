@@ -1,0 +1,174 @@
+{101}{}{A roupa básica toda de couro, muito popular na Terra Devastada. Feita com capricho em couro de brahmin curtido. Leve e relativamente simples, deve se basear em armaduras de antes da Guerra, feitas para Futebol de Motocicleta e outros esportes de contato perigosos.}
+{201}{}{Placas de metal polido que formam uma armadura tosca. Protege mais do que as armaduras de couro, mas atrapalha um pouco a mobilidade. Este modelo traz espinhos no ombro, a última moda este ano!}
+{301}{}{Um traje autônomo de Power Armor modelo T-51b da West Tek, com um reator de Microfusão TX-28 de 60.000 watts que alimenta o sistema hidráulico HiFlo e tem combustível para 100 anos. Feito de um composto avançado de polilaminado com revestimento ablativo de prata de 10 mícrons, tem visor à prova de balas no capacete.}
+{401}{}{Uma lâmina afiada, boa para cortar e perfurar. Mínimo de FORÇA: 2.}
+{501}{}{Cassetete militar ou policial. Madeira pesada. Mínimo de FORÇA: 3.}
+{601}{}{Um martelo grande de cabo comprido. Muito popular entre os musculosos. Mínimo de FORÇA: 6.}
+{701}{}{Uma arma longa com ponta afiada. O cabo é de madeira, e a ponta, de aço trabalhado. Mínimo de FORÇA: 4.}
+{801}{}{Uma pistola semiautomática Colt 6520 10mm. A cada tiro, a próxima bala entra sozinha na câmara, até o pente esvaziar. Só tiro único, com a poderosa munição de 10mm. Mínimo de FORÇA: 3}
+{901}{}{Submetralhadora H&K MP9 (variante de 10mm). Uma SMG de tamanho médio, capaz de tiro único e de rajada. Mínimo de FORÇA: 4}
+{1001}{}{Um rifle semiautomático Colt Rangemaster de calibre .223. Só tiro único. Mínimo de FORÇA: 5.}
+{1100}{}{Lança-chamas}
+{1101}{}{Um lança-chamas Flambe modelo 450, versão para pragas. Dispara um jato curto de líquido inflamável extremamente quente. Precisa de combustível próprio para funcionar. Costuma dar aos alvos biológicos uma morte dolorosa e hilária. Mínimo de FORÇA: 6}
+{1201}{}{Uma minigun pessoal Rockwell CZ53. Metralhadora de vários canos que dispara balas 5mm a mais de 60.000 tiros por minuto. Mínimo de FORÇA: 7.}
+{1301}{}{Um lançador de foguetes Rockwell BigBazooka, com o gatilho de luxo de 3 lb. Dispara foguetes PA ou explosivos. Mínimo de FORÇA: 6.}
+{1501}{}{Um Rifle de Plasma Winchester P94. Arma de energia de nível industrial, que dispara raios de plasma superaquecido por um cano supercondutor. Usa Células de Microfusão. Mínimo de FORÇA: 6.}
+{1601}{}{Uma Pistola Laser Wattz 1000. Modelo civil, com potência menor que a das versões militares e policiais. Usa pequenas células de energia. Mínimo de FORÇA: 3.}
+{1701}{}{Criada em 2051, esta armadura leve, de alta tecnologia e padrão militar protege contra impactos balísticos com placas rígidas de polímeros e cerâmicas avançados. Inclui um macacão flexível, com membranas que dissipam calor e material à prova de balas.}
+{1801}{}{Uma antiga pistola Desert Eagle, calibre .44 magnum. O interesse pelos filmes do fim do século 20 fez dela uma das pistolas mais populares de todos os tempos. Mínimo de FORÇA: 4.}
+{1901}{}{É uma pedra. O modelo Granito-Inc. é uma versão melhorada. Mínimo de FORÇA: 1.}
+{2001}{}{Um pedaço de aço bem sólido e pesado, com a ponta em gancho, feito para servir de alavanca. Ou para rachar cabeças. Mínimo de FORÇA: 5.}
+{2101}{}{Um soco inglês reforçado, feito de aço. Protege sua mão e causa mais dano em combate desarmado. Mínimo de FORÇA: 1.}
+{2201}{}{Uma Sig-Sauer 14mm automática. Pistola grande, de tiro único. Fabricação excelente. Mínimo de FORÇA: 4.}
+{2301}{}{Um Rifle de Assalto AK-112 5mm. Modelo militar antigo, já fora de uso na época da guerra. Dispara tiro único ou rajada, com munição 5mm de alta velocidade. Mínimo de FORÇA: 5.}
+{2401}{}{Pistola de Plasma Glock 86, projetada pela IA Gaston Glock. Dispara um pequeno raio de plasma superaquecido. Usa uma pequena célula de energia. Mínimo de FORÇA: 4.}
+{2501}{}{Uma granada de fragmentação comum. Contém um pouco de alto explosivo, e o próprio invólucro vira a maior parte dos estilhaços. Explode ao contato. Mínimo de FORÇA: 3.}
+{2601}{}{Uma carga de plasma selada magneticamente, com detonador explosivo. Cria uma explosão de plasma superaquecido ao contato. Mínimo de FORÇA: 4.}
+{2700}{}{Granada (PEM)}
+{2701}{}{Uma granada de pulso eletromagnético, que gera um campo magnético intenso ao detonar. Não afeta criaturas biológicas. Explode ao contato. Mínimo de FORÇA: 4.}
+{2801}{}{Um Laser Gatling H&K L30. Projetado para uso militar, ainda era um protótipo no começo da Guerra. Os vários canos permitem atirar por mais tempo antes de superaquecer. Usa Células de Microfusão. Mínimo de FORÇA: 6.}
+{4001}{}{O stimpak, ou pacote de estimulação, é uma unidade de cura portátil, com uma seringa que guarda e aplica o remédio e um medidor que mostra o conteúdo. Ao ser injetado, cura na hora ferimentos médios e pequenos danos aos tecidos. Sem efeitos colaterais.}
+{4101}{}{Este saco guarda suas tampinhas de garrafa, a moeda aceita no mundo pós-apocalíptico. Há quem as chame de "grana do Hub" ou só "grana" e, às vezes, de "pratas", como antes da Guerra.}
+{4201}{}{Um refrigerador. Sem líquido refrigerante. Este está enferrujado e solitário.}
+{4501}{}{Uma faca balanceada para arremesso. Feita de titânio e afiada a laser. Mínimo de FORÇA: 3.}
+{4601}{}{Um saco de tamanho médio, útil para guardar coisas. Feito de pelos de brahmin trançados.}
+{4701}{}{Um pequeno kit com material médico básico. Ataduras, gazes, spray antisséptico e mais.}
+{5101}{}{Um alto explosivo de nitroglicerina misturada com kieselguhr, uma substância absorvente. Inclui um temporizador.}
+{5301}{}{Uma caixa de comprimidos potentes que alteram a mente. Melhora as funções ligadas à memória e acelera outros processos mentais. Altamente viciante.}
+{5501}{}{Um chip do computador que controla a purificação da água. É surpreendentemente parecido com o chip de que sua Vault precisa.}
+{5801}{}{Este é um Holodisco da Wattz Electronics, feito para aparelhos THT. Também chamado de "holofita" ou só "fita", é um meio durável de leitura a laser, baseado em holografia em fita. Bom para guardar texto, áudio ou vídeo por muito tempo, costuma ter de 64 a 256 kilobytes de dados.}
+{5901}{}{Um sensor de movimento da Wattz Electronics, modelo I-C-U. Detecta o movimento de material biológico a trezentos metros de distância com um radar calibrado.}
+{6001}{}{Uma estante de madeira em bom estado. É feita de madeira e talvez tenha livros.}
+{6101}{}{Esta estante de madeira está em péssimo estado e pode desabar a qualquer momento.}
+{6201}{}{Você não gosta do jeito como esta estante de madeira está inclinada.}
+{6301}{}{Uma estante de madeira em bom estado. É feita de madeira e talvez tenha livros.}
+{6401}{}{Esta estante de madeira está em péssimo estado e pode desabar a qualquer momento.}
+{6501}{}{Você não gosta do jeito como esta estante de madeira está inclinada.}
+{6601}{}{Uma escrivaninha de madeira. Feita de madeira, tem gavetas, guarda coisas.}
+{6701}{}{Esta mesa já viu dias melhores. Você não confiaria nela nem para segurar um peso de papel.}
+{6801}{}{Uma cômoda de madeira. Feita de madeira, tem gavetas, guarda coisas.}
+{6901}{}{Esta cômoda de madeira parece cansada de maus-tratos.}
+{7001}{}{Uma cômoda de madeira com uma gaveta que funciona. Nada muito emocionante.}
+{7100}{}{Fruta Irradiada}
+{7101}{}{Uma fruta de aparência estranha. Não parece muito gostosa. Sem conservantes nem corantes. Um alimento com pouca gordura!}
+{7401}{}{Uma jaqueta preta de couro grosso. Você não consegue deixar de pensar em como arrasaria com ela, mesmo no calor escaldante do deserto.}
+{7500}{}{Multiferramenta}
+{7501}{}{Um superkit de ferramentas, com várias ferramentas e utensílios úteis. Quem trabalha com engenharia ou consertos nunca deveria sair de casa sem ele!}
+{8001}{}{Um livro sobre os conceitos e o uso prático da perícia Primeiros Socorros. Muita coisa é de antes da Guerra, mas ainda serve para a maioria das práticas em campo.}
+{8701}{}{Esteroides altamente avançados, popularizados antes da Grande Guerra pelo uso clandestino entre atletas profissionais. Enquanto fazem efeito, eles aumentam a força, o vigor e os reflexos. Muito viciantes.}
+{9101}{}{Esta maleta preta contém muitos instrumentos e remédios usados pelos médicos no seu ofício.}
+{9200}{}{Cauda de Radscorpion}
+{9301}{}{Uma sacola de tamanho médio. Feita de pelos de brahmin trançados.}
+{9401}{}{Uma espingarda Winchester Widowmaker calibre 12, de cano duplo. Cano curto e cabo de mogno. Mínimo de FORÇA: 4.}
+{9500}{}{Cartuchos de Espingarda Cal. 12}
+{9501}{}{Munição de espingarda. Nesta caixa está escrito: "cartuchos calibre 12, não recomendados para crianças menores de 3 anos."}
+{10401}{}{Um gravador de fita Toque-Para-Mim da Wattz Electronics. Toca e grava as fitas padrão de 30 minutos de alta densidade Grave-Uma-Vez, que não devem ser confundidas com a tecnologia mais nova dos holodiscos.}
+{10901}{}{Drogas antirradiação para tomar antes da exposição, o que no deserto quer dizer mais ou menos o tempo todo. Sem efeitos colaterais conhecidos. Felizmente, não viciam.}
+{11501}{}{Uma super marreta da Irmandade do Aço, feita com a melhor tecnologia de armas disponível. Inclui um dispositivo que armazena energia cinética para aumentar o impacto. Mínimo de FORÇA: 5.}
+{11601}{}{Uma vibrolâmina Ripper(tm). Movida por uma pequena célula de energia, a lâmina de corrente rasga e dilacera o alvo. Mínimo de FORÇA: 4.}
+{11801}{}{Um Rifle Laser Wattz 2000. Usa células de microfusão para um laser mais potente e um cano estendido para maior alcance. Mínimo de FORÇA: 6.}
+{12001}{}{Uma arma estranha, de origem claramente alienígena. Mas parece aceitar pequenas células de energia. Mínimo de FORÇA: 2.}
+{12101}{}{Um punhado de balas antigas 9x19mm padrão, bem engraxadas para protegê-las do ambiente. Antes da Grande Guerra, a 9mm era a munição preferida para armas pequenas no sudoeste da Commonwealth, enquanto os militares e as costas leste e oeste preferiam a de 10mm.}
+{12201}{}{Uma Mauser M/96, em 9x19mm Parabellum. Em excelente estado. Extremamente precisa e muito rara. Mínimo de FORÇA: 3.}
+{12601}{}{Um recipiente feito para guardar e conservar água ou outros líquidos. Antes da Grande Guerra, era muito usado por excursionistas, campistas, soldados e trabalhadores do campo.}
+{12701}{}{Uma corda grossa e forte de fibras trançadas. Cerca de 6 metros de comprimento.}
+{13201}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13301}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13401}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13501}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13601}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13701}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13801}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{13901}{}{Um recipiente de armazenamento. De metal, guarda coisas, pode ser trancado.}
+{14301}{}{Um Rifle de Precisão DKS-501. Excelente arma de longo alcance. Originalmente .308, este usa o calibre .223, mais comum. Mínimo de FORÇA: 5.}
+{14401}{}{Também chamado de "superstim", é um recurso de cura muito avançado e potente. Consegue curar até ferimentos graves e grandes danos aos tecidos, mas, por causa da força dos produtos químicos usados, também causa hemorragia interna depois de pouco tempo.}
+{14501}{}{Uma estante de madeira, quieta no canto dela.}
+{14601}{}{Uma estante de madeira, quieta no canto dela.}
+{14701}{}{Uma estante de madeira, quieta no canto dela.}
+{14801}{}{Uma estante de madeira, quieta no canto dela.}
+{14901}{}{Uma estante de madeira, quieta no canto dela.}
+{15001}{}{Uma estante de madeira, quieta no canto dela.}
+{15101}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15201}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15301}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15401}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15501}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15601}{}{Um conjunto de prateleiras de madeira. Parece pesado demais para levar com você.}
+{15901}{}{Uma granada incendiária caseira. Mínimo de FORÇA: 3.}
+{16001}{}{Um aguilhão de gado modelo Melhor Amigo do Fazendeiro da Wattz Electronics. Usa pequenas células de energia. Mínimo de FORÇA: 4.}
+{16101}{}{Uma espingarda de chumbinho Red Ryder oficial. Enquanto você a examina, uma bola de feno passa quicando. Você ouve risadas de crianças ao longe... Mínimo de FORÇA: 3.}
+{16201}{}{Esta é a Edição Limitada da espingarda de chumbinho Red Ryder, com ação de carabina, cem tiros e uma bússola na coronha! Um verdadeiro clássico. Cuidado para não furar o olho, criança! Mínimo de FORÇA: 4.}
+{16301}{}{Uma caixa com chumbinhos de antes da guerra. Em excelente estado. Aço inoxidável.}
+{16400}{}{Disco da Irmandade}
+{16401}{}{Um holodisco sobre a Irmandade do Aço.}
+{18801}{}{Um armário. Pode ser trancado, guarda coisas.}
+{18901}{}{Um armário. Pode ser trancado, guarda coisas.}
+{19001}{}{Um holodisco com informações médicas. Pode ser usado para inserir informações no seu Pip-Boy 2000.}
+{19101}{}{Um holodisco com "Registro da Segurança" escrito no rótulo. Você pode usá-lo para transferir os dados para o seu Pip-Boy 2000.}
+{19201}{}{O rótulo deste holodisco diz: "Registro do Experimento Alfa"}
+{19301}{}{O rótulo deste holodisco diz: "Registro do Experimento Delta"}
+{19400}{}{Armas do Mestre}
+{19401}{}{Estão presas ao Mestre. Parecem o Laser Gatling H&K L30 padrão, mas você não tem certeza.}
+{19501}{}{Um holodisco com um símbolo tosco da Irmandade do Aço. Use o disco para transferir os dados para o seu Pip-Boy 2000.}
+{19601}{}{Este holodisco parece ter sido preparado para gravar o áudio de um rádio. Use o disco para transferir os dados para o seu Pip-Boy 2000.}
+{19701}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{19801}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{19901}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20001}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20101}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20201}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20301}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20401}{}{Caixote de alta tecnologia, feito de um composto leve e resistente. Deve servir para guardar armas ou equipamento médico.}
+{20500}{}{Sinalizador (Aceso)}
+{20600}{}{Dinamite (Armada)}
+{20601}{}{Um alto explosivo de nitroglicerina misturada com kieselguhr, uma substância absorvente. Inclui um temporizador, já em contagem.}
+{20700}{}{Contador Geiger (Ligado)}
+{20800}{}{Sensor de Movimento (Ligado)}
+{20900}{}{Explosivos Plásticos (Armados)}
+{21000}{}{Stealth Boy (Ligado)}
+{21501}{}{Um holodisco com informações sobre a Irmandade do Aço. Pode ser usado para inserir informações no seu Pip-Boy 2000.}
+{21601}{}{RESERVADO}
+{21701}{}{RESERVADO}
+{22301}{}{Uma chave de segurança eletrônica, marcada em amarelo.}
+{22401}{}{Você acha que isto talvez seja uma escultura do "Vault Boy", mas não tem certeza.}
+{22801}{}{Um manual técnico de reparo e consulta da Power Armor T-51b. Parece explicar, em detalhes longos e chatos, tudo o que você poderia querer saber sobre conserto, uso e manutenção de Power Armor.}
+{22901}{}{Este é um Motivador Sistólico. Esta peça de máquina incomum é muito pequena, mas pesada demais para o tamanho. Parece de alta tecnologia, mas você não faz ideia de para que serve.}
+{23100}{}{Senha da Base Militar}
+{23101}{}{Que bela segurança. Lembrem-se, crianças: nunca anotem a senha.}
+{23201}{}{Um traje modificado de Power Armor T-51b. O processo químico de reforço melhorou a capacidade defensiva deste sistema de armadura de alta tecnologia, sem prejudicar a mobilidade nem a proteção contra radiação.}
+{23301}{}{Um rifle de plasma Winchester P94 modificado. A câmara de plasma ganhou uma gambiarra para formar os raios mais rápido. Mínimo de FORÇA: 6}
+{23401}{}{Uma versão melhorada do soco inglês clássico. As pontas causam mais dano e rasgam a carne do oponente em combate desarmado. Mínimo de FORÇA: 1.}
+{23501}{}{Um Punho de Força "Big Frigger" da BeatCo. Para muitos, a arma suprema do combate desarmado. Os outros só estão com medo. Usa pequenas células de energia. Mínimo de FORÇA: 1.}
+{23601}{}{Uma faca de combate de alta qualidade, a Stallona, da SharpWit, Inc. Fio garantido por mais de uma década de uso! Mínimo de FORÇA: 2.}
+{23800}{}{V.E.F. (Ghoul)}
+{23801}{}{cê é um ghul mano}
+{23901}{}{Uma versão superior da Armadura de Combate. Esta armadura é entregue a todos os Iniciados da Irmandade do Aço. A Irmandade fez muitas melhorias em relação à versão padrão, tanto na função quanto na aparência.}
+{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes com bobinas de atração Tesla dispersam grande parte dos ataques diretos de energia, como disparos de plasma e laser. Ao contrário da armadura de metal básica, com a qual se parece muito, esta é um projeto militar de verdade, de antes da Guerra. Está em bom estado.}
+{24101}{}{Um rifle .223 modificado e cortado até virar uma pistola. Uma arma única, obviamente feita com amor e habilidade. Mínimo de FORÇA: 5.}
+{24201}{}{Uma espingarda de combate calibre 12 Winchester City-Killer, com o pente atrás do gatilho. Em excelente estado, tem a vedação ambiental opcional DesertWarfare, para confiabilidade extra. Mínimo de FORÇA: 5.}
+{24300}{}{Treinamento do MacRae}
+{24301}{}{Use para aumentar, para sempre, o Dano Corpo a Corpo em 1 e a % de Resistência a Dano (Normal) em 5.}
+{24400}{}{Pepita de Ouro}
+{24401}{}{Uma pepita de ouro.}
+{24500}{}{Blaster Alienígena TRAPAÇA}
+{24501}{}{Que trapaça mais descarada.}
+{24600}{}{SMG Uzi 9mm}
+{24601}{}{Uma submetralhadora Uzi, calibre 9mm. Por incrível que pareça, ainda funciona. A Uzi era barata, leve e raramente travava, o que fez dela um clássico entre os traficantes no começo do século 21. Mínimo de FORÇA: 3.}
+{24700}{}{Carne de Rato}
+{24701}{}{Uns pedaços de rato picados. Pena que você não leu o Documento da Vault VTR-003, "Como Comer Rato", senão conseguiria deixá-los mais apetitosos.}
+{24800}{}{Carne de Brahmin}
+{24801}{}{Carne de brahmin é rica em vitaminas, minerais, gordura, proteína e rads. Pena que você não tem tempo de fazer uns deliciosos hambúrgueres de brahmin!}
+{24900}{}{Carne de Cão}
+{24901}{}{Dura e borrachuda, mas o que você esperava? Dizem que, nos séculos 20 e 21, antes da Grande Guerra, carne de cachorro era uma iguaria na China.}
+{25000}{}{Carne de Ghoul}
+{25001}{}{Você nem sabe se isto é comestível. Tem cheiro de morte, e o gosto não deve ser melhor.}
+{25100}{}{Carne de Deathclaw}
+{25101}{}{Muito dura e seca, mas quase 100% proteína; a carne mais nutritiva e "saudável" que você vai achar no deserto.}
+{25200}{}{Pedaços de Louva-a-deus}
+{25201}{}{Se você fingir que são iscas de iguana, até que não é tão ruim, tirando a parte crocante. Na verdade, ainda é bem ruim.}
+{25300}{}{Cantil (Vazio)}
+{25301}{}{Um recipiente feito para guardar e conservar água ou outros líquidos. Antes da Grande Guerra, era muito usado por excursionistas, campistas, soldados e trabalhadores do campo. Este está vazio. Lembrem-se, crianças: evitar a desidratação é parte importante de qualquer plano para desastres!}
+{25400}{}{V.E.F. (Supermutante)}
+{25401}{}{Bom, agora você é um Supermutante. Mas veja o lado bom: pelo menos deixaram você ficar com as suas coisas. Sua Resistência, Força e Resistência à Radiação aumentam, mas sua Inteligência diminui, e você não pode usar armadura.}
+{25500}{}{Carne Mutante}
+{25501}{}{Você observa a carne com atenção para ter certeza de que ela não está se mexendo.}

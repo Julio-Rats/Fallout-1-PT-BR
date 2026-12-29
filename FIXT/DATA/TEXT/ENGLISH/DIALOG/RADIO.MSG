@@ -1,0 +1,10 @@
+{100}{}{Um rádio. Por incrível que pareça, ele funciona.}
+{103}{}{Ahnnn, tudo sob controle, situação normal. Não há nada de errado aqui. Tivemos um pequeno... defeito numa arma. Mas agora está tudo ótimo. Estamos todos bem, aqui, agora. E vocês, como vão?}
+{104}{}{Comando, estamos sob ataque de um grande grupo de humanos armados. Solicito apoio imediato. Câmbio.}
+{107}{}{Repita? Quem fala? Qual é o seu propósito?}
+{109}{}{Eu sou, ahn, ah, deixa pra lá. Vou matar todos vocês mesmo.}
+{110}{}{Aqui é, hmm, o Fred. O meu propósito é patrulhar. Acho que fiquei, ahn, meio tonto depois daquela queda.}
+{120}{}{Você ouve uma conversa no rádio. Escuta por um tempo mas não descobre nada de importante.}
+{124}{}{Você ouve uma conversa no rádio. Escuta por um tempo, mas não descobre nada de importante.}
+{139}{}{Você ganha 1.500 pontos de experiência por enganar os guardas mutantes.}
+{140}{}{Você ganha 2.000 pontos de experiência por entrar às escondidas nas profundezas da base militar sem ser descoberto (ainda)...}

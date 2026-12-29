@@ -1,0 +1,4 @@
+{131}{}{Heh, bom, o Rhombus tem uns dois. Mas eu não pediria um a ele. Só 'os Honrados' podem usar estas Power Armors aqui. Além disso, acho que ele tem um apego nada natural por elas.}
+{158}{}{Bom... isso eu tenho que reconhecer. Mas acho que você perdeu a chance de conseguir a peça no almoxarifado. Vai ter que achar outro jeito de arranjar uma. Ou então achar uma Power Armor em outro lugar.}
+{159}{}{Tá, até mais.}
+{167}{}{Pronto, tudo certo. Leve este manual. Se você tem algum jeito para consertar coisas, não vai ter problema. Boa sorte.}

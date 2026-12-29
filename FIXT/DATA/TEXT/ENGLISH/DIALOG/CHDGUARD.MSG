@@ -1,0 +1,9 @@
+{100}{}{Você vê um guarda ranzinza.}
+{107}{}{Eueu? Que raio de nome é esse? Bom, saia daqui! Isto é propriedade dos Filhos da Catedral.}
+{115}{}{Certo. Sugiro que saia daqui antes que se machuque.}
+{130}{}{Tchautchau.}
+{133}{}{Tchautchau.}
+{136}{}{Ah. Tá. Tchautchau.}
+{154}{}{Desculpe. Ainda não me lembro de você. Talvez alguém mais se lembre de quem você é.}
+{182}{}{Para alguém que vem em paz, você mata bastante. Mas aqueles Rippers estavam causando muitos problemas. Orfeo pode recompensar você pela ajuda.}
+{190}{}{O que aconteceu com Adytum?}

@@ -1,0 +1,13 @@
+{101}{}{Não acredito que perdemos o chefe. Quer voltar com a gente? Ainda podemos pagar as 400 tampinhas.}
+{104}{}{Bom, não sei você, mas acho que vou esperar outra caravana. Não quero voltar sozinho. Se você quiser voltar, eu vou junto, mas, se eu não sobreviver, você não recebe as 400 tampinhas.}
+{105}{}{Foi bem feio. Se você quiser mesmo, consigo mais 400 tampinhas se voltar comigo para o Hub. É perigoso para uma pessoa só.}
+{106}{}{Você ganha mais 400 tampinhas se conseguir levar a mim e à caravana em segurança de volta ao Hub, mas só se eu sobreviver. Você tem que me dar cobertura se houver luta.}
+{113}{}{Tudo bem.}
+{114}{}{Tudo bem com você?}
+{117}{}{Perdemos o chefe. Você pode voltar com a gente? Ainda podemos pagar as 400 tampinhas.}
+{118}{}{O nosso Condutor era uma boa pessoa... uma perda terrível. Ainda posso pagar as 400 tampinhas se quiser voltar com a gente para o Hub.}
+{120}{}{Nossa, não acredito que só sobramos nós dois. Eu vou com você, mas, se eu não sobreviver, você não recebe as 400 tampinhas.}
+{121}{}{Foi bem feio. Se você quiser mesmo, consigo mais 400 tampinhas se voltar comigo para o Hub. É perigoso demais para uma pessoa só.}
+{122}{}{Você ganha mais 400 tampinhas se conseguir levar a mim e à caravana em segurança de volta ao Hub, mas só se eu sobreviver. Você tem que me dar cobertura se houver luta.}
+{129}{}{Fale com o nosso condutor se quiser trabalhar com a gente.}
+{134}{}{Adoro trabalhar em caravana; muita ação e muitas tampinhas. Mmmm.}

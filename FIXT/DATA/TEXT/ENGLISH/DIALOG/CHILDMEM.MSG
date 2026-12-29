@@ -1,0 +1,13 @@
+{110}{}{Vejo que há veneno no seu corpo.}
+{113}{}{Pedimos uma doação de}
+{114}{}{tampinhas antes de podermos curar você. É aceitável?}
+{118}{}{Você aceita}
+{119}{}{tampinhas?}
+{133}{}{Nós somos os Filhos da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam a terra devastada. Se um dia for ao Boneyard de L.A., passe na Catedral.}
+{140}{}{É a mais sagrada das ideias. Trabalhamos pela paz definitiva na terra devastada. Todas as criaturas viverão como uma só.}
+{1103}{}{O Boneyard de L.A. é um viveiro de ódio. Há os Seguidores do Apocalipse, as gangues: os Rippers, os Blades e os Gun Runners, e um pequeno povoado chamado Adytum.}
+{1104}{}{São pessoas que querem destruir a paz que o Mestre está tentando estabelecer.}
+{1106}{}{São pessoas que querem destruir a paz que o Mestre está tentando estabelecer.}
+{1107}{}{É aqui. Os tristes restos de um mundo antigo.}
+{1111}{}{O Boneyard de L.A. é um viveiro de ódio. Há os Seguidores do Apocalipse, as gangues: os Rippers, os Blades e os Gun Runners, e um pequeno povoado chamado Adytum.}
+{1112}{}{O Boneyard de L.A. é um viveiro de ódio. Há os Seguidores do Apocalipse, as gangues: os Rippers, os Blades e os Gun Runners, e um pequeno povoado chamado Adytum.}

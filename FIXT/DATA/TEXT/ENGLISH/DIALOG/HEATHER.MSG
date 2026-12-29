@@ -1,0 +1,7 @@
+{118}{}{Aposto que foi o fanfarrão do Neil que disse isso. Vou ter que conversar com ele mais tarde.}
+{128}{}{Tá, vou investigar isso.}
+{132}{}{Tá, vou investigar isso.}
+{134}{}{Não tenho certeza de quem é. Acho que pode ser um guarda ou um estudioso. Eles vivem entrando escondidos na Catedral dos Filhos à noite.}
+{137}{}{Tá. Obrigado(a) pela ajuda.}
+{139}{}{Tá. Obrigado(a) pela ajuda.}
+{149}{}{Tá, vou investigar isso.}

@@ -1,0 +1,12 @@
+{100}{}{Vamos voltar para o Hub.}
+{101}{}{Você vai voltar com a gente?}
+{102}{}{Tudo pronto para partir.}
+{103}{}{Tomara que eu ainda tenha balas suficientes...}
+{104}{}{Adoro este trabalho!}
+{105}{}{Vamos!}
+{106}{}{Anda logo!}
+{107}{}{Matamos todos eles!}
+{108}{}{Foi fácil!}
+{109}{}{Menos papo, mexe esse traseiro!}
+{114}{}{Cuida da sua vida, tá?}
+{115}{}{Cuida da sua vida, tá?}

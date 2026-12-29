@@ -1,0 +1,6 @@
+{183}{}{Tudo bem, eu vou sem resistir.}
+{193}{}{Muito bem. Certo. Vamos ver se uma noite no xadrez acalma você um pouco.}
+{218}{}{Muito bem, fico lhe devendo uma. Aqui estão a escuta e o gravador. Me avise quando tiver acabado. E boa sorte.}
+{240}{}{Tudo bem, faço por esse valor.}
+{269}{}{Você ganha 600 pontos de experiência pela sua participação no assassinato de Killian. Junktown nunca mais será a mesma.}
+{270}{}{Você ganha 500 pontos de experiência por conseguir a confissão de Gizmo.}

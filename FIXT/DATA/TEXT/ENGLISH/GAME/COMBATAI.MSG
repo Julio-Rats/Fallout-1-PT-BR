@@ -1,0 +1,399 @@
+{1000}{}{Não foi pra isso que me alistei}
+{1001}{}{Não me pagam o bastante pra isso}
+{1006}{}{Vou te ensinar uma lição}
+{1011}{}{O sangue resolve o que as palavras não podem}
+{1013}{}{Pensa rápido!}
+{1015}{}{É o segundo hoje...}
+{1016}{}{Adoro um bom exercício}
+{1027}{}{É só isso que você tem?}
+{1028}{}{Ai! Seu filho da puta}
+{1030}{}{Acho que tive uma concussão}
+{1031}{}{Isso não é bom}
+{1034}{}{GAH! Acho que quebrou...}
+{1035}{}{Porra, isso arde}
+{1039}{}{Argh!}
+{1043}{}{Minha perna tá dormente}
+{1044}{}{Porra, você quebrou!}
+{1045}{}{Tomara que ela não ceda}
+{1049}{}{Porra! Ainda bem que tenho outro}
+{1051}{}{Porra, belo tiro}
+{1052}{}{Você joga sujo}
+{1101}{}{A prudência é a melhor parte da coragem}
+{1106}{}{Hora de testar meu treinamento!}
+{1107}{}{Vou acabar com você, porra}
+{1116}{}{Já pagou seu caixão?}
+{1120}{}{Vai ser fácil}
+{1122}{}{Ha! Sério?}
+{1127}{}{Já imaginava.}
+{1128}{}{Uugghh... não consigo pensar direito}
+{1133}{}{Você me paga por essa}
+{1134}{}{Você quebrou!}
+{1135}{}{Nem precisava desse cotovelo mesmo}
+{1136}{}{Ainda bem que uso a esquerda}
+{1141}{}{Foi tiro de sorte}
+{1145}{}{Leve minha perna, eu levo sua vida}
+{1154}{}{Filho da puta}
+{1210}{}{Sangra, sangra, sangra!}
+{1212}{}{Vou vender seu corpo ao Doc Morbid}
+{1215}{}{Seu cadarço tá solto}
+{1218}{}{Tomara que você demore pra morrer.}
+{1228}{}{Ufa, essa foi perto}
+{1236}{}{Dá pra costurar de volta}
+{1237}{}{Ainda tenho o outro braço!}
+{1239}{}{Não sinto meus dedos...}
+{1241}{}{Só essa foi de graça. Hora de morrer.}
+{1245}{}{Ainda te mato, mesmo mancando}
+{1248}{}{Precisa mais do que isso pra me parar}
+{1251}{}{Porra! Você já era}
+{1254}{}{Bem no saco...}
+{1256}{}{Minha namorada não vai gostar disso}
+{1403}{}{Foda-se isto}
+{1404}{}{Tô fora}
+{1405}{}{A gente se vê}
+{1406}{}{Vou te foder}
+{1411}{}{Vamos!}
+{1416}{}{Toma essa, puta}
+{1418}{}{Faça uma oração}
+{1419}{}{Não se mexa}
+{1428}{}{Porra, isso doeu!}
+{1434}{}{De novo não...}
+{1436}{}{Hora do troco}
+{1440}{}{Arhh!}
+{1446}{}{Merda!}
+{1457}{}{Ahhhhh, queima!}
+{1500}{}{Tô fora! Hora do almoço}
+{1502}{}{Ih, briguei com quem não devia}
+{1505}{}{Brincadeira}
+{1508}{}{Sua cara ficaria melhor em pedaços}
+{1515}{}{Vamos ver se você briga melhor que sua avó}
+{1517}{}{É como tirar doce de criança...}
+{1519}{}{Eu preferia estar velejando}
+{1523}{}{Ué! Cadê a mira?}
+{1525}{}{Boa, idiota}
+{1527}{}{Quase me mexi}
+{1528}{}{Agora não vou ouvir seus gritos}
+{1530}{}{Ai! Minha orelha! Ah, tenho outra.}
+{1531}{}{Ah, mas eu gostava desse braço!}
+{1532}{}{Lá se vai...}
+{1534}{}{Essa era minha mão preferida!}
+{1535}{}{Quebrou, como meu coração. Te odeio.}
+{1536}{}{Afrouxou um pouco minha mão}
+{1538}{}{É só isso que você tem? Ugh}
+{1539}{}{Oof! Puta!}
+{1544}{}{Cadê meu pé?}
+{1547}{}{Agora só tenho UM pé esquerdo}
+{1548}{}{Onde foi parar meu joelho desta vez?}
+{1549}{}{Ótimo, vou ter que criar outra. Babaca.}
+{1552}{}{Tudo bem, ainda sinto seu cheiro}
+{1555}{}{Adeus, filhos}
+{1602}{}{Eu desisto! Você venceu.}
+{1603}{}{Socorro! Tô com medo!}
+{1610}{}{Desta vez, sem a trava de segurança}
+{1614}{}{Que maravilha!}
+{1619}{}{Para quieto!}
+{1620}{}{Não grita, isso me assusta}
+{1621}{}{Não sangre demais}
+{1627}{}{Ei, cuidado, essa foi perto!}
+{1628}{}{Dá pra pedir tempo?}
+{1631}{}{Sério? Agora não posso lutar}
+{1633}{}{Ah, merda, não!}
+{1634}{}{Era minha mão de atirar!}
+{1638}{}{Droga, isso dói mesmo}
+{1645}{}{Ah, qual é, preciso disso!}
+{1646}{}{Minha perna, o que você fez?}
+{1649}{}{Minha perna! Não...}
+{1650}{}{Eu precisava dela pra fugir...}
+{1709}{}{Comigo aqui, não, parceiro!}
+{1711}{}{[suspiro] De novo não...}
+{1716}{}{Vou pôr sua dor no volume onze}
+{1718}{}{Você se acha o tal, hein?}
+{1734}{}{Seu filho duma puta}
+{1736}{}{Que seja, ainda te mato sem ele}
+{1741}{}{Que mancada, parceiro}
+{1743}{}{Não enxergo nada! Golpe baixo}
+{1744}{}{Ai! Chega, agora você vai ver}
+{1747}{}{Faz isso de novo e eu te mato}
+{1748}{}{Merda, isso arde!}
+{1749}{}{Ack! Minhas joias! Que sacanagem.}
+{1750}{}{Vou precisar de gelo}
+{1751}{}{Urp! Bela mira...}
+{1805}{}{[chorando]}
+{1809}{}{Não quero me machucar}
+{1811}{}{Seja o que Deus quiser}
+{1816}{}{Você pediu por isso}
+{1819}{}{Fica quieto um segundo}
+{1822}{}{Merda, essa foi perto!}
+{1827}{}{Ah, que bom, nada sangrando}
+{1829}{}{Porra! Isso doeu!}
+{1830}{}{Ai, meu Deus!}
+{1831}{}{Essa não.}
+{1840}{}{Preciso de ar fresco depois dessa}
+{1844}{}{Por quê? POR QUÊ?}
+{1845}{}{É, quebrou mesmo.}
+{1846}{}{E agora, como vou andar?}
+{1847}{}{Aiii, minha perna já era!}
+{1852}{}{Meus olhos! O que fez com meus olhos!?}
+{1855}{}{Tudo... ficando... escuro...}
+{1907}{}{Carne fresca! Delícia}
+{1910}{}{Você já era, porra}
+{1912}{}{Para de gritar, que irritante}
+{1913}{}{Espero que não tenha medo de sangue}
+{1915}{}{Tomara que você demore pra morrer}
+{1919}{}{Quer ver suas tripas?}
+{1923}{}{Haha, boa.}
+{1927}{}{Nossa, como você ainda tá em pé?}
+{1932}{}{Belo tiro. O meu vai ser melhor.}
+{1934}{}{Ah, então é assim que quer jogar?}
+{1936}{}{Quebrou meu braço? Vou quebrar seu pescoço...}
+{1937}{}{Tá bom, vadia, você vai morrer}
+{1939}{}{Só um arranhão, ao contrário do seu.}
+{1940}{}{Oof! É só isso que você tem?}
+{1942}{}{Dói, mas a raiva não passou}
+{1943}{}{Arg! Vem cá e tenta de novo}
+{1945}{}{Não, ainda tá no lugar.}
+{1946}{}{Acho que você quebrou. Morra!}
+{1948}{}{Que seja, ainda acabo com você}
+{1949}{}{Doeu um pouco, mas não o bastante}
+{1950}{}{Ei, tô cego. Grande coisa.}
+{1953}{}{Oof, minha virilha!}
+{1955}{}{Tenta isso... de novo... [arfa]}
+{1956}{}{Chega, você morreu, porra!}
+{2004}{}{Vai embora, eu não fiz nada!}
+{2007}{}{Por que está fazendo isso?}
+{2012}{}{Eu precisava de exercício}
+{2013}{}{Cadê aquela maldita pá?}
+{2016}{}{Não vou me entregar sem lutar}
+{2021}{}{Quando em Roma...}
+{2022}{}{Deve ser meu dia de sorte}
+{2024}{}{Ufa! Por pouco}
+{2030}{}{Ooooo, merda!}
+{2032}{}{Ai, ai, ai!}
+{2033}{}{Ah, qual é, eu precisava disso!}
+{2035}{}{Nãããão.....}
+{2036}{}{Acho que você quebrou!}
+{2037}{}{Droga!}
+{2041}{}{Guh!}
+{2045}{}{Preciso de uma cadeira}
+{2048}{}{Ótimo, lá se vai meu emprego}
+{2049}{}{Ai! Não!}
+{2056}{}{Essa não.}
+{2106}{}{Não dá pra gente se acertar?}
+{2107}{}{Precisamos mesmo fazer isso?}
+{2110}{}{Tem certeza de que é uma boa ideia?}
+{2112}{}{Não tô com ânimo pra isso}
+{2115}{}{Não pedi por isso!}
+{2121}{}{Legítima defesa!}
+{2129}{}{Ah, minha cabeça!}
+{2137}{}{Não quero ficar sem andar!}
+{2140}{}{Isso vai deixar marca}
+{2141}{}{Precisava disso?}
+{2145}{}{Ai, meu Deus, que dor...}
+{2147}{}{Preciso de um cochilo}
+{2148}{}{Já acabou?}
+{2200}{}{O Mestre vai te achar!}
+{2204}{}{Eu chama amigos pra ajudar!}
+{2214}{}{Você é impuro!}
+{2231}{}{Ahhhgh! Eu esmagarei você}
+{2234}{}{Você não fará isso de novo!}
+{2237}{}{Ainda estou de pé!}
+{2238}{}{Você vai se converter ou queimar!}
+{2240}{}{Argh, tente de novo!}
+{2241}{}{Grrrr! Agora sangre}
+{2243}{}{Arrr! Você me irrita!}
+{2244}{}{Ahhhgh! Minha perna. Vem cá...}
+{2247}{}{Minha perna não quebra fácil!}
+{2248}{}{Chama isso de dor? Ha!}
+{2300}{}{Recuar! Recuar! Reagrupar!}
+{2302}{}{Isso não acabou! Conquistaremos tudo.}
+{2304}{}{Vou trazer reforços!}
+{2328}{}{Isso não foi nada, eu mostro o que é dor!}
+{2331}{}{Você morrerá em pedaços!}
+{2332}{}{Eu não sou derrotado tão facilmente!}
+{2334}{}{Vocês, humanos, são fracos!}
+{2335}{}{Ahhhgh! Você pagará!}
+{2336}{}{Você não vai viver para se arrepender}
+{2337}{}{Argh! Morra!}
+{2341}{}{Não basta.}
+{2344}{}{Eu não sou derrotado tão facilmente!}
+{2345}{}{Eu quebrarei você por isso!}
+{2347}{}{É preciso mais que isso pra me derrubar!}
+{2348}{}{Eu esmagarei você por isso!}
+{2432}{}{A Unidade curará todas as feridas}
+{2436}{}{Tirarei de você o dobro do que me tirou}
+{2446}{}{Você quebrou!}
+{2447}{}{Mestre! Pode fazer crescer membros?}
+{2456}{}{Mestre, devia ter me avisado}
+{2511}{}{Chama Sagrada e Unidade sobre você}
+{2534}{}{Não! Mestre!}
+{2535}{}{Eu terei minha vingança!}
+{2538}{}{PORRA!}
+{2543}{}{Mestre! Isso queima!}
+{2548}{}{Droga!!}
+{2555}{}{O Mestre escreve certo por linhas tortas!}
+{2603}{}{Foda-se esta merda}
+{2606}{}{Na minha porta, não...}
+{2616}{}{Vai preferir uma lavagem cerebral}
+{2619}{}{Hora de 'Unir' você à 'Chama Sagrada'}
+{2621}{}{Engole essa!}
+{2627}{}{Haha, não vá se machucar}
+{2634}{}{Meu braço! O que você fez com ele?!}
+{2635}{}{Você é pior que esses zumbis de merda}
+{2636}{}{Vem cá e faz de novo, seu desgraçado}
+{2637}{}{Uuuh, minha perna!}
+{2639}{}{Vai se foder! Vou te pegar!}
+{2641}{}{Eu te pego por essa!}
+{2648}{}{Puta que pariu! Merda! PORRA!}
+{2651}{}{Você não me mostrou o seu primeiro!}
+{2700}{}{Esta batalha é desnecessária. Batalha!}
+{2703}{}{Você não impedirá a Unidade. Unidade!}
+{2706}{}{Seus pecados agora serão punidos. Punidos!}
+{2709}{}{Não permitirei que destrua o nosso mundo. Destrua. Mundo!}
+{2711}{}{Unidade ou Morte! Unidade. Morte!}
+{2712}{}{Sua vida acabará. Acabará!}
+{2713}{}{Sua destruição será total. Total!}
+{2714}{}{Você selou a sua destruição. Destruição!}
+{2716}{}{Você não impedirá a Unidade. Unidade!}
+{2719}{}{Que este seja o seu epitáfio. Epitáfio!}
+{2720}{}{Você não é nada. Nada! Nada.}
+{2721}{}{Este é o fim da sua existência. Fim. Fim!}
+{2723}{}{Você não pode prevalecer contra mim! Prevalecer! Mim!}
+{2724}{}{Você errou de novo, humano. Humano!}
+{2725}{}{O seu mal se derrota sozinho! Mal. Mal!}
+{2726}{}{Você não sobreviverá. Sobreviverá!}
+{2727}{}{Seu desempenho é inadequado. Inadequado!}
+{2728}{}{Ferida na cabeça. Terei vingança. Vingança!}
+{2729}{}{Essa dor foi desagradável. Dor. Dor!}
+{2730}{}{Isso não me incapacitará. Incapacitar! Mim!}
+{2731}{}{Você acha que pode me ferir aí? Eu? AÍ?}
+{2732}{}{Ferida leve, humano. Leve. Leve!}
+{2733}{}{Essa dor foi levemente desagradável. Dor!}
+{2734}{}{Nenhum dano nos circuitos/orgânicos que não possa ser reparado depois. Dano!}
+{2735}{}{Você morre! Morre! Morre.}
+{2736}{}{Sistemas comprometidos, compensando...}
+{2816}{}{Toma essa, normalzinho!}
+{2818}{}{Tomara que você demore pra morrer.}
+{2821}{}{Como vermes assim no café e no almoço. E no jantar.}
+{2823}{}{Normalzinho. Já imaginava.}
+{2824}{}{Olha só, você quase me acertou}
+{2837}{}{[Grunhe]}
+{2843}{}{Usarei seus órgãos no lugar dos meus!}
+{2844}{}{Garrr!}
+{2849}{}{Tenta de novo, normalzinho!}
+{2850}{}{Tô perdendo o equilíbrio...}
+{2900}{}{Recuar! Recuar! Setor seis!}
+{2907}{}{Ninguém nos desafia e vive!}
+{2911}{}{O Mestre está do meu lado!}
+{2912}{}{Escória humana!}
+{2913}{}{Vou arrancar seus braços}
+{2917}{}{Gah! Você vai sofrer!}
+{2930}{}{Ahhhgh! Eu rasgarei você em pedaços!}
+{2937}{}{Farei troféus com seus ossos!}
+{2939}{}{Arg!}
+{2940}{}{[Sorri]}
+{2943}{}{Até estes ghouls aguentam mais que você!}
+{2944}{}{Hahaha, ainda estou de pé}
+{2945}{}{Muitos sofrerão por sua causa}
+{2946}{}{Haha! Que tentativa fraca... [gemido]}
+{2953}{}{Ahhhgh! Humano miserável! Você me cegou!}
+{2955}{}{Oof! Você fez por merecer dias de agonia!}
+{3011}{}{Você morreu! Tomara que tenha coisa boa...}
+{3021}{}{Farei armas com seus ossos!}
+{3029}{}{MAS QUE PORRA É ESSA!!?!}
+{3034}{}{Vou levar os seus dois!}
+{3035}{}{Você quebrou!}
+{3037}{}{Porra!}
+{3041}{}{Droga! Isso doeu!}
+{3044}{}{Arhh!}
+{3045}{}{Droga! Puta!}
+{3105}{}{Eu volto}
+{3111}{}{O que você faz, um Khan faz melhor}
+{3122}{}{Ahahaha, tenta de novo!}
+{3126}{}{Meus escravos lutam melhor que isso!}
+{3130}{}{Que tentativa patética!}
+{3131}{}{Ainda venço você com um braço só!}
+{3134}{}{Ainda venço você com um braço só!}
+{3136}{}{Vou acabar com você!}
+{3149}{}{Minha perna! Arrancarei a sua com os punhos!}
+{3152}{}{Minha perna! Arrancarei a sua com os punhos!}
+{3154}{}{Meus olhos! Troco minha visão pela sua morte!}
+{3241}{}{Arhh!}
+{3343}{}{Arhh!}
+{3458}{}{[choramingo]}
+{3543}{}{Arhh!}
+{3641}{}{Arhh!}
+{3708}{}{Hora de esvaziar um pente...}
+{3712}{}{Monte na minha bala e volte pro inferno!}
+{3745}{}{Argh!}
+{3819}{}{Monte na minha bala e volte pro inferno!}
+{3906}{}{Por Adytum!}
+{3912}{}{Isto é por Adytum!}
+{4044}{}{Arhh!}
+{4119}{}{Um verme a menos no Boneyard de L.A.}
+{4219}{}{Um verme a menos no Boneyard de L.A.}
+{4341}{}{Arhh!}
+{4415}{}{Você ofendeu o Rei do Boneyard de L.A.!}
+{4440}{}{Arhh!}
+{4542}{}{Arhh!}
+{4642}{}{Arhh!}
+{4706}{}{Hora de esvaziar um pente...}
+{4721}{}{Monte na minha bala e volte pro inferno!}
+{4812}{}{Isto é por Adytum!}
+{4940}{}{Argh! Não me bate!}
+{4946}{}{Oof! Argh! Argh! Ai! Ai!}
+{5623}{}{Você não vale vinte tampinhas}
+{6038}{}{Oof!}
+{6039}{}{Ouch!}
+{6042}{}{Droga! Eu cuspo em você!}
+{6046}{}{Oof!}
+{6120}{}{Monte na minha bala e volte pro inferno!}
+{6309}{}{Hora de esvaziar um pente...}
+{6411}{}{Hora de esvaziar um pente...}
+{6418}{}{Tomara que você demore pra morrer.}
+{6439}{}{Arhh!}
+{6442}{}{Droga!}
+{6443}{}{Oof!}
+{6445}{}{Oof!}
+{6446}{}{Ouch!}
+{6518}{}{Tomara que você demore pra morrer.}
+{6523}{}{Um pouco de Buffout te faria bem}
+{6645}{}{AH! Porra!}
+{6646}{}{Droga! Seu verme!}
+{7144}{}{Arhh!}
+{7303}{}{Tenho mais o que fazer do que sujar as mãos com você!}
+{7344}{}{Arhh!}
+{7403}{}{Tenho mais o que fazer do que sujar as mãos com você!}
+{7442}{}{Argh! Você não passa de uma criança}
+{7611}{}{Sua vida não vale nada pra mim}
+{7641}{}{Arhh!}
+{7710}{}{Hora de esvaziar um pente...}
+{7818}{}{Tomara que você demore pra morrer.}
+{7839}{}{Ai! Tá achando que eu sou saco de pancada?}
+{7846}{}{Argh! Eu... sem... ar...}
+{7939}{}{Ai! Vou te foder}
+{8513}{}{Nem precisava desse braço mesmo.}
+{8600}{}{Por que está fazendo isso?!}
+{8601}{}{Por favor, não, eu não tenho arma!}
+{8615}{}{Olá, velho amigo. Hora de morrer.}
+{8722}{}{Ahahaha, tenta de novo!}
+{8730}{}{Que tentativa patética!}
+{8731}{}{Ainda venço você com um braço só!}
+{8734}{}{Ainda venço você com um braço só!}
+{8749}{}{Minha perna! Arrancarei a sua com os punhos!}
+{8752}{}{Minha perna! Arrancarei a sua com os punhos!}
+{8754}{}{Meus olhos! Troco minha visão pela sua morte!}
+{8774}{}{[bufa]}
+{8776}{}{[Grunhe]}
+{8777}{}{[bufa]}
+{8779}{}{[Grunhe]}
+{8780}{}{[bufa]}
+{8782}{}{[Grunhe]}
+{8783}{}{[bufa]}
+{8785}{}{[Grunhe]}
+{8786}{}{[bufa]}
+{8788}{}{[Grunhe]}
+{8789}{}{[bufa]}
+{8791}{}{[Grunhe]}
+{8792}{}{[bufa]}
+{8794}{}{[Grunhe]}
+{8795}{}{[bufa]}
+{8797}{}{[Grunhe]}

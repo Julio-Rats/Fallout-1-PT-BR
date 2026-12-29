@@ -1,0 +1,26 @@
+{102}{}{tampinhas. (Ele puxa uma bolsa velha e surrada e entrega as tampinhas a você.) Você recebe mais}
+{104}{}{Aaa... Tá.}
+{107}{}{O que você pode me dizer sobre o Boneyard de L.A.?}
+{116}{}{Certo. Vamos voltar para o Hub. Também não quero ver nada por aqui.}
+{118}{}{O que você pode me dizer sobre o Boneyard de L.A.?}
+{123}{}{Esta parte do Boneyard de L.A. se chama Adytum. O Boneyard é basicamente controlado por gangues. É uma área meio barra-pesada, então tome cuidado aqui. Quem manda em Adytum são os Reguladores. Eles tentam manter este lugar de pé no meio de todas as guerras de gangues. É compreensível que desconfiem de estranhos, então, se ainda não falou com eles, sugiro que faça isso antes de sair andando por aí.}
+{127}{}{Não tenho muito a contar sobre eles. A Irmandade quase não se mistura com os outros. Muita gente fala mal, mas, pelo que vejo, são boas pessoas. Um pouco fanáticos, talvez, mas gente boa.}
+{134}{}{Esta parte do Boneyard de L.A. se chama Adytum. O Boneyard é basicamente controlado por gangues. É uma área meio barra-pesada, então tome cuidado aqui.}
+{137}{}{Certo. Você conseguiu. Aqui estão as suas}
+{138}{}{tampinhas. Se quiser mais trabalho, é só falar com o chefe de novo. Eu adoraria trabalhar com você outra vez. Vou falar bem de você para o chefe. Vá com calma.}
+{501}{}{Pode me dizer por que abandonou a porra da caravana?? Não acredito! Sorte sua que eles chegaram sem você! Fora daqui! Não vou te pagar nada!}
+{502}{}{Não acredito! Perdemos a caravana inteira! Fora daqui! Não vou te pagar nada!}
+{504}{}{Vá falar com o chefe e tente inventar uma boa história para explicar por que abandonou a porra da caravana. Aí talvez você receba o seu dinheiro, mas eu duvido.}
+{505}{}{Não acredito! Perdemos a caravana inteira! Não vou te pagar nada. Suma da minha frente.}
+{600}{}{Bom, chegamos. Não posso pagar o valor normal, já que perdemos uma parte da caravana. Temos que cobrir o prejuízo, sabe como é. Aqui está o seu pagamento de}
+{601}{}{tampinhas. (Ele puxa uma bolsa velha e surrada e entrega as tampinhas a você) Você recebe mais}
+{602}{}{Se quiser mais trabalho, é só falar com o chefe. Por mim, trabalharia com você de novo. Vá com calma.}
+{603}{}{tampinhas. (Ele puxa uma bolsa velha e surrada e entrega as tampinhas a você)}
+{604}{}{Tá, você conseguiu chegar. Não posso pagar nada, já que perdemos a caravana inteira. Temos que cobrir o prejuízo, sabe como é. Eu queria que fosse diferente, mas são as regras.}
+{605}{}{Tá, você conseguiu chegar. Não posso pagar nada, já que todos os brahmins morreram. Você nos custou muito dinheiro. Sem brahmins, sem caravana, sem dinheiro. Tomara que não deixem você trabalhar com a gente de novo.}
+{506}{}{Tem algum trabalho para mim aqui?}
+{507}{}{Mim qué trabaio!}
+{508}{}{Precisamos de braços para descarregar a caravana. Eu pago}
+{511}{}{Não.}
+{513}{}{Não gosto disso.}
+{520}{}{Você passou uma hora descarregando a caravana.}

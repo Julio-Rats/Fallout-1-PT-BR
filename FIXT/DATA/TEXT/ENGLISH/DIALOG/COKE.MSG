@@ -1,0 +1,2 @@
+{100}{}{Está quebrada. Que pena.}
+{101}{}{Você encontra algumas tampinhas velhas na bandeja!}

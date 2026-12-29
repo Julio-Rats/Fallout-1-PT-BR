@@ -1,0 +1,5 @@
+{144}{}{Não tenho as tampinhas, volto quando tiver.}
+{147}{}{Tá, posso começar a mandar as caravanas para a sua Vault hoje. Agora, é bom você saber que as caravanas ficam bem visíveis atravessando o deserto. Então, mandá-las para aqueles lados vai dar uma boa pista a quem estiver procurando a sua Vault. Ainda tem certeza de que quer que elas vão?}
+{155}{}{Tá, elas partem em algumas horas.}
+{200}{}{Mas que diabos?! É VOCÊ mesmo? Depois de perder todas as nossas malditas caravanas? Suma daqui! Você não trabalha mais para nós.}
+{201}{}{Você de novo?! Não diga nada! Droga, você abandonou o pessoal. Não sei se é o certo, mas talvez eu lhe dê mais uma chance. Vá falar com o condutor.}

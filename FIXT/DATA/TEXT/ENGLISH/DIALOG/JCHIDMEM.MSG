@@ -1,0 +1,6 @@
+{111}{}{Pedimos uma doação de}
+{112}{}{tampinhas antes de podermos curar você. É aceitável?}
+{116}{}{Você aceita}
+{117}{}{tampinhas, então?}
+{131}{}{Nós somos os Filhos da Catedral. Vivemos e trabalhamos entre os desafortunados que habitam a terra devastada. Se um dia for ao Boneyard de L.A., passe na Catedral.}
+{138}{}{É a mais sagrada das ideias. Trabalhamos pela paz definitiva na terra devastada. Todas as criaturas viverão como uma só.}

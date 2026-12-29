@@ -1,0 +1,7 @@
+{100}{}{Você vê um ghoul nervoso com ar de autoridade.}
+{110}{}{Hum. Tá. Tchau.}
+{115}{}{Bom, eu também não ia gostar de um bando de maricas, o Set parece ser um cara legal.}
+{145}{}{Você se refere a estas peças? [Você mostra as peças que encontrou ao Líder dos Ghouls]}
+{149}{}{Já que vocês são incompetentes demais para fazer isso sozinhos, acho que vou ter que dar uma mão.}
+{151}{}{Tá, então já vou indo.}
+{300}{}{Você vê: Líder do Subterrâneo.}

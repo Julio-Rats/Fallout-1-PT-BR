@@ -1,0 +1,6 @@
+{100}{}{Você não vê um painel de controle neste emissor.}
+{102}{}{Você destrói por completo o emissor, e o campo de força se dissipa.}
+{200}{}{Você vê um emissor de campo terrivelmente danificado.}
+{202}{}{O emissor está danificado demais para ser consertado.}
+{204}{}{Uma explosão bem posicionada talvez acabe de vez com o emissor.}
+{205}{}{Você não vê como prender os explosivos no emissor. Vai ter que colocá-los perto dele.}

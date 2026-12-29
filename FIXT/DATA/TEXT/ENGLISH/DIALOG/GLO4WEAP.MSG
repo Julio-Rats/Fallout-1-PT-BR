@@ -1,0 +1,1 @@
+{101}{}{A perícia não tem efeito na porta.}

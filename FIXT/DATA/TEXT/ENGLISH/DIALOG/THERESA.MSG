@@ -1,0 +1,3 @@
+{173}{}{Você ganha 750 pontos de experiência por acalmar pacificamente a facção revolucionária da Vault.}
+{176}{}{Se tiver interesse, fazemos reuniões às 17h.}
+{177}{}{Você ganha 250 pontos de experiência por dissolver com violência a facção revolucionária da Vault.}

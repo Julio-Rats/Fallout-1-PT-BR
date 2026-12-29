@@ -1,0 +1,16 @@
+{100}{}{Você ganha 400 pontos de experiência por levar Tandi de volta a Shady Sands.}
+{102}{}{Um pequeno barraco é tudo o que resta desta área. Felizmente, os seus registros indicam que há aqui uma entrada secundária para a Vault 15.}
+{103}{}{Você vê uma pequena construção a noroeste, com uma série de tendas por perto. Os habitantes parecem sujos e mal-encarados.}
+{105}{}{Ao sul, você vê uma cidade grande. Há fazendas ao redor dela. Há muita vida neste oásis do deserto.}
+{107}{}{Uma pequena construção cercada por um alambrado fica ao norte. Guardas ameaçadores, de armadura pesada, patrulham a área.}
+{110}{}{Um grande edifício ornamentado se ergue no céu. Uma multidão caminha sem rumo diante dele.}
+{111}{}{Você vê um armazém ao norte, com um fosso de gosma brilhante em volta.}
+{114}{}{No coração da cidade, uma grande biblioteca, fortificada e restaurada, ergue-se com uma presença austera, mas graciosa. Você tem uma sensação de paz.}
+{115}{}{Uma aldeia cercada, patrulhada por guardas, espera desafiadora ao sul.}
+{119}{}{Você vê o acampamento de um bando itinerante de saqueadores. Parece que você veio ao lugar errado na hora errada.}
+{150}{}{Diante de você há uma cidade silenciosa, cheia de cadáveres e sangue. Algo horrível aconteceu aqui.}
+{155}{}{Ao norte há uma construção cercada por um alambrado. Parece que foi danificada por uma explosão. O fedor de morte aqui é quase insuportável.}
+{151}{}{Esta cidade está silenciosa e sinistra, coberta de cadáveres. Algo terrível aconteceu aqui...}
+{152}{}{O fedor de morte aqui é quase sufocante. Supermutantes patrulham a área.}
+{153}{}{Você chega ao seu destino e só encontra a morte e o vento do deserto.}
+{154}{}{Você vê o cenário de um massacre. Parece não haver sobreviventes, mas dá para ouvir um leve som de movimento.}

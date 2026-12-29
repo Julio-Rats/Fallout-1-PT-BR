@@ -1,0 +1,991 @@
+; #MAIN HEADING - LARGE WHITE
+; @Subheading - SMALL DARK
+; List of folks - LARGE YELLOW
+#= Fallout Fixt =
+
+@Um patch/mod/restauração completo e personalizável
+@Versão:  0.81alpha
+
+Sduibek
+
+
+#Guardem cópias online e publiquem o código-fonte
+
+@É incalculável o número de projetos e mods promissores
+@mortos por discos com defeito e código-fonte perdido
+
+Obrigado
+
+
+#Filantropos
+
+Thomas Daley
+phillon
+Salk
+Vasiliy Kashiskiy
+
+
+#Conversão de Fallout para o Motor do Fallout 2
+
+Jordan
+
+@Continuada por
+Darek
+Sduibek
+
+@Com contribuições de
+.Pixote.
+Crafty
+gvx
+JimTheDinosaur
+Kanhef
+Lexx
+Oppen
+sonil
+TarkinMX
+Timeslip
+
+@Com motivação e incentivo de
+JimTheDinosaur
+
+@E votos/opiniões sobre propostas de recursos de
+Comunidade NMA-Fallout
+Comunidade RPGCodex
+
+
+#PLUGIN SFALL
+
+@Copyright 2008-2015, Licença GPL
+Timeslip
+a equipe do Sfall
+
+@Com muitas melhorias do talentoso
+Crafty
+
+@E contribuições de
+Dream
+Glovz
+Haenlomal
+Helios
+JimTheDinosaur
+Kanhef
+KLIMaka
+Mash
+Mynah
+Noid
+NovaRain
+NVShacker
+phobos2077
+ravachol
+Ray
+Tehnokrat
+
+@Com agradecimentos adicionais a
+Continuum
+Drobovik
+Fakeman
+killap
+Lexx
+MIB88
+Nirran
+Rainman
+TheMaster
+Todos que já usaram o sfall em seus próprios mods
+Quem relatou bugs e pediu recursos
+
+
+#PATCH DE ALTA RESOLUÇÃO
+
+Mash
+
+@Com contribuições de
+.Pixote.
+Continuum
+
+
+#MODO DE DEPURAÇÃO
+
+Cubik2k
+Noid
+Platon
+
+
+#INICIALIZADOR / UTILITÁRIO DE OPÇÕES
+
+TarkinMX
+
+@Com contribuições de
+Sduibek
+
+
+#UTILITÁRIO DE ATUALIZAÇÃO DE TELA
+
+Lionel d'Hauenens (LABO)
+
+@Traduzido por
+Alchemist
+
+
+#PATCHES INCLUÍDOS
+
+@Patches Não Oficiais v1.2X, 1.3X
+Alchemist
+AO
+Avega
+Dude101
+TeamX
+Wasteland Ghost
+
+@Patch das Crianças Ausentes
+Skynet
+
+@Correção do travamento na Catedral
+Alchemist
+Coyote
+TeamX
+
+@Patch da munição Perfurante
+Celestial
+
+@Patch sem cortes (para versões alemãs)
+Lexx
+
+@Patch de Violência (para versões alemãs)
+NeuRomancer
+
+
+#MODS INCLUÍDOS
+
+@Mod de NPCs
+Alchemist
+Avega
+Dude101
+Nimrod
+TeamX
+Wasteland Ghost
+
+@Mod de Atualização e Restauração v1.2.5
+Alchemist
+Dude101
+Pal
+Setau
+Spy
+Vault13
+Wasteland Ghost
+Wasteland Hellbringer
+
+@Mod EndGame e Cheatboy
+Cpt. Corpse
+
+
+# SDUIBEK GOSTARIA DE AGRADECER A:
+@(Em Ordem Alfabética)
+
+.Pixote.
+@Pelas opiniões, pelo apoio e por muitos gráficos
+
+Breakin'Benny
+@Pelas contribuições à wiki, relatos de bugs e pesquisa
+
+Continuum
+@Pelo código, pelas informações e pelos gráficos
+
+Cubik2k
+@Pela ajuda, pelo código e por muitas ferramentas ótimas
+@sem as quais o Fallout Fixt seria bem menos interessante
+
+Darek
+@Pela pesquisa, ajuda na conversão do motor, muito código
+@E por fornecer mais recursos e sugestões
+
+Drobovik
+@Pelos arquivos de Fallout e contribuições relacionadas
+
+Dude101
+@Pelas opiniões, acesso de admin à wiki e postagem de Notícias
+
+Endocore
+@Pelas opiniões, orientação essencial no mapper e código
+
+GazDone
+@Por umas investigações e correções engenhosas
+
+gvx
+@Pela ajuda com depuração/scripts e posições dos menus
+
+gustarballs1983
+@Pelas opiniões, ideias e relatos de bugs.
+
+holder80
+@Pela ideia de Jogar Como Mutante, documento e informações
+
+Infinitron
+@Pelas opiniões sem filtro e postagem de Notícias
+
+Jackalgunner
+@Pelas opiniões, lista de bugs e textos da Wiki
+
+JimTheDinosaur
+@Pelo apoio, sugestões, código, opiniões e ajuda
+
+Jordan
+@Por fazer a conversão do motor e pela ajuda com scripts
+
+killap
+@Pela ajuda, opiniões, orientação e por ser uma
+@inspiração para toda a comunidade de mods de Fallout
+
+Lexx
+@Pelo patch sem cortes, gráficos, código, opiniões, informações
+@E conteúdo/código/texto de Shattered Destiny
+
+Mash
+@Pelo patch de alta resolução que tanto amamos, e por
+@aguentar todas as minhas mensagens chatas
+
+Nevill
+@Por ser um ninja caçador de bugs e testador extraordinário
+@Sério, esse cara é minucioso e meticuloso
+
+Nirran
+@Pelas opiniões, ajuda, código e muitos plugins ótimos
+
+Noid
+@Pelas ferramentas e pelo código original do Modo de Depuração
+
+Fórum e site 'No Mutants Allowed'
+@Por serem um recurso indispensável e uma ótima comunidade
+
+Oppen
+@Pelas opiniões, ideias, código, ferramentas e ajuda
+
+Per
+@Por escrever o Nearly Ultimate Fallout Guide, um ótimo guia
+@Que ainda uso como referência ao trabalhar no Fixt
+
+robbforce
+@Pelas muitas correções e melhorias de texto e diálogo
+
+Usuários do fórum RPGCodex
+@Pelas excelentes opiniões sem frescura que eles dão,
+@sem se ajustar ao seu nível
+
+TarkinMX
+@Pelas opiniões e por fazer o inicializador / utilitário de opções
+@E por trabalhar na Conversão do Motor e outras ferramentas
+
+TeamX
+@Por ser um recurso tão valioso para quem faz mods, pelas
+@muitas ferramentas e utilitários e por tanta informação
+
+Timeslip
+@Pelas opiniões, ideias e por criar o poderoso Sfall
+
+Tim Cain
+@Por criar o Fallout 1, por ser um cara legal e por responder
+@em pessoa às minhas perguntas sobre Fallout, tantos anos depois
+
+Wasteland Ghost
+@Por ser um modder incrível que deixou um legado e, indiretamente,
+@o principal motivo de o Fallout Fixt existir
+
+WorstUsernameEver
+@Pela postagem de Notícias
+
+Você!
+@Todos que jogaram (e, espero, gostaram do!) Fallout Fixt
+@O apoio e o incentivo de vocês aquecem o meu coração :)
+
+
+#PROGRAMAÇÃO / SCRIPTS
+
+Sduibek
+
+@Com contribuições de
+Continuum
+Cubik2k
+Darek
+Endocore
+JimTheDinosaur
+Nevill
+Wasteland Ghost
+
+@Restauração das missões de Michael e Sophia
+Ash
+
+@Restaurações de Lenore e Phil
+Continuum
+
+
+#ARTE / GRÁFICOS
+
+@Menus Principais em alta resolução
+.Pixote.
+
+@"Long Hair Dude" (Ian)
+Brother Soifran
+Josan12
+Mash
+x'il
+
+@"Mr. Bald Dude" (Tycho)
+.Pixote.
+Mr.Wolna
+x'il
+
+@"Ms. Punk Girl" (Katja)
+Geras
+Pjotr
+Sketch
+Yanok
+
+@"Old Maxx" NPC
+x'il
+
+@Posições Corrigidas do Tenente
+Lexx
+
+@Animações de NPCs Fumando
+Josan12
+
+@Correção da Estocada de Marreta, Homem de Armadura de Metal
+x'il
+
+@Animação de Corrida que Faltava do Homem Negro
+Jotisz
+
+@Supermutante Bronzeado
+x'il
+
+@"Números Nixie"
+Inin / Mangler
+
+@Mod de Ataque Estendido do Lança-chamas
+.Pixote.
+
+@Telas de abertura #5 e #6
+Kevin
+
+@Algumas telas de abertura novas e retoques em outras
+.Pixote.
+Ghouly89
+
+@Todas as outras telas de abertura
+Sduibek
+
+@Logo/banner do Fallout Fixt
+Sduibek
+(Arte original da Interplay)
+
+@Outros pequenos gráficos
+Sduibek
+
+@Animações de Morte de Mutante em Tamanho 120%
+.Pixote.
+Sduibek
+
+
+#DESIGN / TEXTO (INGLÊS)
+
+Sduibek
+
+@Com contribuições de
+Ash
+Endocore
+Luffier
+Prisoner416
+robbforce
+
+@"Dialog Fixes" mod/patch
+Nimrod
+
+@Correções do "MSG Review" e revisão geral para o Fixt
+robbforce
+
+@Mais correções, opiniões e revisão
+Luffier
+
+
+#DESIGN / TEXTO (ESPANHOL)
+
+@Fixt e nova tradução melhorada (masculino e feminino)
+Luffier
+
+@Tradução melhorada original (masculino e feminino)
+L@Zar0
+
+
+#DESIGN / TEXTO (TCHECO)
+
+@Extração e Decodificação
+RAPTOR
+
+@Edição de Fontes e BMP
+IDLER
+
+@Líder do projeto
+OndÃ¸ej PrÃ¹Å¡a
+
+@Tradução (em ordem de KB)
+Radek Friedrich
+Somnambulus
+Petr BulÃ­Ã¸
+VaÅ¡ek VlÃ¨ek
+Jakub TureÃ¨ek
+Punik
+Jana X.
+TomÃ¡Å¡ Turek
+Pavel ZvÃ¬Ã¸ina
+Daniel Bahula
+
+@Agradecimentos especiais
+Jan "Premie" Herodes
+Jirka "Weapons" Å varc
+Pavel "KrysÃ¡k" ZvÃ¬Ã¸ina
+
+@Complemento para o Fixt
+Khalashnikovf
+
+
+#DESIGN / TEXTO (FRANCÊS)
+
+@Tradução - Correção - Revisão
+@(Em Ordem Alfabética)
+
+Benf
+Dr Gast
+FuryMGS
+HawK-EyE
+Jello44
+Kascin
+naossano
+Salutbob
+ultramedecine
+
+@FALLOUT-GENERATION.COM
+@A Comunidade Fallout de Língua Francesa
+
+
+#TESTES / TESTADORES
+
+@(Em Ordem Alfabética)
+Alexisok
+bozyn
+Breakin'Benny
+dudejo001
+gustarballs1983
+Hal900x
+Izo
+Jackalgunner
+Justin Hein
+Mortimus
+Nevill
+OtakuMage
+Peter
+Ryan Paul Fialcowitz
+warning077
+zebrajch
+ziemeck
+...e qualquer outra pessoa que eu tenha esquecido de listar aqui!
+
+
+#ÁUDIO
+
+Sduibek
+
+@Patch de Som da Pistola do FO1
+Mutated Mark
+
+@Trilha sonora em MP3 de qualidade média
+Good Old Games (GOG.com)
+
+@Trilha sonora em MP3 remasterizada de alta qualidade
+Aural Network
+Mark Morgan
+Redbase
+Vladislav Isaev
+
+
+#MAPAS
+
+Sduibek
+
+@Com contribuições de
+.Pixote.
+Darek
+Endocore
+
+@Possível graças ao conversor de mapas de
+Cubik2k
+
+@Também possível graças à documentação de
+Sorrow
+
+
+
+
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+; --- ORIGINAL VANILLA FALLOUT CREDITS BEGIN HERE ---
+
+
+#- FALLOUT -
+
+@Um RPG Pós-Nuclear
+
+@Copyright 1995 - 1997
+Interplay Entertainment, Interplay Productions
+
+@"Fallout" é marca registrada da
+@Bethesda Softworks LLC, uma empresa da ZeniMax Media
+
+
+
+#TRADUÇÃO PT-BR
+JulioRats
+
+
+
+
+
+#PROGRAMAÇÃO
+
+@Programadores Chefes
+Tim Cain
+Chris Jones
+
+@Programadores
+Jesse L. Reynolds
+Kevin Weatherman
+Nick Kesting
+Robert Hertenstein 2
+Jess Heinig
+Jason Taylor
+
+@Programador para Mac
+Tim Hume
+
+@Programação Adicional de
+Mark Harrison (Lizard Byte)
+John Price
+Chris DeSalvo
+Mark Murakami
+Dan Spitzley
+Guido Henkel
+Michael Bernstein
+Thomas French
+
+@Tecnologia de Vídeo
+Paul Edelstein
+
+@Instalador/Autoplay
+Darren Monahan
+
+
+#ARTE
+
+@Diretor de Arte
+Leonard Boyarsky
+
+@Artistas Chefes
+Jason Anderson
+Leonard Boyarsky
+Gary Platner
+
+@Artistas
+Robert Collier
+Michael Dean
+Tramell Ray Isaac
+Eddie Rainwater
+Scott Rodenhizer
+Sharon Shellman
+
+@Arte Adicional de
+Peter Kroko
+Justin Sweet
+Joseph Cesario
+Cheryl Austin
+Jay Esparza (Tachyon)
+Geoff Gregor
+Arlene Sommers
+George Almond
+Erik Jamison
+Helena Wickberg
+James Doyle (Apples Animation)
+
+@Modelador em Argila
+Scott Rodenhizer
+
+@Artista Conceitual
+Tony Postma
+
+
+
+#DESIGN
+
+@Designer Chefe
+Chris Taylor
+
+@Designers
+David Hendee
+Scott Bennie
+Brian Freyermuth
+Scott Campbell
+
+@Designer Técnico
+Scott Everts
+
+@Design Adicional de
+Robert Hertenstein 2
+Jess Heinig
+Nick Kesting
+Tim Cain
+Leonard Boyarsky
+Jason Anderson
+Fred Hatch
+Evan Chantland
+Erick Lujan
+Dennis Presnell
+Feargus Urquhart
+
+@Design/Diálogo
+Mark O'Green
+
+@Design Original do Jogo de
+Tim Cain
+Leonard Boyarsky
+Jason Anderson
+Jason Taylor
+Scott Campbell
+
+
+
+#PRODUÇÃO
+
+@Produtor
+Tim Cain
+
+@Produtor Assistente
+Fred Hatch
+
+@Diretor da Divisão
+Feargus Urquhart
+
+@Assistente do Diretor da Divisão
+Jeremy Barnes
+
+@Produtor Original
+Tom Decker
+
+@Assistente de Produção
+Jason G. Suinn
+
+@Garoto Macaco
+Mike "Paco" Greene
+
+@Assistência com o Mac
+Chris Benson
+
+
+
+#GARANTIA DA QUALIDADE
+
+@Diretor da Garantia de Qualidade
+Chad Allison
+
+@Diretor Assistente da GQ
+Colin Totman
+
+@Testadores Chefes da Versão PC
+Ron Hodge
+Greg "Moose" Baumeister
+
+@Testadores da Versão PC
+Shanna SanPaolo
+Evan Chantland
+Ed Hyland
+Steve Reed
+James Chung
+Kaycee Vardaman
+Bill Field
+Richard Barker
+Rene Hakiki
+Erick Lujan
+Matt Kaupa
+Steve Victory
+Scot Humphreys
+Tim Anderson
+Darrell Jones
+
+@Testadores Chefes da Versão Mac
+Jim Dodds
+Matt Murakami
+Steve McLafferty
+
+@Testadores da Versão Mac
+Adam Chaney
+Dennis Presnell
+Savina Greene
+Kaycee Vardaman
+Scot Humphreys
+Mike Krueger
+Matt Golembiewski
+
+@Técnicos de I.S.
+Bill Delk
+Steve Cabiness
+
+@Diretor de Compatibilidade
+Phuong Nguyen
+
+@Técnicos de Compatibilidade
+Marc Duran
+Dan Forsyth
+Derek Gibbs
+Aaron Olalz
+John Parker
+
+
+
+#ÁUDIO
+
+@Diretor de Áudio
+Charles Deenen
+
+@Masterização de Áudio
+Craig Duman
+
+@Música de Fundo da TV
+Ronald Valdez
+
+@Mixer de Regravação das Cinemáticas
+Dave West
+
+@Efeitos Sonoros das Cinemáticas
+West Productions
+
+@Artistas de Foley
+Doug Turner
+Gary Murello
+Larry Peacock
+
+@Editor de Foley
+Caron Weidner
+
+@Mixer de Foley
+Debby Ruby
+
+@Mixer/Artista de Foley
+Cecilia Perna
+
+@Foley Gravado na
+West Productions
+
+@Supervisão do Foley
+Charles Deenen
+Larry Peacock
+
+@Editor de Efeitos
+Michael Dickeson
+
+@Música de
+Mark Morgan
+@para
+Four Bars Entertainment
+
+@Mixer da Regravação da Intro
+Charles Deenen
+
+@Supervisor de Música
+Brian Luzietti
+
+@Bibliotecários dos Efeitos de Som
+Doug Rappaport
+Sergio Bustamante II
+Ron Valdez
+
+@Design dos Efeitos de Som
+Charles Deenen
+Gregory Allen
+Larry Peacock
+EFX
+Weddington
+Caron Weidner
+
+@Editores das Vozes
+Doug Rappaport
+Sergio Bustamante II
+
+@Produtor das Vozes
+Fred Hatch
+
+@Engenheiro de Gravação das Vozes
+Paul Hurtubise
+
+@Supervisor das Vozes
+Chris Borders
+
+@Coordenação dos Talentos das Vozes
+Julie Morgavi
+
+@Diálogos das Vozes Gravados na
+Hollywood Recording Services
+Hollywood, CA
+
+@Direção das Vozes
+Jamie Thomason
+
+
+@APRESENTANDO AS VOZES DE
+
+Charlie Adler
+@Harold
+
+Richard Dean Anderson
+@Killian
+
+Jeff Bennett
+@Loxley
+
+Clancy Brown
+@Rhombus
+
+Jim Cummings
+@Set, Gizmo, O Mestre
+
+Keith David
+@Decker
+
+Brad Garrett
+@Harry
+
+Tony Jay
+@O Tenente
+
+Tress MacNeille
+@Jain
+
+Ken Mars
+@Supervisor
+
+Richard Moll
+@Cabbot
+
+Ron Perlman
+@Butch Harris, Narrador
+
+CCH Pounder
+@Vree
+
+Pam Segall
+@Nicole
+
+Tony Shalub
+@Aradesh
+
+Kath Soucie
+@Laura, O Mestre
+
+Cree Summer
+@Tandi
+
+David Warner
+@Morpheus
+
+Frank Welker
+@Maxson
+
+@Trabalho de Voz Adicional de
+Max, o Cachorro
+
+
+
+"Maybe"
+@Executado por Ink Spots
+@Cortesia da MCA Records
+@Por Acordo com a Universal Music Special Markets, Inc.
+
+"MAYBE"
+@Escrita por Allan Flynn e Frank Madden
+@Usada com permissão da EMI Robbins Catalog Inc. (ASCAP)
+
+
+@AVISO: É uma violação da Lei Federal de Direitos Autorais
+@copiar, duplicar ou reproduzir este Programa ou quaisquer
+@partes deste Programa sem a permissão expressa
+@por escrito do dono dos direitos autorais.
+
+
+#MARKETING
+
+@Gerente de PR
+Genevieve Ostergard
+
+@Diretor de Marketing
+Paul Sackman
+
+@Gerentes de Marketing
+Mike Markin
+Craig Owens
+Michael Courtney
+
+@Gerente de Marketing Associado
+Tod Mack
+
+@Gerente de Tráfego
+Thom Dohner
+
+
+
+
+@Agradecimentos a: Scott Everts, por contribuir muito além do
+@dever para o Arquivo de Citações, Bomberman, Quake,
+@Diablo, Warcraft II, várias trilhas de filmes, Brian Eno,
+@a geladeira de refrigerante (obrigado, Gus & Rusty!), Spirit of Christmas
+@(Vai, Papai Noel!), Demo, o gato, Nicol, Tracy, Mary & Adam, Lisa
+@(pelo apoio moral), Jamal, a mãe do T-Ray, os dois Donalds,
+@Teresa Brooks, Zeb Cook, Chris Avellone, Lunch Money, The Lunch
+@Court, Weez, Weaz, Irvine Spectrum, Wiz War, Dragon Dice, B5,
+@Arquivo X, Xena, Buffy, Os Simpsons, Plantão Médico, Jeepin' e
+@o Cão Falante de Última Hora por achar aquele maldito bug!
+
+@Agradecimentos especiais aos membros do fórum da página
+@de Fallout pelos comentários, sugestões e relatos de bugs da demo.
+@Agradecemos as suas opiniões!
+
+
+
+
+
+
+
+
+@E isso é tudo!
+
+
+
+@Não há mais créditos
+
+
+
+@Pare de olhar
+
+
+
+
+
+
+
+
+
+@Fallout foi trazido a você por JulioRats,
+@github.com/Julio-Rats
+
+
+
+
+Tenha um bom dia!

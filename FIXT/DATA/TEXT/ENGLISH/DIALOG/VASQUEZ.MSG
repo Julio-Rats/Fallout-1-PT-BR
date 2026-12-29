@@ -1,0 +1,3 @@
+{109}{}{Ahh, direto ao ponto, meu amigo. Excelente. Eu ajudo você pela cidade por míseras 500 tampinhas por semana. Os meus serviços não são baratos, mas, por outro lado, eu valho o preço.}
+{110}{}{Ótimo, vou contratar você. Aqui estão as 500 tampinhas.}
+{124}{}{É claro que quer. O meu preço é pequeno, e o meu valor é tão grande. 500 tampinhas, por favor.}

@@ -1,0 +1,3 @@
+{100}{}{Você vê um bandido do deserto com uma faca de açougueiro. Pelo jeito como os outros olham para ele, deve ter um cargo importante ou de autoridade.}
+{115}{}{Ah, não, não, não, nós nunca roubamos. Só pegamos o que sobra dos outros e redistribuímos entre o nosso povo faminto.}
+{200}{}{Você vê: Tolya, o cozinheiro e scav assistente dos Khans.}

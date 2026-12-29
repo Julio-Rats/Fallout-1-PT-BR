@@ -1,0 +1,3 @@
+{114}{}{Então mostre o passe.}
+{200}{}{Você vê um Sargento Supermutante.}
+{214}{}{(O enorme mutante encara você por um momento, com as sobrancelhas peludas erguidas) Acho que você está fazendo perguntas demais.}

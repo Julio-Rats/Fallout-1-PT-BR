@@ -1,0 +1,3 @@
+{118}{}{Posso marcar uma hora com o Sr. Hightower?}
+{126}{}{Tudo bem. Já vou.}
+{133}{}{Cara, que burrice a sua, hein? Vá passear!}

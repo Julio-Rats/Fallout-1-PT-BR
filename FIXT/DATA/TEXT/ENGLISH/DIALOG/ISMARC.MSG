@@ -1,0 +1,3 @@
+{110}{}{Você se apresenta em mais algum lugar?}
+{122}{}{Hmm. Siga para sudoeste do Hub. Adytum faz parte do Boneyard de L.A. É uma cidade pequena, meio industrial. Não gostei muito de lá. O que mais você quer?}
+{125}{}{Ah, fui aprendendo aqui e ali. Aprendi um pouco com um velho cantor do Hub e peguei umas músicas dos Scavs em Adytum, no Boneyard de L.A. Sabe como é. Só precisa de um pouco de prática.}

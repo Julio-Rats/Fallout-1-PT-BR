@@ -1,0 +1,3 @@
+{118}{}{Nah. Você é vulgar demais.}
+{172}{}{Você ganha 300 pontos de experiência por ajudar a derrotar os Skulz na briga do bar.}
+{173}{}{Você ganha 250 pontos de experiência por salvar o relacionamento de Saul e Trish.}

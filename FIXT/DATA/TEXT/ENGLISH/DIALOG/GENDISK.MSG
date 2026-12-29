@@ -1,0 +1,4 @@
+{100}{}{Você vê: Holodisco.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{106}{}{O disco está vazio.}
+{107}{}{Você joga o disco fora.}

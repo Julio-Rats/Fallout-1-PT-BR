@@ -1,0 +1,2 @@
+{102}{}{A explosão só aumenta o buraco. Agora é impossível fechá-lo.}
+{103}{}{Você ganha 10 pontos de experiência por usar explosivos com sucesso.}

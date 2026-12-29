@@ -1,0 +1,15 @@
+{172}{}{Você acha que a mesa é viciada.}
+{183}{}{Ganhou! Você recupera a sua aposta.}
+{184}{}{Ding Ding Ding! Você ganhou! Você recebe o dobro da sua aposta.}
+{185}{}{BOLADA! Você recebe o triplo da sua aposta!}
+{198}{}{Você recupera a sua aposta.}
+{199}{}{Você recebe o dobro do seu dinheiro.}
+{200}{}{Você recebe o triplo do seu dinheiro!}
+{205}{}{Você perde todo o dinheiro na primeira rodada, mas recupera}
+{206}{}{tampinhas na Rodada Radioativa!}
+{207}{}{Ganhou! Você recupera a sua aposta e ganha}
+{208}{}{Ding Ding Ding! Você recebe o dobro da sua aposta e ainda ganha}
+{209}{}{BOLADA! Você recebe o triplo da sua aposta e ainda ganha}
+{210}{}{tampinhas na Rodada Radioativa!}
+{211}{}{tampinha na Rodada Radioativa.}
+{212}{}{tampinha na Rodada Radioativa.}

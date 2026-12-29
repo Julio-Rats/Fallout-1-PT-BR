@@ -1,0 +1,10 @@
+{101}{}{E aí! Como vai? Meu nome é Demetre, Demetre Romara, chefe da melhor caravana deste deserto. Tá procurando trabalho?}
+{110}{}{É bem isso que a gente procura! Você gosta da emoção e da adrenalina da batalha, não gosta?! Balas voando por todo lado, zunindo perto da sua cabeça, partindo o inimigo ao meio, o medo nos olhos dele! Ahhhh, isso é que é vida! Você parece o tipo de pessoa que serviria muito bem para nós, e pagamos bem! Ah, se pagamos! Acabaram de abrir umas vagas, se você tiver interesse; mas é claro que tem, né?!}
+{118}{}{Pagamos 600 pratas por trabalho! E isso por trecho! Dizem que pegamos todas as rotas perigosas, mas eu digo que são as mais emocionantes! Você precisa de um pouco de emoção na vida, não é? Claro que é!}
+{131}{}{Quanta gracinha, hein? Bom, para mim tanto faz! Contanto que defenda as caravanas, fico satisfeito. Vá falar com a Keri na sala ao lado se quiser um trabalho.}
+{145}{}{Não muito, só perdi duas. Não faço mesmo ideia de por que estão atacando a Far Go Traders mais do que os outros.}
+{159}{}{Sabe, a Beth anda tagarelando sobre um tal Deathclaw. Eu investigaria isso se fosse você! Já ouvi de outras fontes alguns boatos sobre uma coisa rondando à noite, lá para o noroeste.}
+{176}{}{Desculpe, você vai ter que ver se uma das outras caravanas aceita correr o risco com você. Eu não posso correr mais um.}
+{178}{}{Ei! O que você pensa que está fazendo?}
+{220}{}{Tarde demais para desculpas! (O rosto dele fica muito vermelho... e então ele fala com uma voz calma e controlada.) Suma daqui antes que eu cumpra a minha ameaça.}
+{241}{}{Keri, já estamos com a agenda cheia?}

@@ -1,0 +1,7 @@
+{100}{}{Este parece ser o computador de Controle dos Campos de Força.}
+{102}{}{Ao ativar o computador, você ouve um zumbido grave por todo o complexo.}
+{104}{}{Você não consegue desativar o computador. Todos os controles estão bloqueados e criptografados.}
+{105}{}{Você não entende o sistema operacional.}
+{106}{}{Os subsistemas dos campos de força estão longe de ter proteção suficiente contra um talento do seu calibre. Você desliga todos os campos de força deste nível.}
+{107}{}{Os subsistemas dos campos de força são bem protegidos, mas você consegue desligar metade deles. É o melhor que dá para fazer.}
+{116}{}{Você ganha 800 pontos de experiência pelo seu método incomum de invasão. Blackjack!}

@@ -1,0 +1,4 @@
+{109}{}{Pode me dar umas informações sobre o Boneyard de L.A.?}
+{167}{}{O que você sabe sobre os Reguladores?}
+{178}{}{O Caleb é o líder dos Reguladores. O trabalho dele é proteger Adytum. Parece que ele gosta disso um pouco mais do que devia.}
+{181}{}{Hum. O Smitty é uma espécie de faz-tudo. É bom em consertos. Ele funde balas e conserta coisas quebradas pela cidade.}

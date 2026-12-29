@@ -1,0 +1,16 @@
+{101}{}{Quer voltar para o Hub? Pago mais 400 tampinhas.}
+{102}{}{O Rutger deve ficar contente; chegamos sem nenhuma baixa. Quer voltar com a gente? Estamos quase prontos para partir. O pagamento é de mais 400 tampinhas.}
+{103}{}{Foi mais fácil do que eu esperava. Você volta com a gente? Com certeza mais 400 tampinhas viriam a calhar.}
+{104}{}{Não foi tão ruim. Se quiser voltar com a gente para o Hub, pode vir. Pagamos mais 400 tampinhas.}
+{105}{}{É sempre uma pena perder alguém. O Rutger não vai gostar nada disso, mas a sua ajuda na volta viria a calhar. Tem interesse? O pagamento ainda é de 400 tampinhas.}
+{106}{}{Droga! Odeio perder bons guardas. Temos que tomar mais cuidado na volta. Precisamos dar cobertura uns aos outros. Isso não pode acontecer de novo. Pago mais 400 tampinhas. Topa?}
+{107}{}{Você pode voltar para o Hub com a gente? Não posso correr o risco de perder outro guarda. O pagamento é de 400 tampinhas. O que me diz?}
+{108}{}{A sua ajuda na volta viria mesmo a calhar. O Rutger vai me matar, e não sei se consigo sozinho. Se tiver interesse, o pagamento ainda é de 400 tampinhas. Então, o que me diz?}
+{109}{}{Vai ser uma viagem de volta difícil para quem vai sozinho. Você voltaria comigo para o Hub por mais 400 tampinhas?}
+{120}{}{Tudo bem com você? A viagem deve ter sido mais dura para você do que pensei.}
+{130}{}{Odeio perder alguém assim; é por isso que pagamos tão bem. Esta rota é perigosa. Bom, o Demetre espera a gente de volta logo. O pagamento é o mesmo. Quer voltar com a gente?}
+{132}{}{Eu sei. É uma pena perder alguém, mas pelo menos foi em combate. Topa mais uma? Vamos voltar para o Hub. Pago 600 tampinhas de novo.}
+{134}{}{Isso, sim, foi uma luta! Pena pelos outros dois. O Demetre não vai gostar dessas perdas, mas pelo menos chegamos. Você vai me acompanhar de volta ao Hub? O pagamento, claro, é de 600 tampinhas.}
+{135}{}{Adoro o gosto da batalha, mas odeio perder meus soldados. Acha que você e eu damos conta deles de novo? Vou partir logo... o único porém é que o pagamento é o mesmo. Desculpe, sem compensação.}
+{142}{}{Ora, olá. Procurando trabalho? Precisamos de alguém para ajudar a proteger as nossas caravanas na volta para o Hub. O pagamento é de 400 tampinhas.}
+{146}{}{Ora, olá. Procurando trabalho? Precisamos de alguém para ajudar a proteger as nossas caravanas na volta para o Hub. O pagamento é de 600 tampinhas, mas fique sabendo que a viagem costuma ser bem perigosa.}

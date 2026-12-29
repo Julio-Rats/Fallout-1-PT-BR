@@ -1,0 +1,23 @@
+{164}{}{Vício em Álcool}
+{201}{}{Você aprimorou a capacidade de notar detalhes nas pessoas e no mundo ao redor. Por exemplo, Atenção mostra os pontos de vida exatos e a arma de alguém quando você usa Examinar.}
+{209}{}{Com este benefício, você tem mais chances de causar golpes críticos em combate. Cada nível de Mais Críticos dá +5% de chance de causar um golpe crítico. Isso é bom.}
+{212}{}{Você evita melhor a radiação e os efeitos ruins que ela causa. Cada nível deste benefício aumenta sua Resistência à Radiação em 15%.}
+{215}{}{O talento de acertar coisas a distâncias maiores. Cada nível deste benefício dá +2 de Percepção para calcular os modificadores de alcance. Isto TEM efeito com PER 9 e 10.}
+{217}{}{Você domina a vida ao ar livre e sobrevive onde outros morreriam. Cada nível deste benefício dá +20% na perícia Sobrevivência e mais +20% em situações de sobrevivência no deserto.}
+{218}{}{Você dominou um aspecto da negociação: comprar bem mais barato que uma pessoa comum. Com este benefício, você recebe um desconto de 25% em lojas ou trocas.}
+{219}{}{Cada nível de Estudioso dá +5 pontos de perícia quando você ganha um novo nível de experiência. Este benefício rende mais no início da aventura.}
+{221}{}{Você tem talento para achar dinheiro, ou simplesmente tem sorte. Você achará mais tampinhas em encontros aleatórios no deserto.}
+{226}{}{Com a Furtividade ativa, acertar um inimigo pelas costas com um ataque corpo a corpo causa o dobro do dano. Morte Silenciosa é esse tipo de benefício.}
+{229}{}{Cada nível deste benefício aumenta em 4 seu máximo de Pontos de Vida. Você também ganha mais 4 Pontos de Vida por nível de experiência. Pode não parecer muito, mas toda ajuda é bem-vinda.}
+{230}{}{Com este benefício, é mais difícil acertar você em combate. Cada nível soma +5 à sua Classe de Armadura, além do bônus de CA da armadura que estiver usando.}
+{237}{}{Com este benefício, os membros do seu grupo são destacados em verde no combate, em vez de vermelho. Personagens em vermelho ainda podem não ser hostis.}
+{242}{}{A marca do Explorador é buscar locais novos e interessantes. Com este benefício, você tem mais chance de achar lugares ou povos especiais.}
+{243}{}{Com este benefício, sua chance de se viciar em drogas é muito menor (50% menor, na verdade), e a abstinência dura metade do tempo de uma pessoa normal.}
+{247}{}{Este benefício atraiu a atenção de um Estranho Misterioso, que aparecerá de vez em quando para ajudar você. Se perder esse aliado em combate, não espere um substituto.}
+{251}{}{Com este benefício, você é mesmo um Aprendiz Veloz: cada nível dá +5% de bônus sempre que você ganha pontos de experiência. É melhor adquiri-lo no início do jogo.}
+{254}{}{Você quer mais uma Nuka-Cola, o delicioso refrigerante que mata a sede.}
+{255}{}{Você sente tremores e fraqueza. A vida é dura sem esteroides.}
+{256}{}{Você sente tontura e lentidão. Até o cérebro parece doer...}
+{257}{}{Você sente tontura e irritação. Cadê aquela seringa extra?}
+{258}{}{Você sente náusea e precisa de uma dose. Só mais uma bolsa, é só isso!}
+{264}{}{Você só quer uma bebida forte; quem tem problema são os outros.}

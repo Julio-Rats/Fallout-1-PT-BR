@@ -1,0 +1,10 @@
+{100}{}{Você vê: Dragon, um membro dos Blades.}
+{111}{}{Cai fora! Não está vendo que estou tentando descansar?!}
+{112}{}{O que cê está fazendo zanzando por aqui?}
+{116}{}{Essa procura vai custar caro. Qual é a história? Diga a verdade, e talvez você viva.}
+{122}{}{Nossa, você não gosta muito da vida. Vou ajudar você a acabar com ela.}
+{123}{}{Você me encontrou. Agora, vá andando ou morra!}
+{124}{}{Acho que vou andando.}
+{125}{}{Prefiro viver.}
+{128}{}{Morreram. Os Deathclaws mataram todo mundo, tá vendo?}
+{133}{}{E aí, mano! Belo trabalho com os Reguladores!}

@@ -1,0 +1,12 @@
+{102}{}{Ora, olá, meu amigo, e boas-vindas ao Hub. Deixa eu me apresentar, me chamam de 'Dan, o Homem dos Brahmins!' Faço negócio com todos os comerciantes daqui, oferecendo meus humildes serviços por um precinho camarada. Então, o que posso fazer por você,}
+{115}{}{O quê? Dá o fora daqui, sua ralé dos infernos! E pensar que eu ia perder meu tempo com gentinha da sua laia.}
+{120}{}{Caramba digo eu, seu maníaco por brahmin.}
+{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? No seu lugar, eu teria um pouco mais de educação com as pessoas, estranho. Para mim tanto faz, mas esta cidade está cheia de degoladores que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
+{126}{}{Especial, não. Sortudo, sim; e, a não ser que cê queira ficar sem sorte, é melhor ter um pouco mais de educação com as pessoas que encontra. Para mim tanto faz, mas esta cidade está cheia de degoladores que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
+{129}{}{Bom, pelo menos eu não tenho um traseiro mutante no lugar da cara. Sua mãe deve ter sido uma brahmin, e seu pai, um rato; só assim para alguém sair feio desse jeito. Ora, a sua cara é mais feia do que a minha!}
+{135}{}{É, talvez um pouco. Até que cê é gente boa. Mas lembre-se de controlar essa língua. Eu odiaria ver uma boa língua desperdiçada.}
+{186}{}{Que decepção. Cê parecia ter a cabeça no lugar. Matar essa gente pode resolver o problema por um tempo, mas é preciso ir à raiz dele para fazer alguma diferença.}
+{192}{}{Pode apostar. Matar quem tem a doença não é o melhor caminho. É preciso achar a cura, porque ela sempre volta a aparecer.}
+{194}{}{Para de tagarelar! Cê tá me dando dor de cabeça!}
+{200}{}{Droga, seu pirralho! Para de tagarelar e vai trabalhar!}
+{201}{}{Eu mandei parar de vadiar!}

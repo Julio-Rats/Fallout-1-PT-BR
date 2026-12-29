@@ -1,0 +1,3 @@
+{151}{}{Você está no Falcão Maltês. Há também a loja All-N-One, o Arsenal, a Companhia de Empréstimos Amistosos, a polícia e, infelizmente, o hospital dos Filhos da Catedral.}
+{183}{}{Bem, tudo bem, eu faço.}
+{1023}{}{All-N-One}

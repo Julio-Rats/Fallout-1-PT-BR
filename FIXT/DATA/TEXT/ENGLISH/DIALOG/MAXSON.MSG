@@ -1,0 +1,31 @@
+{131}{}{Chega. Eu avisei aos Anciões que trazer um Forasteiro podia dar problema. [gritando para o lado] Guardas! Tem um Iniciado aqui que precisa de um tempo de silêncio para aprender bons modos.}
+{163}{}{Tá, eu vou.}
+{183}{}{Tá, valeu. Mas agora eu realmente preciso ir.}
+{206}{}{Desculpe, na verdade eu não tenho nada.}
+{212}{}{Quanto você paga por esta informação?}
+{224}{}{Leal a mim. 500 tampinhas. É pegar ou largar.}
+{248}{}{Os Paladinos cuidam de toda a segurança e das atividades externas. Eu me lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, cara, bons tempos aqueles.}
+{253}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{275}{}{Ao contrário do que dizem, não queremos soldados sem cérebro nenhum.}
+{278}{}{Excelente! Como você concluiu a missão com sucesso, eu libero o seu acesso ao estoque de armas do primeiro nível. Mais alguma pergunta?}
+{300}{}{Talvez você possa me dizer? Todo mundo aqui parece estar com os nervos à flor da pele. É como se vocês estivessem se preparando para uma guerra, mas ninguém sabe contra quem.}
+{311}{}{Acho que já topei com essas criaturas que você descreve. Não é bom subestimá-las.}
+{316}{}{Tá, eu faço por 1000 tampinhas.}
+{319}{}{Tá, tá, eu faço de graça.}
+{321}{}{Encontrei provas de que é esse exército que está causando o desaparecimento das caravanas. É um exército de mutantes. Você tem bons motivos para se preocupar. Eles parecem muito perigosos.}
+{329}{}{Por que todo mundo aqui parece tão nervoso? É como se vocês estivessem se preparando para uma guerra, mas ninguém sabe quem é o inimigo.}
+{351}{}{Você ganha}
+{352}{}{pontos de experiência por explorar o deserto ao norte.}
+{400}{}{Estive na base dos mutantes no norte. Digamos que eles não são mais uma ameaça.}
+{1035}{}{Holodisco}
+{1036}{}{Holodisco}
+{1037}{}{Holodisco}
+{1038}{}{Holodisco}
+{1109}{}{Bom, os Escribas copiam os projetos de armas. Temos informações que vêm lá do meu avô. Às vezes, um Escriba aparece com uma ideia nova de arma. Hehehe. Não acontece muito. Todos eles respondem à Vree.}
+{1111}{}{Os Paladinos cuidam de toda a segurança e das atividades externas. Eu me lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, cara, bons tempos aqueles.}
+{1116}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{1134}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{1135}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{1136}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{1137}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}
+{1138}{}{Holodiscos? Hmm... Faz tempo que não vejo um desses.}

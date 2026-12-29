@@ -1,0 +1,5 @@
+{103}{}{Oi, você voltou. Não fale tão alto, eles estão lá fora.}
+{104}{}{Tá, mas fale baixo, eles vão vir atrás de nós dois se você não parar de gritar.}
+{113}{}{Bom, eles estão... Você sabe, não sabe?... A doença foi só o começo. Agora eles vão vir e levar todos nós. Mas você é igualzinho aos outros. Não vai acreditar em mim e vai se dar mal. Guarde as minhas palavras: EU AINDA VOU ESTAR AQUI, e TUDO ISTO, INCLUSIVE VOCÊ, SERÁ LEVADO. LEVADO! (Ele agarra a cabeça e se encolhe feito uma bola, guinchando e se debatendo.)}
+{114}{}{Remédio... Ah, então você é um deles, tentando me fazer tomar o remédio de novo... Pois não vai conseguir. NÃO VOU TOMAR, NÃO, NÃO VOU. AS VOZES, NÃO, NÃO VOU, VOCÊ NÃO PODE ME OBRIGAR. (Ele fecha os olhos com força e agarra a cabeça freneticamente, falando com as vozes que só ele consegue ouvir.)}
+{118}{}{ELES ESTÃO VINDO, E VOCÊ NÃO PODE IMPEDI-LOS!}

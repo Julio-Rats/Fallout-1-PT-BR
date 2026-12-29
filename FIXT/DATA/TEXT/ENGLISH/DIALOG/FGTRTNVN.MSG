@@ -1,0 +1,3 @@
+{103}{}{Quer voltar para o Hub? Pago mais 400 tampinhas.}
+{104}{}{Quer voltar para o Hub? Pago mais 600 tampinhas.}
+{105}{}{Quer voltar para o Hub? Pago mais 200 tampinhas.}

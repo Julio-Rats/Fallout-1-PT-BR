@@ -1,0 +1,3 @@
+{103}{}{Garret me disse que tudo bem. Ele me mandou buscar uma coisa no quarto do Set. Você sabe onde fica?}
+{104}{}{Tá. Então já vou indo.}
+{111}{}{Tá, eu não quero entrar naquele quarto. E agora?}

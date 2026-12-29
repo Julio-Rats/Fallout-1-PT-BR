@@ -1,0 +1,20 @@
+{135}{}{Você encontra os ossos de algum viajante morto há muito tempo.}
+{134}{}{Você vê vários ratos correndo na sua direção.}
+{109}{}{Um deslizamento de terra alcança você.}
+{123}{}{Você perde o equilíbrio no terreno rochoso.}
+{132}{}{Você escorrega no terreno irregular e torce o tornozelo, o que dói muito. Ele faz vários estalos preocupantes.}
+{133}{}{Você cai num terreno acidentado e se rala um pouco.}
+{110}{}{Por incrível que pareça, você escapa sem nenhum dano.}
+{124}{}{Com habilidade, você escapa sem nenhum dano.}
+{131}{}{De tanto cansaço, você quase cai num terreno acidentado. Um GECK faria muito bem por aqui!}
+{147}{}{A sua tentativa patética de escapar das pedras é um fracasso colossal. Todos os seus membros são esmagados num espetacular jorro de sangue. Por incrível que pareça, você sobrevive.}
+{148}{}{Você não acha onde se segurar durante a queda e cai com um baque enorme, esmagando as duas pernas feito baratas radioativas.}
+{139}{}{pontos de dano e uma perna esquerda incapacitada.}
+{140}{}{pontos de dano e uma perna direita incapacitada.}
+{144}{}{pontos de dano e um braço esquerdo incapacitado.}
+{145}{}{pontos de dano e um braço direito incapacitado.}
+{146}{}{pontos de dano e dois membros incapacitados.}
+{111}{}{A rocha deslocada revela um depósito de ouro!}
+{142}{}{Você enche o seu cantil vazio na nascente.}
+{143}{}{Você enche os seus cantis vazios na nascente.}
+{137}{}{Você vê o acampamento de um bando itinerante de saqueadores. Parece que você veio ao lugar errado na hora errada.}

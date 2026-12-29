@@ -1,0 +1,4 @@
+{100}{}{Você vê: Set, o autoproclamado líder de Necrópolis.}
+{127}{}{Dã, tá!}
+{166}{}{Certo. Obrigado(a).}
+{292}{}{Tá, aqui está.}

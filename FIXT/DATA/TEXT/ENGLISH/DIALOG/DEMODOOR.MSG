@@ -1,0 +1,2 @@
+{107}{}{Já está destrancada.}
+{108}{}{Você vê uma geladeira.}

@@ -1,0 +1,3 @@
+{108}{}{É uma cidade enorme, a maior que já vi na vida. O centro da cidade fica ao sul, e as outras áreas se espalham em todas as direções a partir de lá.}
+{114}{}{De vez em quando faço um trabalho em uma das caravanas que saem daqui. Se estiver procurando esse tipo de serviço, é só falar com uma das casas de comércio. Prefiro a Far Go Traders, mas já trabalhei com todas.}
+{117}{}{Mencionar o seu nome ajuda a baixar o preço?}

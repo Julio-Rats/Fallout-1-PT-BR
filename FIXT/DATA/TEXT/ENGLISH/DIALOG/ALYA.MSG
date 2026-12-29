@@ -1,0 +1,6 @@
+{100}{}{Você vê uma saqueadora do deserto. Pelo jeito como os outros olham para ela, deve ter um cargo importante ou de autoridade.}
+{112}{}{Ahn, é. Acho que já vou indo.}
+{116}{}{Ahn, é. Acho que já vou indo.}
+{121}{}{Ahn, é. Acho que já vou indo.}
+{124}{}{Pode apostar que é justo. Agora saia da minha frente.}
+{200}{}{Você vê: Alya, uma das conselheiras de Garl.}

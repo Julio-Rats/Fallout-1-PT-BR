@@ -1,0 +1,5 @@
+{100}{}{Você ganha}
+{101}{}{pontos de experiência por proteger Shady Sands matando todos os Radscorpions.}
+{102}{}{Parece ter se originado do escorpião-imperador norte-americano.}
+{188}{}{Os Radscorpions agora estão presos na caverna e não são mais uma ameaça para Shady Sands.}
+{200}{}{A boca da caverna convida você a ir mais fundo no covil dos Radscorpions.}

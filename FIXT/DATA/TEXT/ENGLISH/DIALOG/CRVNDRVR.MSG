@@ -1,0 +1,19 @@
+{120}{}{Ah, é? Estou pouco me lixando.}
+{141}{}{(O condutor da caravana está ignorando você.)}
+{172}{}{É essa a atitude! Pena que não posso dar outro trabalho a você.}
+{173}{}{Depois de tudo isso? Ah, qual é, por favor, posso ter outro trabalho?}
+{185}{}{. Avise quando quiser partir. O pagamento é o de sempre, 400 tampinhas.}
+{186}{}{Desculpe, mas já cometi um erro feio quando lhe dei uma chance da última vez que você pisou na bola.}
+{205}{}{Irmandade do Aço}
+{206}{}{Boneyard de L.A.}
+{209}{}{Na hora certa, nossas caravanas partem hoje. O pagamento é o de sempre, 400 tampinhas. Qual rota de caravana você quer pegar?}
+{214}{}{. Volte nesse dia, e nós colocamos você em uma caravana. O pagamento é o de sempre, 400 tampinhas.}
+{219}{}{Tudo bem, só preciso de alguns minutos para reunir a equipe.}
+{220}{}{Tudo bem. Partimos para a Irmandade assim que eu reunir o resto da equipe.}
+{223}{}{O Boneyard de L.A. é barra-pesada... tome cuidado. Garanta que todos cumpram os seus turnos.}
+{224}{}{A equipe está quase pronta. Ouvi dizer que houve problemas perto do Boneyard de L.A. há pouco tempo... fique de olho.}
+{225}{}{Certo, a equipe da caravana para o Boneyard de L.A. está pronta e esperando.}
+{228}{}{Muito bem. Junktown está esperando, vamos lá.}
+{229}{}{Ora, olá. Soube que você está procurando trabalho. Fico surpreso que o Rutger tenha contratado você, mas ele deve ter os motivos dele. As nossas caravanas saem daqui três vezes por mês: nos dias 8, 18 e 28. Vamos regularmente a três lugares: a Irmandade do Aço, Junktown e o Boneyard de L.A. O pagamento é sempre de 400 tampinhas, e isso só pela ida. Você pode voltar com a caravana por mais 400 tampinhas.}
+{247}{}{Irmandade do Aço.}
+{248}{}{Boneyard de L.A.}

@@ -1,0 +1,11 @@
+{108}{}{É, tá bom. Tanto faz.}
+{111}{}{Sei que você é a Mestre Escriba, mas o que isso quer dizer?}
+{121}{}{Ouvi algo sobre holodiscos. Como posso lê-los?}
+{128}{}{Use o seu Pip-Boy 2000 para ler os discos. Insira o disco no leitor. Se você tiver as habilidades de informática necessárias, deve conseguir examinar os dados.}
+{134}{}{Você não é muito inteligente, né? Está usando um leitor de holodiscos no braço.}
+{139}{}{Com as armas nucleares e biogenéticas usadas na Guerra, é surpreendente que não haja mais mutações. No entanto, se conseguirmos resistir, tudo vai ficar bem.}
+{147}{}{Tome este holodisco, ele tem cópias das autópsias que fiz em cadáveres de mutantes. Mostra claramente que nenhum mutante conseguiria se reproduzir.}
+{1002}{}{Discos}
+{1018}{}{Holodisco}
+{1019}{}{Holodisco}
+{1020}{}{Holodisco}

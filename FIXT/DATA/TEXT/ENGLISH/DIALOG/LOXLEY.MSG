@@ -1,0 +1,9 @@
+{100}{}{Você vê: Loxley, líder do Círculo dos Ladrões.}
+{151}{}{Ah, por quem você me toma? Se quer assassinato a sangue-frio, fale com o Decker e a turma dele. Se você falhar, o que parece bem mais provável a esta altura, nós simplesmente vamos desaparecer. E então, quer tentar ou não?}
+{166}{}{Este é o famoso Círculo dos Ladrões! Achei que você soubesse, já que passou por todas as defesas e tudo mais. Mas não importa. Você tem muito futuro, e o Círculo precisa de alguém assim.}
+{194}{}{Alguma coisa interessante acontecendo por aqui?}
+{256}{}{Você sempre encontra o Bob bem no centro do Mercado dos Comerciantes. Ele deve ficar vendendo aquelas Iscas de Iguana até cair duro.}
+{1115}{}{Você sempre encontra o Bob bem no centro do Mercado dos Comerciantes. Ele deve ficar vendendo aquelas Iscas de Iguana até cair duro.}
+{1123}{}{Você sempre encontra o Bob bem no centro do Mercado dos Comerciantes. Ele deve ficar vendendo aquelas Iscas de Iguana até cair duro.}
+{1124}{}{Você sempre encontra o Bob bem no centro do Mercado dos Comerciantes. Ele deve ficar vendendo aquelas Iscas de Iguana até cair duro.}
+{1125}{}{Você sempre encontra o Bob bem no centro do Mercado dos Comerciantes. Ele deve ficar vendendo aquelas Iscas de Iguana até cair duro.}

@@ -1,0 +1,4 @@
+{100}{}{Esta estante está cheia de livros de religião e filosofia. Também está muito empoeirada.}
+{101}{}{Você pega um livro, examina-o e logo o devolve à estante. A estante em si parece bem firme.}
+{105}{}{Você mexe na estante por um momento, mas não consegue nada.}
+{200}{}{A estante está cheia de livros de religião e filosofia.}

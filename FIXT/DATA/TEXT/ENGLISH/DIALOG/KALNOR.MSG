@@ -1,0 +1,8 @@
+{100}{}{Você vê: Kalnor, um guarda de Junktown.}
+{104}{}{Você é gente boa.}
+{115}{}{A sua arma, idiota. Killian não vai tomar suas armas, mas é melhor mesmo que elas fiquem no coldre.}
+{130}{}{Bom, ahn, tá. Que seja. Só não saia da linha.}
+{140}{}{Não sei dizer. Talvez seja melhor ver com o Killian. Ele fica ao norte. É para lá, subindo, tá?}
+{141}{}{O que parece? Sou um guarda e estou de olho em estranhos como você. E este lugar se chama Junktown. Ei, não ria. Eu até gosto do nome. A gente vive mais do comércio. Às vezes negociamos com aqueles desgraçados metidos do Hub. Ei, você não é do Hub, é?}
+{144}{}{Então você deve conhecer a maioria das regras. Tenha um bom dia. E desculpe por aquilo de desgraçados, tá?}
+{147}{}{Hmmm. Tá. Não cabe a nós fazer perguntas. Tenha um bom dia e não arrume encrenca.}

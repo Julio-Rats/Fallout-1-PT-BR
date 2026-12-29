@@ -1,0 +1,2 @@
+{100}{}{Você vê uma saqueadora do deserto com um sorriso simpático e uma coleção estranha de ferramentas.}
+{200}{}{Você vê: Diana, a armeira dos Khans.}

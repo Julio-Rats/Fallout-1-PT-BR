@@ -1,0 +1,3 @@
+{113}{}{Não tenho direito nenhum e não dou a mínima. Vá embora e nos deixe em paz.}
+{301}{}{Você ganha}
+{302}{}{pontos de experiência por libertar os prisioneiros do sofrimento.}

@@ -1,0 +1,3 @@
+{101}{}{A sua busca no computador de controle do tratamento de água dá certo. Você encontra o Chip de Água sem problemas.}
+{113}{}{Você ganha}
+{114}{}{pontos de experiência por conseguir um Chip de Água.}

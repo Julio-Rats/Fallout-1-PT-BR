@@ -1,0 +1,8 @@
+{100}{}{Você vê: Cindy. Ela está chorando.}
+{101}{}{Você vê: Lisa. Ela está chorando.}
+{102}{}{Você vê: Sandy. Ela está chorando.}
+{103}{}{Você vê: Mary. Ela está chorando.}
+{104}{}{Você vê: Stacy. Ela está chorando.}
+{105}{}{Você vê: Susan. Ela está chorando.}
+{129}{}{Certo. Obrigado(a).}
+{132}{}{Talvez você possa deter quem está fazendo isso.}

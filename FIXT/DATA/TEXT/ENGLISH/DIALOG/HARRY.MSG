@@ -1,0 +1,12 @@
+{118}{}{Tá, valeu. Já vou indo.}
+{121}{}{Tá, vamos ver o Tenente.}
+{124}{}{Ah, ahn, tá. Ter um bom... dia.}
+{126}{}{Ooo... Harry confuso. Você não ghoul. Você não normal. Hmm, o que você? *resmungo*}
+{131}{}{Ah, tá. Harry pensar no que fazer.}
+{143}{}{Tá. Ir embora agora. Harry ter que ficar de olho em humanos. Não ter tempo pra você.}
+{152}{}{Hum... Tá. Então ir andando.}
+{154}{}{Hmm... Tá. Levar você pro Tenente.}
+{164}{}{Uhh, mim deixar você ir. Tá? Você não mostrar cara aqui de novo? Por favor?}
+{182}{}{Aqui, bobão. *suspiro* Você burro?}
+{192}{}{Tá, leve-me ao seu chefe.}
+{1027}{}{Casa}

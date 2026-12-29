@@ -1,0 +1,8 @@
+{100}{}{Você vê: Snake, um membro dos Blades.}
+{101}{}{Você vê: Dolgan, um membro dos Blades.}
+{112}{}{Cai fora! Isto é só para lutadores de verdade.}
+{113}{}{Então, acha que consegue encarar aqueles Reguladores frouxos? Vem cá, vou te ensinar a usar essa lâmina.}
+{114}{}{Parece que você melhorou. Agora vá dar uma surra no Caleb por mim.}
+{115}{}{Belo trabalho retalhando aqueles Reguladores. O que posso fazer por você?}
+{117}{}{Como eu chego até os Gun Runners?}
+{119}{}{Claro. Mas vai levar a maior parte do dia para melhorar só um pouco. Ainda quer?}

@@ -1,0 +1,69 @@
+{973}{}{Sim, esse é o meu nome.}
+{974}{}{Sou eu. Mais alguma coisa?}
+{975}{}{O que é isso, uma entrevista?}
+{976}{}{Não tenho tempo para contar a história da minha vida.}
+{977}{}{É o meu nome, não vá gastar.}
+{978}{}{Não gosto de falar de mim. Outro assunto.}
+{979}{}{Não sou um livro aberto; vamos falar de outra coisa.}
+{984}{}{Do que você está tagarelando?}
+{985}{}{Isso é piada? Não faço ideia do que seja.}
+{986}{}{Não me diz nada.}
+{987}{}{Não, não me soa familiar.}
+{988}{}{Não faço ideia do que você está falando.}
+{989}{}{Isso existe mesmo?}
+{991}{}{Queria poder ajudar, mas nunca ouvi falar disso.}
+{992}{}{Desculpe; não sei o que é isso.}
+{993}{}{Do que é que você está falando?}
+{994}{}{Tem certeza de que não inventou isso?}
+{995}{}{Não, não sei nada sobre isso.}
+{996}{}{Desculpe, nunca ouvi falar.}
+{997}{}{Não tenho certeza; talvez seja melhor perguntar a outra pessoa.}
+{998}{}{Eu não sei, mas alguém pode saber. Pergunte por aí.}
+{999}{}{Por que você acha que eu saberia alguma coisa sobre isso?}
+{4607}{}{Medico}
+{8804}{}{Irmandade}
+{9404}{}{Irmandade}
+{10004}{}{Irmandade}
+{15501}{}{É o líder dos Khans. É o homem mais temido do deserto. Não se meta com ele, porra, se tiver amor à vida.}
+{15502}{}{Uma cidade de porte médio a sudoeste. Às vezes vamos lá relaxar depois de um dia duro de pilhagem.}
+{15504}{}{Fica ao sul, um pouco para oeste. Negociamos com eles. Principalmente água e munição, mas às vezes também armas melhores.}
+{15505}{}{De que porra você está falando? E eu com isso?}
+{15506}{}{O Garl diz que está de olho nela faz tempo. Eu nunca ouvi falar dela.}
+{15510}{}{Ele recolhe os nossos suprimentos com doadores generosos.}
+{15511}{}{Ele é o cozinheiro daqui, mas ultimamente parece que só temos rato e iguana...}
+{16102}{}{Fica de 4 a 6 dias a sudoeste. De vez em quando há bons negócios, mas quase sempre tentam nos passar a perna.}
+{16104}{}{Bem mais ao sul do que Junktown, e não tão a oeste. O Hub é a maior cidade de que já ouvi falar. Deve ter pelo menos umas mil pessoas lá.}
+{16702}{}{Fica de 4 a 6 dias a sudoeste. De vez em quando há bons negócios, mas quase sempre tentam nos passar a perna.}
+{16704}{}{Bem mais ao sul do que Junktown, e não tão a oeste. O Hub é a maior cidade de que já ouvi falar. Deve ter pelo menos umas mil pessoas lá.}
+{17915}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{17916}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{17917}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{18115}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{18116}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{18117}{}{Que pergunta idiota. O Boneyard de L.A. é aqui; você está nele.}
+{18307}{}{Junktown é uma cidade de porte médio a leste daqui, logo ao norte do Hub.}
+{18308}{}{Desculpe, não posso ajudar com isso.}
+{18309}{}{O Tine cuida do armazém perto do portão da frente. Ele pode vender armas e suprimentos de viagem a você.}
+{18310}{}{O Jon é o nosso prefeito. Ele faz os acordos comerciais, decide as políticas e distribui as tarefas entre os Reguladores e os scavs.}
+{18311}{}{A cidade dos mortos? Dizem que é um lugar habitado por uns canibais estranhos, bem longe, a leste. Se eu fosse você, não iria lá.}
+{18312}{}{É um lugar grande e radioativo bem, bem ao sul. Pelo menos é o que me contaram.}
+{18313}{}{São a polícia de Adytum. Eles nos protegem das gangues. O Caleb é o líder.}
+{18314}{}{Os scavs têm o trabalho de vasculhar o Boneyard atrás de equipamento valioso. O líder deles é o Sammael.}
+{18315}{}{O Boneyard dos Anjos é o que sobrou da velha cidade de Los Angeles. Estamos bem no meio do Boneyard.}
+{18316}{}{O Boneyard dos Anjos é o que sobrou da velha cidade de Los Angeles. Estamos bem no meio do Boneyard.}
+{18317}{}{O Boneyard dos Anjos é o que sobrou da velha cidade de Los Angeles. Estamos bem no meio do Boneyard.}
+{22611}{}{Torre de Agua}
+{22701}{}{Eles controlam toda a água do Hub. Tomaram o controle da Torre de Água, e agora as pessoas têm que pagar a eles para conseguir água.}
+{22712}{}{A Cidade Velha fica na parte nordeste da cidade. Só vadios e mutunas ficam por lá. Ouvi dizer que há um tal de 'Círculo dos Ladrões' em algum lugar por ali.}
+{23811}{}{Torre de Agua}
+{23901}{}{Eles controlam toda a água do Hub. Tomaram o controle da Torre de Água, e agora as pessoas têm que pagar a eles para conseguir água.}
+{23912}{}{A Cidade Velha fica na parte nordeste da cidade. Só vadios e mutunas ficam por lá. Ouvi dizer que há um tal de 'Círculo dos Ladrões' em algum lugar por ali.}
+{24411}{}{Torre de Agua}
+{24501}{}{Eles controlam toda a água do Hub. Tomaram o controle da Torre de Água, e agora as pessoas têm que pagar a eles para conseguir água.}
+{24512}{}{A Cidade Velha fica na parte nordeste da cidade. Só vadios e mutunas ficam por lá. Ouvi dizer que há um tal de 'Círculo dos Ladrões' em algum lugar por ali.}
+{25011}{}{Torre de Agua}
+{25101}{}{Eles controlam toda a água do Hub. Tomaram o controle da Torre de Água, e agora as pessoas têm que pagar a eles para conseguir água.}
+{25112}{}{A Cidade Velha fica na parte nordeste da cidade. Só vadios e mutunas ficam por lá. Ouvi dizer que há um tal de 'Círculo dos Ladrões' em algum lugar por ali.}
+{25611}{}{Torre de Agua}
+{25701}{}{Eles controlam toda a água do Hub. Tomaram o controle da Torre de Água, e agora as pessoas têm que pagar a eles para conseguir água.}
+{25712}{}{A Cidade Velha fica na parte nordeste da cidade. Só vadios e mutunas ficam por lá. Ouvi dizer que há um tal de 'Círculo dos Ladrões' em algum lugar por ali.}

@@ -1,0 +1,2 @@
+{200}{}{Você ganha}
+{201}{}{pontos de experiência por enganar os guardas e passar.}

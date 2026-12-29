@@ -1,0 +1,5 @@
+{100}{}{Este é um caça-níqueis mal consertado. Custa 10 tampinhas para jogar.}
+{101}{}{Você põe 10 tampinhas no caça-níqueis e puxa a alavanca.}
+{103}{}{Saíram três granadas. Excelente!}
+{104}{}{tampinhas caem na bandeja e você as agarra.}
+{106}{}{Saíram três balas. Prêmio! 15 tampinhas caem na bandeja e você as agarra.}

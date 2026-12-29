@@ -5,11 +5,13 @@
 **Tradução de fã do *Fallout 1* para o português do Brasil**
 
 ![Versões 1.0, 1.1 e 1.2](https://img.shields.io/badge/vers%C3%B5es-1.0%20%7C%201.1%20%7C%201.2-f2c744?style=flat-square)
+![Fallout Fixt 0.81alpha](https://img.shields.io/badge/Fallout%20Fixt-0.81alpha-e07b39?style=flat-square)
 ![Diálogos: 621 arquivos](https://img.shields.io/badge/di%C3%A1logos-621%20arquivos-3fb950?style=flat-square)
 ![Licença CC BY-NC-SA 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC--SA%204.0-1f6feb?style=flat-square)
 
 [O que está traduzido](#-o-que-está-traduzido) •
 [Como instalar](#-como-instalar) •
+[Fallout Fixt](#-fallout-fixt) •
 [Problemas comuns](#-problemas-comuns) •
 [Como ajudar](#-como-ajudar)
 
@@ -57,6 +59,8 @@ Você precisa ter o *Fallout 1* em inglês instalado. Este projeto traz só os t
 | Versão 1.1 | [`fallout1-ptbr-para-v1.1.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-v1.1) |
 | Versão 1.2 | [`fallout1-ptbr-para-v1.2.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-v1.2) |
 
+Joga com o mod *Fallout Fixt*? O arquivo é outro: veja a seção [Fallout Fixt](#-fallout-fixt).
+
 2. **Faça uma cópia** da pasta `data` do seu jogo, por segurança.
 3. **Extraia** o ZIP dentro da pasta do *Fallout*, onde fica o `master.dat`, e aceite juntar e substituir.
 
@@ -80,6 +84,23 @@ Fallout/
 
 > [!NOTE]
 > O ZIP não mexe no seu `fallout.cfg`. O que está na pasta `BASE v1.0` do repositório é só um exemplo.
+
+## 🧰 Fallout Fixt
+
+O [*Fallout Fixt*](https://github.com/Sduibek/fixtsrc), de Sduibek, é um mod que corrige defeitos do jogo e restaura conteúdo cortado. Ele muda e cria muitos textos, por isso tem um pacote próprio, feito para a versão **0.81alpha**.
+
+A tradução aproveita o que é igual ao jogo original e acrescenta mais de 4 mil trechos traduzidos só para o Fixt.
+
+1. **Instale** o *Fallout Fixt* 0.81alpha em inglês.
+2. **Baixe** o [`fallout1-ptbr-para-fixt-0.81alpha.zip`](https://github.com/Julio-Rats/Fallout-1-PT-BR/releases/tag/ptbr-fixt-0.81alpha).
+3. **Faça uma cópia** da pasta `DATA` que fica dentro da pasta `Fallout Fixt`.
+4. **Extraia** o ZIP dentro da pasta `Fallout Fixt`, onde fica a pasta `DATA`, e aceite juntar e substituir.
+
+> [!IMPORTANT]
+> Não misture este ZIP com os das versões 1.0, 1.1 e 1.2.
+
+> [!NOTE]
+> A pasta `OPCIONAIS` do ZIP traz as outras versões de quatro arquivos que o instalador do Fixt deixa escolher. O `LEIA-ME-PTBR.txt` explica como usar.
 
 ## 🔧 Problemas comuns
 
@@ -150,6 +171,9 @@ Antes de editar um arquivo:
 │   └── fallout.cfg      exemplo de configuração
 ├── PATCH v1.1/          só os arquivos que mudam no patch 1.1
 ├── PATCH v1.2/          só os arquivos que mudam no patch 1.2
+├── FIXT/
+│   ├── DATA/            só os textos que o Fallout Fixt mudou ou criou
+│   └── DATA_ENGLISH/    original em inglês do Fallout Fixt
 ├── NOMES.md             nomes, termos e regras da tradução
 └── LICENSE
 ```
@@ -159,6 +183,8 @@ Antes de editar um arquivo:
 ## 📄 Licença e créditos
 
 A tradução está sob a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br): pode usar e adaptar, sem fins comerciais, dando crédito e mantendo a mesma licença.
+
+O *Fallout Fixt* é de [Sduibek](https://github.com/Sduibek/fixtsrc) e colaboradores.
 
 *Fallout*, seus textos originais e as imagens desta página pertencem aos seus donos e não fazem parte dessa licença. Este é um projeto de fã, sem vínculo com a Bethesda ou a Interplay.
 

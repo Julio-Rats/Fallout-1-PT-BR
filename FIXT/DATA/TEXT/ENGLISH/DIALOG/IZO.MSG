@@ -1,0 +1,5 @@
+{101}{}{Izo não diz nada. Ele observa você com atenção, com um olhar que incomoda.}
+{102}{}{(Izo lhe dá o seu dinheiro)}
+{103}{}{(Izo aponta para a porta, passa o dedo pela garganta e balança a cabeça.)}
+{104}{}{Obrigado(a).}
+{105}{}{Dãã...}

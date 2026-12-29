@@ -1,0 +1,13 @@
+{212}{}{Abrange várias perícias de alta tecnologia, como computação, biologia, física e geologia.}
+{503}{}{Você não consegue curar nada.}
+{505}{}{Você ganha %d XP por aprimorar suas perícias.}
+{520}{}{Você cura: %s.}
+{521}{}{Você cura: %s.}
+{525}{}{Você não curou: %s.}
+{526}{}{Você não curou: %s.}
+{591}{}{Você precisa descansar.}
+{592}{}{O esforço poderia matar você. Descanse primeiro.}
+{550}{}{A fechadura resiste triunfante à sua tentativa de abri-la.}
+{551}{}{Você não acha nenhuma armadilha. Talvez o objeto nem tenha uma.}
+{552}{}{Você mexe e estuda por um tempo, mas não descobre nada de útil.}
+{553}{}{Isto não tem conserto, ou já funciona normalmente.}

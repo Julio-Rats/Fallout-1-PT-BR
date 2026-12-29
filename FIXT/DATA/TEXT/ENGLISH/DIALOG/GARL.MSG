@@ -1,0 +1,15 @@
+{100}{}{Imponente, à sua frente, está Garl, líder dos Khans.}
+{168}{}{Muito bem. Vamos resolver isso sem armas, mas pode ficar com a armadura que estiver usando. Se me nocautear, deixo você levar a mulher e ir embora. Se eu nocautear você, vai embora sem ela.}
+{169}{}{Parece bom, vamos lá.}
+{172}{}{Hmm, você luta melhor do que eu esperava. Não levava uma boa surra desde que meu pai me jogava pelos cantos da sala. Você merece a mulher de Shady Sands. Leve-a e vá embora. Não volte aqui.}
+{177}{}{Não gostamos desse tipo de gente. Não podemos permitir isso aqui. Matem ele.}
+{181}{}{Os Khans só aceitam os filhos da mãe mais cruéis e durões que existem. É preciso ser sanguinário, violento, extremo. Acho que você não aguenta. Aguenta?}
+{184}{}{Então é melhor ir embora. Não volte.}
+{188}{}{Você provou o que eu disse. Só os Khans têm a vontade de sobreviver! Você não tem. Matem ele.}
+{189}{}{Você provou o que eu disse. Só os Khans têm a vontade de sobreviver! Você não tem. Matem ela.}
+{191}{}{Ha! Gosto do seu estilo. Um pouco descuidado, mas funciona. Você tem a amizade dos Khans. Agora saia da minha vista.}
+{201}{}{Então vá buscar mais bebida e mulheres para a nossa festa.}
+{204}{}{Você não é dos Khans, não merece honra nenhuma.}
+{206}{}{Não gostamos desse tipo de gente. Não podemos permitir isso aqui. Matem ela.}
+{208}{}{Tá, você venceu. Leve a garota e dê o fora daqui.}
+{1102}{}{Fica a sudoeste. Às vezes vamos lá relaxar depois de um dia duro de pilhagem.}

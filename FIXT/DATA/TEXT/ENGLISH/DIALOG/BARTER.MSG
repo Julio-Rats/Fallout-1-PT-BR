@@ -1,0 +1,8 @@
+{100}{}{Você vê: o comerciante de Shady Sands.}
+{101}{}{Olá, viajante! Eu troco e vendo mercadorias para a boa gente de Shady Sands. Quer ver o que tenho?}
+{104}{}{Faz algum tempo que somos atormentados por Radscorpions. Todos os que foram enviados para destruir esses monstros não voltaram. Eu lhe darei armas e armaduras se você seguir um guia até o covil deles e matar todos.}
+{108}{}{Excelente. Então fale com o Seth; ele vai guiar você até o covil. Aqui estão os itens que prometi. Eles serão úteis lá.}
+{109}{}{Por favor, ajude-nos o quanto antes. O tempo é curto.}
+{111}{}{Obrigado por destruir os Radscorpions, viajante.}
+{112}{}{Você vê um mercador.}
+{113}{}{Só vou falar com você se guardar essa arma.}

@@ -1,0 +1,30 @@
+{101}{}{Você vê: Tycho, o Ranger do Deserto.}
+{120}{}{Aqui há dois tipos de escória. Um deles são os Skulz, uma gangue que fica nos fundos da Crash House da Marcelles. São só uns fedelhos de segunda. Mas os outros obedecem a uma aberração gorda cujo nome você já deve adivinhar. Ele administra o cassino. Esses caras são organizados e perigosos.}
+{142}{}{Espero que o meu pequeno curso tenha ajudado um pouco.}
+{144}{}{Andam dizendo que você teve uns contatos com o Gizmo. Se eu fosse você, tomaria cuidado com aquele barril de banha.}
+{147}{}{É justo. Mas cuide das costas. O Gizmo não é conhecido pela consideração com os empregados.}
+{165}{}{Um treinamento de Ranger muito bom: sou hábil com pistolas pequenas e rifles. Também sei usar uma lança, claro, em caso de aperto.}
+{168}{}{Bom, já era hora. Vá na frente, senhor, e vamos fazer uma limpeza nas ruas. Se me permite, eu recomendaria derrubar o Gizmo.}
+{169}{}{Bom, já era hora. Vá na frente, senhora, e vamos fazer uma limpeza nas ruas. Se me permite, eu recomendaria derrubar o Gizmo.}
+{173}{}{Você ganha 300 pontos de experiência por recrutar Tycho, o Ranger do Deserto.}
+{174}{}{nóis é amigo?}
+{175}{}{Você vai cair.}
+{176}{}{Hora do troco.}
+{177}{}{Os cidadãos de Junktown serão vingados!}
+{178}{}{Você acha que está acima da lei?}
+{179}{}{Não gosto de escória como você}
+{180}{}{Todo ato tem consequências.}
+{1123}{}{O Boneyard de L.A.? Dizem que é um lugar de gangues e de vida dura, perto do litoral.}
+{1126}{}{O Hub é uma comunidade mercantil gigante, a uma curta distância ao sul de Junktown.}
+{1138}{}{Sei que os militares tinham várias bases secretas espalhadas por aí. Só não sei onde.}
+{1139}{}{Sei que os militares tinham várias bases secretas espalhadas por aí. Só não sei onde.}
+{1142}{}{Com certeza há umas coisas estranhas por aí. Já vi escorpiões mutantes e vacas de duas cabeças, e ouvi dizer que Necrópolis é o lar de ghouls, que parecem humanos, mas são bem diferentes.}
+{1999}{}{Agora eu me sinto mais forte!}
+{2000}{}{Vamos discutir as nossas táticas de combate.}
+{2010}{}{Saque a sua melhor arma.}
+{2011}{}{Troque de armadura.}
+{2012}{}{Prefira combate à distância.}
+{2013}{}{Prefira combate de perto.}
+{2014}{}{Escolha a distância por conta própria.}
+{2015}{}{Por enquanto é só.}
+{2100}{}{Tá bom.}

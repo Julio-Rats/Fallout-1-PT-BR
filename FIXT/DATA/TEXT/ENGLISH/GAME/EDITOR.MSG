@@ -1,0 +1,24 @@
+{111}{}{foi morto(a)}
+{114}{}{Experiência:}
+{121}{}{Pontos livres que podem ser somados às suas estatísticas primárias.}
+{123}{}{Os pontos de experiência necessários para passar ao próximo nível.}
+{127}{}{Benefícios dão habilidades extras. A cada três níveis de experiência, você pode escolher um. Com o traço Hábil, só a cada quatro níveis.}
+{129}{}{Esta aba registra os tipos e as quantidades de criaturas que você e seu grupo massacraram. Que divertido!}
+{145}{}{Perícias Principais são as da sua especialidade. Cada uma ganha +20% e aumenta 2x mais rápido (1 ponto sobe 2%). Você deve escolher três.}
+{147}{}{Traços opcionais descrevem seu/sua personagem com mais detalhes. Todos têm efeitos positivos e negativos. Você pode escolher até 2 durante a criação.}
+{313}{}{Irradiado}
+{400}{}{Você sofreu envenenamento. O veneno causará dano ao longo do tempo, até ser curado ou sair do seu organismo. A Resistência ajuda a resistir ao veneno.}
+{401}{}{Você está sofrendo de um grave envenenamento por radiação. Quanto maior o dano por radiação, mais mortal o efeito. Acima de 1000, a morte é quase certa.}
+{402}{}{Isto significa que você sofreu um ferimento grave em um ou nos dois olhos. Isto afeta sua Percepção.}
+{403}{}{Seu braço direito está gravemente ferido e não funciona bem. Com um braço incapacitado, você não pode usar armas de duas mãos. Com os dois incapacitados, não pode atacar com armas.}
+{404}{}{Seu braço esquerdo está gravemente ferido e não funciona bem. Com um braço incapacitado, você não pode usar armas de duas mãos. Com os dois incapacitados, não pode atacar com armas.}
+{405}{}{Sua perna direita está incapacitada. Isso afeta sua velocidade em combate, e você não pode correr.}
+{406}{}{Sua perna esquerda está incapacitada. Isso afeta sua velocidade em combate, e você não pode correr.}
+{1100}{}{Este número representa sua reputação geral. Quanto mais alto, mais atenção e respeito você tem das pessoas comuns. Se for negativo, alguns odeiam você por suas más ações.}
+{1101}{}{Você matou muitas pessoas inocentes. Em geral, não é bom ter fama por isso. Mas quem vive fora da lei gostará um pouco mais de você.}
+{1102}{}{Você matou muitos malfeitores do deserto, o que mostrou que você defende o povo. Sua guerra contra o caos e a vilania é bem conhecida.}
+{1104}{}{Você adora Nuka-Cola, o refrigerante preferido do mundo pós-nuclear. Dugan ficaria feliz.}
+{1105}{}{Você tem vício em Buffout. Precisa tomar esta linda pílula verde regularmente, ou sofrerá os efeitos da abstinência.}
+{1106}{}{Você tem vício em Mentats. Precisa mastigá-los regularmente, ou sofrerá as consequências da abstinência.}
+{1107}{}{Você tem vício em uma droga cruel. Se não tomar Psycho regularmente, você sofrerá. Se tomar, os outros sofrerão.}
+{1108}{}{Seu corpo se viciou em RadAway. Isso não ameaça sua vida diretamente, mas você precisa tomá-lo regularmente, ou sofrerá mais com os efeitos perigosos da radiação.}

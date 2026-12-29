@@ -1,0 +1,2 @@
+{101}{}{Você tropeçou num fio de laser e ativou algum tipo de mecanismo de defesa. Você sofre 1 ponto de dano.}
+{104}{}{Você tropeçou num fio de laser e ativou algum tipo de mecanismo de defesa.}

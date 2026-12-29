@@ -1,0 +1,3 @@
+{101}{}{A Power Armor está danificada. Você não pode usá-la até que seja consertada.}
+{107}{}{Você ganha}
+{108}{}{pontos de experiência por consertar a Power Armor.}

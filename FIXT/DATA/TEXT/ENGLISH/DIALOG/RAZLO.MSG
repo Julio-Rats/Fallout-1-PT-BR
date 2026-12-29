@@ -1,0 +1,10 @@
+{124}{}{Hmmm. Acho que já vi brahmins com mais neurônios do que você. Bom, vamos ver se você se feriu.}
+{150}{}{É, bem como eu pensava. Vou buscar a cura.}
+{177}{}{Ai, isso parece mesmo meio dolorido. São 25 tampinhas.}
+{178}{}{Tá, aqui está.}
+{180}{}{Oh, Grande Brahmin! Isso é muito, muito sério. Vai custar 50 tampinhas.}
+{181}{}{Tá, aqui está.}
+{183}{}{Como você ainda consegue andar?! Isso parece extremamente sério. Vamos precisar de umas orações especiais para este caso e de muita sorte. Sem falar em 100 tampinhas.}
+{184}{}{Tá, aqui está.}
+{300}{}{Você ganha 250 pontos de experiência por ajudar a fazer um antídoto para o veneno de Radscorpion.}
+{1102}{}{Fica de 4 a 6 dias a sudoeste. De vez em quando há bons negócios, mas quase sempre tentam nos passar a perna.}

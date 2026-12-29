@@ -1,0 +1,16 @@
+{111}{}{Sou um Scav... um catador. O meu trabalho é vasculhar todo o Boneyard de L.A. atrás de itens e informações úteis. É um trabalho perigoso.}
+{121}{}{Só trabalhamos à noite, e somos bons no que fazemos. Mas admito que nem sempre todo mundo volta. Na semana passada, mandei um cara para o norte procurar umas peças para o Miles, e não tivemos mais notícias dele. A última transmissão que recebi dele dizia que tinha achado as peças e estava voltando.}
+{132}{}{Os Gun Runners se mudaram para uma grande fábrica lá no nordeste não faz muito tempo. Não posso contar muito, porque eles têm um fosso cheio de lodo radioativo, e você tem que passar pelos Deathclaws para chegar lá.}
+{140}{}{O Miles disse que eu devia falar com você sobre as peças para as fazendas hidropônicas dele. Sabe alguma coisa sobre isso?}
+{141}{}{Ah, sim. Na verdade, sei. Na semana passada, mandei um cara para o norte procurar as peças para o Miles, mas não tivemos mais notícias dele. A última transmissão que recebi dele dizia que tinha achado as peças e estava voltando. Ainda não tive tempo de ir ver pessoalmente, e não quero perder mais ninguém para seja lá o que fez ele sumir.}
+{142}{}{Que azar, sinto muito. Obrigado(a) pela informação. Tchau.}
+{143}{}{Se eu conseguir alguma informação sobre o seu amigo, tem alguma recompensa?}
+{144}{}{Ótimo, obrigado(a). Vou procurar as peças naquela área. Aviso se encontrar o seu amigo desaparecido.}
+{145}{}{Quando quiser. Até mais.}
+{146}{}{Faria isso? Seria ótimo. Como eu disse, as coisas andam corridas por aqui, e não podemos perder mais gente.}
+{147}{}{(Ele ri.) Não, na verdade não. Se eu tivesse tampinhas para isso, já teria contratado alguém para procurar por ele. (Ele pensa por um momento.) Mas gosto da sua atitude. Vamos fazer assim: se conseguir encontrá-lo, vejo o que posso fazer por você.}
+{148}{}{A boa notícia: achei o seu amigo. A má: ele está bem morto.}
+{149}{}{Sinto muito em dizer isso, mas parece que o seu amigo foi morto pelos Deathclaws no armazém.}
+{150}{}{Droga! *suspiro* Eu já imaginava. Obrigado.}
+{151}{}{Ah, é mesmo. Aqui está a sua recompensa. (Ele lhe entrega o que parece ser uma motosserra em miniatura.) Havia uma gangue aqui que usava isso. Fique à vontade para matar uns daqueles Deathclaws desgraçados com ela. Até mais.}
+{152}{}{Tome, pegue isto pelo trabalho, é o mínimo que posso fazer. (Ele lhe entrega 200 tampinhas.)}

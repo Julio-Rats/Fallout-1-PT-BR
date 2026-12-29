@@ -1,0 +1,14 @@
+{106}{}{Cê recebe 400 em grana do Hub. Cê pode dizer que não é muito, mas a gente sai com frequência e cê não vai perder a vida tão fácil. E esse é o pagamento de cada trecho; não que você tenha que fazer os dois, mas, se fizer, recebe 800 no total.}
+{120}{}{Volte se acabar precisando do que fazer. Partimos nos dias 8, 18 e 28. Tchau.}
+{122}{}{Volte quando estiver melhor.}
+{123}{}{Cara, cê não parece nada bem. Devia pôr alguma coisa no estômago, só fique longe do Bob.}
+{129}{}{[Render-se]}
+{130}{}{[Atacar]}
+{132}{}{Tá, mas isso não torna a coisa certa. Mesmo assim, cê vai ter que sair daqui.}
+{145}{}{Então tá bom! O pagamento é de 400 em grana do Hub. Qual rota você prefere?}
+{164}{}{Tome cuidado lá fora, o Boneyard de L.A. não é dos lugares mais seguros...}
+{166}{}{Tem mesmo gente ruim para aqueles lados. Eu tomaria cuidado com quem você lida por lá.}
+{168}{}{Ah, e passe no Killian e mande um 'oi' por mim. Cara, os bons tempos que a gente passou naquelas caravanas...}
+{182}{}{Entendi... cê tinha usado drogas. Bom, leve essa vida, se é o que quer.}
+{191}{}{Pegou todo o seu equipamento? A gente parte hoje.}
+{300}{}{Então você se alistou; que bom. Só pra você saber, a gente parte mais ou menos a cada dez dias. Ou seja, nos dias 8, 18 e 28 de cada mês. No momento, vamos à Irmandade e a Junktown. Há boatos de uma invasão de mutantes no Boneyard de L.A., então não vamos mais lá.}

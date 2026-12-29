@@ -1,0 +1,3 @@
+{119}{}{Tudo bem, você me pegou. Vim oferecer um acordo.}
+{500}{}{Você ganha 1000 pontos de experiência por destruir o líder dos Filhos da Catedral.}
+{1016}{}{Filhos}

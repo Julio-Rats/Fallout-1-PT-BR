@@ -1,0 +1,5 @@
+{106}{}{Não estou disposto a mandar as nossas tropas para áreas possivelmente radioativas, a não ser que eu tenha provas absolutas de que esse "exército" existe.}
+{149}{}{Então, pelas ações que estão tomando, é possível que um dia eles venham até aqui?}
+{158}{}{Se eles são liderados por um grupo da Catedral do Boneyard, é provável que também tenham um pequeno exército lá.}
+{166}{}{Você ganha}
+{167}{}{pontos de experiência por convencer a Irmandade do Aço a ajudar você a acabar com a base militar Mariposa.}

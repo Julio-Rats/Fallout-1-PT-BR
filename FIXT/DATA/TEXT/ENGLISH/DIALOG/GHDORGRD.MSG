@@ -1,0 +1,4 @@
+{102}{}{Tá. Também foi um prazer conhecer você.}
+{113}{}{Hmm, tá bom.}
+{115}{}{Bom, acho que não faz mal. Pode ir, vou destrancar a porta para você.}
+{119}{}{Eu avisei. Prepare-se para morrer.}

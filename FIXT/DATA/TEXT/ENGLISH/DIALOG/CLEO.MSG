@@ -1,0 +1,5 @@
+{128}{}{É a assistente do chefe. Gente boa.}
+{159}{}{Um grande líder. Ele faz tudo o que pode para ferrar as pessoas certas e manter o Hub unido... por uma pequena taxa, claro.}
+{167}{}{É um trabalho e também uma aventura. Ajudar os pobres, arriscar a vida, conhecer sujeitos novos e interessantes. Somos nós, os mocinhos!}
+{175}{}{Uma vez tive um amigo que trabalhava para ele. Quando o serviço deu errado, ele correu de volta ao Decker para pedir reforços. Decker chamou ele de idiota e mandou fazer uma lobotomia nele, para servir de exemplo. A gente não gosta muito do Decker por aqui.}
+{190}{}{Não é um lugar ruim, se você gosta de areia. É seco e selvagem demais para o meu gosto. Pelo menos no Hub você não precisa se preocupar com Radscorpions vagando por aí. Já temos os nossos próprios predadores, eu acho.}

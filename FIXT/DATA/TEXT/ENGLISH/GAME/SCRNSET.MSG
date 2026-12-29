@@ -1,0 +1,79 @@
+{1}{}{CONFIG. DE TELA}
+{3}{}{Opções}
+{50}{}{Config. de Tela}
+{51}{}{Outra}
+{52}{}{Largura}
+{53}{}{Altura}
+{54}{}{Pronto}
+{55}{}{Voltar}
+{56}{}{É preciso reiniciar o Fallout para aplicar.}
+{57}{}{Quer reiniciar o Fallout agora?}
+{58}{}{Sim}
+{59}{}{Não}
+{100}{}{Hi-Res}
+{101}{}{RESOLUÇÃO}
+{102}{}{Cores}
+{103}{}{8 Bits}
+{104}{}{16 Bits}
+{105}{}{32 Bits}
+{106}{}{Mudar Arte Lateral}
+{107}{}{Inverter Lista}
+{108}{}{Em Janela}
+{109}{}{Tecla de Rolagem}
+{110}{}{Escala X2}
+{111}{}{Taxa de Atualiz.}
+{130}{}{Tecla Janela}
+{131}{}{Escolher}
+{132}{}{Nome}
+{140}{}{Modo Gráfico:}
+{141}{}{Básico}
+{142}{}{Sfall Modo DirectX 9:}
+{144}{}{DirectDraw 7}
+{147}{}{Direct3D 9}
+{148}{}{Vértices por Hardware:}
+{149}{}{Versão de Shader 2.0:}
+{150}{}{Escala do Painel}
+{152}{}{Ajustar}
+{153}{}{Encher}
+{154}{}{Filmes}
+{155}{}{Abertura}
+{156}{}{Ajuda}
+{158}{}{Finais}
+{200}{}{Sfall}
+{201}{}{ESCALAR P/: RES.}
+{202}{}{MODO DX-9}
+{204}{}{Tela Cheia}
+{206}{}{Blit na GPU}
+{207}{}{Esta opção não tem efeito no Modo Gráfico Básico.}
+{250}{}{Sem Limite de Rolagem}
+{253}{}{Alcance das Rotas}
+{255}{}{Máx}
+{256}{}{Ativar Névoa de Guerra}
+{257}{}{Visib. da Névoa}
+{300}{}{APERTE UMA TECLA ou ESC para cancelar.}
+{500}{}{Opções do Patch Hi-Res.}
+{501}{}{Define a Resolução, o modo de cores e a Taxa de Atualização do Modo Tela Cheia.}
+{502}{}{Define as cores da Tela Cheia.}
+{503}{}{Define a Taxa de Atualização da Tela Cheia. Use '0' para o padrão do driver.}
+{504}{}{Ajuste a Largura da Tela Cheia clicando na caixa do número.}
+{505}{}{Ajuste a Altura da Tela Cheia clicando na caixa do número.}
+{506}{}{Ativa ou desativa o Modo Janela.}
+{507}{}{No Modo Janela, esta é a tecla que você segura para rolar os mapas do Jogo e do Mundo com o mouse.}
+{508}{}{Aperte o botão vermelho para escolher outra tecla. Ou clique na caixa do número para editar o código da tecla do Windows.}
+{509}{}{O nome da tecla escolhida.}
+{510}{}{Ativa a escala X2. Também sobe a resolução mínima para 1280x960. O Modo Janela exige mais espaço para a moldura.}
+{511}{}{Ativa ou desativa a Névoa de Guerra. Para melhor resultado, ative antes de entrar em um mapa pela primeira vez.}
+{512}{}{Ajusta a luz e a visibilidade do 'examinar' do mouse em pisos, paredes e cenário sob a névoa.}
+{513}{}{Pisos, paredes e cenário ficam sempre visíveis, e o "examinar" do mouse funciona normalmente.}
+{514}{}{Pisos, paredes e cenário ficam escuros e não respondem ao "examinar" do mouse até serem descobertos.}
+{515}{}{Se ativada, a tela pode rolar sem limite para longe da personagem. Funciona bem com a Névoa de Guerra ativa.}
+{516}{}{Aumenta os nós de busca para ampliar a distância das rotas. 20 níveis, de 2000 em 2000 nós.}
+{517}{}{2000 nós de busca (valor original). Nota: cada nível exige mais 156.25 KB de memória.}
+{518}{}{40 000 nós de busca. Nota: exige 3200000 bytes (3125 KB) de memória.}
+{519}{}{Ajusta como certas telas são exibidas.}
+{520}{}{Tamanho original.}
+{521}{}{Esticada até o tamanho da tela, mantendo a proporção original.}
+{522}{}{Esticada para encher a tela. Nota: sobra um espaço embaixo se as legendas estiverem ativas.}
+{523}{}{Clique abaixo para alternar as opções da Barra Lateral do jogo.}
+{524}{}{Aplica as mudanças e sai.}
+{525}{}{Sai sem salvar.}

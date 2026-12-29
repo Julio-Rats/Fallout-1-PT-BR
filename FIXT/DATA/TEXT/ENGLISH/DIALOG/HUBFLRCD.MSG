@@ -1,0 +1,5 @@
+{104}{}{Quer uma flor, moça?}
+{112}{}{*fung fung* Cheira gostoso!}
+{113}{}{*fung fung* Cheira eca!}
+{139}{}{Nós somos os Filhos da Catedral. A própria Chama Sagrada mandou a gente dar comida a quem tem fome e curar os doentes. A gente vai espalhar a paz e a unidade por toda parte... e tudo vai ficar tããão bom! Aqui, tome uma flor!}
+{147}{}{É o fogo que purificou o mundo e, se a gente obedecer, ele nunca mais vai fazer isso! Ele quer que a gente seja inteligente, pacífico, unido e tal! Então, quer uma flor?}

@@ -1,0 +1,14 @@
+{113}{}{Tentamos lembrar às pessoas por que a Grande Guerra aconteceu. E ajudar a garantir que nunca mais aconteça.}
+{143}{}{Guerra contra quem?}
+{164}{}{Tudo bem. Acho que está na hora de eu ir.}
+{182}{}{Com certeza você se entediaria com a história completa dos Seguidores. Há vários livros aqui com essa informação.}
+{196}{}{Depois que os meus pais foram mortos por saqueadores, *suspiro* era hora de a matança acabar. O nosso objetivo é fazer desta terra o que ela era antes da guerra.}
+{201}{}{Nunca descobrimos, embora tenhamos ouvido falar de um grupo que vive no norte, numa velha cidade em ruínas. Deixamos isso para trás.}
+{213}{}{*suspiro* Você simplesmente ainda não consegue entender as diferenças. Tá. Então por que não pensa um pouco e depois volta para conversar?}
+{217}{}{Morávamos nos arredores do Grande Glow. A doença começou a se espalhar, então reunimos todas as pessoas e viemos para o norte. *suspiro* Foi quando os meus pais foram mortos.}
+{223}{}{Bom, dizem que havia algo tão importante lá que a área foi saturada de bombas para garantir que tudo fosse destruído.}
+{236}{}{Ah, ele existe, sim, só não é um deus. É um mutante que quer transformar todo mundo em Nightkin, para o bem deles.}
+{251}{}{Não, mas conheço alguém que sabe. Vá à Catedral e encontre uma mulher chamada Laura. Diga a frase 'Cavaleiro Vermelho'. Vamos criar uma distração, se pudermos.}
+{258}{}{*risinho* Você não manda em nós. Vamos atacar, com ou sem a sua bênção!}
+{307}{}{Você já deve ter visto os hospitais deles por aí. Eles pregam a paz, mas há algo muito errado com eles. Precisamos descobrir o quê.}
+{1108}{}{Você já deve ter visto os hospitais deles por aí. Eles pregam a paz, mas há algo muito errado com eles. Precisamos descobrir o quê.}

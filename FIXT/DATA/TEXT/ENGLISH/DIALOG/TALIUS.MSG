@@ -1,0 +1,4 @@
+{100}{}{Você vê: Talius, um membro dos Seguidores.}
+{194}{}{Duvido que tivesse ouvido, vindo do mundo exterior. Agora preciso repousar. Por favor, tome cuidado lá fora com aquelas criaturas que só querem destruir.}
+{203}{}{Tudo o que sei dos Filhos é que estão mancomunados com os Nightkin, um tipo asqueroso de Supermutante.}
+{228}{}{Por favor, faça justiça contra o infame que procura minar a confiança dos Seguidores.}

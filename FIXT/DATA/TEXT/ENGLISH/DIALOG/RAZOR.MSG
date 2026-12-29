@@ -1,0 +1,28 @@
+{107}{}{Qual é a história daquela área cercada ao sul?}
+{109}{}{Prazer em conhecer você, mas preciso ir. Tchau.}
+{124}{}{Defender-se de quem?}
+{128}{}{Defender-se de quem?}
+{132}{}{Qual é a história daquela área cercada ao sul?}
+{138}{}{O filho do Zimmerman? Por que iriam querer matá-lo?}
+{141}{}{Onde ficam os Gun Runners?}
+{142}{}{Tá. Adeus.}
+{143}{}{O Josh morava aqui comigo... é... Eu... quer dizer, com a gente. Ele sabia a verdade por trás do que estava acontecendo. Os Reguladores disseram que, se ele tentasse falar com o pai ou voltar a Adytum, eles o matariam.}
+{146}{}{Numa noite, já bem tarde, ele tentou entrar escondido na cidade para contar ao pai o que acontecia de verdade. Eu estava monitorando as transmissões de rádio dos Reguladores na noite em que... eles... ele foi... pego. (Ela baixa os olhos e balança a cabeça devagar.) Tome, está tudo neste holodisco.}
+{154}{}{Obrigada. Isto pode mesmo nos ajudar. Boa sorte. (Ela entrega a você o holodisco.)}
+{170}{}{(Ela começa a ficar nervosa.) O quê? Ele...}
+{179}{}{O Josh morava aqui comigo... é... Eu... quer dizer, com a gente. Ele sabia a verdade por trás do que estava acontecendo. Os Reguladores disseram que, se ele tentasse falar com o pai ou voltar a Adytum, eles o matariam. Riram dele... tinham tanta certeza de que ele não conseguiria chegar ao pai...}
+{183}{}{Ahn... Quê?}
+{192}{}{Ahn... O quê?}
+{197}{}{Obrigada por toda a sua ajuda. Vamos invadir Adytum, e alguém como você do nosso lado seria muito útil.}
+{200}{}{Ahn... Quê?}
+{205}{}{Sem os Gun Runners, nunca teremos a chance de nos armar. Suma daqui! A sua presença não é mais bem-vinda.}
+{208}{}{Vou falar com o Zimmerman e entregar a ele este holodisco. Vai ficar tudo bem.}
+{210}{}{Ahn... Quê?}
+{213}{}{Ninguém te quer aqui.}
+{233}{}{Na verdade, acho que não posso.}
+{234}{}{Nós iríamos com você, mas, sem armas, os Reguladores matariam todos nós. Talvez haja outro jeito. (Ela pensa por um momento.) Se você conseguisse que os Gun Runners nos fornecessem armas, vários de nós poderiam ir com você.}
+{236}{}{Vou tentar acabar com os Reguladores por minha conta de novo.}
+{237}{}{Olá de novo, ouvi dizer que você andou brincando com os Reguladores. Eu queria agradecer por se livrar deles. Agora o meu povo vai poder viver em liberdade com o povo de Adytum. Fale com a Beca (Jade), ela tem uma coisa para contar a você.}
+{238}{}{Vou cuidar dos Reguladores por minha conta.}
+{239}{}{Vai? Bom, se precisar de ajuda ou quando tiver conseguido, volte e fale comigo.}
+{240}{}{Seu canalha!}

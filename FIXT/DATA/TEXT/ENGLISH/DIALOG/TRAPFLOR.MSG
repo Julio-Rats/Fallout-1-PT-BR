@@ -1,0 +1,12 @@
+{100}{}{detecta uma armadilha.}
+{101}{}{Você detecta uma armadilha aqui.}
+{104}{}{Você ganha}
+{105}{}{pontos de experiência por usar a perícia Armadilhas com sucesso.}
+{106}{}{desarma a armadilha.}
+{108}{}{ativa uma armadilha!}
+{109}{}{Você ativa uma armadilha!}
+{110}{}{Você detecta uma armadilha aqui, mas não consegue desarmá-la.}
+{111}{}{Você não consegue desarmá-la.}
+{112}{}{não consegue desarmá-la.}
+{113}{}{ativa a armadilha!}
+{114}{}{Você ativa a armadilha!}

@@ -1,0 +1,7 @@
+{109}{}{É, ser Cavaleiro seria ótimo, eles têm muita ação e podem construir todas as coisas. Ainda não decidi, mas também estou pendendo para Cavaleiro. Estou entediando você? Algumas pessoas dizem que falo demais, mas acho que elas não entendem. É que tenho muito a dizer.}
+{112}{}{É, os Escribas têm uma função tão criativa. Seria ótimo inventar armas novas, modificar as antigas e registrar cada detalhe de cada item da Irmandade. Estou entediando você? Algumas pessoas dizem que falo demais, mas acho que elas não entendem. É que tenho muito a dizer.}
+{113}{}{É, eu também ainda estou tentando decidir. É tão difícil, os dois são muito empolgantes. Aliás, se quiser a cama de cima, é só me avisar, eu não ligo.}
+{115}{}{Você está bem? Talvez precise ver o médico, ou talvez só precise dormir um pouco. Bom, é melhor eu voltar aos estudos. Tchau.}
+{117}{}{É, foi o que pensei. Bom, fico feliz de dividir o quarto com você. O último vivia de tampões nos ouvidos, não sei por quê. Enfim, fique à vontade para deixar o que quiser aqui, eu não ocupo muito espaço. Quer a cama de cima? Eu troco se você quiser... você não ronca, né? Ah, não importa. Até mais.}
+{119}{}{O Thomas diz que falo demais.}
+{132}{}{O seu quarto é o primeiro à esquerda de quem entra.}

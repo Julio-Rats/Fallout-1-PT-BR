@@ -1,0 +1,2 @@
+{138}{}{Aplicativo atual: Sensores '76. Configuração atual: [completo/mínimo]. Alterar para: completo ou mínimo.}
+{197}{}{O computador não está fisicamente danificado, mas parece ter dados corrompidos.}

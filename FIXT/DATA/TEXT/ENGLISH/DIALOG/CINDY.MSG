@@ -1,0 +1,3 @@
+{118}{}{Algumas pessoas contaram que a água delas tinha sido roubada. Não receberam mais água, mas alguns amigos dividiram a deles. Depois disso, todos ficaram muito paranoicos e começaram a vigiar a própria água. Uns dias depois, alguém apagou o guarda na área de rações e roubou rações de água dos armários de suprimentos.}
+{120}{}{Talvez você possa deter quem está fazendo isso.}
+{127}{}{Não se preocupe, farei o meu melhor. Vocês vão ficar bem.}

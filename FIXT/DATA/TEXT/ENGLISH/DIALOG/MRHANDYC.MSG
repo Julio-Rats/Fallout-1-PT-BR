@@ -1,0 +1,37 @@
+{100}{}{Este robô não funciona. A camada de poeira sobre ele sugere que não é ativado há um bom tempo.}
+{101}{}{O robô agora está ligado, mas ainda não funciona direito.}
+{102}{}{O hardware não parece ser o problema; deve ser o software.}
+{116}{}{Heh, tá. Termine a sua tarefa.}
+{117}{}{Você ganha 1000 pontos de experiência por fazer uma pequena faxina.}
+{118}{}{Isso não faz nada de interessante.}
+{119}{}{Este robô Mr. Handy está em estado razoável, mas parece funcionar perfeitamente.}
+{120}{}{Você faz uma gambiarra no sistema de rádio do robô; agora deve dar para usar.}
+{121}{}{Você consegue trocar o rádio do robô.}
+{122}{}{Os sistemas de interface não respondem aos seus comandos.}
+{123}{}{O rádio do robô está quebrado.}
+{124}{}{Espere um momento. Que funções você pode realizar?}
+{125}{}{A Unidade #462 auxilia nas tarefas especificadas pelos arquivos de memória e pela programação.}
+{126}{}{Tá, tá, pule para a parte interessante.}
+{127}{}{Pode ser mais específico?}
+{128}{}{[Clique] A Unidade #462 pode realizar troca do núcleo de combustível de reatores nucleares, limpeza de materiais perigosos, descontaminação de radiação e procedimentos básicos de reparo mecânico.}
+{130}{}{[Bipe!] A Unidade #462 também conta com rotinas de automanutenção, mecanismos de autodefesa e um sistema operacional totalmente personalizável.}
+{131}{}{Mecanismos de autodefesa?}
+{133}{}{[Clique] A Unidade #462 está autorizada a usar força letal para se preservar, conforme permitido pela programação anterior.}
+{134}{}{Força letal?}
+{135}{}{(Um alto-falante estala e começa a tocar uma mensagem gravada com voz masculina. Parece uma propaganda.) "A RobCo tem compromisso com a sua segurança e o seu bem-estar. Todas as unidades Mister Handy da RobCo vêm equipadas com travas de segurança de última geração, para evitar qualquer incidente infeliz. Fique tranquilo: Mr. Handy é o melhor e mais seguro investimento que a sua família fará na vida." (O alto-falante se desliga.)}
+{136}{}{[Continuar]}
+{137}{}{[Clique] Processando... [Clique] Os dados dos arquivos de memória indicam que, até a data de fabricação da Unidade #462, de 4.628 eventos de autodefesa registrados e iniciados por Unidades semelhantes, apenas 930 resultaram na morte de civis desarmados.}
+{138}{}{Hã... Isso não parece muito bom.}
+{139}{}{Hmm. Eu bem que precisava de ajuda para fazer uma limpeza neste lugar, se é que me entende. Pode me ajudar?}
+{140}{}{O sistema de autodefesa pode ser reprogramado como sistema de combate?}
+{141}{}{Acho que moradores de Vault contam como civis, então vou fazer o possível para não irritar você.}
+{142}{}{[Clique] Verificando... [Clique] A programação da Unidade #462 não está configurada para permitir esse tipo de ajuda. Transferências de propriedade e realocações do sistema de armas não são permitidas pelos protocolos atuais.}
+{143}{}{[Tentar invadir a unidade e burlar os protocolos de programação]}
+{144}{}{(Demora um pouco, mas você finalmente consegue decifrar os códigos e obter acesso root ao sistema.)}
+{145}{}{[Bipe!] Unidade #462 online. Autoteste... OK. Ajustando dados de localização da unidade. Corrigido. Reconstruindo arquivo de memória. Corrigido. Limpando lista de tarefas... Concluído. [Clique] Comando?}
+{146}{}{Siga-me e mantenha os mecanismos de autodefesa ativos o tempo todo. Ah, e não atire em mim, não sou uma ameaça. Então é bom incluir isso nos protocolos de autodefesa também.}
+{147}{}{[Clique] Positivo e operante! Tarefa recursiva criada. Encerrando entrada.}
+{148}{}{(Você tenta obter acesso root ao sistema, mas não consegue. Luzes começam a piscar na unidade. Ih...}
+{149}{}{Alerta! Alerta! Ameaça detectada! [Clique] Iniciando protocolos de autodefesa.}
+{150}{}{O robô ignora você e continua a tarefa.}
+{151}{}{Unidade #462, às suas ordens.}

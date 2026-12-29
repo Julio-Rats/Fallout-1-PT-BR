@@ -1,0 +1,4 @@
+{110}{}{Hmph! Não percebi que estava falando com um babaca. Vá despejar a sua merda em outro lugar.}
+{128}{}{Ah, desculpe. Não percebi que estava falando com um idiota.}
+{129}{}{Valeu. A gente se vê.}
+{130}{}{Rumph!}

@@ -1,0 +1,7 @@
+{102}{}{Você passa 1 hora no sistema de ensino do computador da Vault, mas não aprende nada de novo. Agora o seu professor é o mundo lá fora.}
+{103}{}{Você passa 6 horas pesquisando qualquer assunto que pareça importante. Você sente que adquiriu conhecimentos vitais que vão ajudar nas suas viagens fora da Vault.}
+{104}{}{Você passa 6 horas nas interwebs sem fazer nada de importante.}
+{106}{}{Você passa}
+{107}{}{horas no sistema de ensino do computador da Vault, mas não aprende nada de novo. Agora o seu professor é o mundo lá fora.}
+{108}{}{horas nas interwebs sem fazer nada de importante. Foi divertido, mas deixa um vazio por dentro.}
+{109}{}{horas nas interwebs procurando pornografia e vídeos de gatos.}

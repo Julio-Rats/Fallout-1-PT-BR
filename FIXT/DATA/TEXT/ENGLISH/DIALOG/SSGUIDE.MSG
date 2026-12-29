@@ -1,0 +1,9 @@
+{108}{}{Certo. Obrigado(a).}
+{110}{}{Hmm, tá bom.}
+{121}{}{Sim, dá para ver que você é de uma Vault. Você tem esse jeito. Eu vim da Vault 15, a leste. Mas tive que deixar o meu lar, e agora moro aqui. Tomara que você encontre o que procura, mesmo que seja só outro lugar para morar. Espero que a sua Vault não tenha expulsado você por causa da sua inteligência. Espero mesmo que haja outro motivo.}
+{132}{}{Bom, se não conseguir chegar a um médico, você vai precisar se curar por conta própria. Os Stimpaks são um item de cura comum. Use-os em você para curar ferimentos leves. Primeiros Socorros é um método mais lento, mas está sempre disponível. Para ferimentos graves, como uma perna quebrada, você vai precisar usar a perícia Medicina.}
+{133}{}{Você vai ter que fazer como nós: catar por aí ou trocar. E, se você sofrer um ataque, os seus inimigos talvez forneçam equipamento, se você viver o bastante para saqueá-los. Somos uma comunidade pacífica, então na maioria das vezes trocamos ou negociamos os itens que não conseguimos produzir.}
+{135}{}{Você está em Shady Sands. Somos só uma cidadezinha num mundo grande. Só queremos que nos deixem em paz. Fora alguns animais mutantes e outras criaturas do deserto, só os Saqueadores nos dão problemas. Aradesh é o nosso líder. Ele está na casa grande, no centro; fale com ele.}
+{142}{}{Seth tem tentado seguir os Radscorpions. Ele diz que até sabe o caminho do covil deles, mas acho que está com um pouco de medo de ir até lá. O irmão dele foi gravemente ferido por uma das criaturas, e Seth não sabe bem o que fazer.}
+{149}{}{Lugares pequenos como Shady Sands não conseguiriam sobreviver sem a ajuda de um curandeiro. O nosso médico, Razlo, mora ao sul. Se você tiver ferimentos graves, procure-o. Tente não incomodá-lo à noite. Ele fica bem rabugento quando não dorme.}
+{150}{}{Você ganha 250 pontos de experiência pelo conhecimento que obteve de Katrina.}

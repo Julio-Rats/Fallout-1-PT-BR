@@ -1,0 +1,24 @@
+{110}{}{Muito bem, *funga* o negócio é o seguinte. Junktown já não é mais a mesma. Só continua de pé por causa da minha casa de jogos. Mesmo assim, Killian anda no meu pé, e estou começando a levar para o lado pessoal. *funga* E é aí que você entra, espertinho.}
+{115}{}{Por que você não manda um dos seus capangas?}
+{122}{}{Tudo bem, eu faço.}
+{127}{}{*ofega* Eu sabia que você ia concordar comigo. Como prova, quero as plaquinhas de identificação que Killian usa no pescoço. Me traga elas, e terá o seu dinheiro. Agora cai fora. E não me passe a perna. Ainda tenho as rótulas do último que tentou.}
+{133}{}{Haha! *cof* Talvez você tenha razão. Acho que você vale mais. 1500.}
+{135}{}{Isso dá o quê, uma tampinha por quilo seu? Esqueça.}
+{152}{}{Tudo bem. Só não esqueça que você me deve.}
+{155}{}{E se eu não quiser dar as plaquinhas para você?}
+{158}{}{Haha! Sabe, você mente muito mal. Agora vá pegar as plaquinhas. Não quero ver a sua cara até ter apagado o Killian.}
+{159}{}{Sem problema, eu tiro elas do seu cadáver.}
+{180}{}{É mesmo? *risinho* Você, me ajudar? De que tipo de ajuda estamos falando?}
+{190}{}{Hmm... tudo bem. Podemos fazer isso. Mas, se vai trabalhar para mim, é bom saber que ninguém passa a perna em Gizmo e vive para contar. Entendeu?}
+{204}{}{Sabe, *suspiro* não gosto quando me insultam na minha própria casa. Izo, acompanhe a visita até a saída... pela janela.}
+{206}{}{*resmungo* Killian é o prefeito desta cidade. Acha que sabe tudo... bom, vamos ver o quanto ele sabe, não é?}
+{207}{}{*cof* Sou eu, imbecil. Eu comando a... casa de jogos daqui.}
+{212}{}{*funga* Eu, ahn... não estou com vontade de falar disso agora.}
+{217}{}{Você ganha 600 pontos de experiência por ajudar a derrotar Gizmo. Que o desgraçado descanse aos pedaços.}
+{224}{}{Eu estava pensando numa faca nas costas ou numa bala na cabeça.}
+{226}{}{É mesmo? *risinho* Você, me ajudar? De que tipo de ajuda estamos falando?}
+{227}{}{Quem é você? O que cê quer?}
+{228}{}{Você vê um arremedo nojento de homem. Este deve ser o Gizmo.}
+{1100}{}{*resmungo* Killian é o prefeito desta cidade. Acha que sabe tudo... bom, *risinho* vamos ver o quanto ele sabe, não é?}
+{1101}{}{*cof* Sou eu, imbecil. Eu comando a... casa de jogos daqui.}
+{1104}{}{*resmungo* Killian é o prefeito desta cidade. Acha que sabe tudo... bom, *risinho* vamos ver o quanto ele sabe, não é?}

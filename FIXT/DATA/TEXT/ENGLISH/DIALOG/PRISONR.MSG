@@ -1,0 +1,3 @@
+{112}{}{Tá, espere um momento.}
+{124}{}{Você ganhou}
+{125}{}{pontos de experiência por libertar o ghoul prisioneiro.}

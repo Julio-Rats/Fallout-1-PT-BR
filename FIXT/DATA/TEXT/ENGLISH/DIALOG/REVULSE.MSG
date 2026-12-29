@@ -1,0 +1,2 @@
+{250}{}{Você perdeu 1 ponto de Percepção para sempre.}
+{251}{}{Você perdeu 1 ponto de Inteligência para sempre.}

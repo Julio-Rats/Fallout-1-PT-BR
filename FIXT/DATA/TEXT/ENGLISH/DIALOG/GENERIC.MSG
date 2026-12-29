@@ -1,0 +1,317 @@
+{201}{}{Parece ter sido humana um dia, ou pelo menos descender de humanos. Você supõe que a deterioração do corpo se deva a ácido ou radiação.}
+{203}{}{O corpo do humanoide parece ter recebido muita radiação, e boa parte dos músculos e do cérebro parece ter se deteriorado. No entanto, indicadores genéticos levam você a crer que ele descende, como você, daqueles que entraram nas Vaults.}
+{204}{}{Não, obrigado(a).}
+{301}{}{Og.}
+{350}{}{[FIM]}
+{351}{}{[TCHAU]}
+{353}{}{[CONTINUAR]}
+{354}{}{[COMBATE]}
+{355}{}{[DAR DINHEIRO]}
+{450}{}{A barra está limpa. Vamos nessa!}
+{900}{}{Parece que esta porta velha e gasta pode ser destruída com um explosivo bem posicionado.}
+{905}{}{Au! Au!}
+{910}{}{Você leva um choque do piso eletrificado.}
+{911}{}{leva um choque do piso eletrificado.}
+{912}{}{O nível de energia cai a zero e depois volta a 50% quando os geradores reserva entram em ação.}
+{913}{}{Ouve-se um leve zumbido quando a energia volta a correr pela base.}
+{930}{}{Auuuuuuu!}
+{950}{}{Você tira um tempo para treinar uns golpes. As suas perícias de combate desarmado aumentam 5%.}
+{951}{}{O rato-toupeira lutador parte para o golpe mortal.}
+{952}{}{A luta acabou.}
+{953}{}{Você tira um tempo para treinar uns golpes.}
+{954}{}{Você põe os óculos de visão noturna.}
+{955}{}{Você tira os óculos de visão noturna.}
+{957}{}{Você aprende muito sobre o uso de armas pesadas.}
+{958}{}{Você aprende muito sobre o uso de armas de energia.}
+{959}{}{Você aprende muito sobre técnicas médicas.}
+{960}{}{Você aprende muito sobre como abrir fechaduras.}
+{961}{}{Você aprende muito sobre ciência e tecnologia.}
+{962}{}{Você aprende muito sobre explosivos e armadilhas.}
+{963}{}{A sua capacidade de comunicação melhora.}
+{964}{}{Você aprende muito sobre comércio.}
+{965}{}{Falta a você a inteligência necessária para entender este livro.}
+{966}{}{Este livro é um pouco avançado demais para o que você sabe do assunto.}
+{967}{}{Você ganha novas habilidades com muito estudo.}
+{968}{}{O seu vocabulário melhora.}
+{969}{}{A sua eloquência melhora.}
+{970}{}{Você aprende muito sobre sobrevivência ao ar livre.}
+{971}{}{Você aprende muito sobre eletrônica avançada.}
+{1003}{}{Você desativa os campos de força.}
+{1004}{}{Você invade o computador.}
+{1012}{}{AVISO! FUSÃO total do reator!}
+{1013}{}{AVISO! TOXINAS liberadas nos dutos de ar.}
+{1050}{}{Você mói a toxina de escorpião até virar antídoto.}
+{2000}{}{zero}
+{2001}{}{um}
+{2002}{}{dois}
+{2003}{}{três}
+{2004}{}{quatro}
+{2005}{}{cinco}
+{2006}{}{seis}
+{2007}{}{sete}
+{2008}{}{oito}
+{2009}{}{nove}
+{2011}{}{onze}
+{2012}{}{doze}
+{2013}{}{treze}
+{2014}{}{quatorze}
+{2015}{}{quinze}
+{2016}{}{dezesseis}
+{2017}{}{dezessete}
+{2018}{}{dezoito}
+{2019}{}{dezenove}
+{2021}{}{vinte e um}
+{2022}{}{vinte e dois}
+{2023}{}{vinte e três}
+{2024}{}{vinte e quatro}
+{2025}{}{vinte e cinco}
+{2026}{}{vinte e seis}
+{2027}{}{vinte e sete}
+{2028}{}{vinte e oito}
+{2029}{}{vinte e nove}
+{2031}{}{trinta e um}
+{2032}{}{trinta e dois}
+{2033}{}{trinta e três}
+{2034}{}{trinta e quatro}
+{2035}{}{trinta e cinco}
+{2036}{}{trinta e seis}
+{2037}{}{trinta e sete}
+{2038}{}{trinta e oito}
+{2039}{}{trinta e nove}
+{2041}{}{quarenta e um}
+{2042}{}{quarenta e dois}
+{2043}{}{quarenta e três}
+{2044}{}{quarenta e quatro}
+{2045}{}{quarenta e cinco}
+{2046}{}{quarenta e seis}
+{2047}{}{quarenta e sete}
+{2048}{}{quarenta e oito}
+{2049}{}{quarenta e nove}
+{2051}{}{cinquenta e um}
+{2052}{}{cinquenta e dois}
+{2053}{}{cinquenta e três}
+{2054}{}{cinquenta e quatro}
+{2055}{}{cinquenta e cinco}
+{2056}{}{cinquenta e seis}
+{2057}{}{cinquenta e sete}
+{2058}{}{cinquenta e oito}
+{2059}{}{cinquenta e nove}
+{2061}{}{sessenta e um}
+{2062}{}{sessenta e dois}
+{2063}{}{sessenta e três}
+{2064}{}{sessenta e quatro}
+{2065}{}{sessenta e cinco}
+{2066}{}{sessenta e seis}
+{2067}{}{sessenta e sete}
+{2068}{}{sessenta e oito}
+{2069}{}{sessenta e nove}
+{2071}{}{setenta e um}
+{2072}{}{setenta e dois}
+{2073}{}{setenta e três}
+{2074}{}{setenta e quatro}
+{2075}{}{setenta e cinco}
+{2076}{}{setenta e seis}
+{2077}{}{setenta e sete}
+{2078}{}{setenta e oito}
+{2079}{}{setenta e nove}
+{2081}{}{oitenta e um}
+{2082}{}{oitenta e dois}
+{2083}{}{oitenta e três}
+{2084}{}{oitenta e quatro}
+{2085}{}{oitenta e cinco}
+{2086}{}{oitenta e seis}
+{2087}{}{oitenta e sete}
+{2088}{}{oitenta e oito}
+{2089}{}{oitenta e nove}
+{2091}{}{noventa e um}
+{2092}{}{noventa e dois}
+{2093}{}{noventa e três}
+{2094}{}{noventa e quatro}
+{2095}{}{noventa e cinco}
+{2096}{}{noventa e seis}
+{2097}{}{noventa e sete}
+{2098}{}{noventa e oito}
+{2099}{}{noventa e nove}
+{3050}{}{Se tentar isso de novo, vou ter que matar você.}
+{3051}{}{Não tenho nada para roubar, sua anta.}
+{3052}{}{Acho que não temos *tanta* intimidade assim.}
+{3053}{}{Encoste nisso de novo e vai ter que pagar.}
+{3054}{}{Tire as mãos de mim!}
+{3055}{}{Faça isso de novo e eu arranco a sua cabeça.}
+{3057}{}{Tá procurando encrenca?}
+{3058}{}{Encoste em mim de novo e morra.}
+{3059}{}{Aqui, de graça, só encrenca.}
+{3060}{}{Ei! Pra trás.}
+{3062}{}{Cê quer morrer?}
+{3063}{}{Tente isso de novo e eu arrebento a sua cabeça.}
+{3064}{}{Isso é meu; tire as mãos!}
+{3100}{}{entrou no grupo}
+{3101}{}{saiu do grupo}
+{3325}{}{Por que não põe tudo de volta onde achou?}
+{3326}{}{Sabe, não é bonito pegar o que não é seu.}
+{3327}{}{Saia já daí, delinquente!}
+{3328}{}{Não venha me dizer que "só está procurando as chaves". Suma daqui!}
+{3329}{}{Seja lá o que você procura, não está aí. Entendeu?}
+{3400}{}{Ferramenta de Trapaça do Cpt. Corpse.}
+{3401}{}{Pôr no grupo: Põe o alvo no seu grupo. Alvos válidos: criaturas e itens. (não use em quem joga)}
+{3402}{}{Tirar do grupo: Tira o alvo do grupo. (não use em quem joga)}
+{3403}{}{Dar e vestir armadura: Cria uma Power Armor Avançada MkII no alvo e a veste. (Só quem joga e NPCs)}
+{3404}{}{Tirar armadura: Remove a armadura que o alvo está vestindo}
+{3405}{}{Definir PV Máx. como 250 (não funciona)}
+{3406}{}{Criar Drogas de Resistência (precisa do Add-On Patch)}
+{3407}{}{para empunhar este item?}
+{3408}{}{Tirar Arma: Faz um NPC guardar a arma}
+{3409}{}{Mudar a aparência de um NPC}
+{3410}{}{Destruir Cenário ou Parede: Bom para abrir caminho}
+{3411}{}{Dar Experiência}
+{3412}{}{Empurrar o NPC alvo}
+{3413}{}{Dar Dinheiro}
+{3414}{}{Criar Item: Cria um item específico no alvo}
+{3415}{}{Curar Pessoa ou NPC: Também cura membros incapacitados}
+{3416}{}{Mudar Atributos do NPC}
+{3417}{}{Escolher Categoria}
+{3418}{}{Atributos Básicos}
+{3426}{}{Pontos de Vida}
+{3427}{}{Pts de Ação}
+{3428}{}{Corpo a Corpo}
+{3429}{}{Carga}
+{3436}{}{Atributos do PC}
+{3499}{}{Definir Número da Equipe}
+{3500}{}{Número da Equipe:}
+{3501}{}{Quantidade}
+{3511}{}{Caixas (2)}
+{3512}{}{Caixas (1)}
+{3515}{}{Caixa de Munição (Grande)}
+{3517}{}{Carroça (Vermelha)}
+{3518}{}{Carroça (Branca)}
+{3519}{}{Cofre de Chão}
+{3520}{}{Baú}
+{3521}{}{Dar Item}
+{3625}{}{Ei, você! Por que está fuçando aí?}
+{3626}{}{Se não tem uma chave na mão, é melhor sair de perto.}
+{3627}{}{Está trancado por um motivo, delinquente.}
+{3628}{}{Pare com isso antes que dê encrenca!}
+{3700}{}{Mudar FRM do alvo}
+{3702}{}{Manto Roxo}
+{3703}{}{Armadura de Combate (F)}
+{3704}{}{Traje da V13 (F)}
+{3705}{}{Armadura de Couro (F)}
+{3706}{}{Mad Maxx (F)}
+{3707}{}{Armadura de Metal (F)}
+{3708}{}{Traje da V13 (MB)}
+{3709}{}{Armadura de Metal (MB)}
+{3710}{}{Armadura de Combate (M)}
+{3711}{}{Traje da V13 (M)}
+{3712}{}{Armadura de Couro (M)}
+{3713}{}{Mad Maxx (M)}
+{3714}{}{Armadura de Metal (M)}
+{3715}{}{Brahmin}
+{3716}{}{Cachorro}
+{3717}{}{Mr Handy}
+{3718}{}{Ten. Lou (precisa do patch do ColJack)}
+{3720}{}{Couro Preto (SM)}
+{3721}{}{Mutante Verde}
+{3722}{}{Radscorpion Grande}
+{3725}{}{Centauro}
+{3726}{}{Manto Azul}
+{3728}{}{Ghoul Verde}
+{3730}{}{Power Armor (Sem Capacete)}
+{3731}{}{Monge}
+{3732}{}{Loira}
+{3734}{}{Armadura de Metal (F Calça Amarela)}
+{3736}{}{Vadia}
+{3737}{}{Traje da V13 (F Ruiva)}
+{3738}{}{Camponês Negro (Camisa Vermelha)}
+{3739}{}{Camponês (Camisa Amarela)}
+{3740}{}{Camponês Careca (Camisa Verde)}
+{3741}{}{Anão Ruivo}
+{3742}{}{Fracote}
+{3743}{}{Armadura de Couro (M Careca)}
+{3744}{}{Jaqueta de Couro (Grosseirão Cabeludo)}
+{3745}{}{Camponês (Boné Azul)}
+{3746}{}{Deathclaw Adulto}
+{3751}{}{Manto Marrom}
+{3752}{}{Médico Careca}
+{3754}{}{Radscorpion Pequeno}
+{3755}{}{Deathclaw Pequeno}
+{3764}{}{Cidadão}
+{3769}{}{Cidadã}
+{3774}{}{Ghoul Neutro}
+{3778}{}{Traje da Vault (F Negra)}
+{3779}{}{Manto Preto}
+{3782}{}{Policial}
+{3798}{}{[FIM]}
+{3800}{}{[VOLTAR]}
+{3801}{}{[VOLTAR AO INÍCIO]}
+{3802}{}{[SAIR]}
+{3803}{}{Digite o PID do item (4 dígitos: 0000)}
+{3804}{}{Primeiro Número (1000)}
+{3805}{}{Segundo Número (100)}
+{3806}{}{Terceiro Número (10)}
+{3807}{}{Quarto Número (1)}
+{3808}{}{PID:}
+{3809}{}{Nome do Item:}
+{3810}{}{Alvo Inválido}
+{3925}{}{Ei, você! O que está fazendo aí?}
+{3926}{}{Você não devia estar aqui!}
+{3927}{}{Se acha que vai simplesmente passar por mim, pode esquecer!}
+{3928}{}{É melhor não estar planejando o que eu acho que está.}
+{3929}{}{O quê? Acha que eu não estou vendo você? Suma daqui!}
+{4000}{}{Ver resistências e limiares de dano.}
+{4002}{}{recuperou a saúde.}
+{4003}{}{A perna esquerda incapacitada foi curada.}
+{4004}{}{A perna direita incapacitada foi curada.}
+{4005}{}{O braço esquerdo incapacitado foi curado.}
+{4006}{}{O braço direito incapacitado foi curado.}
+{4007}{}{O olho ferido foi curado.}
+{4008}{}{não tem ferimentos.}
+{4010}{}{LIMIARES E RESISTÊNCIAS:}
+{4100}{}{Normal:}
+{4101}{}{Laser:}
+{4102}{}{Fogo:}
+{4103}{}{Plasma:}
+{4104}{}{Elétrico:}
+{4105}{}{PEM:}
+{4106}{}{Explosão:}
+{4107}{}{Radiação:}
+{4108}{}{Veneno:}
+{4109}{}{parece ter boa saúde.}
+{4300}{}{Sim, Mestre?}
+{5201}{}{Quer continuar jogando Fallout Fixt com esta personagem?}
+{5203}{}{Sim. [CONTINUAR JOGANDO: Esta janela se fecha e você fica neste mapa. O jogo segue normalmente.]}
+{5202}{}{Não. [ENCERRAR O JOGO: Mostra o vídeo e os créditos e depois VOLTA AO MENU PRINCIPAL.]}
+{5400}{}{Fique longe daí.}
+{9000}{}{Reparos Concluídos.}
+{9001}{}{Rearmamento Concluído.}
+{9002}{}{Reparando Danos Estruturais.}
+{9003}{}{Nenhum Dano Estrutural Detectado.}
+{9004}{}{Função de reparo.}
+{9005}{}{Digite o Comando.}
+{9006}{}{Vigie este local.}
+{9007}{}{Iniciando Função de Sentinela.}
+{9008}{}{Equipar Armamento.}
+{9009}{}{Você não tem um desses no inventário.}
+{9010}{}{Rifle de Plasma.}
+{9011}{}{Rifle Laser.}
+{9012}{}{Minigun.}
+{9013}{}{Laser Gatling.}
+{9014}{}{Armas.}
+{9015}{}{Munição.}
+{9016}{}{5mm JHP.}
+{9017}{}{5mm PA.}
+{9018}{}{Célula de Energia.}
+{9019}{}{Mr. Handy está programado para usar armas de energia e miniguns.}
+{10000}{}{Me diga uma coisa.}
+{10001}{}{Você devia se curar agora.}
+{10002}{}{Preciso que espere aqui até eu voltar.}
+{10003}{}{Guarde a sua arma.}
+{10004}{}{Fique perto de mim.}
+{10005}{}{Não se afaste demais.}
+{10006}{}{É melhor a gente se espalhar um pouco.}
+{10007}{}{Por enquanto é só.}
+{10008}{}{Precisamos mudar a distância entre nós.}
+{10009}{}{Preciso falar com você sobre o seu equipamento.}
+{10010}{}{Pensando bem, acho que esta distância está boa por enquanto.}
+{10011}{}{Na verdade, acho que não preciso saber nada sobre o seu equipamento.}
+{10012}{}{Preciso que tire a armadura que está usando.}
+{10013}{}{Preciso saber que tipos de arma você sabe usar.}

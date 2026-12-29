@@ -1,0 +1,7 @@
+{107}{}{Certo. Se precisar de trabalho, é só passar aqui que a gente resolve.}
+{109}{}{Excelente. Temos caravanas partindo para o Boneyard de L.A., Junktown, Necrópolis e a Irmandade do Aço. Em qual delas você quer trabalhar?}
+{110}{}{Excelente. Temos caravanas partindo para o Boneyard de L.A., Junktown e a Irmandade do Aço. Em qual delas você quer trabalhar?}
+{111}{}{Excelente. Temos caravanas partindo para o Boneyard de L.A. e Junktown. Em qual delas você quer trabalhar?}
+{112}{}{Boneyard de L.A.}
+{114}{}{Irmandade do Aço.}
+{116}{}{Nenhuma; mudei de ideia.}

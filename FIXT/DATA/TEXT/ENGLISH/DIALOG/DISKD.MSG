@@ -1,0 +1,9 @@
+{100}{}{Este é um disquete de aparência estranha. Talvez possa ser usado no seu Pip-Boy 2000.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Você nota que o disco tem um rótulo gasto e desbotado que diz "Registro dos Experimentos Delta".}
+{104}{}{Você vê: Disco dos Experimentos Delta.}
+{105}{}{Os Militares consideraram necessário que pesquisássemos mais a fundo os efeitos da tecnologia das ondas sobre os organismos vivos. Tomamos luz e som como base de nossos estudos. Ao manipular a amplitude das ondas de luz e amplificar a frequência, conseguimos obter lasers que podem perfurar alguns pés de aço. Infelizmente, a energia para realizar esse tipo de tarefa ainda não foi completamente desenvolvida. Temos outros cientistas examinando isso.}
+{106}{}{**BEGIN-DISK**}
+{107}{}{**END-DISK**}
+{108}{}{[Continuar]}

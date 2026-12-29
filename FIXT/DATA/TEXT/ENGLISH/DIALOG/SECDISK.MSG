@@ -1,0 +1,10 @@
+{100}{}{Este é um disquete de aparência estranha. Talvez possa ser usado no seu Pip-Boy 2000.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Este disco está em mau estado. Não tem um rótulo de verdade, mas alguém riscou "substituição" na lateral.}
+{104}{}{Você vê: Disco de Substituição de Segurança.}
+{105}{}{Usuário: "admin". Senha: "muerte". Protocolo de substituição de segurança: Gama Ômicron Delta.}
+{106}{}{**BEGIN-DISK**}
+{107}{}{**END-DISK**}
+{108}{}{[Continuar]}
+{109}{}{O Pip-Boy 2000 mostra: 'Usuário: "admin". Senha: "muerte". Substituição de segurança: Gama Ômicron Delta.'}

@@ -1,0 +1,7 @@
+{117}{}{Todos precisamos de alguma coisa, não é? E você não teria falado comigo se não quisesse algo, seja informação, conversa ou talvez orientação. Dá para ver que você já passou por muita coisa. Do que precisa?}
+{120}{}{(Chuck pega um baralho de tarô.) Deixe-me consultar as cartas. (Ele embaralha as cartas.)}
+{121}{}{(Chuck tira uma carta com a figura de um homem de jaleco com um computador na mão, e outra com um homem de Power Armor.) O Hierofante e o Príncipe de Paus a sudeste... grande sabedoria e nobreza esperam em um lugar a sudeste.}
+{122}{}{(Chuck tira uma carta com a figura de um homem com uma vibrofaca e uma bandeira.) O Príncipe de Espadas a noroeste... você deve enfrentar um inimigo poderoso bem a noroeste.}
+{123}{}{(Chuck tira uma carta com a figura de uma torre de rádio e outra com a figura de um homem de terno com um cetro.) A Torre e o Imperador... uma grande mudança virá pelas mãos de um líder poderoso. Se essa mudança é a morte, não sei dizer.}
+{124}{}{(Chuck tira uma carta com a figura de um homem dançando sobre uma ogiva nuclear.) O Louco. Não posso ajudar; você precisa abrir o seu próprio caminho no mundo.}
+{149}{}{O povo de Adytum tem muito o que fazer em um dia comum. Ninguém quer deixar trabalho por fazer no fim do dia.}

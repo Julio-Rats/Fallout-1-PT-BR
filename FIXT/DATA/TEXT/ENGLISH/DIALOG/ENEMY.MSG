@@ -1,0 +1,2 @@
+{106}{}{Não posso falar com estranhos.}
+{107}{}{Vá embora, não quero falar com você!}

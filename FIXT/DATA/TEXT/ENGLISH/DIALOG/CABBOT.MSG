@@ -1,0 +1,103 @@
+{153}{}{Hmmm. Tudo bem, vou acreditar em você por enquanto. Então, o que você quer?}
+{220}{}{Certo, bom, os Escribas guardam todas as histórias e os projetos das armas que fabricamos. Eu adoro livros; é por isso que quero ser um... um Escriba, quer dizer.}
+{232}{}{Você ganha 2000 pontos de experiência por se tornar Iniciado da Irmandade do Aço.}
+{234}{}{É isto que eles estão procurando? (Você mostra a ele o holodisco que encontrou.)}
+{980}{}{Uhh... não sei nada sobre isso. Entrada 980}
+{983}{}{Uhh... não sei nada sobre isso. Entrada 983}
+{984}{}{Uhh... não sei nada sobre isso. Entrada 984}
+{985}{}{Uhh... não sei nada sobre isso. Entrada 985}
+{986}{}{Uhh... não sei nada sobre isso. Entrada 986}
+{987}{}{Uhh... não sei nada sobre isso. Entrada 987}
+{988}{}{Uhh... não sei nada sobre isso. Entrada 988}
+{989}{}{Uhh... não sei nada sobre isso. Entrada 989}
+{990}{}{Uhh... não sei nada sobre isso. Entrada 990}
+{991}{}{Uhh... não sei nada sobre isso. Entrada 991}
+{992}{}{Uhh... não sei nada sobre isso. Entrada 992}
+{993}{}{Uhh... não sei nada sobre isso. Entrada 993}
+{994}{}{Uhh... não sei nada sobre isso. Entrada 994}
+{995}{}{Uhh... não sei nada sobre isso. Entrada 995}
+{996}{}{Uhh... não sei nada sobre isso. Entrada 996}
+{997}{}{Uhh... não sei nada sobre isso. Entrada 997}
+{998}{}{Uhh... não sei nada sobre isso. Entrada 998}
+{999}{}{Uhh... não sei nada sobre isso. Entrada 999}
+{1022}{}{Entrada 1022}
+{1023}{}{Entrada 1023}
+{1024}{}{Entrada 1024}
+{1025}{}{Entrada 1025}
+{1026}{}{Entrada 1026}
+{1027}{}{Entrada 1027}
+{1028}{}{Entrada 1028}
+{1029}{}{Entrada 1029}
+{1030}{}{Entrada 1030}
+{1031}{}{Entrada 1031}
+{1032}{}{Entrada 1032}
+{1033}{}{Entrada 1033}
+{1034}{}{Entrada 1034}
+{1035}{}{Entrada 1035}
+{1036}{}{Entrada 1036}
+{1037}{}{Entrada 1037}
+{1038}{}{Entrada 1038}
+{1039}{}{Entrada 1039}
+{1040}{}{Entrada 1040}
+{1041}{}{Entrada 1041}
+{1042}{}{Entrada 1042}
+{1043}{}{Entrada 1043}
+{1044}{}{Entrada 1044}
+{1045}{}{Entrada 1045}
+{1046}{}{Entrada 1046}
+{1047}{}{Entrada 1047}
+{1048}{}{Entrada 1048}
+{1049}{}{Entrada 1049}
+{1050}{}{Entrada 1050}
+{1051}{}{Entrada 1051}
+{1052}{}{Entrada 1052}
+{1053}{}{Entrada 1053}
+{1054}{}{Entrada 1054}
+{1055}{}{Entrada 1055}
+{1056}{}{Entrada 1056}
+{1057}{}{Entrada 1057}
+{1058}{}{Entrada 1058}
+{1059}{}{Entrada 1059}
+{1060}{}{Entrada 1060}
+{1061}{}{Entrada 1061}
+{1062}{}{Entrada 1062}
+{1063}{}{Entrada 1063}
+{1064}{}{Entrada 1064}
+{1065}{}{Entrada 1065}
+{1066}{}{Entrada 1066}
+{1067}{}{Entrada 1067}
+{1068}{}{Entrada 1068}
+{1069}{}{Entrada 1069}
+{1070}{}{Entrada 1070}
+{1071}{}{Entrada 1071}
+{1072}{}{Entrada 1072}
+{1073}{}{Entrada 1073}
+{1074}{}{Entrada 1074}
+{1075}{}{Entrada 1075}
+{1076}{}{Entrada 1076}
+{1077}{}{Entrada 1077}
+{1078}{}{Entrada 1078}
+{1079}{}{Entrada 1079}
+{1080}{}{Entrada 1080}
+{1081}{}{Entrada 1081}
+{1082}{}{Entrada 1082}
+{1083}{}{Entrada 1083}
+{1084}{}{Entrada 1084}
+{1085}{}{Entrada 1085}
+{1086}{}{Entrada 1086}
+{1087}{}{Entrada 1087}
+{1088}{}{Entrada 1088}
+{1089}{}{Entrada 1089}
+{1090}{}{Entrada 1090}
+{1091}{}{Entrada 1091}
+{1092}{}{Entrada 1092}
+{1093}{}{Entrada 1093}
+{1094}{}{Entrada 1094}
+{1095}{}{Entrada 1095}
+{1096}{}{Entrada 1096}
+{1097}{}{Entrada 1097}
+{1098}{}{Entrada 1098}
+{1099}{}{Entrada 1099}
+{1105}{}{Certo, bom, os Escribas guardam todas as histórias e os projetos das armas que fabricamos. Eu adoro livros; é por isso que quero ser um... um Escriba, quer dizer.}
+{1111}{}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sul. Uns dez anos atrás, mandamos Cavaleiros procurar por eles, mas tudo o que encontraram foram ruínas. Ninguém sabe o que aconteceu.}
+{1114}{}{Ah, bom, no Êxodo, a Irmandade se dividiu em dois grupos. O grupo que se separou roubou algumas das armas dos outros e-e foi para o sul. Uns dez anos atrás, mandamos Cavaleiros procurar por eles, mas tudo o que encontraram foram ruínas. Ninguém sabe o que aconteceu.}

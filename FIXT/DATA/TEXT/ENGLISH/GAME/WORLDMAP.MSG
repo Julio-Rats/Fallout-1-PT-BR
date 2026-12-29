@@ -1,0 +1,14 @@
+{200}{}{Caverna, Porta da Vault}
+{201}{}{Nível 1 - Entrada, Enfermaria}
+{202}{}{Nível 2 - Alojamento}
+{203}{}{Nível 3 - Biblioteca, Centro de Comando}
+{210}{}{Barraco}
+{211}{}{Entrada da Caverna, Enfermaria}
+{212}{}{Nível 1 - Alojamento}
+{213}{}{Nível 2 - Centro de Comando}
+{222}{}{Curral de Brahmins}
+{240}{}{Acampamento}
+{250}{}{Hotel da Perdição}
+{251}{}{Salões dos Mortos}
+{252}{}{Casa das Águas}
+{500}{}{Você ganhou 10.000 pontos de experiência!}

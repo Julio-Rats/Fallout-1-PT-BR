@@ -1,0 +1,22 @@
+{100}{}{Você usa o computador da porta. O computador não aceita o seu código de acesso.}
+{104}{}{Somos gratos por você ter nos salvado, mas não podemos deixar você entrar.}
+{105}{}{Sentimos muito, mas você não pode voltar. Desejamos tudo de bom.}
+{106}{}{O Supervisor deu a ordem; você precisa partir.}
+{107}{}{Olha, muitos de nós estão revoltados com a decisão do Supervisor, mas temos que respeitar a vontade dele.}
+{108}{}{De agora em diante, a sua vida é no mundo lá fora. Boa sorte, de verdade.}
+{109}{}{Você é um perigo para o futuro desta Vault; vá embora já.}
+{110}{}{A sua presença não é bem-vinda aqui. Vá embora.}
+{111}{}{Não aceitamos assassinos na Vault. Vá embora!}
+{112}{}{Temos medo do que você se tornou e do que pode fazer com a gente. Vá embora.}
+{113}{}{Depois do que fez com o Supervisor, acha que vamos deixar você voltar?}
+{114}{}{Como pôde nos trair assim?!}
+{115}{}{Vá embora. Você enlouqueceu.}
+{116}{}{O computador explode num espetáculo de faíscas e fios, e todo o sistema entra em curto-circuito.}
+{117}{}{Você vê o computador destruído da porta de entrada da Vault 13.}
+{118}{}{Está um caco, sem nenhuma chance de conserto.}
+{119}{}{A porta nunca mais vai se fechar.}
+{120}{}{A porta nunca mais vai se abrir.}
+{121}{}{Em cheio!}
+{122}{}{Ih, ferrou.}
+{123}{}{Não dá para usar o computador.}
+{124}{}{Com a porta selada para sempre e sem um novo Chip de Água, os habitantes da Vault 13 logo descobrirão que a sua Vault virou um túmulo.}

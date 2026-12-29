@@ -1,0 +1,5 @@
+{100}{}{Este é o disco com os relatórios de autópsia da Vree.}
+{101}{}{O Pip-Boy 2000 mostra: "Transferindo ... Cancelando, os dados já existem!"}
+{102}{}{O Pip-Boy 2000 mostra: "Transferindo dados ... ... ... Concluído. Tenha um bom dia!"}
+{103}{}{Este holodisco contém provas médicas, reunidas por Vree, da Irmandade do Aço, de que os Supermutantes são estéreis.}
+{104}{}{Você vê: Relatórios de Autópsia da Vree.}

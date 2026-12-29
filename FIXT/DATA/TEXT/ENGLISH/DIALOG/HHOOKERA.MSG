@@ -1,0 +1,78 @@
+{118}{}{Fica parado, rapaz!}
+{119}{}{Fica parada, moça!}
+{105}{}{Você vê uma moça muito bonita. Ela parece estar ocupada.}
+{301}{}{Olhando melhor, é óbvio que é uma prostituta com um cliente. Ela faz sinal para você sair, já.}
+{102}{}{Você vê uma mulher de aparência vulgar.}
+{302}{}{Olhando melhor, é óbvio que é uma prostituta. Ela abre um sorriso falso para você.}
+{200}{}{Oi, benzinho, quer se divertir?}
+{201}{}{Tá procurando o quê, benzinho?}
+{202}{}{Quer companhia?}
+{203}{}{Oi, gracinha.}
+{204}{}{Gosta do que vê? Eu gosto.}
+{205}{}{Mostra o que você tem, docinho.}
+{206}{}{Eu gosto com força, se você curte isso.}
+{207}{}{Sem doenças; sou limpa!}
+{208}{}{Faço em grupo, por um pouco mais.}
+{209}{}{Faço qualquer coisa pelo preço certo...}
+{210}{}{Nunca estive com uma mulher antes...}
+{211}{}{Sou o seu sonho realizado, docinho.}
+{212}{}{Se tiver as tampinhas, eu topo.}
+{213}{}{Gosta do que vê? Eu gosto.}
+{214}{}{Oi, meu amor.}
+{215}{}{Oi, benzinho, quer se divertir?}
+{216}{}{Eu gosto com força, se você curte isso.}
+{217}{}{Sem doenças; sou limpa!}
+{218}{}{Faço em grupo, por um pouco mais.}
+{219}{}{Faço qualquer coisa pelo preço certo...}
+{232}{}{Moça bunita. Vem com mim?}
+{233}{}{Ai, meu Deus... benzinho, eu preciso ganhar a vida, mas até eu tenho limites.}
+{235}{}{MIM QUÉ!}
+{405}{}{Bom... acho que posso abrir uma exceção. Mas é melhor você ter um monte de tampinhas.}
+{243}{}{Tampa?}
+{244}{}{*suspiro* Sim, sua anta. Tampinhas de garrafa. Me pague 150, e eu te faço feliz. Deve dar para eu afogar a vergonha no Falcão e ainda sair no lucro.}
+{238}{}{Hmph.}
+{239}{}{Desculpe, benzinho. Se arrumar um cérebro novo, volte aqui.}
+{240}{}{Mmf. Tá-bom, mim vai.}
+{257}{}{Toma aqui.}
+{258}{}{Mim num tem dinheros...}
+{259}{}{Hmph!}
+{260}{}{Nem acredito que estou fazendo isso...}
+{261}{}{Suma daqui. Agora eu vou lá vomitar.}
+{262}{}{Preciso arrumar outro emprego.}
+{263}{}{Você de novo? Vai se foder, não trabalho com retardados que não podem pagar.}
+{264}{}{Urr...}
+{265}{}{Buh?}
+{220}{}{Quanto custa a diversão?}
+{221}{}{Vinte tampinhas.}
+{249}{}{Tá, combinado.}
+{222}{}{Vamos aos negócios...}
+{227}{}{Tá bom. O que você procura, benzinho?}
+{223}{}{Não, obrigado(a), não tenho interesse.}
+{225}{}{Quanto custa para um grupo?}
+{241}{}{Depende do que você procura, meu bem.}
+{226}{}{Cem tampinhas.}
+{230}{}{Uma dança no colo.}
+{231}{}{Um striptease.}
+{234}{}{Divirta-se sozinha, eu só assisto.}
+{237}{}{Tudo e mais um pouco! Me surpreenda...}
+{245}{}{Tanto faz, vamos acabar logo com isso.}
+{246}{}{Só sexo.}
+{236}{}{O de sempre.}
+{250}{}{Pensando bem, deixa pra lá.}
+{251}{}{Você que sabe, docinho. Você vai voltar.}
+{228}{}{Tá bom, vem comigo...}
+{242}{}{Tá bom, venham todos comigo...}
+{254}{}{[Continuar]}
+{229}{}{Valeu, viajante. (Ela guarda as tampinhas e joga um beijo para você)}
+{256}{}{Valeu, docinho. Volte logo!}
+{224}{}{Obrigado(a) pela diversão. A gente se vê.}
+{247}{}{Para você,}
+{248}{}{Para você, docinho?}
+{252}{}{Não tenho tantas tampinhas.}
+{253}{}{Então por que diabos está falando comigo? Fora!}
+{255}{}{[Concluído]}
+{400}{}{Bom, isso foi interessante.}
+{402}{}{É melhor a gente voltar ao trabalho.}
+{403}{}{Eca, preciso de um banho.}
+{404}{}{Uau...}
+{168}{}{Foi de propósito, juro.}

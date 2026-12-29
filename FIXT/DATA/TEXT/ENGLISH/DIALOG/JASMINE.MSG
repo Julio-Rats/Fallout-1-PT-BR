@@ -1,0 +1,4 @@
+{104}{}{Oi. Boas-vindas ao Círculo dos Ladrões. Jogue bem as suas cartas, e você entra.}
+{105}{}{Boas-vindas ao Círculo dos Ladrões. Sou Jasmine. Estou aqui para que a sua infiltração na propriedade de Daren Hightower seja o menos dolorosa possível. Ela fica nos Montes. Há sempre pelo menos dois guardas de serviço. O colar deve estar num cofre, e cofres costumam ter umas armadilhas pequenas, então tome cuidado. Aqui estão umas gazuas e dois sinalizadores para facilitar um pouco o trabalho... E uma garrafa de Nuka-Cola. Tente não matar o Sr. Hightower. Ele é uma das nossas pessoas 'preferidas'. Entendeu tudo?}
+{118}{}{Muito bem, rapaz. Aqui está a sua recompensa. [Jasmine lhe dá 3000 tampinhas]}
+{119}{}{Muito bem, senhorita. Aqui está a sua recompensa. [Jasmine lhe dá 3000 tampinhas]}

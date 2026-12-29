@@ -1,0 +1,8 @@
+{109}{}{Tudo bem, não me encha. Vou ver isso.}
+{124}{}{É, a gente atende o seu tipo também. São 25 tampinhas por noite. Uma semana sai por 150 tampinhas.}
+{133}{}{Disso eu não sei, mas posso lhe alugar um quarto. É um bom lugar para descansar e se recuperar. São 25 tampinhas por um dia, ou 150 por semana. A maioria prefere a semana. Se quer a minha opinião, você também devia.}
+{138}{}{Tome 50 tampinhas, me conte o que sabe.}
+{139}{}{Sei que você está 50 tampinhas mais pobre. Não faço fofoca, tá? Volte se quiser um quarto.}
+{150}{}{Você já sabe como funciona. Um dia são 25 tampinhas. Uma semana são 150.}
+{154}{}{Claro. São 25 tampinhas por dia, ou 150 pela semana inteira.}
+{166}{}{Tá. Uma noite. 100 tampinhas.}

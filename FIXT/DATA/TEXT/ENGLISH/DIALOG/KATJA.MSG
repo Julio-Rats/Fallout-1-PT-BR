@@ -1,0 +1,29 @@
+{107}{}{E o que, posso saber, você está fazendo no Boneyard de L.A.?}
+{113}{}{Tudo bem, é justo. Eu me chamo Katja. Que diferença isso faz para você?}
+{119}{}{Um chip de purificação de água? Desculpe, não sei nada sobre isso. Não se vê muita tecnologia desse tipo aqui no Boneyard de L.A., a não ser, talvez, as coisas em que o Miles trabalha.}
+{122}{}{Então pode me falar mais sobre o Boneyard de L.A.?}
+{123}{}{Só viajando. Essa eu já ouvi antes. Ninguém vem ao Boneyard de L.A., a não ser aqueles mercadores do Hub e gente que procura uma morte rápida nas mãos das gangues. O que você veio fazer aqui de verdade?}
+{129}{}{Preciso de mais informações sobre o Boneyard de L.A.}
+{139}{}{Adytum é a minha terra natal. Mas é meio chata demais para mim. É uma cidade cercada e autossuficiente no lado sul do Boneyard de L.A., mas não tão longe quanto a Catedral. Às vezes negociamos com o Hub.}
+{143}{}{Os Seguidores do Apocalipse são um grupo de pregadores da paz que mora numa grande biblioteca perto do coração do Boneyard de L.A. Por que ainda não acabaram com eles, eu não sei dizer. São péssimos de briga e não entendem nada do mundo real, mas, fora isso, são educados e instruídos.}
+{144}{}{O Boneyard de L.A. é um lugar bem hostil. Nunca tive a oportunidade de sair daqui, mas acho que a aproveitaria. Vejamos... logo ao sul daqui fica a Catedral. Tem uma espécie de seita lá, mas fico longe deles. Há algo sinistro acontecendo por lá. Também já ouvi falar do centro de comércio chamado Hub, e as caravanas aparecem de vez em quando, mas nunca estive lá.}
+{153}{}{Muito bem, parece que temos umas caras para arrebentar!}
+{178}{}{Aprendi a brigar no tempo que passei no Boneyard de L.A. Sou boa com facas e submetralhadoras. As minhas preferidas são as facas de arremesso, claro.}
+{179}{}{Tudo bem, mas não me sinto bem sem uma boa faca.}
+{180}{}{Você ganha 200 pontos de experiência por recrutar Katja, a scav do Boneyard de L.A.}
+{981}{}{Não posso dizer que já ouvi falar disso.}
+{1102}{}{A Guerra trouxe miséria e morte ao mundo inteiro. Espero que nada parecido aconteça de novo. Mas, pelo que tenho visto, não há muita esperança para a humanidade.}
+{1129}{}{Ugh! Os Deathclaws estão por todo o Boneyard de L.A. Prefiro nem pensar neles. São enormes e fazem jus ao nome.}
+{1158}{}{Eu era scav. A gente saía à noite e tentava achar coisas úteis nas ruínas do Boneyard de L.A. Um trabalho muito perigoso. Mas cansei de Adytum.}
+{1999}{}{Estou ficando muito boa nisto!}
+{2000}{}{Vamos discutir as nossas táticas de combate.}
+{2001}{}{Estou ouvindo.}
+{2010}{}{Saque a sua melhor arma.}
+{2011}{}{Troque de armadura.}
+{2012}{}{Prefira combate à distância.}
+{2013}{}{Prefira combate de perto.}
+{2014}{}{Escolha a distância por conta própria.}
+{2015}{}{Por enquanto é só.}
+{2100}{}{Você que manda.}
+{2200}{}{Muito bem, parece que temos uns traseiros para chutar! Aliás, meu nome é Katja.}
+{2201}{}{Você vê: Katja.}
