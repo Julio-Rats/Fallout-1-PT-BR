@@ -349,9 +349,14 @@
 {6309}{}{Hora de esvaziar um pente...}
 {6411}{}{Hora de esvaziar um pente...}
 {6418}{}{Tomara que você demore pra morrer.}
+{6437}{}{Cara! Doeu de verdade!}
+{6438}{}{Oof! Você vai se arrepender}
 {6439}{}{Arhh!}
+{6440}{}{Argh! Preciso... de... ar...}
+{6441}{}{Vou cuspir no seu cadáver, canalha!}
 {6442}{}{Droga!}
 {6443}{}{Oof!}
+{6444}{}{Que golpe baixo!}
 {6445}{}{Oof!}
 {6446}{}{Ouch!}
 {6518}{}{Tomara que você demore pra morrer.}
