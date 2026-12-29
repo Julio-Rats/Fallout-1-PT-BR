@@ -29,8 +29,7 @@
 {120}{}{Caramba digo eu, seu maníaco por brahmin.}
 {121}{}{Ah, eles. Achei que você estava falando de outra coisa. E como eu entro em uma caravana?}
 {122}{}{Tá, valeu. Tchau.}
-{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? Eu seria um pouco mais educado com
- as pessoas que encontra, estranho. Para mim tanto faz, mas esta cidade está cheia de degoladores
+{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? No seu lugar, eu teria um pouco mais de educação com as pessoas, estranho. Para mim tanto faz, mas esta cidade está cheia de degoladores
  que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
 {124}{}{Caramba, como você é feio, seu filho da mãe!}
 {125}{}{Que medo. Até mais.}
@@ -48,7 +47,7 @@
 {133}{}{Frase? Mão? Bem que você queria. Vou encostar muito mais
  do que a mão na sua carcaça, que logo vai estar morta.}
 {134}{}{Ha! Mas eu te enganei direitinho, não foi?}
-{135}{}{É, talvez um pouco. Até que cê não é mau, garoto. Mas lembre-se de
+{135}{}{É, talvez um pouco. Até que cê é gente boa. Mas lembre-se de
  controlar essa língua. Eu odiaria ver uma boa língua desperdiçada.}
 {136}{}{Claro, você que manda. Até mais, Dan.}
 {137}{}{Então, como eu entro em uma caravana?}

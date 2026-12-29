@@ -46,7 +46,7 @@
 {127}{}{Bem, Gizmo tem uma casa muito boa, embora os jogos sejam,
  como diremos, bastante favoráveis a ela. Mas não é que
  os crupiês dele trapaceiem. A menos que você tenha um
- sistema, como eu, vai precisar ser muito esperto.}
+ sistema, como eu, vai precisar de muita esperteza.}
 {128}{}{Obrigado(a).}
 {129}{}{}
 {130}{}{Como vai o seu sistema?}

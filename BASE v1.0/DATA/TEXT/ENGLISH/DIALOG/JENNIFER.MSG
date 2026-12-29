@@ -50,7 +50,7 @@
 {129}{}{Desculpe, acho que não posso ajudar. Você
  devia ir à médica. Ela fica no segundo nível.}
 {130}{}{Claro que há. Duas dos nossos cinco Anciões são
- mulheres, a nossa mestre escriba é uma mulher, e
+ mulheres, a nossa Mestre Escriba é uma mulher, e
  temos muitas outras mulheres em todas as patentes.}
 {131}{}{As mulheres da Irmandade também são chamadas de Irmãos.
  Não chamamos as mulheres de Irmãs. Afinal, somos os

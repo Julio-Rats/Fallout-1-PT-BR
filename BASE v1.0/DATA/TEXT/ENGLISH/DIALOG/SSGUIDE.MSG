@@ -45,7 +45,7 @@
 {130}{}{Fale sobre você.}
 {131}{}{Por enquanto é só, valeu.}
 {132}{}{Bom, se não conseguir chegar a um médico, você vai precisar se curar por conta própria.
- Os Stimpaks são um item de cura comum. Use-os em si mesmo para curar ferimentos leves.
+ Os Stimpaks são um item de cura comum. Use-os em você para curar ferimentos leves.
  Primeiros Socorros é um método mais lento, mas está sempre disponível. Para ferimentos
  graves, como uma perna quebrada, você vai precisar usar a perícia Medicina.}
 {133}{}{Você vai ter que fazer como nós. Catar por aí ou trocar. E, se você sofrer um

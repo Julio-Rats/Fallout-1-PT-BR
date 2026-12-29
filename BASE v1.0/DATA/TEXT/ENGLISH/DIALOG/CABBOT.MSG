@@ -143,7 +143,7 @@
 {219}{Cab_57}{São eles que tomam todas as decisões por aqui, do que a gente
  come até quais são os nossos deveres. E, ahn, eles também
  discutem muito. O Ancião-Mor parece ter que intervir bastante.}
-{220}{Cab_58}{Certo, bom, os escribas guardam todas as histórias e os
+{220}{Cab_58}{Certo, bom, os Escribas guardam todas as histórias e os
  projetos das armas que fabricamos. Eu adoro livros; é
  por isso que quero ser um... um Escriba, quer dizer.}
 {221}{Cab_59}{Bom, sabe, são eles que querem se tornar
@@ -217,7 +217,7 @@
 {1104}{Cab_57}{São eles que tomam todas as decisões por aqui, do que a gente
  come até quais são os nossos deveres. E, ahn, eles também
  discutem muito. O Ancião-Mor parece ter que intervir bastante.}
-{1105}{Cab_58}{Certo, bom, os escribas guardam todas as histórias e os
+{1105}{Cab_58}{Certo, bom, os Escribas guardam todas as histórias e os
  projetos das armas que fabricamos. Eu adoro livros; é
  por isso que quero ser um... um Escriba, quer dizer.}
 {1106}{Cab_59}{Bom, sabe, são eles que querem se tornar

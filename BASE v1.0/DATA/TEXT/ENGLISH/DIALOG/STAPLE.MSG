@@ -36,7 +36,7 @@
  informações pelo seu Pip-Boy. [A Sra. Stapleton entrega a você o Holodisco]}
 {124}{}{Você vai ter que me dar licença, tenho pesquisas a fazer.}
 {125}{}{Ruk?}
-{126}{}{Desculpe, não entendo você. Em algum lugar, tenho um Holodisco para aprender o nosso idioma, se tiver interesse.}
+{126}{}{Desculpe, não entendo você. Em algum lugar, tenho um holodisco para aprender o nosso idioma, se tiver interesse.}
 {127}{}{Adeus.}
 {128}{}{Obrigado(a).}
 {129}{}{Ug.}

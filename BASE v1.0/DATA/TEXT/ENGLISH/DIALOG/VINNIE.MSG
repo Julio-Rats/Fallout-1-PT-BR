@@ -31,7 +31,7 @@
 {121}{}{Desculpe, não quis deixar vocês nervosos.}
 {122}{}{Então ele atrapalha os seus negócios, é? Os meus também.
  Aliás, estou pensando em apagar ele. Quer participar?}
-{123}{}{Você quer apagar o Killian? Cara, você é louco.
+{123}{}{Você quer apagar o Killian? Cara, isso é loucura.
  Cara, não sei não... tudo bem, tô dentro.}
 {124}{}{Seu fracassado, você disse que a gente ia apagar o Killian. Sai daqui.}
 {125}{}{Vamos lá, vamos acabar com o Killian.}

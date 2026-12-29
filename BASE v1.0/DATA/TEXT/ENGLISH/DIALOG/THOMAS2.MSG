@@ -17,11 +17,11 @@
  provavelmente está dormindo agora, a não ser que o Talus
  o tenha posto de sentinela. Veja no almoxarifado de manhã.}
 {114}{}{Bom, os Anciões disseram que não era para treinar
- novos iniciados, mas... claro. Você parece um bom
+ novos Iniciados, mas... claro. Você parece um bom
  rapaz. Eu odiaria que algo lhe acontecesse lá fora,
  quando eu podia ter ajudado. Em que você quer treinar?}
 {115}{}{Bom, os Anciões disseram que não era para treinar
- novos iniciados, mas... claro. Você parece uma boa
+ novos Iniciados, mas... claro. Você parece uma boa
  moça. Eu odiaria que algo lhe acontecesse lá fora,
  quando eu podia ter ajudado. Em que você quer treinar?}
 {118}{}{Armas pequenas.}
@@ -32,8 +32,7 @@
 {123}{}{Arremesso.}
 {124}{}{Nada, desculpe.}
 {125}{}{Ora, eu devia expulsar você do meu quarto, mas sou um velho
- bonzinho. Os Anciões disseram que não era para treinar novos
- iniciados, mas... talvez eu possa ajudar. Não deviam estar
+ bonzinho. Os Anciões disseram que não era para treinar novos Iniciados, mas... talvez eu possa ajudar. Não deviam estar
  pensando em você quando disseram isso. Em que você quer treinar?}
 {126}{}{Ora, olá de novo. Bom ver você. Não se acanhe, eu
  quase não durmo mais. Está procurando mais treinamento?

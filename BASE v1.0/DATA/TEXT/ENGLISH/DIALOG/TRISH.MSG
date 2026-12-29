@@ -17,7 +17,7 @@
 {115}{}{O que é isso?}
 {116}{}{O boxe, né?}
 {117}{}{Claro que você diria isso. Você quer o lugar dele, né?}
-{118}{}{Nah. Você é magrela demais.}
+{118}{}{Nah. Você é vulgar demais.}
 {119}{}{Claro.}
 {120}{}{Só me deixe em paz.}
 {121}{}{Talvez você tenha razão. Talvez eu precise

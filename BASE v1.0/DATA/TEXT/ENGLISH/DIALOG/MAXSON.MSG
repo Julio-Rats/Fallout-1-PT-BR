@@ -346,7 +346,7 @@
 {1107}{Gen_59}{Bom, veja, eles são quatro, e isso é praticamente tudo em que conseguem concordar. Não conseguem nem concordar se querem mijar, muito menos escolher o penico.}
 {1108}{Gen_60}{Bom, é isso que você é. Os Iniciados treinam e aprendem para se tornarem cavaleiros ou escribas.}
 {1109}{Gen_61}{Bom, os Escribas copiam os projetos de armas. Temos informações que
- vêm lá do meu avô. Às vezes, um escriba aparece com uma ideia nova
+ vêm lá do meu avô. Às vezes, um Escriba aparece com uma ideia nova
  de arma. Hehehe. Não acontece muito. Todos eles respondem à Vree.}
 {1110}{Gen_62}{Os Cavaleiros fazem as armas. E, quando é bom o bastante, um Cavaleiro pode subir a Paladino, depois a Ancião, e assim por diante. No momento, o Rhombus é o chefe dos Cavaleiros.}
 {1111}{Gen_63}{Os Paladinos cuidam de toda a segurança e das atividades externas. Eu me lembro de negociar com o Hub, de sair em missões de reconhecimento para os Anciões. Ah, cara, bons tempos aqueles.}

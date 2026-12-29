@@ -91,7 +91,7 @@
 {183}{}{18}
 {184}{}{28}
 {185}{}{. Avise quando quiser partir. O pagamento é o de sempre, 400 tampinhas.}
-{186}{}{Desculpe, mas já cometi o erro de dar uma chance a você da última vez que pisou na bola.}
+{186}{}{Desculpe, mas já cometi um erro feio quando lhe dei uma chance da última vez que você pisou na bola.}
 {187}{}{Ótimo, qual rota você quer pegar?}
 {188}{}{Oi. A caravana só parte amanhã. Volte
  amanhã, se ainda quiser o trabalho.}

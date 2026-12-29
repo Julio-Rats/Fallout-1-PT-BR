@@ -99,6 +99,6 @@
 {181}{}{Você levou uns ferimentos. Posso consertar
  isso, imbecil, se não se mexer!}
 {182}{}{Cinco ossos quebrados, no mínimo, e você perdeu muito
- sangue. Ser idiota faz mal à saúde! Quer se consertar?}
+ sangue. Ser idiota faz mal à saúde! Quer que eu conserte você?}
 {183}{}{Depende do que é "consertar". Pode me tratar, doutor.}
 {184}{}{Mim ir.}
