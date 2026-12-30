@@ -6,7 +6,7 @@
 {105}{}{Meu nome é Razor. Sou o mais perto que temos de uma líder.}
 {106}{}{Então você é a líder desta gangue?}
 {107}{}{Qual é a história daquela área cercada ao sul?}
-{108}{}{Prazer em conhecer você. Sou NAME.}
+{108}{}{Prazer em conhecer você, Razor.}
 {109}{}{Prazer em conhecer você. Mas preciso ir.}
 {110}{}{Gangue? Estamos longe de ser uma gangue. Mas a líder aqui sou eu.}
 {111}{}{Se vocês não são uma gangue, então o que são?}
