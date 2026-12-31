@@ -5,7 +5,7 @@
  retesados mostram um homem endurecido pela adversidade.}
 {104}{}{Sabe, não é sensato tentar roubar os
  guardas aqui em Junktown, moleque!}
-{105}{}{Posso ajudar, estranho?}
+{105}{}{Posso ajudar, viajante?}
 {106}{}{Então, o que há para fazer por aqui?}
 {107}{}{Pode me dar um panorama geral de Junktown?}
 {108}{}{Quem é você?}
@@ -22,7 +22,7 @@
  quem pisa no calo dos outros. Não cause problemas, e não dará
  motivo para que os meus homens e eu caiamos em cima de você.}
 {115}{}{Mas que estraga-prazeres!}
-{116}{}{Olha, parceiro, o meu trabalho aqui é manter a paz, e, se eu tiver que quebrar
+{116}{}{Olha, camarada, o meu trabalho aqui é manter a paz, e, se eu tiver que quebrar
  umas cabeças para isso, algumas pessoas vão sair machucadas. Então, cuidado.}
 {117}{}{Eu e os meus homens trabalhamos para o Killian Darkwater. Mantemos
  um pouco de ordem nesta cidade, lidando com todos os assassinos,
@@ -47,7 +47,7 @@
  é só voltar aqui, que os rapazes e eu cuidamos deles.}
 {126}{}{Valeu. Cuidado por aí.}
 {127}{}{Sou o chefe da guarda aqui em Junktown. Meu
- nome é Lars. E você, estranho, quem é?}
+ nome é Lars. E você, viajante, quem é?}
 {128}{}{Eu sou }
 {129}{}{.}
 {130}{}{Cai fora, não preciso dizer nada a você.}
@@ -100,7 +100,7 @@
 {166}{}{Os Skulz estão planejando matar o Neal!}
 {167}{}{Os homens de Lars eliminam rapidamente os Skulz.}
 {168}{}{Parece que Lars talvez ainda esteja vivo, mas com certeza está fora do combate.}
-{169}{}{Forasteiro, você acaba de estragar tudo. Precisávamos de provas para
+{169}{}{Viajante, você acaba de estragar tudo. Precisávamos de provas para
  derrubar o Gizmo direitinho, dentro da lei. Olha, cá entre nós, estou
  feliz de ver aquele gordo filho da puta fora do caminho, mas não podemos
  tolerar assassinato. É melhor sair de Junktown e nunca mais voltar.}

@@ -13,8 +13,8 @@
 {112}{}{Espero que as caravanas passem de novo logo.}
 {113}{}{Agora temos uma chance de dar certo.}
 {114}{}{Adytum vai ser a cidade que nós queremos.}
-{115}{}{Obrigado(a) pela sua ajuda.}
-{116}{}{Obrigado(a) por nos livrar dos Reguladores.}
-{117}{}{Obrigado(a) pela nossa liberdade.}
+{115}{}{Agradecemos a sua ajuda.}
+{116}{}{Agradecemos por nos livrar dos Reguladores.}
+{117}{}{Agradecemos pela nossa liberdade.}
 {118}{}{Que bom que os Reguladores se foram.}
 {119}{}{Boas-vindas à Nova Adytum.}

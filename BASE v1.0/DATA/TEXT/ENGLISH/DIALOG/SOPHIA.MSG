@@ -35,7 +35,7 @@
 {305}{}{Que lugar é este?}
 {306}{}{Se eu tivesse me perdido, não pediria ajuda a uma idiota como você!}
 {307}{}{Não acredito no tipo de gente que aceitamos
- como iniciados hoje em dia. Deus nos ajude.}
+ como Iniciados hoje em dia. Deus nos ajude.}
 {308}{}{Esta é a biblioteca. Aqui guardamos registros de todos os dados técnicos
  sobre armamento e tecnologia e, claro, a história da Irmandade.}
 {309}{}{Preciso consertar um Chip de Água. Você pode me ajudar?}
@@ -74,7 +74,7 @@
 {337}{}{A Vree parece achar que a pesquisa de novos armamentos e as informações
  obtidas nas autópsias de Mutantes são mais importantes do que a nossa
  história. Ela se esqueceu de que a nossa história é parte vital da nossa
- vida. A coisa chegou a tal ponto que muitos dos novos iniciados nem
+ vida. A coisa chegou a tal ponto que muitos dos novos Iniciados nem
  sabem quem é Roger Maxson, nem o que exatamente ele fez por nós.}
 {338}{}{Eu gostaria de aprender mais sobre a história da
  Irmandade. Você tem alguma informação que possa me dar?}

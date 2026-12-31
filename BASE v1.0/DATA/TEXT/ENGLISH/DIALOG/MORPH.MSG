@@ -20,8 +20,8 @@
 {113}{}{Eu estava vindo matar você.}
 {114}{}{Esqueci. Já vou embora.}
 {115}{MORP04}{ Ahh... Heh, heh heh. Deve ter sido o Lasher. Ele adora
- meter os fiéis em encrenca. É o seu dia de sorte, meu
- ignorante amiguinho. Você pode sair agora sem incidentes. }
+ meter os fiéis em encrenca. É o seu dia de sorte, minha
+ ignorante criaturinha. Você pode sair agora sem incidentes. }
 {116}{MORP04A}{ Eu avisei você. Guardas! }
 {117}{MORP05A}{ Você mente pateticamente. Diga-me o verdadeiro motivo de
  estar aqui agora... antes que eu mande arrancar a sua pele. }

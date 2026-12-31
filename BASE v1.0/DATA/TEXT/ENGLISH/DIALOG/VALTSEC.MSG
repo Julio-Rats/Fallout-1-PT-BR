@@ -1,2 +1,2 @@
-{100}{}{Esta é a sala da Segurança. Um policial fica de plantão
+{100}{}{Esta é a sala da Segurança. Um agente fica de plantão
  aqui o tempo todo. Para quê, você não sabe bem.}

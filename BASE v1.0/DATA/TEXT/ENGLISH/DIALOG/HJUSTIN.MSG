@@ -1,5 +1,5 @@
 {100}{}{Você vê o Xerife Justin Greene.}
-{101}{}{Ora, se não é o carrasco dos inocentes. Já ouvi falar de você, e a sua sorte é que tenho um distintivo que me impede
+{101}{}{Ora, se não é quem massacra inocentes. Já ouvi falar de você, e a sua sorte é que tenho um distintivo que me impede
  de lhe meter uma bala agora mesmo. Sugiro que saia da nossa cidade... já. E fique longe das nossas crianças.}
 {102}{}{Olá, senhor! Meu nome é Justin Greene. Sou o xerife desta bela
  cidade. Posso fazer alguma coisa pelo senhor neste belo dia?}
@@ -13,7 +13,7 @@
 {109}{}{Bom, obrigado. Fazemos o possível. É muito difícil numa cidade deste tamanho, mas fazemos o melhor
  que podemos com o que temos. É duro quando os bandidos têm mais poder de fogo do que você.}
 {110}{}{Obrigado(a) mais uma vez.}
-{111}{}{Está na hora de você ir embora, assassino de crianças.}
+{111}{}{Está na hora de você ir embora. Aqui não queremos quem mata crianças.}
 {112}{}{Não podemos permitir isso. Mas, se mudar de ideia, por favor, me avise.
  O mundo lá fora é perigoso, e alguém tem que defender o que é certo.}
 {113}{}{Excelente! Eu já tinha ouvido falar do plano dele por outras fontes. Você é a confirmação

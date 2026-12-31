@@ -4,18 +4,18 @@
 {103}{}{Quem é você?}
 {104}{}{Hnn.}
 {105}{}{Eu não trabalho para gente de mente fraca. Você sai agora.}
-{106}{}{Você nunca ouviu falar de mim? Que mágoa! O meu nome é Vasquez
- Villanova Hernandez Ortega. Sou um pistoleiro famoso, meu
- amigo. E, se você precisar, sou uma arma de aluguel.}
+{106}{}{Você nunca ouviu falar de mim? Que mágoa! O meu nome é
+ Vasquez Villanova Hernandez Ortega. Sou um pistoleiro
+ famoso. E, se você precisar, sou uma arma de aluguel.}
 {107}{}{É mesmo? Quanto você cobra?}
 {108}{}{A gente se vê por aí, talvez... boa sorte. Heh.}
-{109}{}{Ahh, direto ao ponto, meu amigo. Excelente. Eu ajudo você
+{109}{}{Ahh, direto ao ponto. Excelente. Eu ajudo você
  pela cidade por míseros $500 por semana. Os meus serviços
  não são baratos, mas, por outro lado, eu valho o preço.}
 {110}{}{Ótimo, vou contratar você. Aqui estão os $500.}
 {111}{}{Desculpe incomodar, mas acho que
  não preciso dos seus serviços.}
-{112}{}{Sinto muito, meu amigo, mas não trabalho por
+{112}{}{Sinto muito, mas não trabalho por
  dinheiro imaginário. Preciso de dinheiro vivo.}
 {113}{}{Excelente. Sou todo seu. Vamos embora, este lugar me entedia.}
 {114}{}{Vá na frente, estou às suas ordens!}
@@ -25,7 +25,7 @@
  seu. Não gosto de sair desta cidade.}
 {118}{}{Você sabia que há uma recompensa pela
  minha cabeça? Mas é pequena demais.}
-{119}{}{Ah, meu amigo. É bom ver você de novo.}
+{119}{}{Ah! É bom ver você de novo.}
 {120}{}{Quero contratar você por uma semana.}
 {121}{}{Foi bom encontrar você de novo.}
 {122}{}{Hnn.}
@@ -35,4 +35,4 @@
  o meu valor é tão grande. $500, por favor.}
 {125}{}{Aqui está.}
 {126}{}{Você não devia ter feito isso,
- meu futuro amigo morto.}
+ meu querido futuro cadáver.}

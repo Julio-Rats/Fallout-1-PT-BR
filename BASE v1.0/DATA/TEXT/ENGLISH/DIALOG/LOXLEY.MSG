@@ -139,7 +139,7 @@
 {229}{LOX_55A}{Você podia ver com os mercadores, embora fosse melhor gastar o seu tempo avaliando o que dá para remover deles à noite. Eu acho que é pura bobagem, mas pergunte por aí sobre o Deathclaw. Ou até siga uma caravana, se tiver perdido completamente o juízo.}
 {230}{LOX_55B}{Bom, como diabos eu vou saber? Tenho cara de mercador?}
 {231}{LOX_56}{Umas regras básicas. Um: nunca deixe que peguem você; e dois: nunca, jamais roube do Círculo. Ponha isso no lugar.}
-{232}{LOX_57}{Você não leva mesmo jeito para isso, não é? Jasmine, a porta para o nosso tolo amigo, e que eu nunca mais veja essa cara.}
+{232}{LOX_57}{Você não leva mesmo jeito para isso, não é? Jasmine, a porta para a nossa tola visita, e que eu nunca mais veja essa cara.}
 {233}{LOX_58}{Acho que você não entendeu bem. Guarde isso para os mercadores, sim?}
 {234}{LOX_59}{Que diabos você está fazendo aqui dentro? Fora!}
 {235}{LOX_60}{Veja, é como eu disse...}
@@ -172,7 +172,7 @@
 {262}{LOX_87}{Hum, não faço a mais vaga ideia.}
 {263}{LOX_88}{Não sei mesmo.}
 {264}{LOX_89}{Hum. Não tenho a menor ideia, na verdade.}
-{265}{LOX_90}{Bom, [Ruído de deboche], como um completo imbecil como você passou pelas minhas defesas? Desculpe, não aceitamos idiotas geniais, gostamos de boa conversa aqui. Jasmine, mostre a porta ao nosso amigo babão, por favor.}
+{265}{LOX_90}{Bom, [Ruído de deboche], como alguém tão imbecil passou pelas minhas defesas? Desculpe, não aceitamos idiotas geniais, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor.}
 {266}{LOX_91}{Fale com a Jasmine, e ela lhe dará os detalhes.}
 {267}{}{Loxley parece ocupado demais para conversar.}
 {268}{}{A Jasmine vai lhe dar a sua recompensa.}
@@ -182,7 +182,7 @@
 {980}{LOX_87}{Hum, não faço a mais vaga ideia.}
 {981}{LOX_88}{Não sei mesmo.}
 {982}{LOX_89}{Hum. Não tenho a menor ideia, na verdade.}
-{983}{LOX_90}{Bom, [Ruído de deboche], como um completo imbecil como você passou pelas minhas defesas? Desculpe, não aceitamos idiotas geniais, gostamos de boa conversa aqui. Jasmine, mostre a porta ao nosso amigo babão, por favor.}
+{983}{LOX_90}{Bom, [Ruído de deboche], como alguém tão imbecil passou pelas minhas defesas? Desculpe, não aceitamos idiotas geniais, gostamos de boa conversa aqui. Jasmine, mostre a porta à nossa visita babona, por favor.}
 
 
 #

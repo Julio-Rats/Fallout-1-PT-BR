@@ -6,5 +6,5 @@
 {135}{}{Tá bom, valeu}
 {140}{}{Não é sempre que recebemos visitas. Posso ajudar?}
 {145}{}{Nós iríamos, se pudéssemos. Mas mudar é um trabalho enorme, com todos os tornos e fresadoras. Não são coisas que se pegam e se levam fácil. Até poderíamos nos mudar, mas os Deathclaws tornam isso impossível.}
-{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
-{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
+{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu.}
+{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para um lugar novo, onde vamos ter o nosso próprio material, sem depender daquelas cobras de Adytum. É só pedir que é seu.}

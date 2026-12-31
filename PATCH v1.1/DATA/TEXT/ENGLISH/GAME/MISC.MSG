@@ -48,7 +48,7 @@
 #
 # poison messages from critter.c
 #
-{3000}{}{Há veneno em você!}
+{3000}{}{Você sofreu envenenamento!}
 {3001}{}{Você sofre dano do veneno.}
 #
 # from queue.c

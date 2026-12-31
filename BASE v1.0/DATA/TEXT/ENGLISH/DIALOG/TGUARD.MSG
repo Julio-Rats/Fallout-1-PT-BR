@@ -6,7 +6,7 @@
 {103}{}{Obrigado por trazer Tandi de volta. É
  um bom sinal para o futuro, não acha?}
 {104}{}{É uma pena mesmo o que houve com Tandi. Espero que Aradesh fique bem.}
-{105}{}{Boas-vindas, estranho. Não é sempre que vemos gente como você.}
+{105}{}{Boas-vindas, viajante. Não é sempre que vemos gente como você.}
 {106}{}{Ahn, valeu. Tchau.}
 {107}{}{Por que não?}
 {108}{}{Hnnng!}

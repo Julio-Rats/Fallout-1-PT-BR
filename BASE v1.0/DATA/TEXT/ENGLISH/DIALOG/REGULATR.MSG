@@ -1,7 +1,7 @@
 {100}{}{Você vê um Regulador, um dos guardas de Adytum.}
 {101}{}{}
 {102}{}{Mantenha as suas armas sob controle enquanto estiver aqui.}
-{103}{}{Boas-vindas a Adytum, estranho. Olhe o que faz, estaremos vigiando você.}
+{103}{}{Boas-vindas a Adytum, viajante. Olhe o que faz, estaremos vigiando você.}
 {104}{}{Eu gostaria de entrar.}
 {105}{}{Posso fazer umas perguntas?}
 {106}{}{Ahnn...}

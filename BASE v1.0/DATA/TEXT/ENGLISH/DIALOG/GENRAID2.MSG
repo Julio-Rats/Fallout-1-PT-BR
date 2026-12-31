@@ -8,7 +8,7 @@
 {107}{}{Prazer.}
 {108}{}{Oi.}
 {109}{}{Estou esperando Garl esmagar Shady Sands. Quero saquear alguma coisa.}
-{110}{}{Boas-vindas, amigo.}
+{110}{}{Boas-vindas.}
 {111}{}{Que bom que você pôde voltar para uma visita.}
 {112}{}{A menos que queira confusão, é melhor guardar isso.}
 {113}{}{Quer festejar?}

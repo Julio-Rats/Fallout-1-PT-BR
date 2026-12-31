@@ -381,12 +381,12 @@
 {26400}{}{Cavaleiro Iniciado}
 {26500}{}{Cavaleiro Iniciado Veterano}
 {26600}{}{Cavaleiro Aprendiz}
-{26700}{}{Cavaleiro Oficial}
+{26700}{}{Cavaleiro Pleno}
 {26800}{}{Cavaleiro Veterano}
 {26900}{}{Cavaleiro Iniciado}
 {27000}{}{Cavaleiro Iniciado Veterano} 
 {27100}{}{Cavaleiro Aprendiz}
-{27200}{}{Cavaleiro Oficial}
+{27200}{}{Cavaleiro Pleno}
 {27300}{}{Cavaleiro Veterano}
 {27400}{}{Paladino Júnior}
 {27500}{}{Paladino}
@@ -397,12 +397,12 @@
 {28000}{}{Escriba Iniciado}
 {28100}{}{Escriba Iniciado Veterano}
 {28200}{}{Escriba Aprendiz}
-{28300}{}{Escriba Oficial}
+{28300}{}{Escriba Pleno}
 {28400}{}{Escriba Veterano}
 {28500}{}{Escriba Iniciado}
 {28600}{}{Escriba Iniciado Veterano}
 {28700}{}{Escriba Aprendiz}
-{28800}{}{Escriba Oficial}
+{28800}{}{Escriba Pleno}
 {28900}{}{Escriba Veterano}
 {29000}{}{Homem com Manto}
 {29100}{}{Filho do Mestre}

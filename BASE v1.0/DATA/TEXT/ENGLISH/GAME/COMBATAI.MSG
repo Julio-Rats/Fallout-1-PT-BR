@@ -965,7 +965,7 @@
 #
 {1950}{}{Ei, tô cego}
 {1951}{}{Não enxergo. Agora ficou justo}
-{1952}{}{Meus olhos, desgraçado!}
+{1952}{}{Meus olhos, desgraça!}
 #
 # target hit in groin
 #
@@ -1013,7 +1013,7 @@
 # target being missed
 #
 {2022}{}{}
-{2023}{}{Já vi Brahmin mais esperto que você}
+{2023}{}{Já vi brahmin mais esperto que você}
 {2024}{}{Ufa!}
 {2025}{}{Eu não sou moleza}
 {2026}{}{Graças aos deuses}
@@ -1289,7 +1289,7 @@
 #
 {2312}{}{Este é o fim!}
 {2313}{}{Nem homem nem deus podem salvar você agora!}
-{2314}{}{Bem-vindo ao seu túmulo!}
+{2314}{}{Seu túmulo te espera!}
 {2315}{}{Este é o toque do Mestre!}
 {2316}{}{Você entrará no inferno neste dia!}
 {2317}{}{Você morrerá pelas minhas mãos}
@@ -1452,7 +1452,7 @@
 #
 {2451}{}{Uuuuuu, minha virilha!}
 {2452}{}{Mestre!}
-{2453}{}{Mestre, livrai-me da dor!}
+{2453}{}{Mestre, livre-me da dor!}
 {2454}{}{Eu...não...consigo...respirar...}
 {2455}{}{Mestre, nossos inimigos são cruéis!}
 {2456}{}{Mestre, nossos inimigos são cruéis!}
@@ -1676,7 +1676,7 @@
 {2716}{}{Unidade!}
 {2717}{}{Ninguém deterá a causa da Paz! Paz!}
 {2718}{}{Só o fogo espera por você. Fogo!}
-{2719}{}{Estou fora desta luta}
+{2719}{}{Que este seja seu epitáfio}
 {2720}{}{Você não é nada. Nada!}
 {2721}{}{Este é o fim da sua existência}
 #
@@ -2835,7 +2835,7 @@
 #
 {3912}{}{Isto é para Adytown!}
 {3913}{}{É isso que fazemos com animais!}
-{3914}{}{Bem-vindo ao Inferno, verme}
+{3914}{}{O Inferno te espera, verme}
 {3915}{}{Desta vez, fique no chão}
 {3916}{}{Você nunca mais incomoda ninguém}
 {3917}{}{Vermes não merecem piedade!}
@@ -5351,7 +5351,7 @@
 #
 {6406}{}{}
 {6407}{}{Carne fresca...}
-{6408}{}{Bem-vindo a Junktown. Belo lugar pra sua cova!}
+{6408}{}{Boas-vindas a Junktown. Bom lugar pra sua cova!}
 {6409}{}{Skulz! Ataquem!}
 {6410}{}{É hora de matar!}
 {6411}{}{}
@@ -6366,14 +6366,14 @@
 #
 # attacking
 #
-{7412}{}{Sinta meu açoite, e seja purificado!}
+{7412}{}{Sinta meu açoite, e purifique-se!}
 {7413}{}{Eu unjo você com a chama sagrada!}
 {7414}{}{Você é uma criatura perversa! Admita!}
 {7415}{}{Você merece punição! Admita!}
 {7416}{}{Grite, criança! Na dor há redenção!}
 {7417}{}{Eu não tenho prazer na sua dor, criança.}
 {7418}{}{Confesse seu pecado! Confesse seu pecado!}
-{7419}{}{Você é vil e profano. Admita!}
+{7419}{}{Você é vil e sem fé. Admita!}
 {7420}{}{Sua resistência só aumenta o seu pecado. Submeta-se!}
 {7421}{}{Submeta-se à autoridade divina, e virá a cura!}
 #
@@ -6965,7 +6965,7 @@
 {8006}{}{Ei, você!}
 {8007}{}{Te odeio! Te odeio!}
 {8008}{}{}
-{8009}{}{Seu mutante todo torto!}
+{8009}{}{Que mutante mais torto!}
 {8010}{}{Alguém tinha que te despedaçar!}
 {8011}{}{Vou te matar!}
 #
@@ -6975,7 +6975,7 @@
 {8013}{}{Vou te matar!}
 {8014}{}{Mutante bobão!}
 {8015}{}{Bebê do Glow! Bobão! Bebê do Glow! Bobão!}
-{8016}{}{Morre, feio!}
+{8016}{}{Morre, feiura!}
 {8017}{}{Sua mãe é um rato-toupeira!}
 {8018}{}{Bebê do Glow bichado!}
 {8019}{}{Vou te deixar horrível!}
@@ -7185,7 +7185,7 @@
 #
 {8222}{}{Isso é tiro de aviso, ou você é ruim mesmo?}
 {8223}{}{Além de traste, é um traste incompetente!}
-{8224}{}{Cara, que ruindade}
+{8224}{}{Cara, que ruindade!}
 {8225}{}{É só isso que você sabe fazer?}
 {8226}{}{Achou que ia me acertar, é?}
 {8227}{}{Esse fracasso é de nascença, ou é recente?}
@@ -7244,7 +7244,7 @@
 {8256}{}{Uuuuuu, minha virilha!}
 {8257}{}{Agora ficou pessoal!}
 {8258}{}{A virilha. O último refúgio de um canalha}
-{8259}{}{Eu sou uma mulher, seu idiota.}
+{8259}{}{Eu sou mulher, sua anta!}
 {8260}{}{Mexeu com a mulher errada}
 {8261}{}{Urp!}
 
@@ -7431,9 +7431,9 @@
 {8616}{}{Vou acabar com o seu sofrimento}
 {8617}{}{Vou acabar com o meu sofrimento}
 {8618}{}{Isto não me dá prazer}
-{8619}{}{Seu ratinho de caverna raivoso!}
+{8619}{}{Ratazana raivosa de caverna!}
 {8620}{}{Preciso dar um fim em você}
-{8621}{}{Você é só um valentão traiçoeiro}
+{8621}{}{Você só sabe intimidar e trair}
 #
 # target being missed
 #
@@ -7500,7 +7500,7 @@
 {8658}{}{Já estive melhor...}
 {8659}{}{Uuu, minha virilha!}
 {8660}{}{Ninguém na Vault luta mais sujo que você}
-{8661}{}{Seu ratinho de caverna sujo!}
+{8661}{}{Ratazana imunda de caverna!}
 
 # 78. Garl during Honor Fight
 # I'm fighting you over Tandi.  I shall triumph, unless you win!

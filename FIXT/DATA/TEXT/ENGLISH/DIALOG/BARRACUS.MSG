@@ -3,6 +3,6 @@
 {132}{}{Pode deixar. A única coisa que tenho vontade de louvar é uma garrafa de suco de Radscorpion.}
 {164}{}{Eles incomodam menos quando você não tem cara de quem eles possam querer converter.}
 {170}{}{Fique no meio disso por meses e você acaba tão maluco quanto eles. O que você quer de Ton?}
-{175}{}{Você precisa ir lá para o Boneyard de L.A., parceiro. Aqui não tem birita, e olha que eu procurei!}
+{175}{}{Você precisa ir lá para o Boneyard de L.A., camarada. Aqui não tem birita, e olha que eu procurei!}
 {214}{}{Bom, gata, o que está rolando é que tem um monte de zumbis entoando cânticos, um monte de gente morrendo, e os Filhos vão tomar conta de tudo. E tem você e eu, e nada mais importa!}
 {234}{}{Nada tão importante quanto você e eu. Infelizmente, este é o pior lugar do mundo para conhecer o que Ton faz de melhor. Zumbis demais cortam o meu barato. Aviso quando eu pensar em um lugar mais conveniente...}

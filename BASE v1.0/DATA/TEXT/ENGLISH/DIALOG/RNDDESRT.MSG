@@ -2,11 +2,11 @@
 {101}{}{Parece que vieram de algum lugar aqui perto.}
 {102}{}{Parece que vieram de algum lugar bem ao norte daqui.}
 {103}{}{Aparentemente, só estavam vagando pelo deserto.}
-{104}{}{Você se depara com uma batalha feroz entre Radscorpions e Ratos-toupeira.}
+{104}{}{Você se depara com uma batalha feroz entre Radscorpions e ratos-toupeira.}
 {105}{}{EMBOSCADA!!!}
 {106}{}{Você se depara com um grande bando de Radscorpions!}
 {107}{}{Você se depara com um bando de Radscorpions.}
-{108}{}{Você se depara com uma família de Ratos-toupeira.}
+{108}{}{Você se depara com uma família de ratos-toupeira.}
 {109}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais uma hora.}
 {110}{}{Você consegue evitar um caso grave de desidratação procurando água. A busca leva mais }
 {111}{}{ horas.}
@@ -30,8 +30,8 @@
  para matar a sede. Você sofreu }
 {124}{}{ pontos de dano à saúde.}
 {125}{}{Você consegue evitar a desidratação graças à sua reserva de água.}
-#{12600}{}{Radscorpions caçam Ratos-toupeira entre as muralhas da cidade em ruínas.}
-{126}{}{Você deu de cara com uns Radscorpions caçando Ratos-toupeira.}
+#{12600}{}{Radscorpions caçam ratos-toupeira entre as muralhas da cidade em ruínas.}
+{126}{}{Você deu de cara com uns Radscorpions caçando ratos-toupeira.}
 {127}{}{Humanoides magros e hostis, de pele esverdeada, se aproximam.}
 {128}{}{Há tralhas e pedras espalhadas por toda parte.}
 {129}{}{Um Radscorpion solitário armou uma emboscada para você!}
@@ -44,7 +44,7 @@
 {136}{}{Você encontra um mercador com vários guardas.}
 {137}{}{Você vê um camponês tocando vários brahmins.}
 {143}{}{Saqueadores!!!}
-{144}{}{Você se depara com um grande grupo de Ratos-toupeira.}
+{144}{}{Você se depara com um grande grupo de ratos-toupeira.}
 {145}{}{Você encontra um bando de Radscorpions selvagens.}
 {146}{}{Você encontra alguns camponeses sob ataque.}
 {169}{}{Você dá de cara com uma família de Radscorpions.}
@@ -84,7 +84,7 @@
 {288}{}{Você encontra uma criatura mutante do deserto.}
 {299}{}{Você vê vários Radscorpions a certa distância.}
 {300}{}{Você cruza com um camponês maltrapilho.}
-{301}{}{Você encontra um Rato-toupeira.}
+{301}{}{Você encontra um rato-toupeira.}
 {302}{}{O Deathclaw!!}
 {303}{}{Você se depara com um bando de Radscorpions em migração.}
 {304}{}{Scene_Type == }
@@ -96,7 +96,7 @@
 {310}{}{Um pequeno grupo de saqueadores ataca!}
 {311}{}{Um pequeno grupo de membros de uma gangue ataca!}
 {312}{}{De repente, ratos atacam você!}
-{313}{}{De repente, um enxame de Louva-a-deus ataca você!}
+{313}{}{De repente, um enxame de louva-a-deus ataca você!}
 # Some special encounter text
 {314}{}{Ei! Eles existem mesmo.}
 {315}{}{Você vê um caminhão capotado ao longe.}

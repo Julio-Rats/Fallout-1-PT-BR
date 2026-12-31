@@ -84,7 +84,7 @@
 {183}{JAIN202}{Não há ninguém maior do que a Chama Sagrada, e nós somos Seus servos.}
 {184}{}{É mesmo? Uau. E qual seria o motivo para alguém entrar na sua ordem?}
 {185}{}{Ahn, tá. Tchau.}
-{186}{JAIN27}{Que a Chama Sagrada abençoe você, meu Filho.}
+{186}{JAIN27}{Que a Chama Sagrada abençoe você, minha criança.}
 {187}{JAIN22}{Com perseverança, os Filhos podem realizar qualquer coisa. Nós não falharemos.}
 {188}{JAIN201}{Essa não é uma pergunta apropriada.}
 

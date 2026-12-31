@@ -88,7 +88,7 @@
  Talvez seja bom investigar os iniciados ou os batedores.}
 {171}{}{Obrigado(a). Adeus.}
 {172}{}{Então Nicole vai gostar de saber que matei o agente.}
-{173}{}{Você deve ter razão. Obrigado(a) por me esclarecer isso.}
+{173}{}{Você deve ter razão. Agradeço por me esclarecer isso.}
 {174}{}{Acho que quem faz jogo duplo é você. Tentando me
  enganar, pelo que vejo. Pois agora você MORRE!}
 {175}{}{Ótimo trabalho acabando com aquele agente. Agora

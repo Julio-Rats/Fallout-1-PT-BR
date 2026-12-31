@@ -204,7 +204,7 @@
  bravura, andarilho. Aqui está a sua recompensa.}
 {243}{}{Obrigado(a). Posso fazer mais algumas perguntas antes?}
 {244}{}{Obrigado(a).}
-{245}{Ara_44}{Até o nosso próximo encontro, meu amigo. Que a água
+{245}{Ara_44}{Até o nosso próximo encontro. Que a água
  que você encontrar no deserto não brilhe no escuro.}
 {246}{Ara_45}{O que você está fazendo? Ponha isso de volta já!}
 {247}{Ara_46}{Isso não é seu. Por favor, não pegue.}

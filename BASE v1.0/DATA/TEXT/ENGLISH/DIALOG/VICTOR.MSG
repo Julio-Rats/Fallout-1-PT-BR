@@ -14,7 +14,7 @@
 {112}{}{Não diga isso! A minha mãe dizia isso! Vou fazer
  você pagar! Eu sou um bom menino, né, mamãe?}
 {113}{}{Alguém que me entende! Enfim!}
-{114}{}{Olá de novo, meu amigo artístico.}
+{114}{}{Olá de novo, alma de artista.}
 {115}{}{Ha! Ha! Heh heh hee! Ho ho ha!}
 {116}{}{Zzzzz}
 {117}{}{Victor, eu já te disse que você é um doente mental?}

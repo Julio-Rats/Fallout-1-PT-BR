@@ -28,7 +28,7 @@
 {125}{}{Desculpe. Não trabalho com boatos. Não me pergunte de novo.}
 {126}{}{Eu avisei que não trabalho com boatos. Se achou que eu estava falando
  por falar, se enganou. Saia daqui e não volte mais, moleque.}
-{127}{}{Desculpe, parceiro, mas só faço um empréstimo de cada vez. Se quer mais, tem
+{127}{}{Desculpe, camarada, mas só faço um empréstimo de cada vez. Se quer mais, tem
  que começar a pagar. Isto é um negócio, não uma instituição de caridade.}
 {128}{}{Certo. É um prazer fazer negócio com você. Mais alguma coisa?}
 {129}{}{Idiota! Você não tem o bastante para quitar! Talvez estivesse pensando em outra coisa...}
@@ -41,8 +41,8 @@
  que tal mostrarem a este cavalheiro como sabemos ser civilizados?}
 {136}{}{Ei, nada de ameaças! Aqui somos todos civilizados. Guido, Leone,
  que tal mostrarem a esta dama como sabemos ser civilizados?}
-{137}{}{O tempo acabou, parceiro. Guido, Leone, que tal me divertirem um pouco, rapazes...}
-{138}{}{Você tem sorte, amigo.}
+{137}{}{O tempo acabou, camarada. Guido, Leone, que tal me divertirem um pouco, rapazes...}
+{138}{}{Você tem sorte, camarada.}
 {139}{}{Na verdade, eu esperava que você pudesse me dar umas informações...}
 {140}{}{Eu queria outro empréstimo.}
 {141}{}{Talvez mais tarde.}
@@ -59,7 +59,7 @@
 {150}{}{ em grana do Hub.}
 {151}{}{É melhor eu deixar o empréstimo para lá.}
 {152}{}{Guido, Leone, que tal mostrarem o que arrancar quer dizer de verdade? Comecem pelos braços.}
-{153}{}{Desculpe, parceiro, mas idiotas são um risco de crédito grande demais. Saia daqui.}
+{153}{}{Desculpe, camarada, mas idiotas são um risco de crédito grande demais. Saia daqui.}
 {154}{}{O Deathclaw. Só pode ser o Deathclaw. Ninguém mais está seguro!}
 {155}{}{E o Deathclaw?}
 {156}{}{Fale sobre o Decker.}
@@ -156,7 +156,7 @@
 {242}{}{E os Filhos da Catedral?}
 {243}{}{Fale sobre você.}
 {244}{}{Bom, tchau!}
-{245}{}{A gente se vê por aí, parceiro!}
+{245}{}{A gente se vê por aí, camarada!}
 {246}{}{Ei, ei, ei... tire as mãos dessa porta, aberração!}
 {247}{}{Chega, aberração! Você vai pagar por isso!}
 {248}{}{Desculpe, mas não tenho tempo para isso. Se não pode pagar o valor total, me dê

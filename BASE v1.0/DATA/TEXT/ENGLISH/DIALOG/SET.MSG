@@ -135,9 +135,9 @@
 {195}{Set29}{Os meus te pegaram, hein? Eu te falei a verdade
  sobre eles. Agora você paga. Sem fiado.}
 {196}{Set30}{Eu sou o Set. Por que você pisa na minha sombra?}
-{197}{}{Eu sou o portador da morte. Caia de
+{197}{}{Eu trago a morte. Caia de
  joelhos e implore misericórdia.}
-{198}{}{Eu sou o portador da morte. Caia de joelhos e implore
+{198}{}{Eu trago a morte. Caia de joelhos e implore
  misericórdia... Ou me dê um sanduíche, estou com muita fome.}
 {199}{}{Vim ver o chefe. É você?}
 {200}{}{Eita, que caso sério de acne!}
@@ -210,7 +210,7 @@
 {246}{Set47}{Por que mandar um ghoul fazer
  serviço de criança? Me deixe.}
 {247}{Set48}{Tô cansado. Você já foi.}
-{248}{Set49}{Plante e chore! Quero você morto! Morto!}
+{248}{Set49}{Plante e chore! Quero a sua morte! Morte!}
 {249}{Set50}{Vejo a sua trapaça, e ela vai doer em um de nós. Lista
  curta de escolhas: remova os mutantes ou morra.}
 {250}{}{Vou cuidar disso agora mesmo.}

@@ -4,7 +4,7 @@
 {103}{}{Você avista o ladrão de água!}
 {104}{}{Você ganha 500 pontos de experiência por acabar com a
  ameaça às rações de água da Vault matando o ladrão.}
-{105}{}{Obrigado(a) por resolver esse caso. Isso vai ajudar bastante o moral.}
+{105}{}{Obrigado por resolver esse caso. Isso vai ajudar bastante o moral.}
 {106}{}{Você ganha 1.000 pontos de experiência por capturar o ladrão de água.}
 {107}{}{Olá, }
 {108}{}{.}

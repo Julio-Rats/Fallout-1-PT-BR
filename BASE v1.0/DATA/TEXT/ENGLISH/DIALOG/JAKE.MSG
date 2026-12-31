@@ -1,6 +1,6 @@
 {100}{}{Você vê Jake, dos Seguidores.}
 {101}{}{Você vê um Seguidor do Apocalipse.}
-{102}{}{Boas-vindas, meu amigo! Como posso ajudar você hoje?}
+{102}{}{Boas-vindas! Como posso ajudar você hoje?}
 {103}{}{Mim djuda! Mim djuda!}
 {104}{}{Ouvi dizer que você luta bem. Vamos descobrir.}
 {105}{}{Ouvi dizer que você precisa de ajuda. Qual é o problema?}

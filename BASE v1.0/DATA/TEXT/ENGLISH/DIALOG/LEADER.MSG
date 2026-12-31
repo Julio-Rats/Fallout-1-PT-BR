@@ -52,7 +52,7 @@
 {136}{}{Se você tirar o Chip de Água de nós, todos vamos morrer. Com a
  nossa bomba de água quebrada, precisamos dele para sobreviver.}
 {137}{}{Bom, eu realmente não me importo com você nem com o seu povo.
- Precisamos do chip de água para a nossa própria sobrevivência. Adeus.}
+ Precisamos do Chip de Água para a nossa própria sobrevivência. Adeus.}
 {138}{}{Seria possível consertar a sua bomba?}
 {139}{}{Se é assim, não posso deixar você sair daqui com vida.}
 {140}{}{Acho que não acredito em você.}

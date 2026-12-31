@@ -19,12 +19,12 @@
 {118}{}{Quem é o estranho com cara de perigoso ali no canto?}
 {119}{}{Quem são aqueles babacas?}
 {120}{}{[Neal olha para você intrigado por um momento.] Nunca
- viu um bar antes, estranho? Este é o meu lugar, o Skum
+ viu um bar antes, viajante? Este é o meu lugar, o Skum
  Pitt. Você compra bebidas aqui. E me dá gorjeta.}
 {121}{}{Ahn, claro. Eu sabia. Então, pode me servir uma bebida?}
 {122}{}{É. Hum, posso conseguir outras informações?}
 {123}{}{Ah. Valeu.}
-{124}{}{É, igualmente, parceiro.}
+{124}{}{É, igualmente, camarada.}
 {125}{}{Que troféu é aquele na prateleira?}
 {126}{}{Bom, logo ali a oeste fica o cassino do Gizmo. Eu me surpreenderia se
  você não soubesse; a maioria do pessoal daqui acabou de perder o dinheiro

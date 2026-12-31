@@ -41,11 +41,11 @@
 {125}{}{Claro, seria ótimo.}
 {126}{}{Desculpe, meu tempo está meio curto.}
 {127}{}{Opa, não tão depressa. Ainda não nos apresentamos,
- lembra? Qual é o seu nome, estranho?}
+ lembra? Qual é o seu nome, viajante?}
 {128}{}{Eu sou }
 {129}{}{.}
 {130}{}{Não é da sua conta, seu maluco.}
-{131}{}{Prazer em conhecer você. Ande com cuidado, amigo.}
+{131}{}{Prazer em conhecer você. Ande com cuidado.}
 {132}{}{Ora, ora, não precisa de grosseria. Mas, com
  essa atitude, é melhor seguir o seu caminho.}
 {133}{}{Vá se catar.}
@@ -114,9 +114,9 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{168}{}{Bom, já era hora. Vá na frente, meu amigo, e vamos fazer uma
+{168}{}{Bom, já era hora. Vá na frente, e vamos fazer uma
  limpeza nas ruas. Se me permite, eu recomendaria derrubar o Gizmo.}
-{169}{}{Bom, já era hora. Vá na frente, meu amigo, e vamos fazer uma
+{169}{}{Bom, já era hora. Vá na frente, e vamos fazer uma
  limpeza nas ruas. Se me permite, eu recomendaria derrubar o Gizmo.}
 
 {170}{}{Sim?}

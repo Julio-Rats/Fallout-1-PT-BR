@@ -65,7 +65,7 @@
 {153}{}{É só isso, tchau.}
 {154}{}{Tuk?}
 {155}{}{Barooka!}
-{156}{}{Um chip de água? Nunca ouvi falar, só vendemos bebidas. Vá ao Iscas de Iguana do Bob se estiver com fome.}
+{156}{}{Um Chip de Água? Nunca ouvi falar, só vendemos bebidas. Vá ao Iscas de Iguana do Bob se estiver com fome.}
 {157}{}{É um dispositivo eletrônico que regula o sistema de filtragem de um purificador de água
  e monitora a saída para detectar contaminação. O meu quebrou, e estou procurando outro.}
 {158}{}{Não, é uma pequena peça de maquinaria que controla um purificador de água.}
@@ -136,7 +136,7 @@
 {215}{}{Um trabalho.}
 {216}{}{É segredo.}
 {217}{}{Isso não lhe diz respeito. Agora me leve até ele.}
-{218}{}{Não abuse da sorte, parceiro, ou vai conhecer o Decker dentro de
+{218}{}{Não abuse da sorte, camarada, ou vai conhecer o Decker dentro de
  um saco. Por aqui, e cuidado com o que faz. Vou estar de olho.}
 {219}{}{Não abuse da sorte, moça, ou vai conhecer o Decker dentro de
  um saco. Por aqui, e cuidado com o que faz. Vou estar de olho}
@@ -318,7 +318,7 @@
 {357}{}{Não... Você queria alguma coisa? (Kane parece estar ficando irritado com você)}
 {358}{}{Sim.}
 {359}{}{Não.}
-{360}{}{Acho que você precisa de mais uma bebida, parceiro.}
+{360}{}{Acho que você precisa de mais uma bebida, camarada.}
 {361}{}{Acho que você precisa de mais uma bebida, moça.}
 {362}{}{(Kane espera alguns segundos) E então... o que é? (Kane parece muito irritado)}
 {363}{}{O que é o quê?}
@@ -348,7 +348,7 @@
 {386}{}{O QUÊ? VOCÊ... EU... NÃO! Eu 'não' quero conversar a
  respeito. Quem diabos você pensa que é? Suma da minha vista.}
 {387}{}{Eu DISSE que 'não' quero conversar a respeito.}
-{388}{}{Ahn, é. Claro, parceiro. Se você diz.}
+{388}{}{Ahn, é. Claro, camarada. Se você diz.}
 {389}{}{Ahn, é. Claro, moça. Se você diz.}
 {390}{}{Então você tem alguma para vender?}
 {391}{}{Então tá bom. Tchau!}

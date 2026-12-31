@@ -1,2 +1,2 @@
-{128}{}{Me dê aqui, vou dar uma olhada. [Smitty pega o seu rifle de plasma, tira as ferramentas e começa a mexer nele.]}
+{128}{}{Me dê aqui, vou dar uma olhada. [Smitty pega o seu rifle de plasma, saca as ferramentas e começa a mexer nele.]}
 {131}{}{Bom ver você de novo. Espero que esteja tudo bem.}

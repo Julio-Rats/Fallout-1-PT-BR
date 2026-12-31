@@ -1,4 +1,4 @@
-{101}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{101}{}{Um trocado, pelos velhos tempos, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
 {102}{}{Claro, aqui estão 25 tampinhas. Boa sorte para você.}
 {103}{}{Que tal 5 tampinhas?}
 {111}{}{*cof* O resto dos hubenses vive me cutucando feito meleca desde que voltei para a cidade. Mas não posso ir embora. No fim das contas *chiado* aqui ainda é o meu lar.}
@@ -31,7 +31,7 @@
 {254}{}{Hum... O Decker está procurando você. Ele quer conversar. *cof*}
 {259}{}{Ah, ele. É o líder do Círculo dos Ladrões. Acha que é o Robin Hood. *cof* Até que é gente boa, eu acho.}
 {263}{}{*cof* Encrenca. Só dá encrenca.}
-{266}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
-{267}{}{Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{266}{}{Um trocado, pelos velhos tempos, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
+{267}{}{Um trocado, pelos velhos tempos, camarada? Pode ajudar um pobre mutante sem sorte? *cof*}
 {1103}{}{Ah, ele. É o líder do Círculo dos Ladrões. Acha que é o Robin Hood. *cof* Até que é gente boa, eu acho.}
 {1107}{}{*cof* Encrenca. Só dá encrenca.}

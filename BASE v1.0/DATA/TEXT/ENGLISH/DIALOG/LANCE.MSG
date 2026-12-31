@@ -15,23 +15,23 @@
 {113}{}{Algum problema com saqueadores ultimamente?}
 {114}{}{Como vão as coisas em Shady Sands?}
 {115}{}{Hnng!}
-{116}{}{Olá, estranho. O que traz você a este deserto? De onde você é?}
+{116}{}{Olá, viajante. O que traz você a este deserto? De onde você é?}
 {117}{}{Eu poderia perguntar a mesma coisa a você.}
 {118}{}{Desculpe, amigo, mas tenho a impressão de que
  essa é uma pergunta bem perigosa de responder.}
 {119}{}{Conhece algum lugar bom para conseguir suprimentos?}
 {120}{}{Sou de uma Vault. A sortuda Vault 13!}
 {121}{}{Uaaah?}
-{122}{}{Olá, estranho. Recomendo que siga o seu
+{122}{}{Olá, viajante. Recomendo que siga o seu
  caminho, se sabe o que é bom para você.}
 # TRANSLATION NOTE
 # After line 123, the player-character's name is inserted by the code, and
 # then line 124 or line 131 is added.
 {123}{}{Olá, }
-{124}{}{. Achei que você fosse nosso amigo quando resgatou a Tandi, mas
+{124}{}{. Achei que você estivesse do nosso lado quando resgatou a Tandi, mas
  agora ouço uns boatos muito feios sobre você. São verdade?}
 {125}{}{As pessoas dizem todo tipo de coisa. Quem se importa?}
-{126}{}{Eu não sou seu amigo. E, se você fizer um movimento
+{126}{}{Não tem amizade nenhuma aqui. E, se você fizer um movimento
  em falso, eu espalho as suas tripas. Entendeu?}
 {127}{}{Que tipo de boatos?}
 {128}{}{É. São todos verdade. Agora tire tudo para eu pegar o que você tem.}
@@ -54,7 +54,7 @@
  Acho melhor você ir embora antes que eu perca a cabeça.}
 {140}{}{Nós também gostamos. Ainda mais quando você não está lá. Agora suma!}
 {141}{}{Cara, você deve ter passado tempo demais no Glow!}
-{142}{}{Não sei o que é um chip de água. Desculpe.}
+{142}{}{Não sei o que é um Chip de Água. Desculpe.}
 {143}{}{É um dispositivo eletrônico usado em sistemas de purificação de água.}
 {144}{}{Como vai o problema dos Radscorpions?}
 {145}{}{Os saqueadores a pegaram. Faço parte de um dos grupos de busca.
@@ -86,15 +86,15 @@
 {166}{}{É, tá bom. Todas as Vaults foram
  destruídas, até onde sei. Conte outra.}
 {167}{}{Não foi isso que eu perguntei... ah, deixa pra lá!}
-{168}{}{Isso não é resposta. Chamam você de assassino, ladrão, saqueador de túmulos.
- Dizem que você mata qualquer um que cruze o seu caminho. É verdade?}
+{168}{}{Isso não é resposta. Dizem que você assassina, rouba e saqueia
+ túmulos. Que você mata qualquer um que cruze o seu caminho. É verdade?}
 {169}{}{Bom, ainda não matei você, então é óbvio que alguém está mentindo.}
 {170}{}{Basicamente. Já me diverti bastante.}
 {171}{}{Fiz a minha cota de inimigos. Deixei
  vivos o bastante deles para me difamar.}
 {172}{}{Já matei bastante gente, sim. Sempre tive um motivo.}
-{173}{}{Chamam você de assassino, ladrão, saqueador de túmulos. Dizem
- que você mata qualquer um que cruze o seu caminho. É verdade?}
+{173}{}{Dizem que você assassina, rouba e saqueia túmulos. Que
+ você mata qualquer um que cruze o seu caminho. É verdade?}
 {174}{}{Tá, eu levo. Mas, se continuar agindo como
  saqueador, vai morrer como saqueador.}
 {175}{}{Vou lhe dar o benefício da dúvida, por enquanto. Mas uma pessoa

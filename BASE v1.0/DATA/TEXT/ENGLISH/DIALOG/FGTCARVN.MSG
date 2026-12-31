@@ -40,7 +40,7 @@
  vir por bem ou por mal?}
 {135}{}{Vejo você no inferno!}
 {136}{}{Sim. Me desculpe.}
-{137}{}{Então cê é durão, é? Só querendo outra briga?}
+{137}{}{Então cê é da pesada, é? Só querendo outra briga?}
 {138}{}{Se cê não sair daqui, vou chamar a polícia!}
 {139}{}{Guardas! Polícia!}
 {140}{}{Acho que cê devia ir embora...}

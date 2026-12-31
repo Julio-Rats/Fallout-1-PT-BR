@@ -36,7 +36,7 @@
 {126}{}{Bom, tenho um bem aqui.}
 {127}{}{Então você achou um rifle de plasma!}
 {128}{}{Me dê aqui, vou dar uma olhada. [Smitty pega o seu rifle
- de plasma, tira as ferramentas e começa a mexer nele.]}
+ de plasma, saca as ferramentas e começa a mexer nele.]}
 {129}{}{Pronto, acho que é isso. [Smitty devolve o seu
  rifle de plasma.] Veja se agora ficou no jeito.}
 {130}{}{Como eu disse antes, se conseguir um rifle de plasma e

@@ -11,4 +11,4 @@
 {250}{}{Hotel da Perdição}
 {251}{}{Salões dos Mortos}
 {252}{}{Casa das Águas}
-{500}{}{Você ganhou 10.000 pontos de experiência!}
+{500}{}{Você ganha 10000 pontos de experiência!}

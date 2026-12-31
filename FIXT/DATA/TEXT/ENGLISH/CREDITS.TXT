@@ -735,7 +735,7 @@ Scot Humphreys
 Mike Krueger
 Matt Golembiewski
 
-@Técnicos de I.S.
+@Técnicos de Informática
 Bill Delk
 Steve Cabiness
 
@@ -905,7 +905,7 @@ Max, o Cachorro
 
 
 "Maybe"
-@Executado por Ink Spots
+@Interpretada por Ink Spots
 @Cortesia da MCA Records
 @Por Acordo com a Universal Music Special Markets, Inc.
 
@@ -982,10 +982,10 @@ Thom Dohner
 
 
 
-@Fallout foi trazido a você por JulioRats,
-@github.com/Julio-Rats
+@Fallout foi trazido a você por Interplay Productions,
+@Team Fallout e a letra Q.
 
-
+@Tradução: JulioRats, github.com/Julio-Rats
 
 
 Tenha um bom dia!

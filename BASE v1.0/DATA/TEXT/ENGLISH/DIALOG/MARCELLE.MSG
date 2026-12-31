@@ -21,7 +21,7 @@
  morte dela é sua. Espero que isso deixe você feliz.}
 {117}{}{É, tanto faz.}
 {118}{}{Hnnn.}
-{119}{}{Boas-vindas à Crash House. Em que posso ajudar, estranho?}
+{119}{}{Boas-vindas à Crash House. Em que posso ajudar, viajante?}
 {120}{}{Estou procurando água.}
 {121}{}{Preciso de uma boa noite de sono.}
 {122}{}{Estou em busca de informações.}

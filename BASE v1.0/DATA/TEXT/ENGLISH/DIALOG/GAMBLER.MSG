@@ -12,7 +12,7 @@
 {107}{}{Obrigado(a).}
 {108}{}{Você diz que Gizmo é um visionário. Qual é a visão dele?}
 {109}{}{Como são as chances nos jogos daqui?}
-{110}{}{Meu amigo, detesto incomodar, mas talvez você
+{110}{}{Olhe, detesto incomodar, mas talvez você
  possa me ajudar. Desenvolvi um sistema infalível,
  porque descobri como Gizmo comanda as mesas,
  mas não tenho tampinhas para jogar.}
@@ -29,7 +29,7 @@
 {118}{}{Muito bem, mas eu garanto o sucesso! Se quiser
  participar das riquezas que nos esperam, volte
  logo, ou vou encontrar outro sócio!}
-{119}{}{Meu amigo, vejo que você também é uma pessoa de
+{119}{}{Ora, vejo que você também é uma pessoa de
  muito gosto. Que tal um simples jogo de dados?}
 {120}{}{Beleza!}
 {121}{}{Não, obrigado(a), prefiro tentar outra coisa.}
@@ -65,5 +65,5 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{136}{}{Buenos días, meu amigo! O que posso fazer por você hoje?}
-{137}{}{Buenos días, meu amigo! O que posso fazer por você hoje?}
+{136}{}{Buenos días! O que posso fazer por você hoje?}
+{137}{}{Buenos días! O que posso fazer por você hoje?}

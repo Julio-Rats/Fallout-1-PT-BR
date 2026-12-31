@@ -12,7 +12,7 @@
 {110}{}{Eu só estava brincando.}
 {111}{}{Por causa de todas as caravanas desaparecidas. Ele não tem nenhum sobrando, as
  caravanas usam a maioria. Os outros são vendidos como comida. Bom, é melhor eu
- parar de falar; o Dan vai ficar bravo se me vir conversando com um estranho.}
+ parar de falar; o Dan vai ficar bravo se me vir conversando com gente estranha.}
 {112}{}{Ah, tá.}
 {113}{}{Nada... quer dizer, estou cuidando dos brahmins.}
 {114}{}{Para que serve a lança? Eles são perigosos? }

@@ -121,7 +121,7 @@
  um bom trabalho. Obrigada por salvar todos nós.}
 {173}{}{Você ganha 750 pontos de experiência por acalmar
  pacificamente a facção revolucionária da Vault.}
-{174}{}{Traidor! Por que você foi voltar aqui? Agora todo mundo vai morrer!}
+{174}{}{Que traição! Por que você foi voltar aqui? Agora todo mundo vai morrer!}
 {175}{}{Já falamos sobre isso antes. Deixe-nos em paz.}
 
 # Theresa's tell-me-abouts

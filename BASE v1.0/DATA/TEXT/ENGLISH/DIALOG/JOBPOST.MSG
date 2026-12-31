@@ -1,4 +1,4 @@
-{100}{}{Você vê o quadro de Empregos}
+{100}{}{Você vê o quadro de empregos}
 {101}{}{EMPREGOS! Precisa de trabalho? Precisa de dinheiro? OLHE AQUI! }
 {102}{}{Por favor, não coloque avisos repetidos. -Xerife Greene.}
 {103}{}{1       Caravana Desaparecida! Recompensa!}

@@ -21,7 +21,7 @@
 {120}{}{Sabe, toda vez que falo com alguém, as pessoas ficam repetindo tudo o que dizem, sem parar.}
 {121}{}{Diversão? Cadê a bebida!}
 {122}{}{Este lugar é chato! Cadê o sangue? Cadê a morte?}
-{123}{}{Saudações, iniciado. Em que posso servir?}
+{123}{}{Saudações, Iniciado. Em que posso servir?}
 {124}{}{Eu estava com um pouco de receio dos nossos planos de longo prazo.}
 {125}{}{O que está acontecendo por aqui?}
 {126}{}{Onde está o Mestre?}
@@ -202,27 +202,27 @@
 
 {300}{}{Já aceitamos iniciados mais cedo, mas a Igreja está conduzindo grandes
  Cruzadas, e acho que estamos mais seletivos do que de costume com os recrutas.
- Mas a fé perseverará, e a paciência é uma virtude. Boa sorte, meu amigo.}
+ Mas a fé perseverará, e a paciência é uma virtude. Boa sorte.}
 {301}{}{Já aceitamos iniciados mais cedo, mas a Igreja está conduzindo grandes
  Cruzadas, e acho que estamos mais seletivos do que de costume com os recrutas.
- Mas a fé perseverará, e a paciência é uma virtude. Boa sorte, meu amigo.}
+ Mas a fé perseverará, e a paciência é uma virtude. Boa sorte.}
 {302}{}{Não sei de nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado
  só foi sagrado porque nos dá a chance de expurgar a imperfeição do mundo.
  São os nossos atos que tornarão a chama Sagrada. Devemos pegar os males
  do mundo e fazer deles instrumentos do Bem. Assim como as suas armas
- defendem a sua vida, os nossos atos defendem o mundo. Adeus, amigo.}
+ defendem a sua vida, os nossos atos defendem o mundo. Adeus.}
 {303}{}{Não sei de nenhum plano de invocar a Chama Sagrada de novo. O Fogo Sagrado
  só foi sagrado porque nos dá a chance de expurgar a imperfeição do mundo.
  São os nossos atos que tornarão a chama Sagrada. Devemos pegar os males
  do mundo e fazer deles instrumentos do Bem. Assim como as suas armas
- defendem a sua vida, os nossos atos defendem o mundo. Adeus, amigo.}
+ defendem a sua vida, os nossos atos defendem o mundo. Adeus.}
 {304}{}{Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos,
  ensinamos os jovens. Tenho muito orgulho deles. Se você abordar o Padre Morpheus,
- ele talvez possa explicar como participar dos nossos abrigos. Adeus, amigo.}
+ ele talvez possa explicar como participar dos nossos abrigos. Adeus.}
 {305}{}{Prestamos muitos serviços às pessoas. Curamos os doentes, alimentamos os famintos,
  ensinamos os jovens. Tenho muito orgulho deles. Se você abordar o Padre Morpheus,
- ele talvez possa explicar como participar dos nossos abrigos. Adeus, amigo.}
+ ele talvez possa explicar como participar dos nossos abrigos. Adeus.}
 {306}{}{Se você abordar o Padre Morpheus, ele talvez possa explicar
- como participar dos nossos abrigos. Adeus, amigo.}
+ como participar dos nossos abrigos. Adeus.}
 {307}{}{Se você abordar o Padre Morpheus, ele talvez possa explicar
- como participar dos nossos abrigos. Adeus, amigo.}
+ como participar dos nossos abrigos. Adeus.}

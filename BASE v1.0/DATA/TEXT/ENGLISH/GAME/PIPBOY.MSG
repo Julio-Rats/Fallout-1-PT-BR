@@ -13,7 +13,7 @@
 {100}{}{Feliz Ano Novo!}                # New years
 {101}{}{Feliz Dia dos Namorados!}       # April fools
 {102}{}{Feliz Dia da Mentira!}          # April fools
-{103}{}{Feliz Dia da Navegação!}        # Shipping day!
+{103}{}{Feliz Dia do Lançamento!}        # Shipping day!
 {104}{}{Feliz Dia da Independência!}    # Independence day
 {105}{}{Feliz Halloween!}               # Halloween
 {106}{}{Feliz Dia de Ação de Graças!}   # Thanksgiving
@@ -94,7 +94,7 @@
 {507}{}{Invasão da Vault 13}                # Death
 {508}{}{Deixando a Vault}                   # Man end
 {509}{}{Deixando a Vault}                   # Woman end
-{510}{}{Mergulhado nos Tanques}             # Death
+{510}{}{Mergulho nos Tanques}             # Death
 {511}{}{Água da Vault 13}
 {512}{}{A Água da Vault 13 se Esgotando}
 {513}{}{Rae Mata o Mestre}
@@ -205,7 +205,7 @@
 {1017}{}{Nós infectamos diversas espécies de platelmintos com o}
 {1018}{}{VEF. Em poucas horas, os vermes aumentaram de}
 {1019}{}{tamanho em 28%, e a população resistiu a 39 contágios}
-{1020}{}{virais distintos. Cada amostra conseguiu continuar por}
+{1020}{}{virais distintos. Deixamos cada amostra continuar por}
 {1021}{}{várias gerações, e a nova estrutura de DNA foi passada}
 {1022}{}{com sucesso para a progênie dos vermes, embora}
 {1023}{}{apenas a reprodução assexuada tenha sido observada}
@@ -288,7 +288,7 @@
 
 
 # *** Security Disk ***
-{2000}{}{Substituição de segurança Gama Ômicron Delta.}
+{2000}{}{Anulação de segurança Gama Ômicron Delta.}
 {2001}{}{**END-DISK**}
 
 
@@ -334,12 +334,12 @@
 # -
 {3034}{}{O fato de eu poder sentir o cheiro da carne queimada}
 {3035}{}{do Soto onde seu braço foi arrancado significa que}
-{3036}{}{minha Power Armor não está mais com a circulação de}
-{3037}{}{ar selada, então eu estou absorvendo muito mais}
-{3038}{}{radiação do que eu havia planejado. Estou perdendo o}
-{3039}{}{sistema hidráulico em um ritmo alarmante. Precisamos}
-{3040}{}{nos afastar o suficiente deste lugar antes que minha}
-{3041}{}{armadura morra.}
+{3036}{}{minha Power Armor não está mais hermética, então estou}
+{3037}{}{absorvendo muito mais radiação do que eu havia}
+{3038}{}{planejado. Minha armadura está vazando fluido}
+{3039}{}{hidráulico em um ritmo alarmante. Precisamos nos}
+{3040}{}{afastar o suficiente deste lugar antes que ela}
+{3041}{}{morra.}
 {3042}{}{**END-PAR**}
 # -
 {3043}{}{Camarillo parecia bem fisicamente, mas ele se afastou}
@@ -359,7 +359,7 @@
 
 
 #  *** Alpha Experiment Disk ***
-{4000}{}{Protótipo do Projeto Viral de Pan-imunidade}
+{4000}{}{Protótipo do Projeto Vírion de Pan-Imunidade}
 {4001}{}{**END-PAR**}
 # -
 {4002}{}{Na esperança de conter os atuais agentes}
@@ -413,8 +413,8 @@
 {5002}{}{das ondas sobre os organismos vivos. Tomamos luz e som}
 {5003}{}{como base de nossos estudos. Ao manipular a amplitude}
 {5004}{}{das ondas de luz e amplificar a frequência, nós}
-{5005}{}{conseguimos obter lasers que podem perfurar alguns}
-{5006}{}{pés de aço. Infelizmente, a energia para}
+{5005}{}{conseguimos obter lasers que podem atravessar cerca de}
+{5006}{}{um metro de aço. Infelizmente, a energia para}
 {5007}{}{realizar este tipo de tarefa ainda não foi completamente}
 {5008}{}{desenvolvida. Nós temos outros cientistas examinando}
 {5009}{}{isto.}
@@ -505,12 +505,12 @@
 # -
 {6072}{}{Resultados dos Testes:}
 {6073}{}{   Contagem da Radiação:  12 rads.}
-{6074}{}{   Teste para Raiva:          Limpo.}
-{6075}{}{   Gás Clorídrico:                Limpo}
+{6074}{}{   Teste para Raiva:          Negativo.}
+{6075}{}{   Gás Clorídrico:                Negativo}
 {6076}{}{   Nível de Cloro:                 0,07%}
 {6077}{}{   Conteúdo Sulfúrico:          0,02%}
-{6078}{}{   Vírus que Muda de Fase:  Limpo}
-{6079}{}{   Vírus Gama Ciclotrônico:   Limpo}
+{6078}{}{   Vírus que Muda de Fase:  Negativo}
+{6079}{}{   Vírus Gama Ciclotrônico:   Negativo}
 {6080}{}{   Vírus de Evolução Forçada II:  Overdose severa}
 {6081}{}{**END-PAR**}
 # -
@@ -649,7 +649,7 @@
 {9007}{}{o que esses cientistas desgraçados estavam fazendo.}
 {9008}{}{O Coronel se trancou em seu escritório e parece estar}
 {9009}{}{tendo algum tipo de colapso. Os homens estão gritando}
-{9010}{}{por sangue. Eles estão me procurando por respostas, e}
+{9010}{}{por sangue. Eles esperam respostas de mim, e}
 {9011}{}{eu não tenho certeza do que fazer. Alguém tem que}
 {9012}{}{fazer alguma coisa antes que este lugar afunde em um}
 {9013}{}{banho de sangue anárquico.}
@@ -824,33 +824,33 @@
 {11008}{}{**END-PAR**}
 # -
 {11009}{}{Salvo decisão contrária de um representante oficial do}
-{11010}{}{Departamento de Guerra, este decreto permanecerá}
-{11011}{}{como está escrito.}
+{11010}{}{Departamento de Guerra, esta ordem permanecerá}
+{11011}{}{como está escrita.}
 {11012}{}{**END-PAR**}
 # -
-{11013}{}{Operação 1: Todos os militares e suas famílias devem}
+{11013}{}{Ordem 1: Todos os militares e suas famílias devem}
 {11014}{}{evacuar a base até as 08:00 do dia 25 de outubro de}
 {11015}{}{2077. Todo o pessoal, viajando sob comando, irá para a}
 {11016}{}{base de Lost Hills. Não será concedida permissão de saída.}
 {11017}{}{**END-PAR**}
 # -
-{11018}{}{Operação 2: Todos os civis estão instruídos a permanecer}
+{11018}{}{Ordem 2: Todos os civis estão instruídos a permanecer}
 {11019}{}{na base, aguardando ordens da sua estrutura de}
 {11020}{}{comando legal.}
 {11021}{}{**END-PAR**}
 # -
-{11022}{}{Operação 3: O equipamento considerado necessário para}
+{11022}{}{Ordem 3: O equipamento considerado necessário para}
 {11023}{}{a sobrevivência do pessoal da base militar deverá ser}
 {11024}{}{imediatamente retirado dos armazéns. A autorização}
 {11025}{}{adequada chegará depois, caso dê tempo.}
 {11026}{}{**END-PAR**}
 # -
-{11027}{}{Operação 4: Todos os códigos de justiça militar serão}
+{11027}{}{Ordem 4: Todos os códigos de justiça militar serão}
 {11028}{}{aplicados com rigor, tanto aos militares como aos civis,}
 {11029}{}{em operações militares conjuntas.}
 {11030}{}{**END-PAR**}
 # -
-{11031}{}{Operação 5: Até que uma comunicação consistente e}
+{11031}{}{Ordem 5: Até que uma comunicação consistente e}
 {11032}{}{autorizada possa ser estabelecida com o Departamento}
 {11033}{}{de Guerra, estas ordens terão precedência sobre}
 {11034}{}{quaisquer ordens estabelecidas anteriormente.}
@@ -1012,7 +1012,7 @@
 {13007}{}{o que esses cientistas desgraçados estavam fazendo.}
 {13008}{}{O Coronel se trancou em seu escritório e parece estar}
 {13009}{}{tendo algum tipo de colapso. Os homens estão gritando}
-{13010}{}{por sangue. Eles estão me procurando por respostas, e}
+{13010}{}{por sangue. Eles esperam respostas de mim, e}
 {13011}{}{eu não tenho certeza do que fazer. Alguém tem que}
 {13012}{}{fazer alguma coisa antes que este lugar afunde em um}
 {13013}{}{banho de sangue anárquico.}
@@ -1132,7 +1132,7 @@
 {14002}{}{2073. Conforme a China se tornou cada vez mais}
 {14003}{}{agressiva no uso de armas biológicas, o governo}
 {14004}{}{dos Estados Unidos sentiu que uma contramedida era}
-{14005}{}{necessária. O Projeto Viral de Pan-Imunidade (PVP) foi}
+{14005}{}{necessária. O Projeto Vírion de Pan-Imunidade (PVP) foi}
 {14006}{}{oficialmente criado em 15 de setembro de 2073.}
 {14007}{}{**END-PAR**}
 #
@@ -1142,7 +1142,7 @@
 {14011}{}{viral padrão.}
 {14012}{}{**END-PAR**}
 #
-{14013}{}{2076. Efeitos colaterais nunca antes vistos começaram}
+{14013}{}{2076. Efeitos colaterais imprevistos começaram}
 {14014}{}{a surgir no início de 2076 com o PVP. Cobaias animais}
 {14015}{}{testadas começaram a apresentar uma taxa de}
 {14016}{}{crescimento anormal acompanhada do aumento da}

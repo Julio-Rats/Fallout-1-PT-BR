@@ -9,7 +9,7 @@
 
 
 {50}{}{Ajustes de Tela}
-{51}{}{Customizado}
+{51}{}{Outra}
 {52}{}{Largura}
 {53}{}{Altura}
 {54}{}{Pronto}
@@ -52,9 +52,9 @@
 {149}{}{Shader Version 2.0:}
 
 {150}{}{Escala do painel}
-{151}{}{None}
-{152}{}{Fit}
-{153}{}{Fill}
+{151}{}{Nenhum}
+{152}{}{Ajustar}
+{153}{}{Encher}
 
 {154}{}{Filmes}
 {155}{}{Splash}
@@ -64,12 +64,12 @@
 {159}{}{Menu principal}
 
 {200}{}{Sfall}
-{201}{}{SCALE-TO: RES.}
-{202}{}{DX-9 MODE}
+{201}{}{ESCALAR P/: RES.}
+{202}{}{MODO DX-9}
 {203}{}{Off}
 {204}{}{Tela cheia}
 {205}{}{Janela}
-{206}{}{GPU Blitting}
+{206}{}{Blit na GPU}
 {207}{}{Esta configuração não tem efeito quando estiver no modo de gráficos básico.}
 
 {250}{}{Ignorar o limite de rolagem do PC}
@@ -87,8 +87,8 @@
 {501}{}{Configure a resolução da tela, cores e frequência de atualização para o modo tela cheia.}
 {502}{}{Configure as cores de saída para tela cheia aqui.}
 {503}{}{Configure a taxa de atualização para tela cheia aqui. Informe '0' para a configuração padrão do seu driver.}
-{504}{}{Customize a largura da tela clicando na caixa de número.}
-{505}{}{Customize a altura da tela clicando na caixa de número.}
+{504}{}{Defina a largura da tela clicando na caixa de número.}
+{505}{}{Defina a altura da tela clicando na caixa de número.}
 {506}{}{Habilite ou desabilite o modo Janela.}
 {507}{}{No modo janela, esta é a tecla que você vai segurar quando usar o mouse para rolar no jogo e nos mapas.}
 {508}{}{Pressione o botão vermelho para escolher outra tecla. Ou clique na caixa numérica para informar o código de uma tecla virtual.}
@@ -99,7 +99,7 @@
 {513}{}{Terrenos, paredes e cenários sempre estarão visíveis e a opção do mouse "Olhar para" vai funcionar normalmente.}
 {514}{}{Terrenos, paredes e cenários serão escurecidos e não irão reagir à opção do mouse "Olhar para" até serem descobertos.}
 {515}{}{Quando habilitada, a opção de rolar longe do jogador é ilimitada. Isto funciona bem se a Neblina de Guerra estiver habilitada.}
-{516}{}{Incremente o número de nós da busca para estender a distância percorrida para encontrar o caminho. 20 níveis incrementam 2000 nós.}
+{516}{}{Aumente o número de nós da busca para estender a distância percorrida para encontrar o caminho. 20 níveis, de 2000 em 2000 nós.}
 {517}{}{2.000 nós de 'Encontrar o caminho' (valor original). OBS: Cada nível requer um espaço adicional de 156,25 KB de memória.}
 {518}{}{40.000 nós de 'Encontrar o caminho'. OBS: Requer 3.200.000 bytes (3MB) de memória.}
 {519}{}{Ajuste como algumas telas serão exibidas.}

@@ -9,7 +9,7 @@
 {108}{}{Só estou de passagem. Não preciso me identificar aqui.}
 {109}{}{Morra! Morra! Morra! Eu sempre quis dizer isso.}
 {110}{}{Não admito que falem assim comigo. Você vai pagar por isso.}
-{111}{}{Pare! O que veio fazer aqui, 'criança'?}
+{111}{}{Pare! O que veio fazer aqui, 'Filho'?}
 {112}{}{Hng!}
 {113}{}{Eu, ahn, estou fazendo umas coisas.}
 {114}{}{Estou tratando de um assunto importante. Você não tem o direito de me parar e fazer perguntas.}

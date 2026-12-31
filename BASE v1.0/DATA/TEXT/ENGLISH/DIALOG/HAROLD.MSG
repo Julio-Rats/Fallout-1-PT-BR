@@ -1,15 +1,15 @@
 {100}{}{Você vê Harold.}
 {101}{HROLD0}{
-Um trocado, meu velho amigo, camarada? Pode ajudar um pobre mutante sem sorte? [Tosse]}
+Um trocado, pelos velhos tempos, camarada? Pode ajudar um pobre mutante sem sorte? [Tosse]}
 {102}{}{Claro, aqui estão $25. Boa sorte para você.}
 {103}{}{Que tal $5?}
 {104}{}{Desculpe, não tenho dinheiro nenhum aqui.}
 {105}{}{Fique longe de mim!}
 {106}{}{Uhhh?}
 {107}{HROLD1}{
-Nossa. Você está pior do que eu, amigo. Boa sorte para você.}
+Nossa. Você está pior do que eu, camarada. Boa sorte para você.}
 {108}{HROLD2}{
-Ah, que gentileza, amigo. Muita gentileza. Sabe, se eu conseguisse tirar a gosma daqui, você até acharia uma lágrima no olho do velho Harold.}
+Ah, que gentileza, camarada. Muita gentileza. Sabe, se eu conseguisse tirar a gosma daqui, você até acharia uma lágrima no olho do velho Harold.}
 {109}{}{Por quê?}
 {110}{}{De nada.}
 {111}{HROLD3}{
@@ -60,10 +60,10 @@ Não lembro do caminho nem nada. Mas tenho certeza absoluta de que era a noroeste
 {144}{}{Não tem uma versão mais curta dessa história?}
 {145}{}{E o seu líder?}
 {146}{HROLD14}{
-Richard Grey era médico. Um pouco mais velho do que eu e, amigo, como era inteligente. Ele encontrou a origem.}
+Richard Grey era médico. Um pouco mais velho do que eu e, camarada, como era inteligente. Ele encontrou a origem.}
 {147}{}{E qual era?}
 {148}{HROLD15}{
-Gosto de contar do meu jeito. A versão curta custa mais 25, amigo. Qual vai ser?}
+Gosto de contar do meu jeito. A versão curta custa mais 25, camarada. Qual vai ser?}
 {149}{}{Tá, a longa então.}
 {150}{}{A curta.}
 {151}{}{A curta, mas não tenho o dinheiro.}
@@ -73,7 +73,7 @@ Bom, você parece boa gente. Vou acelerar um pouco.}
 {154}{}{Obrigado(a).}
 {155}{hrold16a}{Mentindo para um pobre mutante velho. Onde este mundo vai parar? [tosse]}
 {156}{hrold17}{Meio sem grana, é?}
-{157}{hrold17a}{Do meu jeito ou nada feito. Você escolhe, amigo.}
+{157}{hrold17a}{Do meu jeito ou nada feito. Você escolhe, camarada.}
 {158}{}{Nada feito.}
 {159}{}{Tá. A longa, então.}
 {160}{HROLD18}{
@@ -140,7 +140,7 @@ Isso é passado. Talvez deva continuar assim.}
 Bom, já que você fala assim. Acho que mal não faz.}
 {205}{}{Obrigado(a).}
 {206}{HROLD35}{
-Não, não. Ainda dói demais. Obrigado pela ajuda, amigo. Boa sorte para você.}
+Não, não. Ainda dói demais. Obrigado pela ajuda, camarada. Boa sorte para você.}
 {207}{HROLD36}{
 Você está no Hub, certo? Gente que mora no Hub? Hubenses. Sacou? [tosse] Caramba! Valeu pela ajuda e boa sorte... acho que você vai precisar.}
 {208}{HROLD37}{
@@ -148,7 +148,7 @@ Você não é melhor do que os outros. [Tosse chiada]}
 {209}{HROLD38}{
 Ah, bom, obrigado mesmo assim. [tosse]}
 {210}{HROLD39}{
-Ei, pode me dar uma ajuda, amigo?}
+Ei, pode me dar uma ajuda, camarada?}
 {211}{}{Claro, aqui estão $25.}
 {212}{}{Tome $5.}
 {213}{}{Não me amole.}
@@ -172,7 +172,7 @@ Posso fazer alguma coisa por você?}
 {228}{hrold43a}{A coisa toda? Bom...}
 {229}{HROLD44}{
 Ah, bom, obrigado. Espero que não tenha sido muito esforço. [tosse]}
-{230}{HROLD45}{Ah, aquela coisa. Amigo, aquilo é um pesadelo só. Por que diabos você está perguntando disso?}
+{230}{HROLD45}{Ah, aquela coisa. Camarada, aquilo é um pesadelo só. Por que diabos você está perguntando disso?}
 {231}{}{Vou matá-lo.}
 {232}{}{Se ele me alcançar, quero saber o que fazer.}
 {233}{HROLD47}{Tá. Bom, ele é tipo um homem enorme, é isso que ele é. Tem espinhos e garras que cortam a armadura mais pesada. Mas não se engane com o tamanho, ele é rápido.}
@@ -216,20 +216,20 @@ Ah, bom, obrigado. Espero que não tenha sido muito esforço. [tosse]}
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{266}{HROLD0}{Um trocado, meu velho amigo, camarada? Pode
+{266}{HROLD0}{Um trocado, pelos velhos tempos, camarada? Pode
  ajudar um pobre mutante sem sorte? [Tosse]}
-{267}{HROLD0}{Um trocado, meu velho amigo, camarada? Pode
+{267}{HROLD0}{Um trocado, pelos velhos tempos, camarada? Pode
  ajudar um pobre mutante sem sorte? [Tosse]}
-{268}{HROLD2}{Ah, que gentileza, amigo. Muita gentileza. Sabe, se eu conseguisse tirar
+{268}{HROLD2}{Ah, que gentileza, camarada. Muita gentileza. Sabe, se eu conseguisse tirar
  a gosma daqui, você até acharia uma lágrima no olho do velho Harold.}
-{269}{HROLD2}{Ah, que gentileza, amigo. Muita gentileza. Sabe, se eu conseguisse tirar
+{269}{HROLD2}{Ah, que gentileza, camarada. Muita gentileza. Sabe, se eu conseguisse tirar
  a gosma daqui, você até acharia uma lágrima no olho do velho Harold.}
 {270}{HROLD35}{Não, não. Ainda dói demais. Obrigado
- pela ajuda, amigo. Boa sorte para você.}
+ pela ajuda, camarada. Boa sorte para você.}
 {271}{HROLD35}{Não, não. Ainda dói demais. Obrigado
- pela ajuda, amigo. Boa sorte para você.}
-{272}{HROLD39}{Ei, pode me dar uma ajuda, amigo?}
-{273}{HROLD39}{Ei, pode me dar uma ajuda, amigo?}
+ pela ajuda, camarada. Boa sorte para você.}
+{272}{HROLD39}{Ei, pode me dar uma ajuda, camarada?}
+{273}{HROLD39}{Ei, pode me dar uma ajuda, camarada?}
 
 #
 # Harold's Tell-Me-Abouts

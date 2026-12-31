@@ -87,7 +87,7 @@
 {182}{}{Bem. E aí, tem alguma fofoca para o seu velho amigo?}
 {183}{}{Muito bem. E você?}
 {184}{}{Sei lá. Tédio.}
-{185}{}{Estou péssimo. Sabe há quanto tempo eu não mato nada?}
+{185}{}{Estou me sentindo muito mal. Sabe há quanto tempo eu não mato nada?}
 {186}{}{Ahn, olá.}
 {187}{}{Olá, garoto. Pode me dizer que lugar é este?}
 {188}{}{Oi, garoto. O que você está fazendo neste lugar?}

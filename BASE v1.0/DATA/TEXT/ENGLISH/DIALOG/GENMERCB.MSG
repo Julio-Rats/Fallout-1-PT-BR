@@ -11,7 +11,7 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{106}{}{Você chegou na hora certa, meu amigo. Permita-me
+{106}{}{Você chegou na hora certa. Permita-me
  oferecer uma pequena prova da minha gratidão.}
-{107}{}{Você chegou na hora certa, meu amigo. Permita-me
+{107}{}{Você chegou na hora certa. Permita-me
  oferecer uma pequena prova da minha gratidão.}

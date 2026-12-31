@@ -1,6 +1,6 @@
 {100}{}{Você vê um homem baixo e atarracado.}
 {101}{}{Não gostamos de gente da sua laia por aqui.}
-{102}{}{Olá, estranho. Acho que nunca vi
+{102}{}{Olá, viajante. Acho que nunca vi
  você por aqui. Qual é o seu nome?}
 {103}{}{Meu nome não importa.}
 {104}{}{Eu sou }
@@ -198,7 +198,7 @@
 {1064}{}{Policia}
 {1065}{}{Mercadores}
 
-{1100}{}{Não faço ideia do que seja um Chip de Água. Desculpe, amigo.}
+{1100}{}{Não faço ideia do que seja um Chip de Água. Desculpe, camarada.}
 {1101}{}{Aconteceu há algumas décadas. Basicamente, um monte
  de países ficou meio nervoso, e tudo fez BUM!}
 {1102}{}{Um vilarejo pequeno e pacífico. Deve ser a
@@ -213,58 +213,58 @@
  que podem conquistar o mundo ou coisa assim.}
 {1106}{}{A maioria das caravanas vem do Hub. Elas viajam por toda parte. Trabalhei
  para um grupo chamado Caravana Carmesim antes do meu infeliz ferimento.}
-{1107}{}{Não faço ideia do que seja um Chip de Água. Desculpe, amigo.}
+{1107}{}{Não faço ideia do que seja um Chip de Água. Desculpe, camarada.}
 {1108}{}{Um vilarejo pequeno e pacífico. Deve ser a
  comunidade mais promissora da terra devastada.}
-{1109}{}{Desculpe, amigo. Não sei muita coisa.}
-{1110}{}{Desculpe, amigo. Não sei muita coisa.}
+{1109}{}{Desculpe, camarada. Não sei muita coisa.}
+{1110}{}{Desculpe, camarada. Não sei muita coisa.}
 {1111}{}{Garl é um idiota que acha que pode dominar o mundo
  com aqueles saqueadores de meia-tigela. É, tá bom.}
-{1112}{}{Desculpe, amigo. Não sei muita coisa.}
-{1113}{}{Desculpe, amigo. Não sei muita coisa.}
-{1114}{}{Desculpe, amigo. Não sei muita coisa.}
-{1115}{}{Desculpe, amigo. Não sei muita coisa.}
+{1112}{}{Desculpe, camarada. Não sei muita coisa.}
+{1113}{}{Desculpe, camarada. Não sei muita coisa.}
+{1114}{}{Desculpe, camarada. Não sei muita coisa.}
+{1115}{}{Desculpe, camarada. Não sei muita coisa.}
 {1116}{}{Não é aquela cidade mítica dos mortos?}
-{1117}{}{Desculpe, amigo. Não sei muita coisa.}
-{1118}{}{Desculpe, amigo. Não sei muita coisa.}
-{1119}{}{Desculpe, amigo. Não sei muita coisa.}
+{1117}{}{Desculpe, camarada. Não sei muita coisa.}
+{1118}{}{Desculpe, camarada. Não sei muita coisa.}
+{1119}{}{Desculpe, camarada. Não sei muita coisa.}
 {1120}{}{Razlo é um ótimo médico. Procure por ele se tiver algum ferimento.}
 {1121}{}{Razlo é muito bom em curar as pessoas,
  e o suco de junja dele vale a pena!}
-{1122}{}{Desculpe, amigo. Não sei muita coisa.}
-{1123}{}{Desculpe, amigo. Não sei muita coisa.}
-{1124}{}{Desculpe, amigo. Não sei muita coisa.}
+{1122}{}{Desculpe, camarada. Não sei muita coisa.}
+{1123}{}{Desculpe, camarada. Não sei muita coisa.}
+{1124}{}{Desculpe, camarada. Não sei muita coisa.}
 {1125}{}{Killian é o prefeito de Junktown. Também tem uma loja lá. É um
  sujeito decente. Nunca trabalhei para ele, mas parece boa gente.}
 {1126}{}{Gizmo tem um cassino em Junktown. Mas ouvi dizer que lá o jogo é roubado.}
-{1127}{}{Desculpe, amigo. Não sei muita coisa.}
+{1127}{}{Desculpe, camarada. Não sei muita coisa.}
 {1128}{}{O cassino é o grande projeto do Gizmo em Junktown. Atrai
  muitos turistas e dinheiro, mas traz problemas junto.}
 {1129}{}{Killian tem um bom armazém geral em Junktown.}
-{1130}{}{Desculpe, amigo. Não sei muita coisa.}
-{1131}{}{Desculpe, amigo. Não sei muita coisa.}
-{1132}{}{Desculpe, amigo. Não sei muita coisa.}
-{1133}{}{Desculpe, amigo. Não sei muita coisa.}
-{1134}{}{Desculpe, amigo. Não sei muita coisa.}
+{1130}{}{Desculpe, camarada. Não sei muita coisa.}
+{1131}{}{Desculpe, camarada. Não sei muita coisa.}
+{1132}{}{Desculpe, camarada. Não sei muita coisa.}
+{1133}{}{Desculpe, camarada. Não sei muita coisa.}
+{1134}{}{Desculpe, camarada. Não sei muita coisa.}
 {1135}{}{É, tem umas crianças em Shady Sands. E daí? Nenhuma é minha.}
-{1136}{}{Desculpe, amigo. Não sei muita coisa.}
-{1137}{}{Desculpe, amigo. Não sei muita coisa.}
-{1138}{}{Desculpe, amigo. Não sei muita coisa.}
-{1139}{}{Desculpe, amigo. Não sei muita coisa.}
+{1136}{}{Desculpe, camarada. Não sei muita coisa.}
+{1137}{}{Desculpe, camarada. Não sei muita coisa.}
+{1138}{}{Desculpe, camarada. Não sei muita coisa.}
+{1139}{}{Desculpe, camarada. Não sei muita coisa.}
 {1141}{}{Sabe, sempre vamos ter guerra. Só que
  a próxima vai ser lutada com paus.}
 {1142}{}{Vi umas coisas esquisitas quando protegia caravanas para o Hub.
  Coiotes, louva-a-deus e escorpiões mutantes, coisas assim.}
-{1143}{}{Desculpe, amigo. Não sei muita coisa.}
+{1143}{}{Desculpe, camarada. Não sei muita coisa.}
 {1144}{}{São um grupo lamentável de saqueadores que atacam Shady Sands
  e acham que vão dominar o mundo ou alguma besteira dessas.}
 {1145}{}{É a filha de Aradesh. É um doce de pessoa,
  mas tem alguém me esperando em casa.}
-{1146}{}{Desculpe, amigo. Não sei muita coisa.}
-{1147}{}{Desculpe, amigo. Não sei muita coisa.}
-{1148}{}{Desculpe, amigo. Não sei muita coisa.}
-{1149}{}{Desculpe, amigo. Não sei muita coisa.}
-{1150}{}{Desculpe, amigo. Não sei muita coisa.}
+{1146}{}{Desculpe, camarada. Não sei muita coisa.}
+{1147}{}{Desculpe, camarada. Não sei muita coisa.}
+{1148}{}{Desculpe, camarada. Não sei muita coisa.}
+{1149}{}{Desculpe, camarada. Não sei muita coisa.}
+{1150}{}{Desculpe, camarada. Não sei muita coisa.}
 {1151}{}{Tem cerveja?}
 {1152}{}{Usei um pouco de Psycho uma vez, num ataque a uma caravana. Fiquei todo agitado. Estranho.}
 {1153}{}{Seth é o capitão dos guardas. Cá entre nós, ele não conseguiria
@@ -272,15 +272,15 @@
 {1154}{}{Aradesh é o líder de Shady Sands. Um homem
  bondoso e paciente, embora seja meio pirado.}
 {1155}{}{Ei, se precisar de ajuda, o homem é o Razlo. Ele é um ótimo médico.}
-{1156}{}{Desculpe, amigo. Não sei muita coisa.}
-{1157}{}{Desculpe, amigo. Não sei muita coisa.}
-{1158}{}{Desculpe, amigo. Não sei muita coisa.}
-{1159}{}{Desculpe, amigo. Não sei muita coisa.}
-{1160}{}{Desculpe, amigo. Não sei muita coisa.}
-{1161}{}{Desculpe, amigo. Não sei muita coisa.}
+{1156}{}{Desculpe, camarada. Não sei muita coisa.}
+{1157}{}{Desculpe, camarada. Não sei muita coisa.}
+{1158}{}{Desculpe, camarada. Não sei muita coisa.}
+{1159}{}{Desculpe, camarada. Não sei muita coisa.}
+{1160}{}{Desculpe, camarada. Não sei muita coisa.}
+{1161}{}{Desculpe, camarada. Não sei muita coisa.}
 {1162}{}{Sei lá. Acho que tem alguma coisa aí,
  sim, mas não há provas suficientes.}
-{1163}{}{Desculpe, amigo. Não sei muita coisa.}
-{1164}{}{Desculpe, amigo. Não sei muita coisa.}
+{1163}{}{Desculpe, camarada. Não sei muita coisa.}
+{1164}{}{Desculpe, camarada. Não sei muita coisa.}
 {1165}{}{Alguns mercadores vêm do Hub para
  negociar com Junktown. É tudo o que sei.}

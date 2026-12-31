@@ -90,8 +90,8 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{163}{}{Ei, como vai, meu amigo? Quer comprar alguma coisa?}
-{164}{}{Ei, como vai, meu amigo? Quer comprar alguma coisa?}
+{163}{}{Ei, como vai? Quer comprar alguma coisa?}
+{164}{}{Ei, como vai? Quer comprar alguma coisa?}
 {165}{}{A sua variedade é boa, mas procuro algo com um pouco mais de potência. Faz ideia de aonde eu poderia ir?}
 {166}{}{Bom, você pode tentar os Gun Runners, lá no Boneyard. Eles devem ter algo que sirva para você. Também ouvi
  dizer que o pessoal da Irmandade do Aço tem um equipamento bem poderoso, então vale a pena conferir.}

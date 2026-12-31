@@ -1,4 +1,4 @@
-{101}{}{A roupa básica toda de couro, muito popular na Terra Devastada. Feita com capricho em couro de brahmin curtido. Leve e relativamente simples, deve se basear em armaduras de antes da Guerra, feitas para Futebol de Motocicleta e outros esportes de contato perigosos.}
+{101}{}{A roupa básica toda de couro, muito popular na Terra Devastada. Feita com capricho em pele curtida de brahmin. Leve e relativamente simples, deve se basear em armaduras de antes da Guerra, feitas para Futebol de Motocicleta e outros esportes de contato perigosos.}
 {201}{}{Placas de metal polido que formam uma armadura tosca. Protege mais do que as armaduras de couro, mas atrapalha um pouco a mobilidade. Este modelo traz espinhos no ombro, a última moda este ano!}
 {301}{}{Um traje autônomo de Power Armor modelo T-51b da West Tek, com um reator de Microfusão TX-28 de 60.000 watts que alimenta o sistema hidráulico HiFlo e tem combustível para 100 anos. Feito de um composto avançado de polilaminado com revestimento ablativo de prata de 10 mícrons, tem visor à prova de balas no capacete.}
 {401}{}{Uma lâmina afiada, boa para cortar e perfurar. Mínimo de FORÇA: 2.}
@@ -9,7 +9,7 @@
 {901}{}{Submetralhadora H&K MP9 (variante de 10mm). Uma SMG de tamanho médio, capaz de tiro único e de rajada. Mínimo de FORÇA: 4}
 {1001}{}{Um rifle semiautomático Colt Rangemaster de calibre .223. Só tiro único. Mínimo de FORÇA: 5.}
 {1100}{}{Lança-chamas}
-{1101}{}{Um lança-chamas Flambe modelo 450, versão para pragas. Dispara um jato curto de líquido inflamável extremamente quente. Precisa de combustível próprio para funcionar. Costuma dar aos alvos biológicos uma morte dolorosa e hilária. Mínimo de FORÇA: 6}
+{1101}{}{Um lança-chamas Flambe modelo 450, versão para pragas. Lança e acende um jato curto de líquido inflamável. Precisa de combustível próprio para funcionar. Costuma dar aos alvos biológicos uma morte dolorosa e hilária. Mínimo de FORÇA: 6}
 {1201}{}{Uma minigun pessoal Rockwell CZ53. Metralhadora de vários canos que dispara balas 5mm a mais de 60.000 tiros por minuto. Mínimo de FORÇA: 7.}
 {1301}{}{Um lançador de foguetes Rockwell BigBazooka, com o gatilho de luxo de 3 lb. Dispara foguetes PA ou explosivos. Mínimo de FORÇA: 6.}
 {1501}{}{Um Rifle de Plasma Winchester P94. Arma de energia de nível industrial, que dispara raios de plasma superaquecido por um cano supercondutor. Usa Células de Microfusão. Mínimo de FORÇA: 6.}
@@ -143,7 +143,7 @@
 {23800}{}{V.E.F. (Ghoul)}
 {23801}{}{cê é um ghul mano}
 {23901}{}{Uma versão superior da Armadura de Combate. Esta armadura é entregue a todos os Iniciados da Irmandade do Aço. A Irmandade fez muitas melhorias em relação à versão padrão, tanto na função quanto na aparência.}
-{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes com bobinas de atração Tesla dispersam grande parte dos ataques diretos de energia, como disparos de plasma e laser. Ao contrário da armadura de metal básica, com a qual se parece muito, esta é um projeto militar de verdade, de antes da Guerra. Está em bom estado.}
+{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes com bobinas de atração Tesla dispersam grande parte dos ataques de energia direcionada, como disparos de plasma e laser. Ao contrário da armadura de metal básica, com a qual se parece muito, esta é um projeto militar de verdade, de antes da Guerra. Está em bom estado.}
 {24101}{}{Um rifle .223 modificado e cortado até virar uma pistola. Uma arma única, obviamente feita com amor e habilidade. Mínimo de FORÇA: 5.}
 {24201}{}{Uma espingarda de combate calibre 12 Winchester City-Killer, com o pente atrás do gatilho. Em excelente estado, tem a vedação ambiental opcional DesertWarfare, para confiabilidade extra. Mínimo de FORÇA: 5.}
 {24300}{}{Treinamento do MacRae}

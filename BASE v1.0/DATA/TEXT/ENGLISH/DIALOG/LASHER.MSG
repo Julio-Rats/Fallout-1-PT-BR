@@ -15,7 +15,7 @@
 {111}{}{É verdade que você gosta de maltratar crianças?}
 {112}{}{Quer ver insensatez? Insensatez é me responder assim, desgraçado!}
 {113}{}{Por que você falar tão engraçado?}
-{114}{}{Por que veio, iniciado? Você sabe que não gosto de ser incomodado.}
+{114}{}{Por que veio, Iniciado? Você sabe que não gosto de ser incomodado.}
 {115}{}{Perdoe-me, Padre, mas algo me aflige.}
 {116}{}{Busco a orientação da Catedral.}
 {117}{}{Vim falar sobre o tratamento que você dá às Crianças.}

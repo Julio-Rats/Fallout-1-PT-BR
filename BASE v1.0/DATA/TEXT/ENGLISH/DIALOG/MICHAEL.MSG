@@ -34,12 +34,12 @@ gostam muito de você. Acho que uma delas tem uma queda por você.}
 {125}{}{[Mentira fracassada] Você está fazendo de novo! Pare de me atormentar! Elas são tão cruéis! 
 Não acredito que você se rebaixaria ao nível delas. Nós, homens, devíamos ficar unidos.}
 {126}{}{Você está mentindo! Está de conchavo com elas. Como pode ser tão cruel?}
-{127}{}{[Mentira bem-sucedida] É mesmo? Você não estaria me passando a perna de novo, estaria? Não, você parece um bom rapaz. Elas 
+{127}{}{[Mentira bem-sucedida] É mesmo? Você não estaria tirando sarro de mim de novo, estaria? Não, você parece um bom rapaz. Elas 
 devem ter forçado você a fazer isso. Sabe, já peguei a Lara olhando para mim durante o Treinamento. Aposto que foi ela, certo?}
 {128}{}{É, acertou. É ela mesma. Não diga que fui eu que contei. Ela me mataria.}
 {129}{}{Não, desculpe. Eu só estava mexendo com você. Ninguém me mandou aqui.}
 {130}{}{Você está fazendo de novo! Pare de me atormentar! Vocês, mulheres, são tão cruéis!}
-{131}{}{[Mentira bem-sucedida] É mesmo? Você não estaria me passando a perna de novo, estaria? Não, você parece uma boa moça. Elas 
+{131}{}{[Mentira bem-sucedida] É mesmo? Você não estaria tirando sarro de mim de novo, estaria? Não, você parece uma boa moça. Elas 
 devem ter forçado você a fazer isso. Sabe, já peguei a Lara olhando para mim durante o Treinamento. Aposto que foi ela, certo?}
 {132}{}{É, acertou. É ela mesma. Não diga que fui eu que contei. Ela me mataria.}
 {133}{}{Não, desculpe. Eu só estava mexendo com você. Ninguém me mandou aqui.}

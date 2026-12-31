@@ -61,7 +61,7 @@
 {155}{}{Vício em Buffout}
 {156}{}{Vício em Mentats}
 {157}{}{Vício em Psycho}
-{158}{}{Vício em Radaway}
+{158}{}{Vício em RadAway}
 {159}{}{Arma de Longo Alcance}
 {160}{}{Arma Precisa}
 {161}{}{Arma Penetrante}

@@ -1,5 +1,5 @@
 {100}{}{Você vê o Cavaleiro Paul.}
-{101}{}{Ahhh, então você é o novo iniciado. Boas-vindas a bordo. O que posso fazer por você?}
+{101}{}{Ahhh, então você é o novo Iniciado. Boas-vindas a bordo. O que posso fazer por você?}
 {102}{}{Quem é você e o que faz aqui?}
 {103}{}{Onde posso conseguir umas armas?}
 {104}{}{A Vree me disse que eu podia ver uma arma nova.}

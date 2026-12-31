@@ -77,22 +77,22 @@
 #
 {170}{}{Tenho uns amigos a quem algumas das suas armas seriam muito úteis.}
 {171}{}{Tenho uns amigos a quem algumas das suas armas seriam muito úteis.}
-{172}{}{Como vão as coisas, meu amigo?}
-{173}{}{Como vão as coisas, meu amigo?}
-{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
-{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu, meu amigo.}
+{172}{}{Como vão as coisas?}
+{173}{}{Como vão as coisas?}
+{174}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu.}
+{175}{}{Você o quê?! Matou todos eles? Graças aos deuses! Agora podemos nos mudar para onde haja material próprio e não depender daquelas cobras de Adytum. É só pedir que é seu.}
 {176}{}{É justo. Foi um prazer fazer negócio com você, amigo.}
 {177}{}{É justo. Foi um prazer fazer negócio com você, amigo.}
 {178}{}{Combinado. Avise aos seus amigos que as armas são deles.}
 {179}{}{Combinado. Avise aos seus amigos que as armas são deles.}
-{180}{}{Obrigado, meu amigo.}
-{181}{}{Obrigado, meu amigo.}
-{182}{}{Desculpe, amigo, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
-{183}{}{Desculpe, amigo, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
+{180}{}{Muito obrigado.}
+{181}{}{Muito obrigado.}
+{182}{}{Desculpe, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
+{183}{}{Desculpe, não posso falar com você, estamos ocupados empacotando tudo para a mudança. Pegue o que precisar.}
 {184}{}{Não há motivo para ir embora, agora que os seus amigos se livraram daqueles malditos Reguladores.}
 {185}{}{Não há motivo para ir embora, agora que os seus amigos se livraram daqueles malditos Reguladores.}
-{186}{}{Boas-vindas, amigo. Em que posso ajudar?}
-{187}{}{Boas-vindas, amigo. Em que posso ajudar?}
+{186}{}{Boas-vindas. Em que posso ajudar?}
+{187}{}{Boas-vindas. Em que posso ajudar?}
 
 #
 # Following Line is just to be translated normally.

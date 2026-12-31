@@ -84,7 +84,7 @@
 {147}{}{Estou tentando descobrir algo sobre uns exércitos mutantes.}
 {148}{}{O que você pode me dizer sobre a Irmandade?}
 {149}{}{O que você pode me dizer sobre o Boneyard?}
-{150}{}{Sinto muito, amigo, acho que não posso ajudar.}
+{150}{}{Sinto muito, acho que não posso ajudar.}
 {151}{}{'Runk' não é a mesma coisa que ficar quieto. Agora feche a matraca e dê o fora daqui.}
 {152}{}{Tudo bem. Pegue o que quiser e suma.}
 {153}{}{Você não é nada simpático, sabia?}

@@ -3,8 +3,8 @@
  morar, desde que você não nos irrite}
 {102}{}{Cuidado com Gizmo e os capangas dele.}
 {103}{}{Eu gosto do meu chefe.}
-{104}{}{É melhor guardar isso. Junktown é um lugar amigável,
- meu amigo, e queremos que continue assim.}
+{104}{}{É melhor guardar isso. Junktown é um lugar
+ amigável, e queremos que continue assim.}
 {105}{}{Guardar o quê?}
 {106}{}{Não me diga o que fazer, seu fracassado.}
 {107}{}{Parece justo. Aliás, qual é a lei local sobre armas?}

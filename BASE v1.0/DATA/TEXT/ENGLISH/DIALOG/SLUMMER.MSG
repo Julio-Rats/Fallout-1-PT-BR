@@ -17,7 +17,7 @@
 {116}{}{Tem algum vinho sagrado nesta espelunca? }
 {117}{}{Dane-se o tempo. Vim matar o Mestre. Cadê aquele marginal? }
 {118}{}{É. Sol. Sol bom. }
-{119}{}{Olá, amigo. É bom ver você. Abaixe a sua arma, você está entre amigos aqui! }
+{119}{}{Olá. É bom ver você. Abaixe a sua arma, você está entre amigos aqui! }
 {120}{}{Desculpe, foi uma semana difícil. Então, o que pode me contar sobre este lugar? }
 {121}{}{Desculpe, mas aprendi a ter cautela. Quem manda aqui? }
 {122}{}{Amigos, é? Que estranho, ouvi muita coisa ruim sobre vocês. }
@@ -25,13 +25,13 @@
 {124}{}{Amigos? Até que ponto vai essa amizade... }
 {125}{}{Tem algum vinho sagrado nesta espelunca? }
 {126}{}{Arma? }
-{127}{}{Olá, estranho. Perdoe-me, mas você não deve sacar a sua arma na Catedral. }
+{127}{}{Olá, viajante. Perdoe-me, mas você não deve sacar a sua arma na Catedral. }
 {128}{}{Pus a minha arma a serviço da Catedral e do Mestre. Algum problema com isso? }
 {129}{}{Valeu. Pode deixar que vou me lembrar disso. }
 {130}{}{Velho hábito. Muitas coisas tentaram me matar ultimamente. O que pode me contar sobre este lugar? }
 {131}{}{Tem algum vinho sagrado nesta espelunca? }
 {132}{}{Arma? }
-{133}{}{Olá, estranho. Se você veio em busca de redenção, encontrará boa acolhida, mas eu sugeriria que guardasse a arma. }
+{133}{}{Olá, viajante. Se você veio em busca de redenção, encontrará boa acolhida, mas eu sugeriria que guardasse a arma. }
 {134}{}{Pus a minha arma a serviço da Catedral e do Mestre. Algum problema com isso? }
 {135}{}{Claro. Redenção. Parece bom. }
 {136}{}{Velho hábito. Muitas coisas tentaram me matar ultimamente. O que pode me contar sobre este lugar? }
@@ -39,14 +39,14 @@
 {138}{}{Redenção uma ova, zumbi. }
 {139}{}{Tem algum vinho sagrado nesta espelunca? }
 {140}{}{Arma? }
-{141}{}{Olá, amigo! Que alegria ver que você se juntou à nossa causa! }
+{141}{}{Olá! Que alegria ver que você se juntou à nossa causa! }
 {142}{}{Ainda não, mas tenho interesse. Fora essa história de Paz e Unidade, qual é a de vocês? }
 {143}{}{Tinha que acontecer. Com quem eu falo sobre a iniciação? }
 {144}{}{Vim aqui em busca de instrução. Posso ver o Mestre? }
 {145}{}{Amigos? Até que ponto vai essa amizade... }
 {146}{}{Tem algum vinho sagrado nesta espelunca? }
 {147}{}{Raaar! A causa! Raaar!? }
-{148}{}{Olá, estranho. Posso ajudar? }
+{148}{}{Olá, viajante. Posso ajudar? }
 {149}{}{Claro. Ouvi a sua mensagem e quero saber mais sobre vocês! }
 {150}{}{Eu estava procurando a pessoa responsável por este lugar. }
 {151}{}{Essa história de paz e unidade não pode ser séria. }
@@ -54,7 +54,7 @@
 {153}{}{Uma massagem no corpo inteiro cairia bem, e talvez algo mais. Interessa? }
 {154}{}{Tem algum vinho sagrado nesta espelunca? }
 {155}{}{Ajuda? Ahn... não. }
-{156}{}{Perdoe-me, estranho, mas tenho muitas obrigações. Com licença. }
+{156}{}{Perdoe-me, mas tenho muitas obrigações. Com licença. }
 {157}{}{Salve o Mestre! Salve a Paz! Salve a Chama Sagrada! Salve a Unidade! }
 {158}{}{A parte da paz eu até aceito, mas por que o Mestre é tão importante? }
 {159}{}{Eu estava procurando a pessoa responsável por este lugar. }
@@ -78,7 +78,7 @@
 {178}{}{Eu só estava brincando. Quem passa muito tempo no Deserto fica com um senso de humor esquisito, sabe. Então, o que está acontecendo por aqui? }
 {179}{}{É o que vamos ver... }
 {180}{}{Ninguém reza pela minha alma. Mas é melhor alguém começar a rezar por você, porque vou matar você agora mesmo! }
-{181}{}{Você veio ao lugar errado, amigo. Este lugar não tem a ver com poder. Este lugar tem a ver com a paz. }
+{181}{}{Você veio ao lugar errado. Este lugar não tem a ver com poder. Este lugar tem a ver com a paz. }
 {182}{}{Ouvi dizer que a nossa Cruzada vai bem. Em breve levaremos Paz e Unidade ao Boneyard e a todas as comunidades vizinhas. Não é maravilhoso? }
 {183}{}{Quem é o próximo da lista para receber Paz e Unidade? }
 {184}{}{Isso é bem vago. Você ouviu mais alguma coisa? }
@@ -103,7 +103,7 @@
 {203}{}{Tem algum vinho sagrado nesta espelunca? }
 {204}{}{Sabe, essa foi a coisa mais simpática que me disseram o dia todo. Acho que não vou mais matar você. }
 {205}{}{Temo que você tenha tomado sol demais. Espero que encontre a cura aqui. Louvado seja o Mestre! Louvada seja a Chama Sagrada! }
-{206}{}{As suas palavras estão cheias de tanta dor e ódio! Tenho pena de você, meu amigo, mas a pena pode se tornar alegria. Procure o Padre Morpheus na torre. Ele é um homem maravilhoso e pode abrir o seu coração para voltar a amar. }
+{206}{}{As suas palavras estão cheias de tanta dor e ódio! Tenho pena de você, mas a pena pode se tornar alegria. Procure o Padre Morpheus na torre. Ele é um homem maravilhoso e pode abrir o seu coração para voltar a amar. }
 {207}{}{Você nunca esteve na Catedral antes? Este é um lugar de Paz e Unidade. Um lugar onde as diferenças são esquecidas e buscamos um futuro de unidade e prosperidade para todos. Um futuro em que os horrores que os nossos antepassados nos causaram nunca mais possam acontecer! }
 {208}{}{E como alcançamos essa Utopia perfeita? }
 {209}{}{Mas é preciso sacrificar o livre-arbítrio para criar a Utopia? }
@@ -117,7 +117,7 @@
 {217}{}{Mas há boatos sobre exércitos de mutantes... }
 {218}{}{Alguém já lhe disse que você é um zumbi? }
 {219}{}{Concordo. Prefiro causar os meus próprios horrores às pessoas. }
-{220}{}{Só estou louvando o Mestre. Nunca me canso de louvar o Mestre. Por que não louva o Mestre comigo, amigo? }
+{220}{}{Só estou louvando o Mestre. Nunca me canso de louvar o Mestre. Por que não louva o Mestre comigo? }
 {221}{}{Por que eu deveria louvar o Mestre? Vamos, me convença. }
 {222}{}{Claro. Louvado seja o Mestre! Que tal? }
 {223}{}{Acho que não. }
@@ -158,15 +158,15 @@
 {258}{}{Talvez você tenha razão. Com quem eu falo para me inscrever? }
 {259}{}{Sinceridade só sai do cano de uma arma! }
 {260}{}{Ele é o Guardião da Chama Sagrada, aquele que luta para apagar todas as divisões, todos os ódios. Ele empunha a espada e o arado, mas prefere construir a destruir. Salve o Mestre! Salve a Unidade! }
-{261}{}{Ouvi dizer que a nossa Cruzada vai bem. Estamos marchando para o norte e, como o Mestre prometeu, as forças da Idade das Trevas não são páreo para um exército de Iluminados. São tempos gloriosos! Erga a cabeça, amigo, e grite em louvor! }
+{261}{}{Ouvi dizer que a nossa Cruzada vai bem. Estamos marchando para o norte e, como o Mestre prometeu, as forças da Idade das Trevas não são páreo para um exército de Iluminados. São tempos gloriosos! Erga a cabeça e grite em louvor! }
 {262}{}{E o que acontece com aqueles que derrotamos? Podemos dissipar uma Idade das Trevas com sangue? Com tirania? }
 {263}{}{Cara, dá até vontade de sair dançando! }
 {264}{}{Bom, já ouvi tudo o que precisava saber. }
 {265}{}{Não, obrigado(a). Estou com dor de garganta. Prefiro comemorar do meu jeito... matando você! }
 {266}{}{Não quis insultar você nem atrapalhar as suas obrigações. Por favor, aceite as minhas desculpas. Que o Mestre abençoe você pelo seu serviço. }
 {267}{}{Minhas desculpas. Louvado seja o Mestre, e tenha um bom dia. }
-{268}{}{A sua é uma alma triste, meu amigo. Só posso imaginar os horrores que viu e que fizeram você fechar a mente. Abra-a agora e encontre a paz. Assista às telas, ouça o Padre Morpheus e louve o Mestre. }
-{269}{}{Não sei de nada, meu amigo, nada! Você terá que achar outra pessoa para responder à sua pergunta. Mas não é prudente perguntar sobre os Nightkin. }
+{268}{}{A sua é uma alma triste. Só posso imaginar os horrores que viu e que fizeram você fechar a mente. Abra-a agora e encontre a paz. Assista às telas, ouça o Padre Morpheus e louve o Mestre. }
+{269}{}{Não sei de nada, nada! Você terá que achar outra pessoa para responder à sua pergunta. Mas não é prudente perguntar sobre os Nightkin. }
 {270}{}{Claro. Sem problema. }
 {271}{}{Por quê? }
 {272}{}{Só tenho uma pergunta sobre eles. Eles gritam bem alto quando a gente os mata? }
@@ -180,8 +180,8 @@
 {280}{}{Tá, vou parar com as piadas. }
 {281}{}{Já ouviu aquela do piloto de bomba atômica e do caixeiro-viajante? }
 {282}{}{Tem certeza de que não posso mostrar o que faço para rir... }
-{283}{}{Não que eu me lembre. Adeus, amigo. }
-{284}{}{Não creio que eu possa ajudar, meu amigo. Adeus, e tenha um bom dia. Louvado seja o Mestre! Louvada seja a Chama Sagrada... }
+{283}{}{Não que eu me lembre. Adeus. }
+{284}{}{Não creio que eu possa ajudar. Adeus, e tenha um bom dia. Louvado seja o Mestre! Louvada seja a Chama Sagrada... }
 {285}{}{Receio não poder ajudar com isso. Bom, preciso meditar sobre as glórias do Mestre. Com licença. Salve o Mestre! Louvada seja a Chama Sagrada! }
 {286}{}{Todos aqui estão cheios de amor! Mas algumas pessoas têm dificuldade de expressar o seu amor, e os Nightkin acham isso extremamente difícil. Mas você descobrirá isso por conta própria. Louvado seja o Mestre! Louvada seja a Chama Sagrada! }
 {287}{}{Devemos nos submeter ao Mestre e à Chama Sagrada. Quando provarmos o nosso valor, seremos batizados e ficaremos mais perto de Deus. Quando todos tiverem sido batizados, seremos um só, uma Unidade sob o Mestre! }
@@ -237,13 +237,13 @@
 {337}{}{Acho melhor eu dar mais uma olhada por aí. }
 {338}{}{É. Pobres infelizes. Vamos pegar o vinho sagrado e beber a eles! }
 {339}{}{Ei, se precisar que alguém seja libertado do sofrimento dele - ou do seu - pode contar comigo! }
-{340}{}{Amigo, se procurar a verdade com a mente aberta, vai nos encontrar à sua espera. Louvado seja o Mestre! Desejo sorte na sua busca pela iluminação. }
+{340}{}{Se procurar a verdade com a mente aberta, vai nos encontrar à sua espera. Louvado seja o Mestre! Desejo sorte na sua busca pela iluminação. }
 {341}{}{Devemos nos aproximar de Deus, tanto mutantes quanto humanos. Não sei bem o que o Mestre quer dizer com esta parte da mensagem, mas deve ser verdade. Louvado seja o Mestre, ele é tão sábio! }
 {342}{}{Mas, se ele fosse mesmo sábio, a mensagem dele teria alguma ambiguidade? }
 {343}{}{Você é maluco! }
 {344}{}{Acho melhor eu dar mais uma olhada por aí. }
 {345}{}{É. Tive uma ótima ideia! Vamos pegar o vinho sagrado e brindar à sabedoria do Mestre! }
 {346}{}{Toda a sabedoria do mundo não adianta contra uma bala calibre .56 no meio dos olhos. }
-{347}{}{Estamos forjando um mundo melhor para todos. Só isso. Lamento que você ainda não entenda. Rezo para que alguém mais sábio do que eu possa fazer você mudar de ideia. Adeus, meu amigo. Louvado seja o Mestre! Louvadas sejam a Paz e a Unidade! }
-{348}{}{O mundo guarda muitas surpresas, meu amigo, algumas agradáveis, outras desagradáveis. Adeus, meu amigo, e louvado seja o Mestre! }
+{347}{}{Estamos forjando um mundo melhor para todos. Só isso. Lamento que você ainda não entenda. Rezo para que alguém mais sábio do que eu possa fazer você mudar de ideia. Adeus. Louvado seja o Mestre! Louvadas sejam a Paz e a Unidade! }
+{348}{}{O mundo guarda muitas surpresas, algumas agradáveis, outras desagradáveis. Adeus, e louvado seja o Mestre! }
 {349}{}{[concluído] }

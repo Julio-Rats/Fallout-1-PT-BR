@@ -86,7 +86,7 @@
  eu. Você está pisando em terreno perigoso.}
 {161}{}{Desculpe.}
 {162}{}{E daí? Vou levar a garota.}
-{163}{}{É o que vamos ver. Não tolero cães
+{163}{}{Dá para ver. Não tolero cães
  medrosos e sem fibra. E o que não
  toleramos, destruímos. Matem ele.}
 {164}{}{Você toparia lutar comigo por ela?}

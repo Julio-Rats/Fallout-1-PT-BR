@@ -46,7 +46,7 @@
 {141}{}{Assassino de crianças? Mas foi um acidente.}
 {142}{}{Ei, eu não discrimino. Se entrar no meu caminho, não importa a idade, vai virar uma mancha úmida na parede.}
 {143}{}{Acho que acidentes acontecem mesmo. O mundo lá fora é bem complicado. Ainda não sei se confio em você. Vá falar com o Butch. Ele está naquela sala ali.}
-{144}{}{Acidente uma ova. Conheço o seu tipo. Acha que pode fazer o que quiser. Bom, por aqui não, amigo. Vá falar com o Butch, mas vou ficar de olho em você. Ele está logo depois da porta bem atrás de mim.}
+{144}{}{Acidente uma ova. Conheço o seu tipo. Acha que pode fazer o que quiser. Bom, por aqui não, camarada. Vá falar com o Butch, mas vou ficar de olho em você. Ele está logo depois da porta bem atrás de mim.}
 {145}{}{Acidente uma ova. Conheço o seu tipo. Acha que pode fazer o que quiser. Bom, por aqui não, moça. Vá falar com o Butch, mas vou ficar de olho em você. Ele está logo depois da porta bem atrás de mim.}
 {146}{}{Você não tem um pingo de piedade. Talvez a gente precise disso, mas não quer dizer que eu concorde com o seu jeito. Só não encoste numa criança perto de mim, ou a mancha úmida na parede vai ser você. Vá falar com o Butch. Ele está no escritório bem atrás de mim.}
 {147}{}{Está procurando trabalho? Ouvi falar bem de você. Alguém com a sua reputação sempre nos é útil. Pode entrar e falar com o Butch. Ele está depois da porta atrás de mim.}
@@ -154,7 +154,7 @@
 {247}{}{Preciso de uma grana. Tem algum trabalho?}
 {248}{}{Só fiz o meu trabalho. Até mais!}
 {249}{}{É, eu arrebentei. Opa. Quer dizer... Gruk Chak!}
-{250}{}{E aí, amigo. Como vão as coisas?}
+{250}{}{E aí, camarada. Como vão as coisas?}
 {252}{}{E aí, linda. Como vão as coisas?}
 {253}{}{Como vai a minha moça favorita?}
 {254}{}{Bem, obrigado(a). Você tem mais algum trabalho?}

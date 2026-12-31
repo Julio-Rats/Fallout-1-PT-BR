@@ -23,7 +23,7 @@
 {446}{}{Disco dos Experimentos Delta}
 {447}{}{Disco dos Experimentos com VEF}
 {448}{}{Relatórios de Autópsia da Vree}
-{449}{}{Disco de Substituição de Segurança}
+{449}{}{Disco de Anulação de Segurança}
 {450}{}{Disco Decodificador de Criptografia}
 {469}{}{Sargento Nightkin}
 {480}{}{Refrigerador}

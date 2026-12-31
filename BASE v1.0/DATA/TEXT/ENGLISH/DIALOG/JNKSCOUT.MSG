@@ -1,5 +1,5 @@
 {100}{}{Você vê um viajante.}
-{101}{}{O que você quer, estranho?}
+{101}{}{O que você quer, viajante?}
 {102}{}{Quem é você?}
 {103}{}{O que você está fazendo aqui fora?}
 {104}{}{Onde fica a cidade mais próxima?}

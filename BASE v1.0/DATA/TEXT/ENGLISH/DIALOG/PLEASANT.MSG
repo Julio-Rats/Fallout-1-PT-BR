@@ -1,5 +1,5 @@
 {100}{}{Você vê um camponês.}
-{101}{}{Não tenho nada a dizer a você, estranho.}
+{101}{}{Não tenho nada a dizer a você.}
 {102}{}{Os brahmins fedem mesmo nesta época do ano.}
 {103}{}{Ainda precisamos ampliar a irrigação.}
 {104}{}{Não me incomode.}

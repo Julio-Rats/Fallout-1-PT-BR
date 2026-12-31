@@ -10,7 +10,7 @@
 {108}{}{Por quê?}
 {109}{}{Eu só estava brincando.}
 {110}{}{Por causa de todas as caravanas desaparecidas. Ele não tem nenhum sobrando, as caravanas usam a maioria. Os outros são
- vendidos como comida. Bom, é melhor eu parar de falar; o Dan vai ficar bravo se me vir conversando com um estranho.}
+ vendidos como comida. Bom, é melhor eu parar de falar; o Dan vai ficar bravo se me vir conversando com gente estranha.}
 {111}{}{Ah, tá bom.}
 {112}{}{Nada... quer dizer, estou cuidando dos brahmins.}
 {113}{}{Para que serve a lança? Eles são perigosos?}

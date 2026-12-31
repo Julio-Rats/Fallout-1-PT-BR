@@ -75,7 +75,7 @@
 {209}{}{Informações de Pesquisa}
 {210}{}{Terminal de Energia}
 {211}{}{Centro de Pesquisas West Tech:
-                                           Fundada em 2002 como empresa privada contratada pelo
+                                           Fundado em 2002 como empresa privada contratada pelo
  governo dos Estados Unidos, a companhia tinha no início duas divisões:
  a de Pesquisa de Armas Avançadas e a de Ciências Biomédicas.}
 {241}{}{ Em 2069,

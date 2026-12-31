@@ -2,7 +2,7 @@
 {101}{}{Eu queria trabalhar mais perto de casa.}
 {102}{}{O que será que aconteceu com aquelas caravanas?}
 {103}{}{Vá andando.}
-{104}{}{É melhor manter as armas no coldre, estranho.}
+{104}{}{É melhor manter as armas no coldre, viajante.}
 {105}{}{Ande na linha.}
 {106}{}{Você tem alguma mercadoria a declarar?}
 {107}{}{Não fique balançando essa arma na minha cara.}
@@ -22,7 +22,7 @@
 {121}{}{Eu ficaria longe do Decker se fosse você.}
 {122}{}{Aproveite a estadia.}
 {123}{}{Boas-vindas ao Hub!}
-{124}{}{Saudações, estranho.}
+{124}{}{Saudações, viajante.}
 {125}{}{Visite o Falcão Maltês para tomar uma bebida refrescante.}
 {126}{}{Siga a rua principal se estiver procurando o mercado.}
 {127}{}{Continue andando.}

@@ -8,7 +8,7 @@
 {106}{}{Que lugar é este?}
 {107}{}{Quanto você cobra pelos seus serviços?}
 {108}{}{Talvez mais tarde...}
-{109}{}{Sabe, eu podia ajudar a arrumar uns clientes. Sou muito bom em machucar pessoas!}
+{109}{}{Sabe, eu podia ajudar a arrumar uns clientes. Tenho muito talento para machucar pessoas!}
 {110}{}{Hã?}
 {111}{}{Senhor, já lhe dei remédio. Não me atrevo a administrar uma segunda dose agora.}
 {112}{}{Senhora, já lhe dei remédio. Não me atrevo a administrar uma segunda dose agora.}

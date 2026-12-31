@@ -6,7 +6,7 @@
 {105}{}{O guarda não tem mais nada consigo.}
 {106}{}{O guarda não se abala.}
 {107}{}{Um guarda do portão de Junktown.}
-{108}{}{O que você está fazendo em Junktown, estranho?}
+{108}{}{O que você está fazendo em Junktown, viajante?}
 {109}{}{Procurando um pouco de diversão.}
 {110}{}{Passe tudo o que você tem!}
 {111}{}{Você poderia me ajudar a conseguir equipamento?}

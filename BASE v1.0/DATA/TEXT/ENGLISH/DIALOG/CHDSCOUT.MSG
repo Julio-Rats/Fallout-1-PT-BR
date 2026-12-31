@@ -4,7 +4,7 @@
 {103}{}{Quem vem aonde?}
 {104}{}{Eu venho!}
 {105}{}{Carrasco da Morte!}
-{106}{}{Fique em paz. Venho como amigo.}
+{106}{}{Fique em paz. Venho por amizade.}
 {107}{}{Eueu? Bom, saia daqui! Isto é
  propriedade dos Filhos da Catedral.}
 {108}{}{Hã? Mim fica!}
@@ -81,7 +81,7 @@
 {173}{}{Não sou obrigado(a)!}
 {174}{}{MORRA!!!}
 {175}{}{Carrasco da Morte, é? Para mim, tem mais cara de isca de minhoca.}
-{176}{}{Se você vem como amigo, prove.}
+{176}{}{Se você vem por amizade, prove.}
 {177}{}{Ajudei a matar os Seguidores.}
 {178}{}{Ajudei a matar os Rippers.}
 {179}{}{Ajudei a matar aquelas coisas mutantes.}

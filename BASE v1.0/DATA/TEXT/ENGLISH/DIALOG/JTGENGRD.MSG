@@ -9,8 +9,8 @@
  desde que você não pise no nosso calo.}
 {108}{}{Cuidado com Gizmo e os capangas dele.}
 {109}{}{Eu gosto do meu chefe.}
-{110}{}{É melhor guardar isso. Junktown é um lugar amigável,
- meu amigo, e queremos que continue assim.}
+{110}{}{É melhor guardar isso. Junktown é um lugar
+ amigável, e queremos que continue assim.}
 {111}{}{Guardar o quê?}
 {112}{}{Não me diga o que fazer, seu fracassado.}
 {113}{}{Parece justo. Aliás, qual é a lei local sobre armas?}
@@ -47,6 +47,6 @@
 {135}{}{Tá, chega de avisos. Saia da cidade agora e
  nunca mais volte, ou enfrente as consequências!}
 {136}{}{Ei! O que você pensa que está fazendo?}
-{137}{}{Chega, para você acabou, parceiro.}
+{137}{}{Chega, para você acabou, camarada.}
 {138}{}{Agora você se encrencou...}
 {139}{}{Vocês, Skulz, estão presos!}

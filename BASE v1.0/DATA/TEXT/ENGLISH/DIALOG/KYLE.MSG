@@ -34,7 +34,7 @@
  tão bonito quanto a inspeção exige.}
 {126}{}{Tem razão. Está uma porcaria. Eu não
  usaria essa Power Armor nem no meu enterro.}
-{127}{}{Dê o fora daqui, parceiro.}
+{127}{}{Dê o fora daqui, camarada.}
 {128}{}{Opa, espere aí, isso levaria umas boas horas.
  Eu empresto um manual e as minhas ferramentas,
  mas quem vai ter que consertar é você.}

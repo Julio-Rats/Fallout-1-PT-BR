@@ -118,7 +118,7 @@
  que ele carrega. Que você tenha melhor sorte do que eu nesta busca insensata.}
 {193}{}{Alegra-me ouvir que ele recobrou o juízo e deixou as pessoas
  saírem. Embora aqui fora esteja longe de ser seguro, fará
- bem restaurar a terra mais uma vez. Adeus, meu amigo.}
+ bem restaurar a terra mais uma vez. Adeus.}
 {194}{}{Duvido que tivesse ouvido, vindo do mundo exterior. Agora preciso repousar.
  Por favor, tome cuidado lá fora com aquelas criaturas que só querem destruir.}
 {195}{}{Não, duvido que você consiga tal coisa.}

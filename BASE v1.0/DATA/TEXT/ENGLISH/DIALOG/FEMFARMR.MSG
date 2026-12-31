@@ -1,8 +1,8 @@
 {100}{}{Você vê uma agricultora.}
-{101}{}{Oi, estranho. Gostou da minha plantação?}
+{101}{}{Oi, viajante. Gostou da minha plantação?}
 {102}{}{Bom dia para você!}
 {103}{}{Boa tarde!}
-{104}{}{Boa noite, amigo!}
+{104}{}{Boa noite!}
 {105}{}{Belo dia, não é?}
 {106}{}{Este solo é muito mais saudável do que parece.}
 {107}{}{Estou tentando salvar estas árvores e acho que está dando certo.}

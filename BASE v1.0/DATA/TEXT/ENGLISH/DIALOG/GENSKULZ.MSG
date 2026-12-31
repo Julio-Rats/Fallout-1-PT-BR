@@ -1,6 +1,6 @@
 {100}{}{Você vê um membro da gangue Skulz.}
 {101}{}{Ei! O que cê pensa que tá fazendo?!}
-{102}{}{Você está no território dos Skulz, estranho. É melhor ir embora.}
+{102}{}{Você está no território dos Skulz. É melhor ir embora.}
 {103}{}{Tem umas tampinhas sobrando?}
 {104}{}{Tá olhando o quê?}
 {105}{}{Dá o fora daqui.}

@@ -7,10 +7,10 @@
 {106}{}{}
 {107}{}{}
 {108}{}{}
-{109}{}{Obrigado(a) por nos salvar.}
+{109}{}{Valeu por nos salvar.}
 {110}{}{Eu não tinha muita certeza de que você
  conseguiria, mas agora confio em você.}
-{111}{}{Obrigado(a)! Obrigado(a)!}
+{111}{}{Valeu! Valeu mesmo!}
 {112}{}{Você é um herói. Meu garotinho quer ser igual a
  você quando crescer. Não sei se gosto disso.}
 {113}{}{Você é uma heroína. Minha garotinha quer ser igual

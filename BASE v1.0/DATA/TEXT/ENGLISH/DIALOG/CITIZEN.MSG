@@ -1,5 +1,5 @@
 {100}{}{Você vê um cidadão de Shady Sands.}
-{101}{}{Boas-vindas a Shady Sands, estranho!}
+{101}{}{Boas-vindas a Shady Sands, viajante!}
 {102}{}{Ahn, valeu.}
 {103}{}{Qual é a deste lugar?}
 {104}{}{Hnnnh!}

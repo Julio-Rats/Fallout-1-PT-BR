@@ -103,7 +103,7 @@
 {199}{}{Ouvi dizer que a gente tá indo pro Norte, ou planejando ir em breve. Não contam muito, só a merda de sempre. Mas por que a gente tá falando disso aqui, na frente de todo mundo? Você deve ter pirado!}
 {200}{}{[Ri] Eu prefiro foder com alguém a ser fodido. Mas a gente não devia falar assim na frente de todo mundo. Os zumbis não gostam.}
 {201}{}{Sabe, tem muita gente por aqui que pensa assim. Vai amolar eles.}
-{202}{}{Não vou te dizer nada, amigo. Vai pro Inferno.}
+{202}{}{Não vou te dizer nada, camarada. Vai pro Inferno.}
 {203}{}{O cara se veste de preto, faz o número de pregador dele, depois sobe e conta as tampinhas. Cara, quem me dera ter essa moleza! Mas é melhor eu parar de falar dele pelas costas, ou os Nightkin podem ouvir.}
 {204}{}{Do que você tem medo?}
 {205}{}{Quero saber mais.}
@@ -133,7 +133,7 @@
 {229}{}{Você só pode estar brincando. Fala com os zumbis, cara!}
 {230}{}{Talvez vocês se mereçam, afinal!}
 {231}{}{Não tem bebida nenhuma, cara! A vida é mais filha da puta que o Lasher! Agora, por que não acha outra pessoa pra conversar, seu merdinha? Sai daqui!}
-{232}{}{Não me enrola, amigo. O que você quer de verdade?}
+{232}{}{Não me enrola, camarada. O que você quer de verdade?}
 {233}{}{Você notou algo fora do comum por aqui?}
 {234}{}{O que está acontecendo por aqui?}
 {235}{}{Onde está o Mestre?}
@@ -162,7 +162,7 @@
 {255}{}{É, consigo fazer melhor.}
 {256}{}{Não dá para saber. Quer partir para a briga e descobrir?}
 {257}{}{Acha? Quem precisa achar? Vou mostrar do que sou capaz. Morra, babaca!}
-{258}{}{Não ouvi nada de você, amigo, então para com essa merda e sai da minha frente.}
+{258}{}{Não ouvi nada de você, camarada, então para com essa merda e sai da minha frente.}
 {259}{}{Foi o que pensei. Por que não volta pros seus cânticos de zumbi e deixa o trabalho de verdade pra caras como eu?}
 {260}{}{É. Ouvi isso de você. Pode ter matado a sua cota de Radscorpions, mas eu sou mais durão! Qual é a sua? Por que tá aqui?}
 {261}{}{Você notou algo fora do comum por aqui?}

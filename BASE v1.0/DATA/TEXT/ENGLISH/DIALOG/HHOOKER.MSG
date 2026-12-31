@@ -12,7 +12,7 @@
 
 {100}{}{Você vê um bêbado.}
 {110}{}{Me deixe com as minhas mágoas.}
-{111}{}{Cê é o meu melhor amigo.}
+{111}{}{Cê é a melhor amizade que eu tenho.}
 # best friend (slurred)
 
 {112}{}{Ora, você está... (hic) onde eu estou?}
@@ -81,7 +81,7 @@
 {140}{}{Estou cansada demais para mais um.}
 # referring to having another round of sex.
 
-{141}{}{Está sonhando, parceiro, cai fora!}
+{141}{}{Está sonhando, camarada, cai fora!}
 {142}{}{Fora daqui, droga!}
 {143}{}{Que diabos você pensa que está fazendo?}
 {144}{}{Olha os modos!}

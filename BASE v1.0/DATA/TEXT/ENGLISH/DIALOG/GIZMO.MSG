@@ -52,7 +52,7 @@
 {137}{}{Nem a pau.}
 {138}{gizmo_10}{Que pena que você pensa assim. Mas quem vai se arrepender
  é você. Não posso deixar essa história vazar. Izo, mostre
- ao nosso novo amigo o que fazemos com quem me diz não.}
+ à nossa ilustre visita o que fazemos com quem me diz não.}
 {139}{gizmo_11}{Uma, passa. Duas já é demais. E essa foi a
  segunda. Izo, me arrume um par de rótulas.}
 {140}{gizmo_13}{Já terminou o serviço?}

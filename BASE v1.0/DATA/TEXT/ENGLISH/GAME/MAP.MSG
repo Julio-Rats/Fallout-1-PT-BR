@@ -263,7 +263,7 @@
 {276}{}{Curral de Brahmins}
 {277}{}{}
 # Shady Sands West, SHADYW.MAP
-{278}{}{Prefeitura}
+{278}{}{Salão Comunitário}
 {279}{}{}
 {280}{}{}
 # GLOWENT.MAP

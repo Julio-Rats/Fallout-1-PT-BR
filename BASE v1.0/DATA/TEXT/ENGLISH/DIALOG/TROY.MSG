@@ -19,7 +19,7 @@
 {116}{}{Estou indo!}
 {117}{}{Esqueça.}
 {118}{}{Nossa, alguns mutantes não sabem mesmo levar uma brincadeira!}
-{119}{}{Se eu continuar sentindo o seu cheiro, vou cair duro de qualquer jeito!}
+{119}{}{Se eu continuar sentindo o seu cheiro, vou morrer de qualquer jeito!}
 {120}{}{Sua besta idiota! Você vem ou fica?}
 {121}{}{Ahn... Vai!}
 {122}{}{Ahn... Mim fica!}

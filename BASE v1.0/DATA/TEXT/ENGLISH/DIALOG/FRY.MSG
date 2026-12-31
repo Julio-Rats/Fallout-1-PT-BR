@@ -1,6 +1,6 @@
 {100}{}{Você vê o Delegado Fry.}
-{101}{}{Eu esperava encontrar você, assassino de crianças. Espero que a sua estadia não seja longa. Vou prestar muita atenção em você enquanto estiver aqui. Ande na linha na minha cidade, estou louco por uma desculpa para me livrar de escória como você.}
-{102}{}{Olá, amigo. Delegado Tony Fry, às suas ordens.}
+{101}{}{Eu esperava encontrar você. Sei que você mata crianças. Espero que a sua estadia não seja longa. Vou prestar muita atenção em você enquanto estiver aqui. Ande na linha na minha cidade, estou louco por uma desculpa para me livrar de escória como você.}
+{102}{}{Olá! Delegado Tony Fry, às suas ordens.}
 {103}{}{Que lugar é este?}
 {104}{}{Foi um prazer. Tchau.}
 {105}{}{Wug.}
@@ -36,7 +36,7 @@
  Filhos da Catedral ficam ao sul. Siga em frente, passe
  pelo Mercado dos Comerciantes e vá até os Mercadores de
  Água. Eles ficam bem ao lado dos Mercadores de Água.}
-{122}{}{Ainda estou de olho em você, assassino de crianças.}
+{122}{}{Ainda estou de olho em você. Sei que você mata crianças.}
 {123}{}{Animal assassino!}
 {124}{}{Não acredito que o Xerife morreu...}
 {125}{}{Aí está você, sua cobra ladra!

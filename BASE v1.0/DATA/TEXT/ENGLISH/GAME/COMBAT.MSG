@@ -5,10 +5,10 @@
 #
 {200}{}{nocauteado(a)}
 {201}{}{derrubado(a)}
-{202}{}{incapacitou sua perna esquerda}
-{203}{}{incapacitou sua perna direita}
-{204}{}{incapacitou seu braço esquerdo}
-{205}{}{incapacitou seu braço direito}
+{202}{}{teve a perna esquerda incapacitada}
+{203}{}{teve a perna direita incapacitada}
+{204}{}{teve o braço esquerdo incapacitado}
+{205}{}{teve o braço direito incapacitado}
 {206}{}{cegado(a)}
 {207}{}{foi morto(a)}
 {208}{}{atingido(a)}
@@ -24,7 +24,7 @@
 {218}{}{disparou um tiro que falhou}
 {219}{}{feriu a si mesmo}
 {220}{}{acertou aleatoriamente}
-{221}{}{incapacitou um membro aleatório}
+{221}{}{teve um membro aleatório incapacitado}
 {222}{}{atingido(a) por fragmentos}
 #
 # Miscellaneous combat messages
@@ -373,7 +373,7 @@
 {5118}{}{, infligindo uma dose extra de dano}
 {5119}{}{ sem armadura, derrubando a lutadora no chão}
 {5120}{}{ tirando-lhe o ar, ela desaba no chão}
-{5121}{}{. Infelizmente, seus órgãos principais estão expostos à luz}
+{5121}{}{. Infelizmente, seus órgãos vitais estão expostos à luz}
 {5122}{}{ causando um grande dano em sua perna}
 {5123}{}{, derrubando-a como um péssimo encontro às cegas}
 {5124}{}{, derrubando-a e inutilizando aquela perna}
@@ -414,7 +414,7 @@
 {5220}{}{, esmagando o nariz juvenil}
 {5221}{}{. Um corte aparece acima dos olhos e o sangue começa a jorrar}
 {5222}{}{, que estoura um olho feito uma uva. A criança parece perplexa}
-{5223}{}{causando cegueira. A criança cai no chão}
+{5223}{}{ causando cegueira. A criança cai no chão}
 {5224}{}{, o golpe continua até o pequeno cérebro}
 {5225}{}{. A criança parece confusa e atordoada}
 {5226}{}{, derrubando esse jovem alvo no chão}
@@ -461,13 +461,13 @@
 {5500}{}{, derrubando a grande fera no chão}
 {5501}{}{, atordoando ambos os cérebros e derrubando o animal gigante}
 {5502}{}{. A vaca mutante dá um berro alto e assustado}
-{5503}{}{, quebrando uma das pernas do Brahmin}
+{5503}{}{, quebrando uma das pernas do brahmin}
 {5504}{}{, ferindo seriamente a vaca mutante}
 {5505}{}{, penetrando facilmente o couro grosso da fera gigante}
 {5506}{}{, atravessando direto ambos os corações da vaca mutante}
 {5507}{}{, cegando ambos os pares de olhos com um único golpe}
 {5508}{}{, cegando ambas as cabeças e atordoando a vaca mutante}
-{5509}{}{, cegando completamente o Brahmin e nocauteando-o}
+{5509}{}{, cegando completamente o brahmin e nocauteando-o}
 {5510}{}{, o grande bovino mutante cambaleia por um momento}
 {5511}{}{. O Brahmin treme de raiva}
 {5512}{}{. O Brahmin bufa de dor}

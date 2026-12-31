@@ -15,6 +15,8 @@ ideia decidir juntos (?).
 - O jogo ignora a quebra de linha dentro do texto e junta tudo: precisa haver um espaço antes ou depois dela.
 - `%s`, `%d` e colchetes `[ ]` ficam iguais e na mesma ordem.
 - Tratamento por "você". Quem joga pode ser homem ou mulher: prefira frases neutras. Agradecimento de quem joga é sempre "obrigado(a)"; personagem de gênero conhecido diz "obrigado" ou "obrigada".
+- Quando o inglês é neutro, o personagem não chama quem joga no masculino: "stranger" = "viajante"; "pal", "buddy", "bud" = "camarada"; "friend" = "camarada" ou sem vocativo; "my child" = "minha criança". Se o inglês já é masculino ("son", "brother", "lad"), fica no masculino.
+- "Iniciado" e "Irmão" ficam no masculino: são títulos. Na Irmandade as mulheres também são chamadas de "Irmão" (JENNIFER 145).
 - Pasta `GAME`: os textos aparecem na tela em espaço limitado. Pode melhorar a frase, mas sem deixar maior do que já era.
 - Personagens que falam errado, com gíria ou sotaque continuam assim em português, mas sem erro acidental.
 - Palavras-chave do "Fale-me sobre" (o que se digita no jogo): sem acento, para poder digitar em qualquer teclado.
@@ -91,7 +93,7 @@ ideia decidir juntos (?).
 | All-In-One Store | Loja All-In-One | M | RD1ALLN1 |
 | Kruz building (jogo do Rufus) | prédio Kruz | T | RUFUS |
 | Command and Control Center | Centro de Comando e Controle | T | RUBCHIP |
-| Town Hall (Shady Sands) | salão comunitário | T | SETH, RAZLO |
+| Town Hall (Shady Sands) | salão comunitário | T | SETH, RAZLO, `MAP` |
 | Vault-15 | Vault-15 | M | SHADYWST, SSGUIDE |
 | Beth's Weapon Shop & Rumor Mill | Loja de Armas e Central de Boatos da Beth | T | SID |
 | Learning Center | Centro de Aprendizado | T | SOPHIA |
@@ -192,6 +194,7 @@ ideia decidir juntos (?).
 | Initiate Knight / Initiate Scribe | Cavaleiro Iniciado / Escriba Iniciado | T | RD1INIT, THOMAS, `PRO_CRIT` |
 | Thug / Master's Thug | Capanga / Capanga do Mestre | T | `PRO_CRIT`, `SCRNAME` |
 | Senior Initiate | Iniciado Veterano | T | RD1INIT |
+| Journeyman Knight / Journeyman Scribe | Cavaleiro Pleno / Escriba Pleno | T | `PRO_CRIT`; "Oficial" parecia patente militar |
 | Leader of Necropolis | Líder de Necrópolis | T | SET |
 | Set's Elites | Elites | T | SET |
 | normie (gíria do Set) | normalzinho | T | SET |
@@ -260,11 +263,15 @@ ideia decidir juntos (?).
 | World War II | Segunda Guerra Mundial | T | GENDISK |
 | Psychic Nullifier / Nullifier | Anulador (Psíquico) | T | GIDEON |
 | Red Pass Key | Chave de Acesso Vermelha | T | GLO4WEAP |
-| dog tags | plaquinhas de identificação | T | GIZMO |
+| dog tags | plaquinhas de identificação | T | GIZMO, `PRO_ITEM` |
 | steam trucks | caminhões a vapor | T | GHREFUGE |
 | passkey (red/blue/yellow/green) | chave de acesso (vermelha/azul/amarela/verde) | T | GLOBLDOR, GLORDDOR, GLOYLDOR |
 | mainframe | mainframe | M | GLOCOMP |
-| Pan-Immunity Virion Project (PVP) | Projeto Vírion de Pan-Imunidade (PVP) | T | GPWRTERM |
+| Pan-Immunity Virion Project (PVP) | Projeto Vírion de Pan-Imunidade (PVP) | T | GPWRTERM, `PIPBOY` |
+| Security Override | Anulação de Segurança | T | `PIPBOY`, SECDISK (Fixt) |
+| Deans Electronics (livro) | Eletrônica Deans | T | `PRO_ITEM` |
+| COC Badge | Emblema dos Filhos | T | `PRO_ITEM` |
+| Job Post | quadro de empregos | T | JOBPOST, HBETH, DAN, `SCRNAME` |
 | Security Robots | Robôs de Segurança | T | GPWRTERM |
 | TX-28 MicroFusion Pack | Módulo de Microfusão TX-28 | T | GPWRTERM |
 | Craps / snake eyes | jogo de dados / dois uns | T | HICRAPS |
@@ -493,6 +500,7 @@ Os nomes de pessoas não são traduzidos; só títulos e apelidos.
 | Sean | Sean | M | INVADED (batedor da Vault) |
 | Bob, Ray | iguais | M | INVGRD (paladinos) |
 | Irwin | Irwin | M | IRWIN |
+| Icepick, Surf | iguais | M | `SCRNAME` (apelidos) |
 | Pugsley | Pugsley | M | IRWIN (burro do Irwin) |
 | Ismarc | Ismarc | M | ISMARC |
 | Priestess Jain | Sacerdotisa Jain | T | JAIN |

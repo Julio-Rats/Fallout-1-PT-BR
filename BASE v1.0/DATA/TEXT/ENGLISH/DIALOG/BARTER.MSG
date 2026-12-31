@@ -13,4 +13,4 @@
 {108}{}{Excelente. O Sammy aqui vai guiar você até o
  covil. Leve estes itens, eles serão úteis. }
 {109}{}{Por favor, ajude-nos o quanto antes. Estamos perdendo tempo.}
-{110}{}{Não falo com gente da sua laia, estranho.}
+{110}{}{Não falo com gente da sua laia.}

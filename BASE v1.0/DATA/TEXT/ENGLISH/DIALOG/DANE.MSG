@@ -3,7 +3,7 @@
 {102}{}{Sei que pais não costumam abraçar os filhos, mas eu te amo, pai!}
 {103}{}{Mestre, era nisto que eu devia me transformar, Mestre?}
 {104}{}{Não existe nada como um Dane...}
-{105}{}{Qual é a sua cor preferida, amigo? A minha é leite!}
+{105}{}{Qual é a sua cor preferida? A minha é leite!}
 {106}{}{Você é um idiota, Dane. Eles vão matar você logo, e você merece! Fracote! Fracote!}
 {107}{}{Mãe, você achou que eles soltariam a bomba?}
 {108}{}{Fizeram tudo com graça e muita pompa!}

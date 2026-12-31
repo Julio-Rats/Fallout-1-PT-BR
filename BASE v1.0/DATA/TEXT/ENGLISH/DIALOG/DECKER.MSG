@@ -172,9 +172,9 @@ Que pena. Tem certeza de que não quer nem ouvir qual é o trabalho?}
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{232}{DECK_26}{Bom dia de novo, meu amigo. Tenho outro
+{232}{DECK_26}{Bom dia de novo. Tenho outro
  trabalho para você. Tem interesse?}
-{233}{DECK_26}{Bom dia de novo, meu amigo. Tenho outro
+{233}{DECK_26}{Bom dia de novo. Tenho outro
  trabalho para você. Tem interesse?}
 
 {234}{DECK_34}{E eu tinha tantas esperanças em você! Mas não posso

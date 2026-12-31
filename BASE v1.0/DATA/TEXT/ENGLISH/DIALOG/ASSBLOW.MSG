@@ -9,8 +9,8 @@
  desde que você não pise no nosso calo.}
 {108}{}{Cuidado com Gizmo e os capangas dele.}
 {109}{}{Eu gosto do meu chefe.}
-{110}{}{É melhor guardar isso. Junktown é um lugar amigável,
- meu amigo, e queremos que continue assim.}
+{110}{}{É melhor guardar isso. Junktown é um lugar
+ amigável, e queremos que continue assim.}
 {111}{}{Guardar o quê?}
 {112}{}{Não me diga o que fazer, seu fracassado.}
 {113}{}{Parece justo. Aliás, qual é a lei local sobre armas?}

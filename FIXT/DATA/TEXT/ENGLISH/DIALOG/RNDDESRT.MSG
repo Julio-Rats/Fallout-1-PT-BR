@@ -35,9 +35,9 @@
 {165}{}{Você ganha}
 {166}{}{pontos de experiência por usar a perícia Sobrevivência com sucesso.}
 {121}{}{horas, mas não encontra o suficiente para matar a sede. Você sofreu 1 ponto de dano à saúde.}
-{104}{}{Você se depara com uma batalha feroz entre Radscorpions e Ratos-toupeira.}
+{104}{}{Você se depara com uma batalha feroz entre Radscorpions e ratos-toupeira.}
 {132}{}{Você se depara com um bando enorme de Radscorpions!}
-{144}{}{Você se depara com um grande grupo de Ratos-toupeira.}
+{144}{}{Você se depara com um grande grupo de ratos-toupeira.}
 {128}{}{Há lixo e pedras espalhados por toda parte. Será que restou alguma coisa de valor...}
 {129}{}{Um Radscorpion solitário armou uma emboscada para você!}
 {174}{}{Você encontra os restos de um mercador e dos guardas dele.}
@@ -45,4 +45,4 @@
 {284}{}{Você se depara com umas criaturas mutantes bizarras.}
 {287}{}{Você se depara com um bando de Radscorpions em migração. Eles parecem estar fugindo de...}
 {302}{}{Um jovem Deathclaw parece achar que você é o almoço.}
-{313}{}{De repente, um enxame de Louva-a-deus mutantes ataca você!}
+{313}{}{De repente, um enxame de louva-a-deus mutantes ataca você!}

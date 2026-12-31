@@ -1,7 +1,7 @@
 {100}{}{Você vê um cantor dos Filhos da Catedral}
 {101}{}{O Mestre perdoará os seus pecados! Junte-se a nós e
  seja livre! Louvado seja o Mestre e sua misericórdia!}
-{102}{}{Olá, amigo! Quer cantar um hino de Louvor comigo?...
+{102}{}{Olá! Quer cantar um hino de Louvor comigo?...
  Eu vagava sem ver, numa terra de sofrer...}
 {103}{}{Detesto interromper o seu hino, mas onde posso encontrar o Mestre?}
 {104}{}{Não largue o seu emprego.}
@@ -16,6 +16,6 @@
  repousa dentro de nós. Louvado seja o Mestre por tamanha clareza de visão!}
 {111}{}{Ah, quem me dera ter essa sorte! Talvez um dia o Mestre me deixe beijar
  partes do seu corpo. Louvado seja o Mestre! Louvada seja a Chama Sagrada!}
-{112}{}{Hmm, não era bem isso que eu tinha em mente. É melhor treinar,
- meu amigo. Louvado seja o Mestre! Louvada seja a Chama Sagrada!}
+{112}{}{Hmm, não era bem isso que eu tinha em mente. É melhor
+ treinar. Louvado seja o Mestre! Louvada seja a Chama Sagrada!}
 {113}{}{[Concluído]}

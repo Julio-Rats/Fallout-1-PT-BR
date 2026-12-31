@@ -6,7 +6,7 @@
 {100}{}{Você vê Vinnie, da gangue dos Skulz.}
 {101}{}{Você vê um jovem com uma tatuagem e cara de poucos amigos.}
 {102}{}{Eu gostaria de entrar para o grupo de vocês.}
-{103}{}{Você tá na área dos Skulz, estranho. É melhor falar rápido.}
+{103}{}{Você tá na área dos Skulz. É melhor falar rápido.}
 {104}{}{Desculpe, sala errada.}
 {105}{}{Skulz? Quem são vocês?}
 {106}{}{Urgh?}

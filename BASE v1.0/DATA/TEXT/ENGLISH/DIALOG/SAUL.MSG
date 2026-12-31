@@ -3,7 +3,7 @@
 {102}{}{Ele tem músculos enrijecidos por anos de luta e a
  postura leve característica de um boxeador habilidoso.}
 {103}{}{Ah. Bom, boa sorte.}
-{104}{}{Esta não é a hora nem o lugar para armas, amigo. Mas, se
+{104}{}{Esta não é a hora nem o lugar para armas. Mas, se
  quiser me enfrentar no ringue um dia, fique à vontade.}
 {105}{}{O que você quer?}
 {106}{}{Sim?}
@@ -38,7 +38,7 @@
 {134}{}{Morei aqui a vida toda. Cresci aqui.}
 {135}{}{O que você pode me dizer sobre Junktown?}
 {136}{}{Como você virou boxeador?}
-{137}{}{Hum. Bom, estranho, eu trabalho para o Gizmo. Ele
+{137}{}{Hum. Bom, viajante, eu trabalho para o Gizmo. Ele
  é o dono daquele ótimo cassino ali. E paga bem aos
  lutadores daqui! O que mais você quer saber?}
 {138}{}{O que há para fazer aqui?}

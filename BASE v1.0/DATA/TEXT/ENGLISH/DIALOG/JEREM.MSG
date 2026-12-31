@@ -60,7 +60,7 @@
 {148}{}{Hunh.}
 {149}{}{Não.}
 {150}{}{Transfiro registros para o Mestre. É tudo o que você
- precisa saber, meu filho. Agora, precisa ir embora.}
+ precisa saber, minha criança. Agora, precisa ir embora.}
 {151}{}{Já vou embora.}
 {152}{}{Só quero fazer mais algumas perguntas.}
 {153}{}{Eu vou, eu vou. Mas não antes de estourar os seus miolos.}

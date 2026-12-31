@@ -14,6 +14,6 @@
 {112}{}{Alguém poderia deixar algo para ajudar um preso a fugir. Ou
  poderia ficar trancado lá dentro até conseguirmos as chaves.}
 {113}{}{Eergh!}
-{114}{}{Circulando, amigo.}
+{114}{}{Vá circulando.}
 {115}{}{Circulando, moça.}
 {116}{}{Ei! Pare com isso!}

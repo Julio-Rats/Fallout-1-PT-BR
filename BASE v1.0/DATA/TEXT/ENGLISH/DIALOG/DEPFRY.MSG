@@ -1,5 +1,5 @@
 {100}{}{Você vê o Delegado Fry.}
-{101}{}{Olá, amigo. Delegado Tony Fry, às suas ordens.}
+{101}{}{Olá! Delegado Tony Fry, às suas ordens.}
 {102}{}{Que lugar é este?}
 {103}{}{Saia da minha frente, ou vão ter que plantar você a sete palmos.}
 {104}{}{Não fui eu.}

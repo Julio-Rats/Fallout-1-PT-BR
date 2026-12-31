@@ -1,5 +1,5 @@
 {100}{}{Você vê Talus.}
-{101}{}{Olá, você deve ser o iniciado forasteiro. Prazer
+{101}{}{Olá, você deve ser o Iniciado forasteiro. Prazer
  em conhecer você. O que posso fazer por você?}
 {102}{}{Quem é o líder da sua organização?}
 {103}{}{Então, é você quem manda por aqui?}
@@ -158,7 +158,7 @@
 {192}{}{Não pode me contar?}
 {193}{}{Tá, tchau.}
 {194}{}{Acho que você já deve ter uma ideia. Vamos deixar por isso mesmo.}
-{195}{}{Não estou, não, e acho que você devia sair, 'iniciado'.}
+{195}{}{Não estou, não, e acho que você devia sair, 'Iniciado'.}
 {196}{}{Só os Paladinos usam a Power Armor; um dia
  talvez você conquiste o direito de usá-la.}
 {197}{}{Valeu, e umas armas de alta tecnologia?}
@@ -177,7 +177,7 @@
 {204}{}{Vamos fazer o Decker pagar pelo que fez, dou a minha palavra.}
 {205}{}{De nada.}
 {206}{}{Lup?}
-{207}{}{Olá, estranho! Ouvi dizer que é a você que devo agradecer
+{207}{}{Olá! Ouvi dizer que é a você que devo agradecer
  pelo retorno seguro do meu Iniciado desaparecido.}
 {208}{}{Também soube que o Decker morreu; você é
  de grande valor para a nossa Irmandade.}
@@ -218,9 +218,9 @@
 {402}{}{Vocês têm um médico?}
 {403}{}{Já terminei de escalar aquela montanha.}
 {404}{}{Onde fica o seu médico?}
-{406}{}{Hmmm, não sei. Você pode ter provado que merece ser iniciado, mas
+{406}{}{Hmmm, não sei. Você pode ter provado que merece ser Iniciado, mas
  isso não quer dizer que vamos sair entregando armas a alguém que
  talvez não tenha qualificação, ainda mais um forasteiro, sem ofensa.}
 {407}{}{Power Armor.}
 {408}{}{Você ganha }
-{409}{}{ pontos de experiência por resgatar o iniciado.}
+{409}{}{ pontos de experiência por resgatar o Iniciado.}

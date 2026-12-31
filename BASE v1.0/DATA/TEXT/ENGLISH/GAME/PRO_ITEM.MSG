@@ -1,5 +1,5 @@
 {100}{}{Armadura de Couro}
-{101}{}{Seu traje básico todo de couro. Finamente feito de couro curtido de brahmin.}
+{101}{}{Seu traje básico todo de couro. Finamente feito com pele curtida de brahmin.}
 {200}{}{Armadura de Metal}
 {201}{}{Placas de metal polido que formam uma armadura tosca.}
 {300}{}{Power Armor}
@@ -108,8 +108,8 @@
 {5401}{}{Um dispositivo de camuflagem pessoal RobCo Stealth Boy 3001. Gera um campo modulante que transmite a luz refletida de um lado de um objeto para o outro.}
 {5500}{}{Chip de Água}
 {5501}{}{Um chip do computador que controla a purificação da água. É surpreendentemente parecido com o chip de que sua Vault precisa.}
-{5600}{}{Plaquetas de Identificação}
-{5601}{}{Um par de plaquetas de identificação militares. Dá para ler o nome Darkwater, mas quase nada além disso.}
+{5600}{}{Plaquinhas de Identificação}
+{5601}{}{Um par de plaquinhas de identificação militares. Dá para ler o nome Darkwater, mas quase nada além disso.}
 {5700}{}{Escuta}
 {5701}{}{Um microfone em miniatura com transmissor.}
 {5800}{}{Fita}
@@ -148,7 +148,7 @@
 {7401}{}{Uma jaqueta de couro pesada e preta.}
 {7500}{}{Ferramenta}
 {7501}{}{Um super kit, com várias ferramentas úteis.}
-{7600}{}{Eletrônicos Deans}
+{7600}{}{Eletrônica Deans}
 {7601}{}{Um livro de estudo sobre eletrônica. Uma nota na capa diz que é para "o jovem eletricista que existe em todo mundo!"}
 {7700}{}{Gazua Eletrônica}
 {7701}{}{Uma gazua eletrônica Micromanipulator FingerStuff da Wattz Electronics. Para vencer trancas eletrônicas e dispositivos de segurança.}
@@ -278,9 +278,9 @@
 {13901}{}{Um recipiente para armazenagem.}
 {14000}{}{Cartão de Acesso}
 {14001}{}{Um cartão de acesso de segurança. Ainda funciona.}
-{14100}{}{Emblema COC}
+{14100}{}{Emblema dos Filhos}
 {14101}{}{Um emblema na forma do símbolo dos Filhos da Catedral. Em um lado você nota saliências e reentrâncias, que quase lembram uma chave.}
-{14200}{}{Emblema COC}
+{14200}{}{Emblema dos Filhos}
 {14201}{}{Um emblema na forma do símbolo dos Filhos da Catedral. Em um lado você nota saliências e reentrâncias, que quase lembram uma chave.}
 {14300}{}{Rifle de Precisão}
 {14301}{}{Um Rifle de Precisão DKS-501. Excelente arma de longo alcance. Originalmente .308, este usa o calibre .223, mais comum. Mínimo de FORÇA: 5.}
@@ -467,7 +467,7 @@
 {23900}{}{Armadura da Irmandade}
 {23901}{}{Uma versão superior da Armadura de Combate. A Irmandade do Aço fez muitas melhorias em relação à versão padrão.}
 {24000}{}{Armadura Tesla}
-{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes com bobinas de atração Tesla dispersam grande parte dos ataques diretos de energia.}
+{24001}{}{Esta armadura reluzente oferece proteção superior contra ataques de energia. As três hastes com bobinas de atração Tesla dispersam grande parte dos ataques de energia direcionada.}
 {24100}{}{Pistola .223}
 {24101}{}{Um rifle .223 modificado e cortado até virar uma pistola. Uma arma única, obviamente feita com amor e habilidade. Mínimo de FORÇA: 5.}
 {24200}{}{Espingarda de Combate}

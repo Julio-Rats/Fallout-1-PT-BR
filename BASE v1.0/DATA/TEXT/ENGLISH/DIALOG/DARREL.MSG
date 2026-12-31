@@ -6,7 +6,7 @@
 {105}{}{Você sabe onde posso encontrar um Chip de Água?}
 {106}{}{Você sabe algo sobre as caravanas desaparecidas?}
 {107}{}{Deixa pra lá.}
-{108}{}{[Ri de você] Meu amigo, acho que você não tem
+{108}{}{[Ri de você] Olha, acho que você não tem
  a menor chance de entrar aqui. Os Anciões
  exigem um QI mínimo dos novos Iniciados.}
 {109}{}{Sim... ahn... bem... ahn... Não. É que as

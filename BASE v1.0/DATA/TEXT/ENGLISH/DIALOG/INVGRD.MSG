@@ -6,15 +6,15 @@
 {105}{}{Eu não ficaria por aqui se fosse você, Iniciado,
  deve haver mais derramamento de sangue.}
 {106}{}{Fique de olho por nós, Iniciado.}
-{107}{}{Eu não ficaria por aqui se fosse você, estranho,
+{107}{}{Eu não ficaria por aqui se fosse você, viajante,
  deve haver mais derramamento de sangue.}
-{108}{}{Fique de olho, estranho, vem encrenca por aí.}
+{108}{}{Fique de olho, viajante, vem encrenca por aí.}
 {109}{}{Saia.}
 {110}{}{Não me distraia, estamos em alerta.}
 {111}{}{Silêncio.}
 {112}{}{Pare de me fazer perder tempo, Iniciado.}
-{113}{}{Feche essa matraca, estranho.}
-{114}{}{Cai fora, estranho, antes que haja mais derramamento de sangue.}
+{113}{}{Feche essa matraca.}
+{114}{}{Cai fora antes que haja mais derramamento de sangue.}
 {115}{}{Este mundo devia ser purificado dessas abominações vis.}
 {116}{}{O que foi isso?}
 {117}{}{Meus pés estão doendo.}

@@ -217,10 +217,10 @@
 {8800}{}{Mestre}
 {8801}{}{Guerra}
 {8802}{}{Exodo}
-{8803}{}{Exercito Estranho}
+{8803}{}{Exercito estranho}
 {8804}{}{Irmandade}
 {8805}{}{Mercadores}
-{8806}{}{Caravanas Desaparecidas}
+{8806}{}{Caravanas desaparecidas}
 {8807}{}{Hub}
 {8808}{}{Filhos da Catedral}
 {8809}{}{Iniciados}
@@ -256,10 +256,10 @@
 {9400}{}{Mestre}
 {9401}{}{Guerra}
 {9402}{}{Exodo}
-{9403}{}{Exercito Estranho}
+{9403}{}{Exercito estranho}
 {9404}{}{Irmandade}
 {9405}{}{Mercadores}
-{9406}{}{Caravanas Desaparecidas}
+{9406}{}{Caravanas desaparecidas}
 {9407}{}{Hub}
 {9408}{}{Filhos da Catedral}
 {9409}{}{Iniciados}
@@ -295,10 +295,10 @@
 {10000}{}{Mestre}
 {10001}{}{Guerra}
 {10002}{}{Exodo}
-{10003}{}{Exercito Estranho}
+{10003}{}{Exercito estranho}
 {10004}{}{Irmandade}
 {10005}{}{Mercadores}
-{10006}{}{Caravanas Desaparecidas}
+{10006}{}{Caravanas desaparecidas}
 {10007}{}{Hub}
 {10008}{}{Filhos da Catedral}
 {10009}{}{Iniciados}

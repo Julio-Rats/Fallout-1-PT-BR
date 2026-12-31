@@ -48,9 +48,9 @@
 {202}{}{Tem certeza de que quer voltar lá? É uma longa
  jornada, e você já nos livrou da ameaça deles.}
 {203}{}{Tá. Aproveite a sua estadia aqui.}
-{204}{}{Boas-vindas a Shady Sands, estranho. Por favor,
+{204}{}{Boas-vindas a Shady Sands, viajante. Por favor,
  guarde essa arma enquanto estiver aqui.}
-{205}{}{Olá, estranho. Boas-vindas a Shady Sands.}
+{205}{}{Olá, viajante. Boas-vindas a Shady Sands.}
 {206}{}{Você devia falar com Aradesh, o nosso líder. Ele
  gosta de conhecer todos os nossos visitantes. Deve
  estar no salão comunitário, o prédio ao sul.}
@@ -81,7 +81,7 @@
 {319}{}{Desculpe, tenho que ir.}
 {320}{}{Seu canalha!}
 {321}{}{Por favor, depressa. Só os deuses sabem o que estão fazendo com ela.}
-{322}{}{Eu queria que você salvasse Tandi primeiro, estranho, mas, se quer nos
+{322}{}{Eu queria que você salvasse Tandi primeiro, viajante, mas, se quer nos
  ajudar com os Radscorpions, acho que vou mostrar o caminho.}
 {323}{}{Tá, me leve até os Radscorpions.}
 {324}{}{Mudei de ideia. Adeus.}

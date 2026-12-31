@@ -1,5 +1,5 @@
 {100}{}{Você vê um homem todo machucado.}
-{101}{}{Obrigado, estranho! Não sei há quantas semanas, talvez meses, aqueles brutamontes me
+{101}{}{Obrigado, viajante! Não sei há quantas semanas, talvez meses, aqueles brutamontes me
  prenderam aqui. Sou muito grato pela sua ajuda, e com certeza a Irmandade do Aço também é.}
 {102}{}{Irmandade do Aço?}
 {103}{}{Bom, que bom que pude ajudar.}

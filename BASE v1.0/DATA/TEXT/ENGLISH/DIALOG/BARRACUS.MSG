@@ -103,7 +103,7 @@
 {174}{}{Esse é o Morpheus. Ele fica lá em cima, a não ser quando dá
  sermões. Nem isso ele faz muito mais. É esperto e é um vencedor,
  e é só isso que conta. Vá ver com seus próprios olhos.}
-{175}{}{Você precisa ir lá para o Boneyard, parceiro.
+{175}{}{Você precisa ir lá para o Boneyard, camarada.
  Aqui não tem birita, e olha que eu procurei!}
 {176}{}{Concordo. O que Ton pode fazer por você?}
 {177}{}{Vadia! Você não sabe o que está perdendo! Fora daqui!}

@@ -1,7 +1,7 @@
 {100}{}{Você vê um Cantor dos Filhos da Catedral.}
 {101}{}{O Mestre perdoará os seus pecados! Junte-se a nós e
  seja livre! Louvado seja o Mestre e sua misericórdia!}
-{102}{}{Olá, amigo! A visão do Mestre me fez sentir realmente vivo pela primeira
+{102}{}{Olá! A visão do Mestre me fez sentir realmente vivo pela primeira
  vez. Posso compartilhar a minha maravilhosa história com você?}
 {103}{}{Onde posso encontrar esse Mestre?}
 {104}{}{Pode perguntar.}
@@ -14,7 +14,7 @@
 {110}{}{Era uma vez um homem tão cheio de ódio que quase morreu.
  Mas agora... Louvado seja o Mestre! Louvada seja a
  Chama Sagrada! Louvada seja a Vinha da Vida! Uhu!}
-{111}{}{Quem manda é você, amigo, mas o Mestre é o seu guia. Louvado seja o
+{111}{}{Quem manda é você, mas o Mestre é o seu guia. Louvado seja o
  Mestre! Louvada seja a Chama Sagrada que ilumina o nosso caminho!}
 {112}{}{A visão do Mestre é muito melhor do que qualquer bebida,
  ou até do que sexo! Ohhhh! Ele transcende o vício e a
@@ -28,7 +28,7 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{114}{}{Mas preciso louvar o Mestre! Adeus,
- amigo! Conto a história mais tarde!}
-{115}{}{Mas preciso louvar o Mestre! Adeus,
- amigo! Conto a história mais tarde!}
+{114}{}{Mas preciso louvar o Mestre! Adeus!
+ Conto a história mais tarde!}
+{115}{}{Mas preciso louvar o Mestre! Adeus!
+ Conto a história mais tarde!}

@@ -1,7 +1,7 @@
 {100}{}{Você vê um homem alegre, de cabelo bem curto.}
 {101}{}{Você vê o comerciante da cidade, Tine.}
 {102}{}{Não aparecem muitos estranhos por aqui. O que você quer?}
-{103}{}{Olá, estranho! O que posso fazer por você hoje?}
+{103}{}{Olá, viajante! O que posso fazer por você hoje?}
 {104}{}{Meu nome é }
 {105}{}{.}
 {106}{}{Posso perguntar sobre os mercadores do Hub?}

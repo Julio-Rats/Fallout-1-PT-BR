@@ -52,4 +52,4 @@
 {500}{}{500 Depois de deter o Mestre e o laboratório onde ele criava o seu exército de Supermutantes, você volta para casa, só para descobrir que expulsaram você da Vault por causar destruição demais. Obrigado por jogar Fallout.}
 {501}{}{501 Depois de convencer o Mestre a abandonar o seu plano insensato de dominação e de destruir os Tanques, você volta para casa, só para saber do seu exílio, supostamente para impedir que outros deixem a Vault. Obrigado por jogar Fallout.}
 {502}{}{502 Depois de destruir os Tanques, o Mestre e o seu exército de Supermutantes, você volta para casa, mas proíbem a sua entrada. Você revida e deixa para trás o cadáver despedaçado do Supervisor. Obrigado por jogar Fallout.}
-{503}{}{503 Você é mergulhado no VEF e se une à Unidade do Mestre, revelando a localização da Vault 13. Como recompensa, você lidera o ataque contra a sua Vault e mata o Supervisor com as próprias mãos. Obrigado por jogar Fallout.}
+{503}{}{503 Mergulham você no VEF, e você se une à Unidade do Mestre, revelando a localização da Vault 13. Como recompensa, você lidera o ataque contra a sua Vault e mata o Supervisor com as próprias mãos. Obrigado por jogar Fallout.}

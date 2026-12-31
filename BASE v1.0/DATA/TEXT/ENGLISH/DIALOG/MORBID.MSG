@@ -48,7 +48,7 @@
 {136}{}{Nada, só jogando conversa fora.}
 {137}{}{Wock!}
 {138}{}{Por favor, vá jogar em outro lugar, estou ocupado.}
-{139}{}{Hmmm. Não gosto da sua aparência, estranho. Mas o que posso
+{139}{}{Hmmm. Não gosto da sua aparência. Mas o que posso
  fazer por você? Eu nunca, jamais recuso um cliente que paga.}
 {140}{}{Preciso de ajuda.}
 {141}{}{Preciso de atendimento médico.}

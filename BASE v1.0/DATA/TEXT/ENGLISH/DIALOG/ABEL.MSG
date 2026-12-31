@@ -12,7 +12,7 @@
 {111}{}{Você humano. Eu mutante. Mutante mata humano.}
 {112}{}{Como você vai fazer isso? E o campo de força?}
 {113}{}{Abel cuida disso. Aí Abel te enche de porrada!}
-{114}{}{Crianças não podem entrar aqui. Isto lugar de mutante. Vá embora.}
+{114}{}{Filhos não podem entrar aqui. Isto lugar de mutante. Vá embora.}
 {115}{}{Hng!}
 {116}{}{Preciso atravessar este campo de força. Desligue, por favor.}
 {117}{}{Não.}

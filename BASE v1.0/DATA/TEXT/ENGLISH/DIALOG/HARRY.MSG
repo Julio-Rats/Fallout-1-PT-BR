@@ -28,7 +28,7 @@
 {126}{Harry_08}{Ooo... Harry confuso. Você não ghoul. Você não normal. Hmm, o que você? [Resmungando]}
 {127}{}{Sou uma nova raça de supermutante.}
 {128}{}{Sou um robô muito avançado.}
-{129}{}{Tudo bem, eu sou um normal.}
+{129}{}{Tudo bem, eu sou normal.}
 {130}{Harry_09}{Não! Harry saber que você não. Não gostar de você!}
 {131}{Harry_10}{Ah, tá. Harry pensar no que fazer.}
 {132}{Harry_11}{Não gostar de você. Agora machucar você. Muito.}

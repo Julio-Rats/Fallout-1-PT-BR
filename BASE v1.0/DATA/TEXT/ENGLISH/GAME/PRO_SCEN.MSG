@@ -1002,7 +1002,7 @@
 {53200}{}{Carroção}
 {53201}{}{Um carroção de caravana feito com os restos destroçados de um antigo automóvel.}
 {53300}{}{Tatame}
-{53301}{}{Uma esteira de treinamento.}
+{53301}{}{Um tatame de treino.}
 {53400}{}{Tatame}
 {53401}{}{Uma esteira de treinamento.}
 {53500}{}{Tatame}

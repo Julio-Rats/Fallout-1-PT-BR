@@ -11,10 +11,10 @@
 {263}{}{sua arma foi destruída}
 {264}{}{sua arma caiu}
 {310}{}{em chamas}
-{313}{}{sua arma foi destruída}
+{313}{}{a arma dele foi destruída}
 {314}{}{a arma dele caiu}
 {410}{}{em chamas}
-{413}{}{sua arma foi destruída}
+{413}{}{a arma dela foi destruída}
 {414}{}{a arma dela caiu}
 {533}{}{%s errou criticamente e sofreu 1 ponto de dano}
 {534}{}{%s errou criticamente e sofreu %d pontos de dano}
@@ -57,8 +57,8 @@
 {5318}{}{, quase cegando o mutante, mas desequilibrando-o}
 {5401}{}{. Esse golpe enterra o ghoul}
 {5407}{}{, e o olho estoura feito uma morcela}
-{5503}{}{, quebrando uma das pernas do Brahmin}
-{5509}{}{, cegando completamente o Brahmin e nocauteando-o}
+{5503}{}{, quebrando uma das pernas do brahmin}
+{5509}{}{, cegando completamente o brahmin e nocauteando-o}
 {5511}{}{. O Brahmin treme de raiva}
 {5512}{}{. O Brahmin bufa de dor}
 {5513}{}{. O Brahmin está muito chateado com este ataque totalmente devastador}

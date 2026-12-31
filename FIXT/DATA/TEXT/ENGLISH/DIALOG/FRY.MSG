@@ -1,4 +1,4 @@
-{101}{}{Eu esperava encontrar você, assassino de crianças. Espero que a sua estadia não seja longa. Vou prestar muita atenção em você enquanto estiver aqui. Ande na linha na minha cidade, estou louco por uma desculpa para me livrar de escória como você.}
+{101}{}{Eu esperava encontrar você. Sei que você mata crianças. Espero que a sua estadia não seja longa. Vou prestar muita atenção em você enquanto estiver aqui. Ande na linha na minha cidade, estou louco por uma desculpa para me livrar de escória como você.}
 {118}{}{É uma tragédia, na verdade. Algumas caravanas desapareceram. O Butch, lá da Far Go Traders, está oferecendo uma recompensa por informações ou coisa assim. Dê uma passada no Mercado dos Comerciantes se tiver interesse.}
 {130}{}{Olá de novo. Espero que goste da nossa cidade. Gente boa como você é sempre bem-vinda. Se decidir ficar, com certeza vai ser muito útil para o Hub.}
 {137}{}{Onde tem trabalho por aqui?}

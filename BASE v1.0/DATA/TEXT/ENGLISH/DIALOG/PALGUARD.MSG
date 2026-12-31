@@ -22,4 +22,4 @@
 {117}{}{Se tiver perguntas sobre a Ordem,
  fale com o Cabbot, perto da porta.}
 {118}{}{Iniciado, você não devia estar fazendo algo útil?}
-{119}{}{Acho que você não devia estar aqui, estranho.}
+{119}{}{Acho que você não devia estar aqui, viajante.}

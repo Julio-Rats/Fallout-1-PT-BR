@@ -393,9 +393,9 @@
 {493}{}{Calder}                                        # Calder
 {494}{}{Sentinela Nightkin}                            # ChidNite
 {495}{}{Criança Atrevida}                           # ChidGAB
-{496}{}{Entoador}                                        # GenChant
+{496}{}{Cantor}                                        # GenChant
 {497}{}{Ton}                                           # Barracus
-{498}{}{Entoador}                                        # Chanter
+{498}{}{Cantor}                                        # Chanter
 {499}{}{Irmã Francis}                                  # Francis
 {500}{}{Dr. Wu}                                        # DocWu.int
 {501}{}{Rutger}                                        # Rutger
@@ -404,7 +404,7 @@
 {504}{}{Membro dos Crypts}                             # DemoCryp
 {505}{}{Membro dos Fools}                             # DemoFool
 {506}{}{Lenny}                                         # Lenny
-{507}{}{Picador de Gelo}                             # Icepick
+{507}{}{Icepick}                             # Icepick
 {508}{}{Skizzer}                                       # Skizzer
 {509}{}{Cidadão de Scrapheap}                      # Pez
 {510}{}{Pedra}                                         # Rock
@@ -494,7 +494,7 @@
 {594}{}{Bueiro}                                  # JTUp2Dn.int
 {595}{}{Escada}                                        # JTDn2Up.int
 {596}{}{Viola}                                         # Viola.int
-{597}{}{Ondas}                                         # Surf.int
+{597}{}{Surf}                                         # Surf.int
 {598}{}{Porta}                                         # ChocDoor.int
 {599}{}{Dane}                                          # Dane.int
 {600}{}{Jonathan}                                      # Jonathan.int
@@ -590,7 +590,7 @@
 {690}{}{Paciente dos Filhos da Catedral}             # hubpatnt.int
 {691}{}{Smitty}                                        # hubsmity.int
 {692}{}{Jasmine}                                       # jasmine.int
-{693}{}{Posto de Emprego}                             # jobpost.int
+{693}{}{Quadro de Empregos}                             # jobpost.int
 {694}{}{Kane}                                          # kane.int
 {695}{}{Keri}                                          # keri.int
 {696}{}{Guarda do Lorenzo}                             # leon.int

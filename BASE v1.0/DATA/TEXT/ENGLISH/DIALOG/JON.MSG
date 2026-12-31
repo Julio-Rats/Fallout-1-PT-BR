@@ -104,7 +104,7 @@
 {173}{}{[Enquanto ouve o holodisco, ele começa a tremer e a ficar
  vermelho. Você acha que ele pode cair morto ali mesmo, de
  puro ódio.] Vou matar todos vocês, seus filhos da puta!}
-{174}{}{Seu desgraçado! Você trouxe os demônios para dentro do nosso lar!}
+{174}{}{Que desgraça! Você trouxe os demônios para dentro do nosso lar!}
 {175}{}{Você vê um homem de meia-idade em trajes civis.}
 {176}{}{Você vê Jon Zimmerman, prefeito de Adytum.}
 {177}{}{É, o que você quer?}

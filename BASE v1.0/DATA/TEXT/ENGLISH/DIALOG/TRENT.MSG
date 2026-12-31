@@ -1,5 +1,5 @@
 {100}{}{Fique longe de mim! Me deixe em paz!}
-{101}{}{Olá, estranho. Você não devia estar aqui fora. Só há morte aqui!}
+{101}{}{Olá, viajante. Você não devia estar aqui fora. Só há morte aqui!}
 {102}{}{Por acaso você não sabe nada sobre caravanas desaparecidas?}
 {103}{}{Quem é você?}
 {104}{}{Que tipo de morte?}
@@ -70,5 +70,5 @@
 # for the case of the player-character feminine ("my friend" will be feminine).
 #
 
-{142}{}{O cheiro da morte, meu amigo. O cheiro da morte...}
-{143}{}{O cheiro da morte, meu amigo. O cheiro da morte...}
+{142}{}{O cheiro da morte, camarada. O cheiro da morte...}
+{143}{}{O cheiro da morte, camarada. O cheiro da morte...}

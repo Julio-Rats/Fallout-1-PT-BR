@@ -10,7 +10,7 @@
 {109}{Kill0a}{Quer comprar alguma coisa?}
 {110}{}{Uh-hum.}
 {111}{}{Nuh-uh.}
-{112}{Kill1m}{Boas-vindas a Junktown, estranho. Em que posso ajudar?}
+{112}{Kill1m}{Boas-vindas a Junktown, viajante. Em que posso ajudar?}
 {113}{Kill1f}{Olá, querida. O que posso arranjar para você?}
 {114}{Kill1b}{O que você quer?}
 {115}{Kill1g}{Posso ajudar?}
@@ -73,7 +73,7 @@
 {156}{}{Obrigado(a).}
 {157}{}{É só isso que há para fazer por aqui?}
 {158}{Kill14}{Bom, se somos agitados demais para você, siga
- viagem, parceiro. É parceiro mesmo, não é?}
+ viagem, camarada. É camarada mesmo, não é?}
 {159}{}{Melhor do que nada, eu acho.}
 {160}{}{Então não vai ter nada de emocionante na cidade.}
 {161}{Kill15}{Mas nem de longe.}

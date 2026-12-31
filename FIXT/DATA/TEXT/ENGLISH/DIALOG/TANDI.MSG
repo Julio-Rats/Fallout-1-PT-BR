@@ -7,16 +7,16 @@
 {193}{}{Ouvi uma história de um viajante que veio do sul. Ele disse que o Deathclaw era uma criatura que matava gente à noite. Disse que ninguém consegue pegá-lo, porque ele desaparece como fumaça. Não que eu acredite, claro.}
 {199}{}{Hum... não. Nunca ouvi falar.}
 {206}{}{De novo? Alô? Quantas vezes vou ter que dizer isso? Você tem cera demais no ouvido ou o quê?}
-{399}{}{Seguir ela.}
+{399}{}{(Seguir ela.)}
 {407}{}{[Continuar]}
-{412}{}{Ela sorri e leva você até o quarto dela.}
-{401}{}{(Tandi fala por cima do ombro, para que Aradesh possa ouvir.) Hum, escuta. Eu preciso ir cuidar do brâmane. Foi... um prazer conversar com você. (Ela se vira para você e faz um gesto para que a siga...)}
+{412}{}{(Ela sorri e leva você até o quarto dela.)}
+{401}{}{(Tandi fala por cima do ombro, para que Aradesh possa ouvir.) Hum, escuta. Eu preciso ir cuidar dos brahmins. Foi... um prazer conversar com você. (Ela se vira para você e faz um gesto para que a siga...)}
 {402}{}{Bom, obrigada por... 'conversar'. (Ela pisca e sorri para você.) Não costumam aparecer muitos estranhos por aqui, então é sempre bom 'conversar' com gente nova. Bom, a gente se vê!}
 {403}{}{Ah... ei, valeu. Até mais! (Ela parece exausta.)}
 {404}{}{É algo que eu não gostaria de sair contando para os outros. Vamos para um lugar reservado e eu te conto...}
 {405}{}{Você parece um tanto... inexperiente. Quero te ensinar o máximo que puder. É melhor começarmos, há muita coisa para abordar. *piscadinha*}
 {406}{}{*suspiro* Mais do que você pode oferecer, mas vou dar um jeito.}
-{410}{}{Finalmente! Mais alguém que enxerga! É claro, você provavelmente já esteve em toda parte, então isso deve ser um inferno para você. (Ela dá de ombros e o leva até o quarto dela.)}
+{410}{}{Finalmente! Mais alguém que enxerga! É claro, você provavelmente já esteve em toda parte, então isso deve ser um inferno para você. (Ela dá de ombros e leva você até o quarto dela.)}
 {415}{}{Eu gostaria de me divertir um pouco mais, se você tiver tempo.}
 {982}{}{Hum... não. Nunca ouvi falar.}
 {1106}{}{Ouvi uma história de um viajante que veio do sul. Ele disse que o Deathclaw era uma criatura que matava gente à noite. Disse que ninguém consegue pegá-lo, porque ele desaparece como fumaça. Não que eu acredite, claro.}

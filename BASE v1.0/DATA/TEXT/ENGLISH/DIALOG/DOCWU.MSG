@@ -85,7 +85,7 @@
  inteligente! Fora daqui, seu hipocondríaco babaca!}
 {171}{}{Você levou uns ferimentos. Posso consertar
  isso, imbecil, se não se mexer!}
-{172}{}{Você trata o seu corpo feito merda. Deve ser um idiota de verdade.
+{172}{}{Você trata o seu corpo feito merda. Deve ser idiota de verdade.
  Eu podia acabar com o seu sofrimento ou podia consertar você.}
 {173}{}{Agora não.}
 {174}{}{Tá bom. Mas espero fazer uma autópsia em você até o fim do dia!}

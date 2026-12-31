@@ -37,11 +37,11 @@
 {135}{}{Onde dá para encontrar um pouco de ação por aqui?}
 {136}{}{Você saberia onde posso encontrar um Chip de Água?}
 {137}{}{O que você pode me dizer sobre um homem chamado Decker?}
-{138}{}{Desculpe, parceiro, mas estou de serviço. Nada de conversa fiada.}
+{138}{}{Desculpe, camarada, mas estou de serviço. Nada de conversa fiada.}
 {139}{}{Suma da minha frente antes que eu mate você.}
 {140}{}{Muito bem, gênio! Quem mais eu seria, o Doc Morbid? Credo!}
 {141}{}{A vaca da sacerdotisa. Quem mais seria? Credo!}
-{142}{}{Detesto admitir, parceiro, mas estou por fora há semanas. É melhor perguntar a outra pessoa.}
+{142}{}{Detesto admitir, camarada, mas estou por fora há semanas. É melhor perguntar a outra pessoa.}
 {143}{}{Casa, comida e quase mais nada. Esses religiosos são uns pães-duros!}
 {144}{}{Então vamos resolver!}
 {145}{}{Tudo bem. Porque ninguém gosta de problema por aqui.}
@@ -74,7 +74,7 @@
 {167}{}{Não é da sua conta! Fora daqui!}
 {168}{}{Ótimo! Agora fora daqui!}
 {169}{}{Suma! Se aprontar uma merda dessas de novo, eu mesmo mato você!}
-{170}{}{A gente não devia falar com você. Vá andando, parceiro.}
+{170}{}{A gente não devia falar com você. Vá andando, camarada.}
 {171}{}{Ei! O que você pensa que está fazendo?!}
 {172}{}{Por que a tranca?}
 {173}{}{Ei, já estou me afastando!}

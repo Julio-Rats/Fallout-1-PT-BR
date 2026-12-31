@@ -5,7 +5,7 @@
 {104}{}{Ãh}
 {105}{}{Muito bem, minha criança. Vamos examinar você agora.}
 {106}{}{Bem-aventurados os pobres de espírito. Não há
- nada de errado com você, meu filho. Vá brincar.}
+ nada de errado com você, minha criança. Vá brincar.}
 {107}{}{A cura está completa. Tome mais cuidado no futuro.}
 {108}{}{Você tem ferimentos.}
 {109}{}{Vejo que há veneno no seu corpo.}

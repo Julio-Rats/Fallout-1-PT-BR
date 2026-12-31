@@ -1,4 +1,4 @@
-{108}{}{(Ele ri de você.) Meu amigo, acho que você não tem a menor chance de entrar aqui. Os Anciões exigem um QI mínimo dos novos Iniciados.}
+{108}{}{(Ele ri de você.) Olha, acho que você não tem a menor chance de entrar aqui. Os Anciões exigem um QI mínimo dos novos Iniciados.}
 {112}{}{Que tipo de armadura é essa que você está usando?}
 {128}{}{Tudo bem... É que as pessoas nem tentam entender o que nós somos.}
 {130}{}{Bem... acho que vocês podem ser mesmo meio malucos.}

@@ -21,4 +21,4 @@
 {112}{}{Excelente. O Sammy aqui vai guiar você até o
  covil. Leve estes itens... eles serão úteis. }
 {113}{}{Por favor, ajude-nos o quanto antes. Estamos perdendo tempo.}
-{114}{}{Não falo com gente da sua laia, estranho.}
+{114}{}{Não falo com gente da sua laia.}

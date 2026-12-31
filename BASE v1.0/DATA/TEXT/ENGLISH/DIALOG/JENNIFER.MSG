@@ -4,7 +4,7 @@
  sempre que estiver na Irmandade. Somos uma ordem
  amistosa, mas, como sabe, os tempos são difíceis.}
 {103}{}{Alguns membros da Irmandade podem se ofender
- se um estranho... quer dizer, um novo
+ se alguém de fora... quer dizer, um novo
  Iniciado... se aproximar deles com uma arma.}
 {104}{}{Bom dia, Iniciado. Em que posso ajudar?}
 {105}{}{Olá, Irmã, é bom ver que há mulheres de alta patente

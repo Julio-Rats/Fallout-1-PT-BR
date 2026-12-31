@@ -1,6 +1,6 @@
 {100}{}{Você vê Dan.}
 {101}{}{Socorro!}
-{102}{}{Ora, olá, meu amigo, e boas-vindas ao Hub. Deixa eu me apresentar,
+{102}{}{Ora, olá, e boas-vindas ao Hub. Deixa eu me apresentar,
  me chamam de 'Dan, o Homem dos Brahmins!' Faço negócio com todos
  os comerciantes daqui, oferecendo meus humildes serviços por um
  precinho camarada. Então, o que posso fazer por você, }
@@ -29,7 +29,7 @@
 {120}{}{Caramba digo eu, seu maníaco por brahmin.}
 {121}{}{Ah, eles. Achei que você estava falando de outra coisa. E como eu entro em uma caravana?}
 {122}{}{Tá, valeu. Tchau.}
-{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? No seu lugar, eu teria um pouco mais de educação com as pessoas, estranho. Para mim tanto faz, mas esta cidade está cheia de degoladores
+{123}{}{Maníaco por brahmin? Isso é uma tentativa de me insultar? No seu lugar, eu teria um pouco mais de educação com as pessoas, viajante. Para mim tanto faz, mas esta cidade está cheia de degoladores
  que não pensariam duas vezes antes de cortar a sua garganta por um olhar torto.}
 {124}{}{Caramba, como você é feio, seu filho da mãe!}
 {125}{}{Que medo. Até mais.}
@@ -54,7 +54,7 @@
 {138}{}{Tchau. E fique longe dos meus brahmins, seu desgraçado imundo.}
 {139}{}{Tchau. E fique longe dos meus brahmins, sua vadia imunda.}
 {141}{}{Guardas! Polícia! Tem um louco tentando me matar!}
-{142}{}{Bom, eu não tenho vagas, mas talvez cê queira falar com os Três Grandes. Tem um quadro de vagas no
+{142}{}{Bom, eu não tenho vagas, mas talvez cê queira falar com os Três Grandes. Tem um quadro de empregos no
  Mercado dos Comerciantes que pode te ajudar. É lá que eles, e outros, arranjam os homens deles.}
 {143}{}{Ah, desculpe... e as mulheres, claro.}
 {144}{}{Você não tem vagas? Você também é comerciante?}
@@ -66,8 +66,8 @@
 {149}{}{Tá, até mais, Dan.}
 {150}{}{E onde fica esse Mercado dos Comerciantes?}
 {151}{}{É só seguir reto por esta rua. Fica bem no centro do Hub... não tem erro.}
-{152}{}{Isso não é da sua conta, estranho.}
-{153}{}{Vai passar a ser da minha conta, 'estranho'!}
+{152}{}{Isso não é da sua conta, viajante.}
+{153}{}{Vai passar a ser da minha conta, 'viajante'!}
 {154}{}{Desculpe a intromissão.}
 {155}{}{Ora, olá de novo! Como cê tá?}
 {156}{}{Quero entrar em uma caravana.}
@@ -106,7 +106,7 @@
 {188}{}{Ahn, tá. Tchau.}
 {189}{}{Você é um idiota.}
 {190}{}{Bom (ele faz uma pausa, olhando para o nada)... talvez cê tenha
- razão, parceiro. Vou pensar nisso, mas não prometo nada.}
+ razão, camarada. Vou pensar nisso, mas não prometo nada.}
 {191}{}{Cê tá brincando? Isso só ia deixar ele mais rebelde! Meu jeito pode não ser
  perfeito, mas pelo menos sei que vai deixar ele mais forte e responsável.}
 {192}{}{Pode apostar. Matar quem tem a doença não é o melhor caminho.

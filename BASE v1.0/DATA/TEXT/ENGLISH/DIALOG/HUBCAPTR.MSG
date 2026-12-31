@@ -8,6 +8,6 @@
 {104}{}{Agora chega!}
 {105}{}{Engula isto!}
 {106}{}{Você já dançou com o diabo sob a pálida luz do luar?}
-{107}{}{Pode chegar mais perto, estranho!}
+{107}{}{Pode chegar mais perto, viajante!}
 {108}{}{Tome esta bala, filho...}
 {109}{}{Tome esta bala, vadia...}

@@ -47,7 +47,7 @@
 {136}{}{Não me diga o que fazer, seu fracassado!}
 {137}{}{Certo! Cada uma...}
 {138}{}{Gdorf!}
-{139}{}{Você selou o destino de todos nesta Vault, traidor.
+{139}{}{Você selou o destino de todos nesta Vault com essa traição.
  Espero que isso lhe dê muito orgulho.}
 
 {1000}{}{Supervisor}

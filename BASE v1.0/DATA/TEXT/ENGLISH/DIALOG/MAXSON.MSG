@@ -193,7 +193,7 @@
 {265}{Gen_81a}{Sei lá eu.}
 {266}{}{Que surpresa me ver, hein? E deixar toda a diversão para você?}
 {267}{}{Como você convenceu os Anciões?}
-{268}{Gen_82a}{Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente, meu amigo.}
+{268}{Gen_82a}{Ah, não foi nada difícil. Só expliquei a situação com calma. E pronto, aqui estamos. Vá na frente.}
 {269}{Gen_83}{O que você está fazendo aqui dentro? Isto é só para Anciões.}
 {270}{}{Desculpe, já estou saindo.}
 {271}{}{Não me importa, eu vou ficar.}

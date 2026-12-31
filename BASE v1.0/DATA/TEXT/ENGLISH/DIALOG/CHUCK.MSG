@@ -1,11 +1,11 @@
 {100}{}{Você vê um homem de pele escura, enfeitado com lenços e bugigangas coloridas.}
 {101}{}{Você vê Chuck, o cigano que lê a sorte.}
-{102}{}{Olá, estranho. Posso ser útil?}
+{102}{}{Olá, viajante. Posso ser útil?}
 {103}{}{Uugh!}
 {104}{}{Só estou dando uma olhada, obrigado(a).}
 {105}{}{Estou conhecendo o povo de Adytum.}
 {106}{}{Por que você supõe que eu preciso de alguma coisa?}
-{107}{}{Hmm. Não se preocupe, meu amigo de mente simples, há grandes coisas pela frente.}
+{107}{}{Hmm. Não se preocupe, alma simples, há grandes coisas pela frente.}
 {108}{}{E o que você acha da nossa cidade?}
 {109}{}{É legal.}
 {110}{}{Não gosto muito. Não é lá muito acolhedora.}
