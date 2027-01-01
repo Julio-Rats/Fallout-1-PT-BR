@@ -1,0 +1,26 @@
+﻿TRADUÇÃO PT-BR DO FALLOUT 1 - PARA O FALLOUT FIXT 0.81alpha
+
+COMO INSTALAR
+1. Instale o Fallout Fixt 0.81alpha em inglês.
+2. Faça uma cópia da pasta "DATA" que fica dentro da pasta "Fallout Fixt".
+3. Extraia este ZIP dentro da pasta "Fallout Fixt", onde fica a pasta "DATA".
+4. Aceite juntar as pastas e substituir os arquivos.
+
+Os textos ficam em DATA\TEXT\ENGLISH. O nome da pasta não muda.
+
+PASTA OPCIONAIS
+São as outras versões de quatro arquivos que o instalador do Fixt deixa escolher.
+Para usar uma delas, copie o arquivo para DATA\TEXT\ENGLISH\GAME.
+- TRAIT.MSG: descrições originais dos traços.
+- PERK.MSG e EDITOR.MSG: nomes do Fixt para os vícios. Copie os dois juntos.
+- PRO_MISC.MSG: descrição do Fixt para as saídas do mapa.
+
+ERROS E SUGESTÕES
+https://github.com/Julio-Rats/Fallout-1-PT-BR/issues
+
+LICENÇA
+Tradução sob CC BY-NC-SA 4.0, sem fins comerciais:
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
+O Fallout Fixt é de Sduibek: https://github.com/Sduibek/fixtsrc
+Fallout e seus textos originais pertencem aos seus donos.
+Projeto de fã, sem vínculo com a Bethesda ou a Interplay.
